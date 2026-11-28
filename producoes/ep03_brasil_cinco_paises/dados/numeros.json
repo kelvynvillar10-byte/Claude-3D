@@ -1,0 +1,65 @@
+{
+ "regioes": {
+  "Norte": {
+   "populacao": 17354884,
+   "pop_pct": 8.5,
+   "area_km2": 3850593,
+   "area_pct": 45.2,
+   "pib_mil_reais": 636551611,
+   "pib_pct": 5.8,
+   "soja_t": 12679742,
+   "soja_pct": 7.7
+  },
+  "Nordeste": {
+   "populacao": 54658515,
+   "pop_pct": 26.9,
+   "area_km2": 1552175,
+   "area_pct": 18.2,
+   "pib_mil_reais": 1513055124,
+   "pib_pct": 13.8,
+   "soja_t": 16631842,
+   "soja_pct": 10.1
+  },
+  "Sudeste": {
+   "populacao": 84840113,
+   "pop_pct": 41.8,
+   "area_km2": 924558,
+   "area_pct": 10.9,
+   "pib_mil_reais": 5799492759,
+   "pib_pct": 53.0,
+   "soja_t": 13921359,
+   "soja_pct": 8.4
+  },
+  "Sul": {
+   "populacao": 29937706,
+   "pop_pct": 14.7,
+   "area_km2": 576737,
+   "area_pct": 6.8,
+   "pib_mil_reais": 1834419158,
+   "pib_pct": 16.8,
+   "soja_t": 38098961,
+   "soja_pct": 23.1
+  },
+  "Centro-Oeste": {
+   "populacao": 16289538,
+   "pop_pct": 8.0,
+   "area_km2": 1606354,
+   "area_pct": 18.9,
+   "pib_mil_reais": 1159826787,
+   "pib_pct": 10.6,
+   "soja_t": 83927110,
+   "soja_pct": 50.8
+  }
+ },
+ "brasil": {
+  "populacao": 203080756,
+  "area_km2": 8510418,
+  "pib_mil_reais": 10943345439,
+  "soja_t": 165259014
+ },
+ "anos": {
+  "censo": 2022,
+  "pib": 2023,
+  "soja_pam": 2025
+ }
+}
