@@ -156,7 +156,7 @@ def poeira(cv, x, y, raio_px, t, k=1.0, semente=2, cor=0xFFC9B08A):
         ang = rng.uniform(math.pi * 1.05, math.pi * 1.95)
         px = x + math.cos(ang) * raio_px * (0.3 + f); py = y + math.sin(ang) * raio_px * 0.45 * (0.3 + f)
         r = raio_px * (0.18 + 0.35 * f)
-        cv.drawCircle(px, py, r, pt(cor, 0.35 * (1 - f) * k, MaskFilter=blur(r * 0.5)))
+        cv.drawCircle(px, py, r, pt(cor, 0.22 * (1 - f) * k, MaskFilter=blur(r * 0.5)))
 
 
 def detritos(cv, x, y, t, t0, semente=3, n=10, escala=30.0, alcance=260.0):

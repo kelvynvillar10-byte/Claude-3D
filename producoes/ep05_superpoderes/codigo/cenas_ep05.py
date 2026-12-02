@@ -229,7 +229,7 @@ def H07(tl, d):   # "Heitor foi o primeiro a perceber": vai até o criado-mudo; 
     trj.faz(tipo="andar", t0=0.0, dur=min(dur, d - 0.4), vista="perfil", eixo_vet=dv, sentido=1, direcao=1)
     trj.faz(tipo="parar", t0=min(dur, d - 0.4), dur=0.3)
     trj.rosto(0.0, "neutro").rosto(d - 0.5, "pensativo", (0.2, 0.5))
-    est = dict(placa="QH_b", cam=cam(Pc, lambda s: trj.estado(s)["pos"] + [0, 0, 1.0], tl, d, 1.2, 1.35, atraso=0.3), atores=[ator(trj, tl)])
+    est = dict(placa="QH_b", cam=cam(Pc, lambda s: trj.estado(s)["pos"] + [0, 0, 1.0], tl, d, 1.0, 1.1, atraso=0.3), atores=[ator(trj, tl)])
     return fx(est, lambda cv, X: X.arcos_mao(0, "d", 30, tl, 0.35 * suave((tl - d + 0.8) / 0.4)))
 
 
@@ -244,7 +244,7 @@ def _heitor_mao(Pc, tl, rosto_seq, forca, olhar_mao=True, pos=HB):
 
 def H07b(tl, d):  # "que algo estava diferente": olha a mão; os arcos crescem
     Pc = placa("QH_b"); trj = _heitor_mao(Pc, tl, [(0.0, "pensativo", (0.5, 0.6)), (0.6, "surpresa", (0.5, 0.6))], 0.5)
-    est = dict(placa="QH_b", cam=cam(Pc, (HB[0], HB[1], 1.05), tl, d, 1.45, 1.75), atores=[ator(trj, tl)])
+    est = dict(placa="QH_b", cam=cam(Pc, (HB[0], HB[1], 1.05), tl, d, 1.15, 1.35), atores=[ator(trj, tl)])
     return fx(est, lambda cv, X: X.arcos_mao(0, "d", 34, tl, 0.3 + 0.4 * suave(tl / d)))
 
 
@@ -253,7 +253,7 @@ def H08(tl, d):   # "Ao tocar no celular": a mão vai até o celular no criado-m
     trj = tr(HE, Pc, pos, "tres_quartos", -1, "neutro")
     trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: ik(HE, v, t, {"d": (lerp(0.45, a[0], suave(tl_ / 0.7)), lerp(-1.9, a[1], suave(tl_ / 0.7)))}, "apontar"), ease=0.2)
     trj.rosto(0.0, "neutro", (0.6, 0.6))
-    return dict(placa="QH_b", cam=cam(Pc, (0.06, 1.3, 0.8), tl, d, 1.3, 1.55), atores=[ator(trj, tl)])
+    return dict(placa="QH_b", cam=cam(Pc, (0.06, 1.3, 0.8), tl, d, 1.0, 1.15), atores=[ator(trj, tl)])
 
 
 def H09(tl, d):   # "uma descarga elétrica saiu de suas mãos": o raio, o susto (pulo)
@@ -262,14 +262,14 @@ def H09(tl, d):   # "uma descarga elétrica saiu de suas mãos": o raio, o susto
     trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: ik(HE, v, t, {"d": (a[0] - 0.25 * suave((tl_ - te - 0.15) / 0.2), a[1] - 0.2 * suave((tl_ - te - 0.15) / 0.2))}, "aberta"), ease=0.05)
     trj.faz(tipo="pulo", t0=te + 0.12, dur=0.42, altura=0.22, bracos=30)
     trj.rosto(0.0, "neutro").rosto(te + 0.1, "medo")
-    est = dict(placa="QH_b", cam=cam(Pc, (0.06, 1.3, 0.85), tl, d, 1.45, 1.7), atores=[ator(trj, tl)], tremida=(te, te + 0.4),
+    est = dict(placa="QH_b", cam=cam(Pc, (0.06, 1.3, 0.85), tl, d, 1.1, 1.3), atores=[ator(trj, tl)], tremida=(te, te + 0.4),
                luz_raio=max(0.0, 1 - abs(tl - te - 0.2) / 0.35))
     return fx(est, lambda cv, X: X.raio_mao_ponto(0, "d", CELULAR, tl, 1.0 if te <= tl < te + 0.55 else 0.0, larg=12))
 
 
 def H09b(tl, d):  # "de suas mãos": close na mão estalando
     Pc = placa("QH_b"); trj = _heitor_mao(Pc, tl, [(0.0, "medo", (0.5, 0.6))], 1.0)
-    est = dict(placa="QH_b", cam=cam(Pc, (HB[0], HB[1], 0.95), tl, d, 1.9, 2.2), atores=[ator(trj, tl)])
+    est = dict(placa="QH_b", cam=cam(Pc, (HB[0], HB[1], 0.95), tl, d, 1.5, 1.7), atores=[ator(trj, tl)])
     return fx(est, lambda cv, X: X.arcos_mao(0, "d", 34, tl, 1.0, n=5))
 
 
@@ -288,7 +288,7 @@ def H11(tl, d):   # "Ele tentou novamente...": no escuro, levanta a mão devagar
     trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(HE, v, t, braco_d=-40 - 60 * suave(tl_ / 1.2), antebraco_d=-60 - 40 * suave(tl_ / 1.2), mao_vista_d="palma",
                                                              dedos_d=HE.G.mao("aberta")), ease=0.3)
     trj.rosto(0.0, "pensativo", (0.4, 0.4)).rosto(1.1, "bravo", (0.4, 0.4))
-    est = dict(placa="QH_b", cam=cam(Pc, (HB[0], HB[1], 1.0), tl, d, 1.35, 1.7, curva=suave), atores=[ator(trj, tl)], hora="apagado")
+    est = dict(placa="QH_b", cam=cam(Pc, (HB[0], HB[1], 1.0), tl, d, 1.0, 1.3, curva=suave), atores=[ator(trj, tl)], hora="apagado")
     return fx(est, lambda cv, X: X.arcos_mao(0, "d", 20 + 20 * k, tl, 0.2 + 0.5 * k, n=2 + int(3 * k)))
 
 
@@ -349,7 +349,8 @@ def J16(tl, d):   # "enormes pedras começaram a sair da terra"
     trj.rosto(0.0, "bravo").rosto(te + 0.5, "surpresa")
     est = dict(placa="QUI_a", cam=cam(Pc, (0.0, -1.8, 0.9), tl, d, 1.3, 1.15, curva=saida), atores=[ator(trj, tl)], tremida=(te, te + 0.9),
                rotulo_tela=("2.700 kg", "1 m³ DE ROCHA", 0.64, 0.26, (tl - te - 0.7) / 0.3))
-    return fx(est, lambda cv, X: _rochas(cv, X, tl, te))
+    chao(est, lambda cv, X: _rochas(cv, X, tl, te))
+    return fx(est, lambda cv, X: (setattr(X, "so_poeira", True), _rochas(cv, X, tl, te)))
 
 
 def J17(tl, d):   # "Ele descobriu que podia controlar o solo": as pedras flutuam no ritmo das mãos; sorriso
@@ -358,22 +359,24 @@ def J17(tl, d):   # "Ele descobriu que podia controlar o solo": as pedras flutua
                                                              antebraco_e=25, mao_vista_d="palma", mao_vista_e="palma"), ease=0.3)
     trj.rosto(0.0, "surpresa").rosto(0.7, "alegria")
     est = dict(placa="QUI_a", cam=cam(Pc, (0.2, -1.8, 1.0), tl, d, 1.2, 1.45), atores=[ator(trj, tl)])
-    return fx(est, lambda cv, X: _rochas(cv, X, tl + 3, 0.0, 1.0, flutuar=suave(tl / 0.8)))
+    chao(est, lambda cv, X: _rochas(cv, X, tl + 3, 0.0, 1.0, flutuar=suave(tl / 0.8)))
+    return fx(est, lambda cv, X: (setattr(X, "so_poeira", True), _rochas(cv, X, tl + 3, 0.0, 1.0, flutuar=suave(tl / 0.8))))
 
 
 def J18(tl, d):   # "criar montanhas": vista alta, um morro de pedra subindo
     Pc = placa("QUI_b"); trj = tr(JU, Pc, (-1.3, -3.2, 0.0), "tres_quartos", 1, "alegria")
     trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(JU, v, t, braco_d=100 + 50 * suave(tl_ / 0.6), antebraco_d=20, braco_e=-100 - 50 * suave(tl_ / 0.6), antebraco_e=-20,
                                                              dedos_d=JU.G.mao("punho"), dedos_e=JU.G.mao("punho")), ease=0.2)
-    est = dict(placa="QUI_b", cam=cam(Pc, (0.0, -1.6, 0.5), tl, d, 1.25, 1.45), atores=[ator(trj, tl)], tremida=(0.0, d), tremida_forca=0.5)
+    est = dict(placa="QUI_b", cam=cam(Pc, (-0.2, -2.2, 0.9), tl, d, 1.6, 1.8), atores=[ator(trj, tl)], tremida=(0.0, d), tremida_forca=0.5)
 
     def morro(cv, X):
-        k = saida(tl / (d * 0.9)); b = X.tela((1.0, -0.6, 0.0)); top = X.tela((1.0, -0.6, 2.2 * k))
+        k = saida(tl / (d * 0.9)); b = X.tela((0.2, -1.6, 0.0)); top = X.tela((0.2, -1.6, 1.6 * k))
         hp = b[1] - top[1]
         for j, (dx, s) in enumerate(((-0.55, 0.7), (0.5, 0.75), (0.0, 1.0))):
             X.pedra(b[0] + dx * hp, b[1], hp * 1.6 * s, hp * s, semente=60 + j)
-        X.poeira(b[0], b[1], hp * 1.8, tl, 1.0)
-    return fx(est, morro)
+        X.poeira(b[0], b[1], hp * 0.9, tl, 0.6)
+    chao(est, morro)
+    return fx(est, lambda cv, X: (setattr(X, "so_poeira", True), morro(cv, X)))
 
 
 def J19(tl, d):   # "e até abrir crateras": o chão afunda; ele pula para trás
@@ -382,7 +385,7 @@ def J19(tl, d):   # "e até abrir crateras": o chão afunda; ele pula para trás
     trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(JU, v, t, braco_d=-60, antebraco_d=-20, braco_e=60, antebraco_e=20, mao_vista_d="palma"), ease=0.2)
     trj.faz(tipo="pulo", t0=te + 0.05, dur=0.45, altura=0.3, bracos=60)
     trj.rosto(0.0, "bravo").rosto(te + 0.05, "medo").rosto(te + 0.8, "alegria")
-    est = dict(placa="QUI_b", cam=cam(Pc, (0.0, -1.6, 0.3), tl, d, 1.45, 1.25, curva=saida), atores=[ator(trj, tl)], tremida=(te, te + 0.7))
+    est = dict(placa="QUI_b", cam=cam(Pc, (-0.3, -2.2, 0.4), tl, d, 1.8, 1.55, curva=saida), atores=[ator(trj, tl)], tremida=(te, te + 0.7))
     chao(est, lambda cv, X: X.cratera((0.6, -0.8, 0.0), 1.0, saida((tl - te) / 0.5)))
     chao(est, lambda cv, X: X.rachaduras((0.6, -0.8, 0.0), 1.9, suave((tl - te + 0.3) / 0.5), 9))
     return fx(est, lambda cv, X: X.detritos_mundo((0.6, -0.8, 0.0), tl, te, 5))
@@ -532,7 +535,7 @@ def Q30(tl, d):   # "Jubileu abriu um buraco gigantesco no quintal": recuo revel
     Pc = placa("QUI_b"); trj = tr(JU, Pc, (-1.6, -3.6, 0.0), "frente", 1, "preocupacao")
     trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(JU, v, t, braco_d=-120, antebraco_d=-120, mao_vista_d="palma", cabeca=-6 + 4 * math.sin(tl_ * 2)), ease=0.3)
     trj.rosto(0.0, "preocupacao").rosto(1.0, "convencido", None, {"sorriso": 0.2})
-    est = dict(placa="QUI_b", cam=cam(Pc, (-1.2, -3.0, 0.6), tl, d, 1.8, 1.05, curva=saida), atores=[ator(trj, tl)],
+    est = dict(placa="QUI_b", cam=cam(Pc, (-1.0, -2.6, 0.6), tl, d, 1.9, 1.2, curva=saida), atores=[ator(trj, tl)],
                rotulo_tela=("6 m", "DE DIÂMETRO", 0.66, 0.30, (tl - 0.7) / 0.3))
     chao(est, lambda cv, X: X.cratera((0.7, 0.6, 0.0), 2.4, 1.0))
     return est
@@ -567,7 +570,7 @@ def R32(tl, d):   # "que precisou ser resgatado pelos próprios amigos": pilar d
     sh = ator(he, tl); sh["pos"] = sh["pos"] + [0, 0, hp]
     ju = tr(JU, Pc, (-1.4, 12.5, 0.0), "frente", 1, "bravo")
     ju.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: bracos_cima(JU, v, t, 155, 15), ease=0.25)
-    est = dict(placa="RUA_calta", cam=cam(Pc, lambda s: V([0.0, 14.0, 1.0 + 10.0 * saida((s - 0.3) / 1.4)]), tl, d, 1.25, 1.55, yf=0.42, atraso=0.2),
+    est = dict(placa="RUA_calta", cam=cam(Pc, lambda s: V([0.0, 14.0, 1.0 + 10.0 * saida((s - 0.3) / 1.4)]), tl, d, 1.6, 1.85, yf=0.6, atraso=0.2),
                atores=[ator(ju, tl), sh, sd], rotulo_tela=("12 m", "≈ UM PRÉDIO DE 4 ANDARES", 0.66, 0.2, (tl - 1.0) / 0.3))
 
     def pilar(cv, X):
@@ -578,7 +581,7 @@ def R32(tl, d):   # "que precisou ser resgatado pelos próprios amigos": pilar d
             z0 = i * 0.9; z1 = min(hp, z0 + 0.95)
             p0 = X.tela((base[0], base[1], z0)); p1 = X.tela((base[0], base[1], z1))
             X.pedra(p0[0] + (6 if i % 2 else -6), p0[1], larg * 1.05, p0[1] - p1[1] + 6, semente=90 + i)
-        X.poeira(b[0], b[1], larg * 1.4, tl, 1.0 - kp * 0.6)
+
     chao(est, pilar)
     return est
 
@@ -637,16 +640,16 @@ def M36(tl, d):   # "uma enorme explosão": de costas, os três; a explosão ao 
 def M37(tl, d):   # "aconteceu no centro da cidade": a fumaça subindo entre os prédios altos
     Pc = placa("CEN_longe")
     est = dict(placa="CEN_longe", cam=cam(Pc, (2.0, 70.0, 16.0), tl, d, 1.15, 1.4), atores=[], hora="escuro", cena_anima=True)
-    return fx(est, lambda cv, X: X.explosao_mundo((8.0, 84.0, 22.0), 26.0, tl + 1.3, t_abs=tl))
+    return fx(est, lambda cv, X: X.explosao_mundo((6.0, 80.0, 6.0), 16.0, tl + 1.3, t_abs=tl))
 
 
 def C38(tl, d):   # "Os três correram até o local": correndo de costas para a câmera, rumo à fumaça
     Pc = placa("CEN_a"); out = []
-    for P, k, x0, f0 in ((HE, "H", -1.3, 0.0), (JU, "J", 1.4, 0.2), (DA, "D", 0.1, 0.1)):
-        trj = tr(P, Pc, (x0, 1.5, 0.0), "costas", 1, None)
+    for P, k, x0, f0 in ((HE, "H", -0.9, 0.0), (JU, "J", 0.9, 0.2), (DA, "D", 0.0, 0.1)):
+        trj = tr(P, Pc, (x0, 3.6 + abs(x0) * 0.4, 0.0), "costas", 1, None)
         trj.faz(tipo="correr", t0=0.0, dur=d + 1, vista="costas", eixo="fundo", sentido=1, fase0=f0)
         out.append(ator(trj, tl))
-    est = dict(placa="CEN_a", cam=cam(Pc, lambda s: V([0.0, 1.5 + 3.2 * s, 1.2]), tl, d, 1.2, 1.35, atraso=0.3), atores=out, hora="escuro")
+    est = dict(placa="CEN_a", cam=cam(Pc, lambda s: V([0.0, 3.8 + 3.2 * s, 1.1]), tl, d, 1.05, 1.15, atraso=0.3), atores=out, hora="escuro")
     return fx(est, lambda cv, X: X.explosao_mundo((4.0, 60.0, 8.0), 14.0, tl + 4.0, t_abs=tl))
 
 
@@ -714,7 +717,7 @@ def C43(tl, d):   # "Heitor preparou uma descarga elétrica.": de frente, câmer
 
 
 def C44(tl, d):   # "Jubileu fez o chão começar a tremer.": pisa; rachaduras correm pela rua
-    Pc = placa("CEN_b"); pos = (0.9, 11.4, 0.0); te = 0.4
+    Pc = placa("CEN_b"); pos = (-0.4, 11.8, 0.0); te = 0.4
     trj = tr(JU, Pc, pos, "tres_quartos", -1, "bravo")
     trj.faz(tipo="pulo", t0=0.05, dur=0.35, altura=0.2, bracos=30)
     trj.faz(tipo="funcao", t0=te, fn=lambda v, t, tl_: pose(JU, v, t, braco_d=-40, antebraco_d=-20, braco_e=40, antebraco_e=20, raiz=[0.0, 0.14], dedos_d=JU.G.mao("punho"),
@@ -1057,11 +1060,15 @@ class Ctx:
     def vento_ator(self, i, tl, dirc, forca=1.0):
         x, y, tam = self.centro(i); G5.linhas_vento(self.cv, x, y, tam, tl, forca, dirc)
 
+    so_poeira = False
+
     def pedra(self, x, y, w, h, semente=1):
-        G5.pedra(self.cv, x, y, w, h, semente)
+        if not self.so_poeira:
+            G5.pedra(self.cv, x, y, w, h, semente)
 
     def poeira(self, x, y, r, tl, k):
-        G5.poeira(self.cv, x, y, r, tl, k)
+        if self.proj is None:          # poeira só por cima da composição (dentro da camada do personagem ela brilhava)
+            G5.poeira(self.cv, x, y, r, tl, k)
 
     def _raio_chao(self, p, raio_m):
         c = self.tela(p); a = self.tela((p[0] + raio_m, p[1], p[2])); b = self.tela((p[0], p[1] + raio_m, p[2]))
