@@ -1,0 +1,331 @@
+[
+ {
+  "palavra": "JULIUS",
+  "t": 0.58,
+  "plano": "J01",
+  "plano_no_instante": "J01",
+  "acao": "ele chega ao palácio à noite"
+ },
+ {
+  "palavra": "Imagine",
+  "t": 2.56,
+  "plano": "J02",
+  "plano_no_instante": "J02",
+  "acao": "entra no gabinete"
+ },
+ {
+  "palavra": "higiênico",
+  "t": 7.04,
+  "plano": "J04",
+  "plano_no_instante": "J04",
+  "acao": "1 folha de papel higiênico por vez"
+ },
+ {
+  "palavra": "presidente",
+  "t": 8.9,
+  "plano": "J05",
+  "plano_no_instante": "J05",
+  "acao": "a faixa presidencial e os punhos para cima"
+ },
+ {
+  "palavra": "ministros",
+  "t": 13.05,
+  "plano": "J06",
+  "plano_no_instante": "J06",
+  "acao": "entra na reunião com os ministros"
+ },
+ {
+  "palavra": "farra",
+  "t": 14.98,
+  "plano": "J07",
+  "plano_no_instante": "J07",
+  "acao": "soco na mesa; os ministros pulam"
+ },
+ {
+  "palavra": "centavo",
+  "t": 17.5,
+  "plano": "J08",
+  "plano_no_instante": "J08b",
+  "acao": "dedo em riste; rótulo R$ 0,01"
+ },
+ {
+  "palavra": "cancelar",
+  "t": 20.6,
+  "plano": "J09",
+  "plano_no_instante": "J09",
+  "acao": "vai até o ar-condicionado e desliga"
+ },
+ {
+  "palavra": "ar-condicionado",
+  "t": 21.58,
+  "plano": "J10",
+  "plano_no_instante": "J10",
+  "acao": "o ar para"
+ },
+ {
+  "palavra": "trabalhar",
+  "t": 25.37,
+  "plano": "J11",
+  "plano_no_instante": "J11",
+  "acao": "os ministros suando e se abanando"
+ },
+ {
+  "palavra": "38",
+  "t": 26.39,
+  "plano": "J12",
+  "plano_no_instante": "J12",
+  "acao": "termômetro sobe a 38 °C"
+ },
+ {
+  "palavra": "consegue",
+  "t": 28.71,
+  "plano": "J13",
+  "plano_no_instante": "J13",
+  "acao": "Julius de braços cruzados, satisfeito"
+ },
+ {
+  "palavra": "milhões",
+  "t": 32.07,
+  "plano": "J14",
+  "plano_no_instante": "J14b",
+  "acao": "lê o relatório e arregala os olhos; aviões"
+ },
+ {
+  "palavra": "indignado",
+  "t": 34.95,
+  "plano": "J15",
+  "plano_no_instante": "J15",
+  "acao": "vapor saindo das orelhas"
+ },
+ {
+  "palavra": "passagens",
+  "t": 37.22,
+  "plano": "J16",
+  "plano_no_instante": "J16",
+  "acao": "as passagens rasgadas"
+ },
+ {
+  "palavra": "ônibus",
+  "t": 40.37,
+  "plano": "J17",
+  "plano_no_instante": "J17",
+  "acao": "a fila de ternos entra no ônibus"
+ },
+ {
+  "palavra": "marmita",
+  "t": 41.87,
+  "plano": "J18",
+  "plano_no_instante": "J18",
+  "acao": "close na marmita"
+ },
+ {
+  "palavra": "luzes",
+  "t": 46.74,
+  "plano": "J20",
+  "plano_no_instante": "J20",
+  "acao": "as janelas do palácio apagam"
+ },
+ {
+  "palavra": "imprimir",
+  "t": 49.58,
+  "plano": "J21",
+  "plano_no_instante": "J21",
+  "acao": "impressora proibida"
+ },
+ {
+  "palavra": "decorar",
+  "t": 53.39,
+  "plano": "J22",
+  "plano_no_instante": "J22",
+  "acao": "letras voando para a cabeça dos ministros"
+ },
+ {
+  "palavra": "ideia",
+  "t": 55.92,
+  "plano": "J23",
+  "plano_no_instante": "J23",
+  "acao": "a lâmpada da ideia acende"
+ },
+ {
+  "palavra": "Bolsa",
+  "t": 57.9,
+  "plano": "J24",
+  "plano_no_instante": "J24",
+  "acao": "o programa Bolsa Economia"
+ },
+ {
+  "palavra": "cinquenta",
+  "t": 62.87,
+  "plano": "J25b",
+  "plano_no_instante": "J25b",
+  "acao": "R$ 1 não gasto → R$ 0,50 de volta"
+ },
+ {
+  "palavra": "país",
+  "t": 64.43,
+  "plano": "J27",
+  "plano_no_instante": "J27",
+  "acao": "o Brasil inteiro cheio de moedas"
+ },
+ {
+  "palavra": "descarga",
+  "t": 66.81,
+  "plano": "J28",
+  "plano_no_instante": "J28",
+  "acao": "cadeado na descarga"
+ },
+ {
+  "palavra": "educação",
+  "t": 67.79,
+  "plano": "J29",
+  "plano_no_instante": "J29",
+  "acao": "Julius na sala de aula"
+ },
+ {
+  "palavra": "giz",
+  "t": 72.99,
+  "plano": "J30",
+  "plano_no_instante": "J30",
+  "acao": "o Heitor chega com o giz"
+ },
+ {
+  "palavra": "cadeira",
+  "t": 74.1,
+  "plano": "J31",
+  "plano_no_instante": "J31",
+  "acao": "o Heitor com a cadeira na cabeça"
+ },
+ {
+  "palavra": "escola",
+  "t": 76.57,
+  "plano": "J32",
+  "plano_no_instante": "J32",
+  "acao": "capacete e tijolos; SÁBADO"
+ },
+ {
+  "palavra": "polêmica",
+  "t": 80.04,
+  "plano": "J33",
+  "plano_no_instante": "J33",
+  "acao": "no púlpito, flashes"
+ },
+ {
+  "palavra": "Remédio",
+  "t": 80.77,
+  "plano": "J34",
+  "plano_no_instante": "J34",
+  "acao": "mãos para cima"
+ },
+ {
+  "palavra": "água",
+  "t": 82.92,
+  "plano": "J35",
+  "plano_no_instante": "J35",
+  "acao": "bebe água; 22:00 hora de dormir"
+ },
+ {
+  "palavra": "médicos",
+  "t": 84.51,
+  "plano": "J36",
+  "plano_no_instante": "J36",
+  "acao": "os médicos desesperados"
+ },
+ {
+  "palavra": "pior",
+  "t": 86.64,
+  "plano": "J37",
+  "plano_no_instante": "J37",
+  "acao": "o gabinete escurece, relâmpago"
+ },
+ {
+  "palavra": "jornalista",
+  "t": 88.15,
+  "plano": "J38",
+  "plano_no_instante": "J38",
+  "acao": "a jornalista com o microfone"
+ },
+ {
+  "palavra": "gravata",
+  "t": 94.89,
+  "plano": "J40",
+  "plano_no_instante": "J40",
+  "acao": "ajeita a gravata"
+ },
+ {
+  "palavra": "câmera",
+  "t": 96.8,
+  "plano": "J41",
+  "plano_no_instante": "J41",
+  "acao": "olha fixo para a câmera"
+ },
+ {
+  "palavra": "três",
+  "t": 99.6,
+  "plano": "J42",
+  "plano_no_instante": "J42",
+  "acao": "três dedos; rótulo 3 filhos"
+ },
+ {
+  "palavra": "duzentos",
+  "t": 101.81,
+  "plano": "J43",
+  "plano_no_instante": "J43",
+  "acao": "mapa com 203 milhões (Censo 2022)"
+ },
+ {
+  "palavra": "dias",
+  "t": 106.33,
+  "plano": "J44",
+  "plano_no_instante": "J44",
+  "acao": "o calendário vira"
+ },
+ {
+  "palavra": "conta",
+  "t": 108.03,
+  "plano": "J45",
+  "plano_no_instante": "J45b",
+  "acao": "o ministro entrega a conta"
+ },
+ {
+  "palavra": "branco",
+  "t": 111.96,
+  "plano": "J46",
+  "plano_no_instante": "J46",
+  "acao": "o rosto empalidece"
+ },
+ {
+  "palavra": "IDIOTA",
+  "t": 115.81,
+  "plano": "J48",
+  "plano_no_instante": "J48",
+  "acao": "o grito; a luz pisca"
+ },
+ {
+  "palavra": "emergência",
+  "t": 120.54,
+  "plano": "J49",
+  "plano_no_instante": "J49",
+  "acao": "reunião de emergência à noite"
+ },
+ {
+  "palavra": "renunciando",
+  "t": 123.55,
+  "plano": "J51",
+  "plano_no_instante": "J51",
+  "acao": "tira a faixa; os ministros em choque"
+ },
+ {
+  "palavra": "shopping",
+  "t": 132.72,
+  "plano": "J54",
+  "plano_no_instante": "J54",
+  "acao": "sacolas de compras voando"
+ },
+ {
+  "palavra": "econômico",
+  "t": 135.16,
+  "plano": "J55",
+  "plano_no_instante": "J55b",
+  "acao": "vai embora com a caixa; as luzes apagam"
+ }
+]
