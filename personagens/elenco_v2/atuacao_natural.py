@@ -1,0 +1,263 @@
+#!/usr/bin/env python3
+"""A4 — atuação natural (PROPOSTA, 02/12/2026), no lugar da tabela MOV do EP05/EP06.
+
+Pedido do diretor: "que eles não fiquem mexendo loucamente, porque eles ficam tremendo sem parar; quero que eles se mexam
+conforme as referências, de uma forma mais natural, sem movimentos equivocados, braços cruzando".
+
+O que as referências mostram (docs/MANUAL_ANIMACAO.md, 2.1 e 2.4, medido/visto nos 13 MP4):
+- POSE A POSE: o personagem troca de pose numa batida da fala e SEGURA a pose 1–2 s; quem se mexe nesse tempo é a câmera.
+- Sempre vivo, mas de leve: respiração (~3 s) e quase nada de cabeça.
+- Nas ações: antecipação → ação → passa um pouco do ponto → assenta.
+
+Por isso a MOV (oscilação de 1,6 a 7 Hz somada à pose o plano inteiro) sai. Aqui cada plano de reação ganha no máximo
+2 trocas de pose, presas às palavras da narração, com curva de ação de 0,42 s, e o resto é pose segurada.
+Toda pose-alvo é conferida antes de entrar: cotovelo anatômico (regra do rig) e nenhum braço cruzando (mão passando do
+meio do corpo para o outro lado, antebraços se cruzando ou mão tapando o rosto). Se falhar, o personagem fica na pose base.
+
+Também traz as medidas do QA: tremor (trocas de sentido rápidas e repetidas) e braço cruzando, quadro a quadro.
+"""
+import copy, math
+
+DUR_TROCA = 0.42          # s: antecipação + ação + assentamento
+INTERVALO_MIN = 1.2       # s entre duas trocas de pose no mesmo plano (a pose fica segurada)
+ANGULOS = ("braco_d", "antebraco_d", "mao_d", "braco_e", "antebraco_e", "mao_e", "tronco", "cabeca",
+           "coxa_d", "canela_d", "coxa_e", "canela_e")
+
+
+def suave(x):
+    x = min(1.0, max(0.0, x)); return x * x * (3 - 2 * x)
+
+
+def curva_acao(u):
+    """0→1 com antecipação (−7 %), passa do ponto (+6 %) e assenta. u = tempo normalizado na troca."""
+    if u <= 0:
+        return 0.0
+    if u >= 1:
+        return 1.0
+    if u < 0.2:
+        return -0.07 * suave(u / 0.2)
+    if u < 0.72:
+        return -0.07 + 1.13 * suave((u - 0.2) / 0.52)
+    return 1.06 - 0.06 * suave((u - 0.72) / 0.28)
+
+
+def misturar(a, b, k):
+    p = dict(a)
+    for n in ANGULOS:
+        if n in a or n in b:
+            x0, x1 = a.get(n, 0.0), b.get(n, 0.0)
+            p[n] = x0 + (x1 - x0) * k
+    r0, r1 = a.get("raiz", [0.0, 0.0]), b.get("raiz", [0.0, 0.0])
+    p["raiz"] = [r0[0] + (r1[0] - r0[0]) * k, r0[1] + (r1[1] - r0[1]) * k]
+    if k >= 0.5:      # mão (dedos, vista da palma) troca no meio da ação
+        for n in b:
+            if n.startswith("dedos_") or n.startswith("mao_vista_"):
+                p[n] = b[n]
+    return p
+
+
+# ------------------------------------------------------------------ verificações (pose e QA)
+def _seg_cruza(a, b, c, d):
+    def o(p, q, r):
+        return (q[0] - p[0]) * (r[1] - p[1]) - (q[1] - p[1]) * (r[0] - p[0])
+    return o(a, b, c) * o(a, b, d) < 0 and o(c, d, a) * o(c, d, b) < 0
+
+
+def braco_cruzando(P, pose, vista, mao_no_rosto=False):
+    """Lista de problemas: mão passando do meio do corpo para o outro lado (> 0,12 H), antebraços se cruzando,
+    mão tapando o rosto. De perfil os braços se sobrepõem naturalmente: não se mede."""
+    if vista == "perfil":
+        return []
+    H, G = P.H, P.G
+    M = H.esqueleto(pose, vista); cx = M["tronco"].mapXY(0, 0).x()
+    cab = M["cabeca"].mapXY(0, -0.58); prob = []; seg = {}
+    for l in "de":
+        S = M[f"braco_{l}"].mapXY(0, 0); E = M[f"antebraco_{l}"].mapXY(0, 0)
+        mx, my = G.encaixe_mundo(pose, vista, l)
+        lado = 1 if S.x() >= cx else -1
+        if (mx - cx) * lado < -0.12 and my > cab.y() - 0.3:    # mão erguida acima da cabeça não "cruza o corpo"
+            prob.append(f"mão {l} cruza o corpo")
+        if not mao_no_rosto and math.hypot(mx - cab.x(), my - (cab.y() + 0.1)) < 0.42:
+            prob.append(f"mão {l} no rosto")
+        seg[l] = ((E.x(), E.y()), (mx, my))
+    if _seg_cruza(*seg["d"], *seg["e"]):
+        prob.append("antebraços cruzados")
+    return prob
+
+
+def _dang(a, b):
+    return (a - b + 180.0) % 360.0 - 180.0
+
+
+MARGEM_LADO = 0.16    # H: a mão fica pelo menos isso do meio do corpo, do próprio lado
+
+
+def corrigir_cruzamento(P, pose, vista):
+    """Mão que chega perto do meio do corpo (ou passa dele) fica do próprio lado, na mesma altura, a MARGEM_LADO do
+    centro (a intenção do gesto fica: mão no peito, mão à frente), com a IK do rig e o cotovelo anatômico.
+    O limite é CONTÍNUO (não liga e desliga num limiar), para não criar tremor quadro a quadro."""
+    if vista == "perfil":
+        return pose
+    H, G = P.H, P.G
+    p = None; M = H.esqueleto(pose, vista); cx = M["tronco"].mapXY(0, 0).x(); cab = M["cabeca"].mapXY(0, -0.58)
+    for l in "de":
+        S = M[f"braco_{l}"].mapXY(0, 0); lado = 1 if S.x() >= cx else -1
+        mx, my = G.encaixe_mundo(pose if p is None else p, vista, l)
+        if (mx - cx) * lado < MARGEM_LADO and my > cab.y() - 0.3:
+            p = copy.deepcopy(pose) if p is None else p
+            melhor = None
+            for cv in (1, -1):     # a solução de cotovelo mais próxima da pose original (continuidade: sem pular de uma para outra)
+                q = copy.deepcopy(p); G.ik_braco(q, vista, l, (cx + lado * MARGEM_LADO, my), cotovelo=cv)
+                if G.cotovelo_invertido(q, vista, l)[0]:
+                    continue
+                dist = abs(_dang(q[f"braco_{l}"], pose[f"braco_{l}"])) + abs(_dang(q[f"antebraco_{l}"], pose[f"antebraco_{l}"]))
+                if melhor is None or dist < melhor[0]:
+                    melhor = (dist, q)
+            if melhor is not None:
+                p = melhor[1]
+    if p is None or any(G.cotovelo_invertido(p, vista, l)[0] for l in "de"):
+        return pose
+    return p
+
+
+def pose_valida(P, pose, vista, mao_no_rosto=False):
+    G = P.G
+    if any(G.cotovelo_invertido(pose, vista, l)[0] for l in "de"):
+        return False
+    return not braco_cruzando(P, pose, vista, mao_no_rosto)
+
+
+LIMITE_TREMOR = 5
+
+
+def tremor(serie, fps, limiar_graus=0.8):
+    """Trocas de sentido por segundo de um ângulo (só as de amplitude > limiar). Tremor = 5 ou mais por segundo (2,5 Hz ou mais):
+    acima do ciclo de corrida (≈1,5 Hz → 3/s) e da curva de ação (2 trocas por troca de pose)."""
+    trocas = []; ult = None; ext = serie[0] if serie else 0.0; sentido = 0
+    for i in range(1, len(serie)):
+        d = serie[i] - serie[i - 1]
+        s = 1 if d > 1e-6 else (-1 if d < -1e-6 else 0)
+        if s and sentido and s != sentido:
+            if abs(serie[i - 1] - ext) > limiar_graus:
+                trocas.append(i)
+            ext = serie[i - 1]
+        if s:
+            sentido = s
+    if not trocas:
+        return 0.0
+    pior = 0
+    for i in trocas:     # janela de 1 s
+        pior = max(pior, sum(1 for j in trocas if i <= j < i + fps))
+    return float(pior)
+
+
+# ------------------------------------------------------------------ biblioteca de poses de reação (com IK)
+def _ombros(P, pose, vista):
+    M = P.H.esqueleto(pose, vista); cx = M["tronco"].mapXY(0, 0).x()
+    out = {}
+    for l in "de":
+        S = M[f"braco_{l}"].mapXY(0, 0); out[l] = (S.x(), S.y(), 1 if S.x() >= cx else -1)
+    return out, cx
+
+
+def _ik2(P, p, vista, alvos, mao="aberta", palma=False):
+    G = P.G
+    for l, (x, y) in alvos.items():
+        G.ik_braco(p, vista, l, (x, y), cotovelo=None)
+        p[f"dedos_{l}"] = G.mao(mao)
+        if palma:
+            p[f"mao_vista_{l}"] = "palma"
+    return p
+
+
+def alvo(P, base, vista, tipo, n, frente=1):
+    """Pose-alvo da n-ésima troca (n = 1 ou 2) para a intenção 'tipo'. Retorna None se não houver troca."""
+    p = copy.deepcopy(base); H = P.H; Lb, La = H.OSS["braco"], H.OSS["antebraco"]
+    om, cx = _ombros(P, p, vista); r = list(p.get("raiz", [0.0, 0.0]))
+    perfil = vista == "perfil"
+
+    def fora(l, k):      # x a k·braço para fora do ombro (de perfil: para a frente)
+        return om[l][0] + (frente * k * Lb if perfil else om[l][2] * k * Lb)
+    if tipo == "medo":
+        if n == 1:      # recua: mãos à frente do peito, palmas para fora, tronco para trás
+            ys = om["d"][1] + 0.55 * Lb
+            if perfil:
+                _ik2(P, p, vista, {"d": (om["d"][0] + frente * 0.75 * Lb, ys), "e": (om["e"][0] + frente * 0.6 * Lb, ys + 0.1)}, palma=True)
+            else:
+                _ik2(P, p, vista, {l: (cx + om[l][2] * 0.22, ys) for l in "de"}, palma=True)
+            p["tronco"] = p.get("tronco", 0.0) - 4.0 * frente; p["cabeca"] = p.get("cabeca", 0.0) - 3.0; r[1] += 0.04
+        else:           # segura o susto: uma mão desce para o lado do corpo, olha de lado
+            if perfil:
+                _ik2(P, p, vista, {"d": (om["d"][0] + frente * 0.3 * Lb, om["d"][1] + 1.5 * Lb)})
+            else:
+                _ik2(P, p, vista, {"d": (om["d"][0] + om["d"][2] * 0.12, om["d"][1] + 1.55 * Lb)})
+            p["cabeca"] = p.get("cabeca", 0.0) + 5.0
+    elif tipo == "guarda":
+        if n == 1:      # guarda de luta: punhos à frente do queixo, joelhos levemente dobrados
+            ys = om["d"][1] + 0.25 * Lb
+            if perfil:
+                _ik2(P, p, vista, {"d": (om["d"][0] + frente * 0.65 * Lb, ys), "e": (om["e"][0] + frente * 0.85 * Lb, ys - 0.05)}, mao="punho")
+            else:
+                _ik2(P, p, vista, {l: (cx + om[l][2] * 0.3, ys) for l in "de"}, mao="punho")
+            r[1] += 0.07; p["tronco"] = p.get("tronco", 0.0) + 3.0 * frente
+        else:           # passa o peso para o outro pé
+            r[0] += 0.05 * frente; p["tronco"] = p.get("tronco", 0.0) - 2.0 * frente
+    elif tipo == "fala":
+        if n == 1:      # gesto aberto de uma mão, na palavra forte
+            _ik2(P, p, vista, {"d": (fora("d", 0.75), om["d"][1] + 0.95 * Lb)}, palma=True)
+            p["tronco"] = p.get("tronco", 0.0) + 2.0
+        else:           # a mão volta; inclina o tronco
+            p["tronco"] = p.get("tronco", 0.0) - 2.0; p["cabeca"] = p.get("cabeca", 0.0) + 3.0
+    elif tipo == "poder":
+        if n == 1:      # concentra: braços à frente, palmas abertas, base firme
+            ys = om["d"][1] + 0.6 * Lb
+            if perfil:
+                _ik2(P, p, vista, {"d": (om["d"][0] + frente * 0.95 * Lb, ys), "e": (om["e"][0] + frente * 0.8 * Lb, ys + 0.08)}, palma=True)
+            else:
+                _ik2(P, p, vista, {l: (fora(l, 0.55), ys) for l in "de"}, palma=True)
+            r[1] += 0.05
+        else:
+            r[1] += 0.02; p["cabeca"] = p.get("cabeca", 0.0) - 3.0
+    elif tipo == "inquieto":
+        r[0] += (0.05 if n == 1 else -0.05) * frente; p["tronco"] = p.get("tronco", 0.0) + (2.5 if n == 1 else -2.5)
+    elif tipo == "debate":   # caído: uma tentativa de levantar, devagar
+        k = 1 if n == 1 else 0
+        if not k:
+            return None
+        p["braco_d"] = p.get("braco_d", 0.0) + 25.0; p["coxa_d"] = p.get("coxa_d", 0.0) + 18.0; p["cabeca"] = p.get("cabeca", 0.0) + 8.0
+    else:
+        return None
+    p["raiz"] = r
+    return p
+
+
+def batidas(palavras, ini, fim, deslocamento=0.0):
+    """Até 2 instantes de troca dentro do plano, presos ao início das palavras (respeitando INTERVALO_MIN)."""
+    ts = [w for w in palavras if ini + 0.12 <= w <= fim - 0.5]
+    b1 = (ts[0] if ts else ini + 0.25) + deslocamento
+    b2 = next((w + deslocamento for w in ts if w >= b1 + INTERVALO_MIN), None)
+    if b2 is not None and b2 > fim - 0.5:
+        b2 = None
+    return b1, b2
+
+
+def atuar(P, base, vista, tipo, t, ini, fim, palavras, i=0, frente=1, cache=None):
+    """Pose do personagem i no instante t (absoluto) de um plano [ini, fim) com intenção 'tipo'."""
+    if tipo == "voo":      # no ar: flutuação lenta (0,45 Hz), sem tremor
+        p = dict(base); r = list(p.get("raiz", [0.0, 0.0])); ph = i * 1.9
+        r[1] += 0.03 * math.sin(2 * math.pi * 0.45 * t + ph); p["raiz"] = r
+        p["coxa_d"] = p.get("coxa_d", 0.0) + 4 * math.sin(2 * math.pi * 0.4 * t + ph)
+        p["coxa_e"] = p.get("coxa_e", 0.0) - 4 * math.sin(2 * math.pi * 0.4 * t + ph + 0.8)
+        return p
+    b1, b2 = batidas(palavras, ini, fim, 0.07 * i)      # os três não se mexem no mesmo quadro
+    p = base
+    a1 = alvo(P, base, vista, tipo, 1, frente)
+    if a1 is not None and pose_valida(P, a1, vista):
+        p = misturar(base, a1, curva_acao((t - b1) / DUR_TROCA))
+        if b2 is not None:
+            a2 = alvo(P, a1, vista, tipo, 2, frente)      # a 2ª troca parte da 1ª pose (que fica segurada)
+            if a2 is not None:
+                if pose_valida(P, a2, vista):
+                    p = misturar(p, a2, curva_acao((t - b2) / DUR_TROCA))
+    return p
+

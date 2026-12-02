@@ -26,10 +26,30 @@ from cenografia.nucleo.compositor import Placa                                  
 
 AT, PO = AE.AT, AE.PO
 HE = RC.heitor_forte(); JU = RC.carregar("jubileu"); DA = RC.carregar("davi"); VI = RC.carregar("vilao")
+# PROPOSTA (02/12/2026): ELENCO=v2 troca o elenco pelo v2 (mais alto, músculos discretos); ATUACAO=natural troca a MOV pela
+# atuação pose a pose das referências (personagens/elenco_v2/atuacao_natural.py). Sem as variáveis, nada muda.
+ELENCO_V2 = os.environ.get("ELENCO") == "v2"; NATURAL = os.environ.get("ATUACAO") == "natural"
+if ELENCO_V2 or NATURAL:
+    sys.path.insert(0, str(RAIZ / "personagens" / "elenco_v2"))
+    import atuacao_natural as AN   # noqa: E402
+if ELENCO_V2:
+    import elenco as EL   # noqa: E402
+    HE, JU, DA, VI = (EL.carregar(n) for n in ("heitor", "jubileu", "davi", "vilao"))
 AE.ALTURA.update({"Heitor": 1.40, "Jubileu": 1.32, "Davi": 1.46, "Vilão": 1.95})
+if ELENCO_V2:
+    AE.ALTURA.update({P.nome: P.altura_m for P in (HE, JU, DA, VI)})
+if NATURAL:     # referências: cabeça quase parada (só respiração e peso), nunca tremendo
+    _parado = AE.parado
+
+    def _parado_natural(P, vista, t, extra=None, tremer=0.0, base=None):
+        p = _parado(P, vista, t, extra=extra, tremer=0.0, base=base)
+        p["cabeca"] -= 1.2 * math.sin(2 * math.pi * t / 2.7)
+        return p
+    AE.parado = _parado_natural
 FPS = 30; OW, OH = 1080, 1920
 NARR = RAIZ / "narracao" / "edicoes" / "ep06_narracao"
 PAL = json.loads((NARR / "voz_palavras.json").read_text()); FIM_VOZ = PAL[-1]["fim"]
+PAL_INI = [p["ini"] for p in PAL]
 S = PL.specs(); _PL = {}
 V = np.asarray; suave, saida, lerp = AE.suave, AE.saida, AE.lerp
 
@@ -264,12 +284,29 @@ def P02(tl, d):   # "Em segundos, os três foram arremessados contra o chão!": 
     return est
 
 
+def lancar_frente(P, v, t, k, **extra):
+    """Braço da frente estendido PARA ONDE O PERSONAGEM OLHA (no 3/4, para a esquerda da tela), palma aberta: antes o braço
+    atravessava o corpo para o outro lado."""
+    p = pose(P, v, t, **extra); hH = P.altura_H
+    M = P.H.esqueleto(p, v); o = M["braco_d"].mapXY(0, 0)
+    alvo_m = (o.x() - 0.9 * P.H.OSS["braco"] * 1.9 * k - 0.05, o.y() + (1 - k) * 1.3 * P.H.OSS["braco"])
+    P.G.ik_braco(p, v, "d", alvo_m, cotovelo=None); p["mao_vista_d"] = "palma"; p["dedos_d"] = P.G.mao("aberta")
+    return p
+
+
+def olhar_mao(P, v, t, **extra):
+    """Traz a mão para perto do rosto, do próprio lado, para olhar a palma (o poder falhou)."""
+    p = pose(P, v, t, **extra)
+    M = P.H.esqueleto(p, v); o = M["braco_d"].mapXY(0, 0)
+    P.G.ik_braco(p, v, "d", (o.x() - 0.35 * P.H.OSS["braco"], o.y() - 0.15 * P.H.OSS["braco"]), cotovelo=None); p["mao_vista_d"] = "palma"
+    return p
+
+
 def P03(tl, d):   # "Heitor tentou lançar uma descarga elétrica, mas nada aconteceu.": a mão estende; só fumacinha
     Pc = placa("CEN_b"); pos = (-0.6, 12.6, 0.0); tn = wl("P03", "nada")
     trj = tr(HE, Pc, pos, "tres_quartos", 1, "bravo")
-    trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(HE, v, t, braco_d=-90 * suave(tl_ / 0.4), antebraco_d=-10, mao_vista_d="palma", dedos_d=HE.G.mao("aberta"),
-                                                             raiz=[0.0, 0.25 * (1 - suave(tl_ / 0.5))], tronco=10), ease=0.2)
-    trj.faz(tipo="funcao", t0=tn + 0.2, fn=lambda v, t, tl_: pose(HE, v, t, braco_d=-40, antebraco_d=-110, mao_vista_d="palma", cabeca=10), ease=0.35)
+    trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: lancar_frente(HE, v, t, suave(tl_ / 0.4), raiz=[0.0, 0.25 * (1 - suave(tl_ / 0.5))], tronco=10), ease=0.2)
+    trj.faz(tipo="funcao", t0=tn + 0.2, fn=lambda v, t, tl_: olhar_mao(HE, v, t, cabeca=10), ease=0.35)
     trj.rosto(0.0, "bravo").rosto(tn, "surpresa", (0.6, 0.4)).rosto(tn + 0.7, "preocupacao", (0.6, 0.4))
     est = dict(placa="CEN_b", cam=cam(Pc, (pos[0], pos[1], 0.95), tl, d, 1.2, 1.45), atores=[ator(trj, tl)], hora="escuro")
     fx(est, lambda cv, X: X.arcos_mao(0, "d", 30, tl, max(0.0, 0.6 - abs(tl - tn + 0.5) / 0.4)))
@@ -361,11 +398,24 @@ def K11(tl, d):   # "Heitor, determinado a não desistir, começou a liberar peq
     return fx(est, lambda cv, X: (X.arcos_mao(0, "d", 18 + 28 * k, tl, 0.3 + 0.7 * k, n=2 + int(4 * k)), X.arcos_mao(0, "e", 18 + 28 * k, tl + 0.4, 0.3 + 0.7 * k, n=2 + int(4 * k))))
 
 
+def agachar_maos_chao(P, v, t, k):
+    """Agacha com os joelhos PARA FORA (antes ficavam para dentro) e leva cada mão para o chão do PRÓPRIO lado (antes as
+    mãos se cruzavam na frente do corpo)."""
+    sj = -1 if v == "costas" else 1      # de costas o lado das pernas inverte: sem isso os joelhos se cruzavam
+    p = pose(P, v, t, raiz=[0.0, 0.55 * k], coxa_d=22 * k * sj, canela_d=-44 * k * sj, coxa_e=-22 * k * sj, canela_e=44 * k * sj, tronco=0, cabeca=-8 * k)
+    if k > 0:
+        hH = P.altura_H
+        for l in "de":
+            sx = -P.G.lado_tela(v, l)
+            alvo_m = (sx * (0.3 + 0.25 * k), -(hH * 0.55) * (1 - k) - 0.25 * k)
+            P.G.ik_braco(p, v, l, alvo_m, cotovelo=None); p[f"dedos_{l}"] = P.G.mao("aberta")
+    return p
+
+
 def K12(tl, d):   # "Jubileu percebeu e colocou as mãos no chão,": ajoelha, mãos no asfalto
     Pc = placa("CEN_b"); pos = (-0.3, 12.2, 0.0); tc = wl("K12", "colocou")
     trj = tr(JU, Pc, pos, "frente", 1, "pensativo")
-    trj.faz(tipo="funcao", t0=tc, fn=lambda v, t, tl_: pose(JU, v, t, braco_d=-20, antebraco_d=-30, braco_e=20, antebraco_e=30, raiz=[0.0, 0.55 * suave(tl_ / 0.4)],
-                                                            coxa_d=20, canela_d=-40, coxa_e=-20, canela_e=40, tronco=0, cabeca=-8), ease=0.15)
+    trj.faz(tipo="funcao", t0=tc, fn=lambda v, t, tl_: agachar_maos_chao(JU, v, t, suave(tl_ / 0.4)), ease=0.15)
     trj.rosto(0.0, "pensativo", (-0.6, 0.0)).rosto(tc, "bravo", (0.0, 0.8))
     est = dict(placa="CEN_b", cam=cam(Pc, (pos[0], pos[1], 0.6), tl, d, 1.3, 1.55), atores=[ator(trj, tl)], hora="escuro", tremida=(tc + 0.4, d), tremida_forca=0.5)
     return chao(est, lambda cv, X: X.rachaduras((pos[0], pos[1] + 0.3, 0.0), 1.2, suave((tl - tc - 0.3) / 0.5), 21))
@@ -378,7 +428,7 @@ def K13(tl, d):   # "fazendo uma enorme rachadura surgir debaixo dos pés do vil
                                                                   antebraco_e=-20, tronco=12 * math.sin(tl_ * 6), raiz=[0.05 * math.sin(tl_ * 7), 0.08]), ease=0.1)
     vil.rosto(0.0, "convencido").rosto(te + 0.45, "surpresa")
     ju = tr(JU, Pc, (-0.3, 11.4, 0.0), "costas", 1, None)
-    ju.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(JU, v, t, raiz=[0.0, 0.55], coxa_d=20, canela_d=-40, coxa_e=-20, canela_e=40, braco_d=20, braco_e=-20), ease=0.05)
+    ju.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: agachar_maos_chao(JU, v, t, 1.0), ease=0.05)
     est = dict(placa="CEN_alto", cam=cam(Pc, (0.0, 13.2, 0.3), tl, d, 1.45, 1.7), atores=[ator(vil, tl), ator(ju, tl)], hora="escuro", tremida=(te + 0.3, d), tremida_forca=0.7)
     k = suave((tl - te + 0.2) / 0.7)
     chao(est, lambda cv, X: X.rachadura_linha((-0.3, 11.8, 0.0), CEN_V, k, 31))
@@ -1081,7 +1131,10 @@ MOV = {"P03": "poder", "P03b": "inquieto", "P04b": "medo", "V06": "fala", "V06b"
        # planos que seguravam pose (caídos, ajoelhado, sentado, no ar, agarrado): movimento com intenção também
        "P02": "debate", "P04": "inquieto", "P05": "inquieto", "K12": "poder", "K13": "poder", "K14": "voo", "K17": "guarda", "K19": "debate",
        "L21": ("fala", "debate", "debate", "debate"), "G28": "debate"}
-MOV_TODOS = {"debate", "voo"}   # valem também para quem está deitado (incl) ou fora do chão
+MOV_TODOS = {"debate", "voo"}
+# atuação natural: planos em que a ação do próprio plano já é o gesto (mão no peito com a luz, braço erguido sugando a
+# energia) não recebem pose de reação por cima (as duas brigavam e o braço tremia)
+MOV_NATURAL = {"Z32": None, "Z32b": None, "Z34j": None, "Z34jb": None, "Z34d": None, "L21": (None, "debate", "debate", "debate")}   # valem também para quem está deitado (incl) ou fora do chão
 
 
 def mover(st, tipo, t, i):
@@ -1119,15 +1172,53 @@ def mover(st, tipo, t, i):
         st["pose"] = p
 
 
+_GRUPO = {}
+
+
+def grupo(pid):
+    """Faixa de tempo da cena: o plano-pai e os cortes dele em sequência (a atuação continua através dos cortes)."""
+    if pid not in _GRUPO:
+        ids = [p[0] for p in PLANOS]; i = ids.index(pid); r = SUBS.get(pid, pid)
+        a = i
+        while a > 0 and SUBS.get(ids[a - 1], ids[a - 1]) == r:
+            a -= 1
+        b = i
+        while b + 1 < len(ids) and SUBS.get(ids[b + 1], ids[b + 1]) == r:
+            b += 1
+        _GRUPO[pid] = (PLANOS[a][1], PLANOS[b][2])
+    return _GRUPO[pid]
+
+
 def estado(n):
     t = n / FPS; pid, ini, fim, fn, ent = plano_em(t); tl = t - ini
     est = fn(tl, fim - ini); est.update(id=pid, tl=tl, entrada=ent, t=t, dur=fim - ini)
     tipos = MOV.get(pid, MOV.get(SUBS.get(pid)))          # os cortes herdam o movimento do plano-pai
     if tipos:
+        andando = None
         for i, st in enumerate(est.get("atores", [])):
             tipo = tipos[i] if isinstance(tipos, tuple) else tipos
-            if tipo in MOV_TODOS or (st.get("incl") is None and st["pos"][2] < 0.05):
+            if NATURAL:
+                ov = MOV_NATURAL.get(pid, MOV_NATURAL.get(SUBS.get(pid), "x"))
+                if ov != "x":
+                    tipo = ov[i] if isinstance(ov, tuple) else ov
+                if tipo is None:
+                    continue
+            if NATURAL:
+                if andando is None:      # quem está andando/correndo já está em ação: o ciclo não recebe pose de reação
+                    fut = fn(min(fim - ini, tl + 0.1), fim - ini).get("atores", [])
+                    andando = [k < len(fut) and float(np.linalg.norm(np.asarray(fut[k]["pos"]) - np.asarray(a["pos"]))) > 0.02
+                               for k, a in enumerate(est.get("atores", []))]
+                if andando[i]:
+                    continue
+                if tipo == "voo" or tipo == "debate" or (st.get("incl") is None and st["pos"][2] < 0.05):
+                    gi, gf = grupo(pid)
+                    st["pose"] = AN.atuar(st["P"], st["pose"], st["vista"], tipo, t, gi, gf, PAL_INI, i)
+            elif tipo in MOV_TODOS or (st.get("incl") is None and st["pos"][2] < 0.05):
                 st["_tl"] = tl; mover(st, tipo, t, i)
+    if NATURAL:     # nenhum braço cruzando: a mão que passa do meio do corpo volta para o próprio lado
+        for st in est.get("atores", []):
+            if st.get("incl") is None:
+                st["pose"] = AN.corrigir_cruzamento(st["P"], st["pose"], st["vista"])
     if est.get("cam"):
         est["cam"] = dict(est["cam"], zoom=est["cam"]["zoom"] * (1 + 0.03 * tl / (fim - ini)))
     return est
