@@ -10,6 +10,11 @@
   "dur": 2.5
  },
  {
+  "t": 1.86,
+  "tipo": "impacto_grave",
+  "dur": 0.25
+ },
+ {
   "t": 2.98,
   "tipo": "energia",
   "dur": 4.2

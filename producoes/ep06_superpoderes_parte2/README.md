@@ -3,7 +3,7 @@
 **Status:** produzido a pedido do diretor (02/12/2026: roteiro + narração, "fazer bem detalhado e bem expressivo, algo
 cinematográfico"). **Aguardando avaliação do diretor.**
 
-**Vídeo: `export/MC_ep06_superpoderes_parte2_v1.mp4`**
+**Vídeo: `export/MC_ep06_superpoderes_parte2_v1.mp4`** (149,8 s, 1080×1920, 30 qps, −14,0 LUFS)
 - QA: `saida/qa_relatorio.json`
 - Folha de contato: `saida/folha_contato_1qps.jpg`
 - Mapa fala → imagem: `saida/mapa_fala_imagem.json`
@@ -15,7 +15,8 @@ cinematográfico"). **Aguardando avaliação do diretor.**
   - crash-zooms nos olhos da criatura;
   - câmera baixa olhando o céu para o portal;
   - vista alta para a luta inteira;
-  - cortes de câmera dentro das cenas: 81 planos, com mediana de 1,86 s.
+  - corte de abertura em "DONO": crash-zoom nos olhos vermelhos da silhueta (prévia da criatura);
+  - cortes de câmera dentro das cenas: 82 planos, com mediana de 1,81 s.
 - **Luz:** a cidade escurece. A noite fica roxa com a energia do vilão, o céu fica preto com nuvens girando, e o final ganha luz vermelha no peito dos três.
 - **Efeitos novos** (`codigo/graficos_ep06.py`, desenho próprio):
   - a fenda roxa no céu, com borda elétrica e vazio interno;
@@ -38,7 +39,7 @@ cinematográfico"). **Aguardando avaliação do diretor.**
   - o Davi mergulha e acerta o vilão;
   - o vilão recua, ri de braços abertos e é agarrado e puxado para dentro da fenda;
   - os três ficam paralisados de medo e a luz vermelha acende no peito de cada um;
-  - movimento com intenção nos planos de reação (tabela `MOV`), sem aceno contínuo de cabeça.
+  - movimento com intenção nos planos de reação (tabela `MOV`), sem aceno contínuo de cabeça. Quem está caído se debate, quem está no ar balança, o vilão agarrado esperneia; os cortes herdam o movimento do plano-pai.
 
 ## Narração (`narracao/edicoes/ep06_narracao/`, QA 13/13)
 Voz do diretor, original de 150,4 s, final de 147,5 s de fala.
@@ -54,7 +55,7 @@ O céu escurecendo é reiluminação no compositor: o grupo "céu" cai e ganha t
 
 ## Áudio (`codigo/audio_ep06.py`)
 - Voz e a mesma trilha de aventura do EP05, para dar continuidade à série. A trilha fica mais contida nos momentos de suspense.
-- 127 efeitos procedurais: zumbido de energia, explosões, tremores, pedras, decolagem, vento, impacto, trovão, drone grave no portal.
+- 128 efeitos procedurais: zumbido de energia, explosões, tremores, pedras, decolagem, vento, impacto, trovão, drone grave no portal.
 - Master em −14,0 LUFS.
 
 ## Reproduzir
@@ -67,6 +68,26 @@ ffmpeg -i producoes/ep06_superpoderes_parte2/_cache/video_sem_audio.mp4 -i produ
   producoes/ep06_superpoderes_parte2/export/MC_ep06_superpoderes_parte2_v1.mp4
 .venv/bin/python producoes/ep06_superpoderes_parte2/codigo/qa_ep06.py producoes/ep06_superpoderes_parte2/export/MC_ep06_superpoderes_parte2_v1.mp4
 ```
+
+## QA (`saida/qa_relatorio.json`) — 16/17
+| Verificação | Resultado medido |
+|---|---|
+| Formato | 1080×1920 · 30 qps · H.264 + AAC |
+| **Duração** | **FALHA: 149,8 s** (narração de 147,5 s + cartela final); a diretriz pede 60–120 s |
+| Ritmo | 82 planos · mediana 1,81 s · 32 cortes/min · 3 planos acima de 3 s |
+| Movimento dos personagens | 99 % dos quadros com ação visível; plano com menos ação: 86 % (1ª rodada: 72 %, corrigido antes da entrega) |
+| Câmera | em movimento em 99 % dos quadros |
+| Mapa fala → imagem | 44 palavras-chave no plano certo |
+| Cotovelos | 13.298 braços verificados, 0 invertidos |
+| Rig do Heitor v2.2 | intacto (o elenco usa cópias) |
+| Pés | 0,00 mm de deslize no ciclo |
+| Loudness | −14,0 LUFS · pico −1,5 dBTP |
+| Números na tela | 2 rótulos grandes |
+| Legendas | 148 blocos · média 2,5 palavras · máx. 3 · amarelo em 45 % |
+| Identidade | marca d'água "MODO CURIOSO"; estampa/patch "Modo Curioso" em todo o elenco |
+| Gancho | título falado a partir de 0,15 s; 1º corte em 1,86 s |
+| Cabeça | sem aceno contínuo (ângulo médio 2,5°) |
+| Final | cartela CONTINUA NA PARTE 3 / SEGUE O MODO CURIOSO |
 
 ## Limitações (honestas)
 1. **Duração de cerca de 2 min 30 s**, acima do formato principal de 1 a 2 min. Só a narração tem 147,5 s. Pela regra, não acelero nem corto informação. Fica para você decidir se a Parte 2 é um "formato especial" ou se o roteiro encurta.
