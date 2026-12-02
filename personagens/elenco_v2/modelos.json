@@ -1,5 +1,5 @@
 {
- "_nota": "ELENCO v2 — PROPOSTA (02/12/2026). Pedido do diretor: personagens mais altos e bem parecidos com as referências (proporção medida: 5,5–6 cabeças em pé, de frente), músculos discretos, movimento natural. Nenhum rig aprovado é alterado: tudo carrega cópias (rig adulto v1.1, derivado do Heitor v2.2).",
+ "_nota": "ELENCO v2 — PROPOSTA (02/12/2026). Pedido do diretor: personagens mais altos e bem parecidos com as referências (proporção medida: 5,5–6 cabeças em pé, de frente), músculos discretos, movimento natural. Nenhum rig aprovado é alterado: tudo carrega cópias (rig adulto v1.1, derivado do Heitor v2.2). Atualização (02/12/2026): braços e pernas ~55 % (braços) e ~45 % (pernas) mais grossos, a pedido do diretor (\"como se fossem mais fortes\").",
  "heitor_v2e": {
   "nome": "Heitor",
   "cabelo": "heitor",
@@ -53,27 +53,27 @@
     0.2
    ],
    "pescoco_largura": 0.1,
-   "ombro": 0.5,
-   "cintura": 0.42,
-   "barra": 0.42,
-   "braco_x": 0.43,
-   "coxa_x": 0.17,
-   "quadril": 0.39999999999999997,
+   "ombro": 0.57,
+   "cintura": 0.44,
+   "barra": 0.44,
+   "braco_x": 0.5,
+   "coxa_x": 0.22,
+   "quadril": 0.45,
    "braco": [
-    0.22,
-    0.19
+    0.348,
+    0.301
    ],
    "antebraco": [
-    0.2,
-    0.145
+    0.317,
+    0.229
    ],
    "coxa": [
-    0.36,
-    0.29
+    0.532,
+    0.429
    ],
    "canela": [
-    0.29,
-    0.21
+    0.429,
+    0.31
    ],
    "escala_mao": 1.4,
    "pescoco_baixo": 0.3,
@@ -82,8 +82,8 @@
   },
   "crianca": true,
   "manga_barra": {
-   "manga_r": 0.176,
-   "barra": 0.178
+   "manga_r": 0.271,
+   "barra": 0.264
   }
  },
  "jubileu_v2e": {
@@ -160,27 +160,27 @@
     0.2
    ],
    "pescoco_largura": 0.1,
-   "ombro": 0.54,
-   "cintura": 0.46,
-   "barra": 0.46,
-   "braco_x": 0.47,
-   "coxa_x": 0.17,
-   "quadril": 0.44,
+   "ombro": 0.61,
+   "cintura": 0.48,
+   "barra": 0.48,
+   "braco_x": 0.54,
+   "coxa_x": 0.22,
+   "quadril": 0.49,
    "braco": [
-    0.24,
-    0.2
+    0.397,
+    0.331
    ],
    "antebraco": [
-    0.21,
-    0.155
+    0.348,
+    0.257
    ],
    "coxa": [
-    0.38,
-    0.31
+    0.587,
+    0.479
    ],
    "canela": [
-    0.31,
-    0.22
+    0.479,
+    0.34
    ],
    "escala_mao": 1.4,
    "pescoco_baixo": 0.3,
@@ -188,8 +188,8 @@
    "escala_pe": 1.3
   },
   "manga_barra": {
-   "manga_r": 0.192,
-   "barra": 0.187
+   "manga_r": 0.31,
+   "barra": 0.289
   }
  },
  "davi_v2e": {
@@ -266,27 +266,27 @@
     0.2
    ],
    "pescoco_largura": 0.1,
-   "ombro": 0.48,
-   "cintura": 0.4,
-   "barra": 0.4,
-   "braco_x": 0.41,
-   "coxa_x": 0.17,
-   "quadril": 0.38,
+   "ombro": 0.55,
+   "cintura": 0.42,
+   "barra": 0.42,
+   "braco_x": 0.48,
+   "coxa_x": 0.22,
+   "quadril": 0.43,
    "braco": [
-    0.21,
-    0.18
+    0.323,
+    0.276
    ],
    "antebraco": [
-    0.19,
-    0.14
+    0.292,
+    0.215
    ],
    "coxa": [
-    0.34,
-    0.27
+    0.487,
+    0.388
    ],
    "canela": [
-    0.28,
-    0.2
+    0.401,
+    0.287
    ],
    "escala_mao": 1.4,
    "pescoco_baixo": 0.3,
@@ -294,8 +294,8 @@
    "escala_pe": 1.3
   },
   "manga_barra": {
-   "manga_r": 0.168,
-   "barra": 0.17
+   "manga_r": 0.252,
+   "barra": 0.244
   }
  },
  "vilao_v2e": {
@@ -362,27 +362,27 @@
    "pe": 0.38
   },
   "larguras_H": {
-   "ombro": 0.86,
-   "cintura": 0.62,
-   "barra": 0.6,
-   "braco_x": 0.79,
-   "coxa_x": 0.24,
-   "quadril": 0.56,
+   "ombro": 0.93,
+   "cintura": 0.64,
+   "barra": 0.64,
+   "braco_x": 0.86,
+   "coxa_x": 0.29,
+   "quadril": 0.61,
    "braco": [
-    0.31,
-    0.26
+    0.476,
+    0.4
    ],
    "antebraco": [
-    0.28,
-    0.21
+    0.43,
+    0.323
    ],
    "coxa": [
-    0.46,
-    0.37
+    0.66,
+    0.531
    ],
    "canela": [
-    0.37,
-    0.3
+    0.531,
+    0.43
    ],
    "perfil_frente": [
     0.34,

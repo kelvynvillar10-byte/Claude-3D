@@ -7,6 +7,7 @@
 - "Que eles não fiquem mexendo loucamente, porque eles ficam tremendo sem parar. Quero que eles se mexam conforme as referências, de uma forma mais natural, sem movimentos equivocados, braços cruzando."
 - "Mostre os músculos de cada personagem também, sem ser muito extravagante."
 - "Quero bem parecido com a referência. O que pode mudar um pouco são essas marcas de músculos. Mas terei as minhas ideias de criação de vídeos."
+- "Fazer os braços e pernas mais grossos, como se fossem mais fortes."
 
 Regra seguida: o **estilo** fica parecido com o das referências (proporção, corpo e jeito de se mexer). Personagens, rostos, cores, cenários e marca continuam do Modo Curioso. Não copiamos personagem, arte nem cena de outro criador.
 
@@ -39,7 +40,17 @@ Folhas de modelo:
 ## 2. Músculos discretos
 - O contorno ganha volume suave no deltoide e no bíceps, no antebraço perto do cotovelo, no quadríceps e na panturrilha.
 - Uma linha fina e clara marca a definição do bíceps e do antebraço, só na pele à mostra.
-- A intensidade se ajusta em `elenco.py`, em `MUSCULO = {"volume": 0.13, "linha": 0.55}`.
+- **Braços e pernas mais grossos (pedido de 02/12/2026):** os braços ficaram ~58 % mais largos e as pernas ~43 %. Ombros, quadril e afastamento das coxas foram alargados junto, e a manga e a barra do jeans acompanham. Larguras em cabeças (H), no ombro/joelho → no cotovelo/tornozelo:
+
+  | Personagem | braço | antebraço | coxa | canela |
+  |---|---|---|---|---|
+  | Heitor | 0,35 → 0,30 | 0,32 → 0,23 | 0,53 → 0,43 | 0,43 → 0,31 |
+  | Jubileu (o mais forte) | 0,40 → 0,33 | 0,35 → 0,26 | 0,59 → 0,48 | 0,48 → 0,34 |
+  | Davi (o mais magro) | 0,32 → 0,28 | 0,29 → 0,22 | 0,49 → 0,39 | 0,40 → 0,29 |
+  | Vilão | 0,48 → 0,40 | 0,43 → 0,32 | 0,66 → 0,53 | 0,53 → 0,43 |
+
+  Valores anteriores: Heitor com braço 0,22 e coxa 0,36.
+- A intensidade se ajusta em `elenco.py`, em `MUSCULO = {"volume": 0.16, "linha": 0.55}`. As larguras ficam em `modelos.json`.
 - A estampa "Modo Curioso" ocupa 56 % da largura do peito, dentro da faixa de 50–60 % da ID-002.
 
 ## 3. Atuação natural (`atuacao_natural.py`), no lugar da tabela MOV

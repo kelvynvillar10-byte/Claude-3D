@@ -36,7 +36,7 @@ RA.ESPECS.update({k: v for k, v in ESPECS.items() if not k.startswith("_")})
 NOMES = {"heitor": "heitor_v2e", "jubileu": "jubileu_v2e", "davi": "davi_v2e", "vilao": "vilao_v2e"}
 
 # intensidade dos músculos (0 = sem): volume do contorno (fração da largura) e opacidade da linha de definição
-MUSCULO = {"volume": 0.13, "linha": 0.55}
+MUSCULO = {"volume": 0.16, "linha": 0.55}
 
 
 # ====================================================================== formas com volume muscular suave
