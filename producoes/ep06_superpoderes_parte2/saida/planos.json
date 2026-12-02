@@ -2,8 +2,14 @@
  {
   "id": "P00",
   "ini": 0.0,
-  "fim": 2.98,
+  "fim": 1.86,
   "entrada": null
+ },
+ {
+  "id": "P00b",
+  "ini": 1.86,
+  "fim": 2.98,
+  "entrada": "flash"
  },
  {
   "id": "P01",
