@@ -222,6 +222,10 @@ def P00(tl, d):   # título "PARTE 2 — O VERDADEIRO DONO DOS PODERES" (cartela
     return dict(insert=lambda t: G6.cartela_titulo(t, tl / d), sem_legenda=True)
 
 
+def P00b(tl, d):   # corte em "DONO": os olhos da silhueta, de perto
+    return dict(insert=lambda t: G6.cartela_olhos(t, tl / d), sem_legenda=True)
+
+
 def P01(tl, d):   # "A energia misteriosa envolveu Heitor, Jubileu e Davi.": os três na espiral, flutuando
     Pc = placa("CEN_a")
     kids = _kids(Pc, tl, rostos=("medo", "medo", "medo"), vista="frente", fns={
@@ -668,7 +672,7 @@ def _c(pal, t_aprox, ant=0.08):
 
 
 def _planos():
-    L = [("P00", 0.0, P00, None), ("P01", _c("A", 3.1), P01, "flash"), ("P01b", _c("misteriosa", 3.8), corte("P01", P01, "P01b", 1.3), "corte"), ("P01h", _c("Heitor", 5.0), P01h, "corte"), ("P01j", _c("Jubileu", 5.7), P01j, "corte"),
+    L = [("P00", 0.0, P00, None), ("P00b", _c("DONO", 1.94), P00b, "flash"), ("P01", _c("A", 3.1), P01, "flash"), ("P01b", _c("misteriosa", 3.8), corte("P01", P01, "P01b", 1.3), "corte"), ("P01h", _c("Heitor", 5.0), P01h, "corte"), ("P01j", _c("Jubileu", 5.7), P01j, "corte"),
          ("P01d", _c("e", 6.5), P01d, "corte"), ("P02", _c("Em", 7.5), P02, "chicote"), ("P02b", _c("contra", 10.2), corte("P02", P02, "P02b", 1.3), "corte"), ("P03", _c("Heitor", 11.0), P03, "corte"), ("P03b", _c("mas", 13.7), corte("P03", P03, "P03b", 1.3), "corte"),
          ("P04", _c("Jubileu", 15.0), P04, "chicote"), ("P04b", _c("mas", 17.4), corte("P04", P04, "P04b", 1.3), "corte"), ("P05", _c("E", 18.9), P05, "chicote"),
          ("P05b", _c("perdeu", 20.7, 0.3), corte("P05", P05, "P05b", 1.25), "corte"), ("V06", _c("O", 22.9), V06, "corte"), ("V06c", _c("liberar", 24.9), corte("V06", V06, "V06c", 1.25), "corte"), ("V06b", _c("roxa", 25.8, 0.3), corte("V06", V06, "V06b", 1.4), "corte"),
@@ -1073,7 +1077,11 @@ def extras(cv, Pc, camr, est, tl, t):
 # fala (o braço acompanha as batidas da fala), poder (mãos tremendo de energia, o corpo se firma), inquieto (troca o peso).
 MOV = {"P03": "poder", "P03b": "inquieto", "P04b": "medo", "V06": "fala", "V06b": "fala", "V07": "fala", "V08": "inquieto", "V10": "guarda", "V10b": "guarda",
        "K11": "poder", "K11b": "poder", "K16": "medo", "K18": "poder", "L20": "fala", "L26": "fala", "Z30": "medo", "Z30b": "medo", "Z30h": "medo", "Z30j": "medo",
-       "Z30d": "medo", "Z31b": "medo", "Z32": "medo", "Z32b": "medo", "Z33": "medo", "Z34j": "medo", "Z34d": "medo", "Z35": "guarda", "G29": "medo"}
+       "Z30d": "medo", "Z31b": "medo", "Z32": "medo", "Z32b": "medo", "Z33": "medo", "Z34j": "medo", "Z34d": "medo", "Z35": "guarda", "G29": "medo",
+       # planos que seguravam pose (caídos, ajoelhado, sentado, no ar, agarrado): movimento com intenção também
+       "P02": "debate", "P04": "inquieto", "P05": "inquieto", "K12": "poder", "K13": "poder", "K14": "voo", "K17": "guarda", "K19": "debate",
+       "L21": ("fala", "debate", "debate", "debate"), "G28": "debate"}
+MOV_TODOS = {"debate", "voo"}   # valem também para quem está deitado (incl) ou fora do chão
 
 
 def mover(st, tipo, t, i):
@@ -1094,6 +1102,14 @@ def mover(st, tipo, t, i):
     elif tipo == "poder":
         r[1] += 0.04 * min(1.0, st.get("_tl", 1.0)); soma("tronco", 2 * math.sin(2 * math.pi * 1.1 * t + ph))
         soma("braco_d", sg * 5 * math.sin(2 * math.pi * 6 * t + ph)); soma("braco_e", -sg * 5 * math.sin(2 * math.pi * 6.4 * t + ph))
+    elif tipo == "debate":     # caído ou agarrado: tenta se soltar / levantar
+        soma("braco_d", sg * 14 * math.sin(2 * math.pi * 2.2 * t + ph)); soma("braco_e", -sg * 14 * math.sin(2 * math.pi * 2.5 * t + ph + 1.3))
+        soma("coxa_d", 10 * math.sin(2 * math.pi * 1.8 * t + ph)); soma("coxa_e", -10 * math.sin(2 * math.pi * 1.9 * t + ph + 0.7))
+        soma("tronco", 3 * math.sin(2 * math.pi * 1.1 * t + ph)); soma("cabeca", 5 * math.sin(2 * math.pi * 0.9 * t + ph))
+    elif tipo == "voo":        # no ar: corpo balança, braços equilibram, pernas soltas
+        soma("tronco", 3 * math.sin(2 * math.pi * 0.9 * t + ph)); soma("braco_d", sg * 9 * math.sin(2 * math.pi * 1.3 * t + ph))
+        soma("braco_e", -sg * 9 * math.sin(2 * math.pi * 1.3 * t + ph + 1.5)); soma("coxa_d", 7 * math.sin(2 * math.pi * 1.0 * t + ph))
+        soma("coxa_e", -7 * math.sin(2 * math.pi * 1.0 * t + ph + 0.9))
     elif tipo == "inquieto":
         r[0] += 0.03 * math.sin(2 * math.pi * 0.7 * t + ph); soma("tronco", 3 * math.sin(2 * math.pi * 0.7 * t + ph))
         soma("braco_d", sg * 7 * math.sin(2 * math.pi * 0.9 * t + ph)); soma("braco_e", -sg * 7 * math.sin(2 * math.pi * 0.9 * t + ph + 2.0))
@@ -1106,10 +1122,12 @@ def mover(st, tipo, t, i):
 def estado(n):
     t = n / FPS; pid, ini, fim, fn, ent = plano_em(t); tl = t - ini
     est = fn(tl, fim - ini); est.update(id=pid, tl=tl, entrada=ent, t=t, dur=fim - ini)
-    if pid in MOV:
+    tipos = MOV.get(pid, MOV.get(SUBS.get(pid)))          # os cortes herdam o movimento do plano-pai
+    if tipos:
         for i, st in enumerate(est.get("atores", [])):
-            if st.get("incl") is None and st["pos"][2] < 0.05:
-                st["_tl"] = tl; mover(st, MOV[pid], t, i)
+            tipo = tipos[i] if isinstance(tipos, tuple) else tipos
+            if tipo in MOV_TODOS or (st.get("incl") is None and st["pos"][2] < 0.05):
+                st["_tl"] = tl; mover(st, tipo, t, i)
     if est.get("cam"):
         est["cam"] = dict(est["cam"], zoom=est["cam"]["zoom"] * (1 + 0.03 * tl / (fim - ini)))
     return est

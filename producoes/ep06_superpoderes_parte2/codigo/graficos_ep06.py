@@ -262,6 +262,18 @@ def cartela_continua(t, k, tres=None):
     return GF.snap(s)
 
 
+def cartela_olhos(t, k):
+    """Corte de abertura em "DONO": crash-zoom nos olhos vermelhos da silhueta dentro da fenda (prévia da criatura)."""
+    s, cv = _fundo(t, 0xFF05020A, 0xFF2A1250)
+    cx, cy, h = OW / 2, OH * 0.42, 1000; ey = cy - h * 0.55 * 0.3
+    z = 2.4 + 0.5 * k + 0.35 * max(0.0, 1 - k * 6)        # entra com soco de câmera e segue aproximando
+    cv.save(); cv.translate(OW / 2, OH * 0.40); cv.scale(z, z); cv.translate(-cx, -ey)
+    portal(cv, cx, cy, 520, 1000, 1.0, t, sombra=1.0, olhos=min(1.0, 0.6 + 0.4 * abs(math.sin(t * 9))))
+    cv.restore()
+    GF.centro(cv, "O VERDADEIRO DONO", OW / 2, OH * 0.87, 88, GF.BRANCO); GF.centro(cv, "DOS PODERES", OW / 2, OH * 0.92, 88, ROXO_C)
+    return GF.snap(s)
+
+
 def cartela_titulo(t, k):
     """Abertura da Parte 2: a fenda roxa com a silhueta ao fundo, "PARTE 2" e o subtítulo."""
     s, cv = _fundo(t, 0xFF05020A, 0xFF2A1250)
