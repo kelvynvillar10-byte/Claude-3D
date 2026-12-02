@@ -183,6 +183,36 @@ def insert_impressora(t, k):
     return GF.snap(s)
 
 
+def insert_ar(t, k):
+    """Ar-condicionado desligado: o vento frio para, a aleta fecha, o LED fica vermelho e o calor sobe."""
+    s, cv = _fundo(t, 0xFF1A2A3A, 0xFF35506A)
+    cx, cy = OW / 2, OH * 0.27; corte = 0.4; off = k > corte
+    cv.save(); cv.translate(cx, cy); cv.rotate(1.5 * math.sin(t * 3) * (1 if not off else 0.2))
+    _rr(cv, -380, -120, 760, 240, 40, 0xFFF4F6F8); _rr(cv, -380, -120, 760, 240, 40, 0xFFF4F6F8)
+    cv.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(-380, -120, 760, 240), 40, 40), borda(ESC, 10))
+    ab = 1.0 if not off else max(0.0, 1 - (k - corte) / 0.15)                  # aleta fechando
+    cv.drawLine(-320, 70 + 30 * ab, 320, 70 + 30 * ab, borda(0xFF8A96A3, 14))
+    cv.drawCircle(300, -60, 16, pt(0xFF5CFFB0 if not off else 0xFFE53B2B))
+    cv.restore()
+    for i in range(9):                                                          # vento frio
+        for j in range(4):
+            f = ((t * 1.4 + j / 4 + i * 0.07) % 1.0)
+            a = (1 - f) * (1.0 if not off else max(0.0, 1 - (k - corte) / 0.12))
+            if a <= 0.01:
+                continue
+            x = cx - 300 + i * 75 + 30 * math.sin(f * 6 + i); y = cy + 150 + f * 520
+            cv.drawLine(x, y, x - 20, y + 70, borda(0xFF9FD3FF, 10, 0.8 * a))
+    if off:                                                                     # o calor sobe (ondas)
+        e = min(1, (k - corte) / 0.3)
+        for i in range(5):
+            x0 = OW * (0.2 + 0.15 * i); pth = skia.Path(); pth.moveTo(x0, OH * 0.95)
+            for yy in range(0, 520, 20):
+                pth.lineTo(x0 + 22 * math.sin(yy / 40 + t * 6 + i), OH * 0.95 - yy * e)
+            cv.drawPath(pth, borda(0xFFFF9A4A, 8, 0.55 * e))
+        GF.rotulo(cv, "DESLIGADO", "ECONOMIA!", OW * 0.3, OH * 0.56, -1, k=(k - corte) / 0.12)
+    return GF.snap(s)
+
+
 def insert_bolsa_economia(t, k):
     s, cv = _fundo(t, 0xFF0F3A2A, 0xFF1F7A4A)
     e = GF.pop(min(1, k * 2)); cx, cy = OW / 2, OH * 0.4

@@ -191,7 +191,7 @@ def J09(tl, d):   # "Sua primeira medida foi cancelar": vai até o ar-condiciona
 
 def J10(tl, d):   # "o ar-condicionado dos prédios públicos": o ar para
     Pc = placa("GAB_a")
-    return dict(placa="GAB_a", cam=cam(Pc, (1.7, 2.5, 2.3), tl, d, 2.4, 2.9), atores=[], ar=0.0, ar_desliga=tl)
+    return dict(insert=lambda t: G4.insert_ar(t, tl / d))
 
 
 def J11(tl, d):   # "Segundo ele, se o brasileiro consegue trabalhar debaixo de": os ministros suando e se abanando
