@@ -44,9 +44,9 @@
  {
   "palavra": "centavo",
   "t": 17.5,
-  "plano": "J08",
+  "plano": "J08b",
   "plano_no_instante": "J08b",
-  "acao": "dedo em riste; rótulo R$ 0,01"
+  "acao": "dedo em riste; rótulo R$ 0,01; os ministros engolem seco"
  },
  {
   "palavra": "cancelar",
@@ -65,9 +65,9 @@
  {
   "palavra": "trabalhar",
   "t": 25.37,
-  "plano": "J11",
+  "plano": "J11b",
   "plano_no_instante": "J11b",
-  "acao": "os ministros suando e se abanando"
+  "acao": "o Ministro Rui suando e se abanando"
  },
  {
   "palavra": "38",
@@ -86,9 +86,9 @@
  {
   "palavra": "milhões",
   "t": 32.07,
-  "plano": "J14",
+  "plano": "J14b",
   "plano_no_instante": "J14b",
-  "acao": "lê o relatório e arregala os olhos; aviões"
+  "acao": "arregala os olhos; aviões cheios de dinheiro"
  },
  {
   "palavra": "indignado",
@@ -282,9 +282,9 @@
  {
   "palavra": "conta",
   "t": 108.03,
-  "plano": "J45",
+  "plano": "J45b",
   "plano_no_instante": "J45b",
-  "acao": "o ministro entrega a conta"
+  "acao": "abre o envelope da conta"
  },
  {
   "palavra": "branco",
@@ -324,8 +324,8 @@
  {
   "palavra": "econômico",
   "t": 135.16,
-  "plano": "J55",
+  "plano": "J55b",
   "plano_no_instante": "J55b",
-  "acao": "vai embora com a caixa; as luzes apagam"
+  "acao": "a última janela do palácio apaga"
  }
 ]

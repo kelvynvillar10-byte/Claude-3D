@@ -74,7 +74,18 @@ def tr(P, Pc, pos, vista, direcao=1, rosto="neutro", base=None):
 
 
 def ator(trj, t, **props):
-    st = trj.estado(t); st.update(props); return st
+    """Estado do personagem + "vida" de atuação: a cabeça acompanha a fala (aceno) e o tronco balança — ninguém fica parado
+    (diretriz de animação dinâmica). Fora do rig: só soma ângulos à pose do quadro."""
+    st = trj.estado(t); st.update(props)
+    ph = (sum(map(ord, st["P"].nome)) % 10) * 0.63; p0 = st["pose"]; G = st["P"].G
+    dc = 5.0 * math.sin(2 * math.pi * 1.3 * t + ph) + 2.5 * math.sin(2 * math.pi * 0.55 * t + 2 * ph); dt = 2.0 * math.sin(2 * math.pi * 0.9 * t + ph)
+    p = p0
+    for fc, ft in ((1.0, 1.0), (1.0, 0.0), (0.5, 0.0)):   # a vida nunca pode inverter um cotovelo (mão presa em IK perto da cabeça)
+        q = dict(p0); q["cabeca"] = p0.get("cabeca", 0.0) + fc * dc; q["tronco"] = p0.get("tronco", 0.0) + ft * dt
+        if not any(G.cotovelo_invertido(q, st["vista"], l)[0] for l in "de"):
+            p = q; break
+    st["pose"] = p
+    return st
 
 
 def sentado_frente(P):
@@ -174,7 +185,7 @@ def J07(tl, d):   # "e anuncia: Acabou a farra!": soco na mesa, os ministros pul
 
 def J08(tl, d):   # "A partir de hoje, ninguém gasta um centavo sem minha autorização!": dedo em riste
     Pc = placa("REU_a"); trj = tr(JU, Pc, REU_CAB, "frente", 1, "bravo")
-    trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: dict(AE.parado(JU, v, t), braco_d=75 + 10 * math.sin(tl_ * 9), antebraco_d=-60, dedos_d=JU.G.mao("apontar"), mao_vista_d="dorso"), ease=0.2)
+    trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: dict(AE.parado(JU, v, t), braco_d=68 + 8 * math.sin(tl_ * 9), antebraco_d=-50, dedos_d=JU.G.mao("apontar"), mao_vista_d="dorso"), ease=0.2)
     trj.rosto(0.0, "bravo", None, {"abertura": 0.5})
     k = (tl - (w("centavo") - INI["J08"])) / 0.3
     return dict(placa="REU_a", cam=cam(Pc, (0.0, 2.6, 1.6), tl, d, 1.9, 2.5), atores=[ator(trj, tl)], rotulo_tela=("R$ 0,01", "NEM UM CENTAVO", 0.68, 0.30, k))
@@ -185,7 +196,7 @@ def J09(tl, d):   # "Sua primeira medida foi cancelar": vai até o ar-condiciona
     dv = V([0.75, 0.45, 0.0]); dv /= np.linalg.norm(dv)
     trj.faz(tipo="andar", t0=0.0, dur=1.0, vista="perfil", eixo_vet=dv, sentido=1, direcao=1)
     trj.faz(tipo="virar", t0=1.0, vistas=["tres_quartos", "costas"], direcao=1)
-    trj.faz(tipo="funcao", t0=1.2, fn=lambda v, t, tl_: dict(AE.parado(JU, v, t), braco_d=-160, antebraco_d=20), ease=0.25)
+    trj.faz(tipo="funcao", t0=1.2, fn=lambda v, t, tl_: dict(AE.parado(JU, v, t), braco_d=-160, antebraco_d=-20), ease=0.25)
     return dict(placa="GAB_a", cam=cam(Pc, lambda s: trj.estado(s)["pos"] + [0, 0, 1.6], tl, d, 1.15, 1.5, atraso=0.3), atores=[ator(trj, tl)], ar=1.0 - suave((tl - 1.6) / 0.3))
 
 
@@ -269,7 +280,7 @@ def J19(tl, d):   # "Mas a economia não parou por aí.": ele vai até o interru
 
 def J20(tl, d):   # "Ele mandou desligar todas as luzes do Palácio do Planalto": as janelas apagam
     Pc = placa("PAL"); k = suave((tl - 0.4) / (d - 0.8))
-    return dict(placa="PAL", cam=cam(Pc, (0.0, 60.0, 6.0), tl, d, 1.25, 1.05), atores=[], hora="apagando", apaga=k)
+    return dict(placa="PAL", cam=cam(Pc, (0.0, 60.0, 6.0), tl, d, 1.25, 1.05), atores=[], hora="apagando", apaga=k, cena_anima=0.0 < k < 1.0)
 
 
 def J21(tl, d):   # "e proibiu os funcionários de imprimir documentos."
@@ -553,7 +564,7 @@ def J45b(tl, d):  # "…a conta de manutenção do Palácio da Alvorada.": abre 
 
 def J55b(tl, d):  # "…o governo mais econômico da história do Brasil.": a última janela apaga
     Pc = placa("PAL")
-    return dict(placa="PAL", cam=cam(Pc, (0.0, 60.0, 6.0), tl, d, 1.0, 0.9, curva=saida), atores=[], hora="apagando", apaga=0.75 + 0.25 * suave(tl / (d * 0.8)))
+    return dict(placa="PAL", cam=cam(Pc, (0.0, 60.0, 6.0), tl, d, 1.0, 0.9, curva=saida), atores=[], hora="apagando", apaga=0.75 + 0.25 * suave(tl / (d * 0.8)), cena_anima=tl < d * 0.8)
 
 
 SUBS = {}   # plano filho → plano pai (corte para outro enquadramento DENTRO da mesma ação)
@@ -582,7 +593,7 @@ def _c(pal, t_aprox, ant=0.1):
 
 
 def _planos():
-    L = [("J01", 0.0, J01, None), ("J02", _c("Imagine", 2.6), J02, "chicote"), ("J03", _c("Julius", 4.7), J03, "corte"), ("J04", _c("economiza", 6.0), J04, "flash"),
+    L = [("J01", 0.0, J01, None), ("J01b", _c("PRESIDENTE", 1.06), corte("J01", J01, "J01b", 1.4), "corte"), ("J02", _c("Imagine", 2.6), J02, "chicote"), ("J03", _c("Julius", 4.7), J03, "corte"), ("J04", _c("economiza", 6.0), J04, "flash"),
          ("J05", _c("acabou", 7.7), J05, "corte"), ("J05b", _c("presidente", 8.9), corte("J05", J05, "J05b", 1.3), "corte"), ("J06", _c("No", 10.4), J06, "chicote"), ("J06b", _c("reúne", 12.1), corte("J06", J06, "J06b", 1.35), "corte"), ("J07", _c("anuncia", 13.6), J07, "corte"), ("J08", _c("A", 15.4), J08, "corte"), ("J08b", _c("ninguém", 16.7), J08b, "corte"),
          ("J09", _c("Sua", 19.2), J09, "chicote"), ("J10", _c("ar-condicionado", 21.6), J10, "corte"), ("J11", _c("Segundo", 23.3), J11, "corte"), ("J11b", _c("consegue", 25.1), J11b, "corte"), ("J12", _c("38", 26.4), J12, "corte"),
          ("J13", _c("ministro", 27.7), J13, "corte"), ("J14", _c("Depois", 29.8), J14, "chicote"), ("J14b", _c("milhões", 32.1, 0.25), J14b, "corte"), ("J15", _c("Julius", 34.6), J15, "corte"), ("J16", _c("Cancelou", 36.3), J16, "flash"),
@@ -607,9 +618,9 @@ PLANOS = _planos(); INI = {p[0]: p[1] for p in PLANOS}; DUR = PLANOS[-1][2]
 
 MAPA = [("JULIUS", "J01", "ele chega ao palácio à noite"), ("Imagine", "J02", "entra no gabinete"), ("higiênico", "J04", "1 folha de papel higiênico por vez"),
         ("presidente", "J05", "a faixa presidencial e os punhos para cima", 2), ("ministros", "J06", "entra na reunião com os ministros"),
-        ("farra", "J07", "soco na mesa; os ministros pulam"), ("centavo", "J08", "dedo em riste; rótulo R$ 0,01"), ("cancelar", "J09", "vai até o ar-condicionado e desliga"),
-        ("ar-condicionado", "J10", "o ar para"), ("trabalhar", "J11", "os ministros suando e se abanando"), ("38", "J12", "termômetro sobe a 38 °C"),
-        ("consegue", "J13", "Julius de braços cruzados, satisfeito", 2), ("milhões", "J14", "lê o relatório e arregala os olhos; aviões"),
+        ("farra", "J07", "soco na mesa; os ministros pulam"), ("centavo", "J08b", "dedo em riste; rótulo R$ 0,01; os ministros engolem seco"), ("cancelar", "J09", "vai até o ar-condicionado e desliga"),
+        ("ar-condicionado", "J10", "o ar para"), ("trabalhar", "J11b", "o Ministro Rui suando e se abanando"), ("38", "J12", "termômetro sobe a 38 °C"),
+        ("consegue", "J13", "Julius de braços cruzados, satisfeito", 2), ("milhões", "J14b", "arregala os olhos; aviões cheios de dinheiro"),
         ("indignado", "J15", "vapor saindo das orelhas"), ("passagens", "J16", "as passagens rasgadas"), ("ônibus", "J17", "a fila de ternos entra no ônibus"),
         ("marmita", "J18", "close na marmita"), ("luzes", "J20", "as janelas do palácio apagam"), ("imprimir", "J21", "impressora proibida"),
         ("decorar", "J22", "letras voando para a cabeça dos ministros"), ("ideia", "J23", "a lâmpada da ideia acende"), ("Bolsa", "J24", "o programa Bolsa Economia"),
@@ -619,9 +630,9 @@ MAPA = [("JULIUS", "J01", "ele chega ao palácio à noite"), ("Imagine", "J02", 
         ("água", "J35", "bebe água; 22:00 hora de dormir"), ("médicos", "J36", "os médicos desesperados"), ("pior", "J37", "o gabinete escurece, relâmpago"),
         ("jornalista", "J38", "a jornalista com o microfone"), ("gravata", "J40", "ajeita a gravata"), ("câmera", "J41", "olha fixo para a câmera"),
         ("três", "J42", "três dedos; rótulo 3 filhos"), ("duzentos", "J43", "mapa com 203 milhões (Censo 2022)"), ("dias", "J44", "o calendário vira"),
-        ("conta", "J45", "o ministro entrega a conta"), ("branco", "J46", "o rosto empalidece"), ("IDIOTA", "J48", "o grito; a luz pisca"),
+        ("conta", "J45b", "abre o envelope da conta"), ("branco", "J46", "o rosto empalidece"), ("IDIOTA", "J48", "o grito; a luz pisca"),
         ("emergência", "J49", "reunião de emergência à noite"), ("renunciando", "J51", "tira a faixa; os ministros em choque"),
-        ("shopping", "J54", "sacolas de compras voando"), ("econômico", "J55", "vai embora com a caixa; as luzes apagam")]
+        ("shopping", "J54", "sacolas de compras voando"), ("econômico", "J55b", "a última janela do palácio apaga")]
 
 
 # ======================================================================= legendas

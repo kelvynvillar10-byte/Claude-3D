@@ -40,7 +40,7 @@ def movimento():
                 if dpos > 1e-4 or vs != v0 or max(grande + [0]) > 0.6:
                     r["acao"] = True
             if not atores:
-                r["acao"] = bool(st.get("tv"))                                   # plano da TV: a tela anima
+                r["acao"] = bool(st.get("tv") or st.get("cena_anima"))           # tela animando / luzes do palácio piscando e apagando
             c0, c1 = ant["cam"], st.get("cam") or {}
             if c1 and (abs(c1.get("zoom", 1) - c0.get("zoom", 1)) > 1e-4 or any(abs(a - b) > 0.05 for a, b in zip(c1.get("pan", (0, 0)), c0.get("pan", (0, 0))))):
                 r["camera"] = True
