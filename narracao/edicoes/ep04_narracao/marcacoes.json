@@ -1,0 +1,1352 @@
+{
+ "duracao_s": 137.08,
+ "frases": [
+  {
+   "n": 1,
+   "intencao": "curiosidade",
+   "nome": "Curiosidade",
+   "texto": "E SE O JULIUS FOSSE PRESIDENTE DO BRASIL?",
+   "ini": 0.15,
+   "fim": 1.96
+  },
+  {
+   "n": 2,
+   "intencao": "descoberta",
+   "nome": "Descoberta/revelação",
+   "texto": "Imagine acordar amanhã e descobrir que Julius, o homem que economiza até no papel higiênico, acabou de se tornar presidente do Brasil.",
+   "ini": 2.56,
+   "fim": 9.97
+  },
+  {
+   "n": 3,
+   "intencao": "entusiasmo",
+   "nome": "Entusiasmo",
+   "texto": "No primeiro dia de governo, ele reúne todos os ministros e anuncia:\n\"Acabou a farra!",
+   "ini": 10.42,
+   "fim": 15.2
+  },
+  {
+   "n": 4,
+   "intencao": "entusiasmo",
+   "nome": "Entusiasmo",
+   "texto": "A partir de hoje, ninguém gasta um centavo sem minha autorização!",
+   "ini": 15.45,
+   "fim": 18.99
+  },
+  {
+   "n": 5,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "\"\nSua primeira medida foi cancelar o ar-condicionado dos prédios públicos.",
+   "ini": 19.24,
+   "fim": 23.04
+  },
+  {
+   "n": 6,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Segundo ele, se o brasileiro consegue trabalhar debaixo de 38 graus, ministro também consegue.",
+   "ini": 23.34,
+   "fim": 29.21
+  },
+  {
+   "n": 7,
+   "intencao": "descoberta",
+   "nome": "Descoberta/revelação",
+   "texto": "Depois, descobriu que o governo gastava milhões com viagens oficiais.",
+   "ini": 29.81,
+   "fim": 33.92
+  },
+  {
+   "n": 8,
+   "intencao": "entusiasmo",
+   "nome": "Entusiasmo",
+   "texto": "Julius ficou indignado!",
+   "ini": 34.65,
+   "fim": 35.59
+  },
+  {
+   "n": 9,
+   "intencao": "suspense",
+   "nome": "Suspense",
+   "texto": "Cancelou todas as passagens de avião e determinou que os ministros viajassem de ônibus...",
+   "ini": 36.32,
+   "fim": 40.76
+  },
+  {
+   "n": 10,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "e levando marmita de casa.",
+   "ini": 41.36,
+   "fim": 42.77
+  },
+  {
+   "n": 11,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Mas a economia não parou por aí.",
+   "ini": 43.07,
+   "fim": 44.76
+  },
+  {
+   "n": 12,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Ele mandou desligar todas as luzes do Palácio do Planalto e proibiu os funcionários de imprimir documentos.",
+   "ini": 45.06,
+   "fim": 50.43
+  },
+  {
+   "n": 13,
+   "intencao": "entusiasmo",
+   "nome": "Entusiasmo",
+   "texto": "Quem precisasse de alguma informação teria que decorar!",
+   "ini": 50.73,
+   "fim": 53.89
+  },
+  {
+   "n": 14,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Na economia, Julius teve uma ideia revolucionária: criou o programa Bolsa Economia.",
+   "ini": 54.14,
+   "fim": 58.79
+  },
+  {
+   "n": 15,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "A cada real que o brasileiro deixasse de gastar, o governo prometia devolver cinquenta centavos.",
+   "ini": 59.09,
+   "fim": 63.97
+  },
+  {
+   "n": 16,
+   "intencao": "entusiasmo",
+   "nome": "Entusiasmo",
+   "texto": "O país inteiro começou a economizar até na descarga!",
+   "ini": 64.27,
+   "fim": 67.4
+  },
+  {
+   "n": 17,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Na educação, Julius decidiu acabar com os gastos escolares.",
+   "ini": 67.65,
+   "fim": 70.88
+  },
+  {
+   "n": 18,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "As crianças teriam que levar o próprio giz, a própria cadeira e, se possível, construir a escola no fim de semana.",
+   "ini": 71.18,
+   "fim": 77.71
+  },
+  {
+   "n": 19,
+   "intencao": "curiosidade",
+   "nome": "Curiosidade",
+   "texto": "Na saúde, ele anunciou uma medida polêmica:\n\"Remédio é caro?",
+   "ini": 78.01,
+   "fim": 81.48
+  },
+  {
+   "n": 20,
+   "intencao": "entusiasmo",
+   "nome": "Entusiasmo",
+   "texto": "Então vamos beber mais água e dormir cedo!",
+   "ini": 81.86,
+   "fim": 84.07
+  },
+  {
+   "n": 21,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "\"\nOs médicos ficaram desesperados.",
+   "ini": 84.32,
+   "fim": 86.01
+  },
+  {
+   "n": 22,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Mas o pior ainda estava por vir.",
+   "ini": 86.31,
+   "fim": 87.63
+  },
+  {
+   "n": 23,
+   "intencao": "curiosidade",
+   "nome": "Curiosidade",
+   "texto": "Um jornalista perguntou:\n\"Presidente Julius, o senhor acredita que suas medidas vão resolver os problemas do Brasil?",
+   "ini": 87.93,
+   "fim": 93.59
+  },
+  {
+   "n": 24,
+   "intencao": "entusiasmo",
+   "nome": "Entusiasmo",
+   "texto": "\"\nJulius ajeitou a gravata, olhou seriamente para a câmera e respondeu:\n\"Claro!",
+   "ini": 93.97,
+   "fim": 98.4
+  },
+  {
+   "n": 25,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Eu já consegui criar três filhos com pouco dinheiro.",
+   "ini": 98.65,
+   "fim": 100.97
+  },
+  {
+   "n": 26,
+   "intencao": "entusiasmo",
+   "nome": "Entusiasmo",
+   "texto": "Governar duzentos milhões de brasileiros não deve ser tão diferente!",
+   "ini": 101.27,
+   "fim": 104.59
+  },
+  {
+   "n": 27,
+   "intencao": "suspense",
+   "nome": "Suspense",
+   "texto": "\"\nSó que, depois de alguns dias, Julius recebeu a conta de manutenção do Palácio da Alvorada.",
+   "ini": 105.04,
+   "fim": 110.07
+  },
+  {
+   "n": 28,
+   "intencao": "surpresa",
+   "nome": "Surpresa",
+   "texto": "Quando viu o valor, ficou branco.",
+   "ini": 110.67,
+   "fim": 112.31
+  },
+  {
+   "n": 29,
+   "intencao": "curiosidade",
+   "nome": "Curiosidade",
+   "texto": "Olhou para o ministro da Economia e perguntou:\n\"QUEM FOI O IDIOTA QUE DEIXOU ESSA LUZ ACESA?",
+   "ini": 112.82,
+   "fim": 117.44
+  },
+  {
+   "n": 30,
+   "intencao": "entusiasmo",
+   "nome": "Entusiasmo",
+   "texto": "\"\nNaquela mesma noite, Julius convocou uma reunião de emergência e anunciou sua última decisão:\nEstava renunciando à Presidência!",
+   "ini": 117.82,
+   "fim": 124.89
+  },
+  {
+   "n": 31,
+   "intencao": "suspense",
+   "nome": "Suspense",
+   "texto": "E quando perguntaram o motivo, ele respondeu:\n\"Eu achei que ia economizar dinheiro...",
+   "ini": 125.34,
+   "fim": 129.74
+  },
+  {
+   "n": 32,
+   "intencao": "entusiasmo",
+   "nome": "Entusiasmo",
+   "texto": "mas esse país gasta mais que o Chris quando vai ao shopping!",
+   "ini": 130.34,
+   "fim": 133.0
+  },
+  {
+   "n": 33,
+   "intencao": "conclusao",
+   "nome": "Conclusão",
+   "texto": "\"\nE assim terminou o governo mais econômico da história do Brasil.",
+   "ini": 133.5,
+   "fim": 136.58
+  }
+ ],
+ "destaques": [
+  {
+   "frase": 2,
+   "palavra": "higiênico",
+   "i": 22,
+   "ini": 7.04,
+   "fim": 7.57,
+   "ganho_db": 1.5
+  },
+  {
+   "frase": 4,
+   "palavra": "ninguém",
+   "i": 49,
+   "ini": 16.68,
+   "fim": 16.8,
+   "ganho_db": 1.5
+  },
+  {
+   "frase": 6,
+   "palavra": "38",
+   "i": 75,
+   "ini": 26.39,
+   "fim": 26.91,
+   "ganho_db": 1.5
+  },
+  {
+   "frase": 6,
+   "palavra": "38",
+   "i": 75,
+   "ini": 26.39,
+   "fim": 26.91,
+   "ganho_db": 1.5
+  },
+  {
+   "frase": 7,
+   "palavra": "milhões",
+   "i": 86,
+   "ini": 32.07,
+   "fim": 32.51,
+   "ganho_db": 1.5
+  },
+  {
+   "frase": 7,
+   "palavra": "milhões",
+   "i": 86,
+   "ini": 32.07,
+   "fim": 32.51,
+   "ganho_db": 1.5
+  },
+  {
+   "frase": 10,
+   "palavra": "marmita",
+   "i": 109,
+   "ini": 41.87,
+   "fim": 42.31,
+   "ganho_db": 1.5
+  },
+  {
+   "frase": 13,
+   "palavra": "decorar",
+   "i": 143,
+   "ini": 53.39,
+   "fim": 53.89,
+   "ganho_db": 1.5
+  },
+  {
+   "frase": 16,
+   "palavra": "descarga",
+   "i": 179,
+   "ini": 66.81,
+   "fim": 67.4,
+   "ganho_db": 1.5
+  },
+  {
+   "frase": 26,
+   "palavra": "milhões",
+   "i": 279,
+   "ini": 102.23,
+   "fim": 102.59,
+   "ganho_db": 1.5
+  },
+  {
+   "frase": 28,
+   "palavra": "branco",
+   "i": 308,
+   "ini": 111.96,
+   "fim": 112.31,
+   "ganho_db": 1.5
+  },
+  {
+   "frase": 30,
+   "palavra": "renunciando",
+   "i": 341,
+   "ini": 123.55,
+   "fim": 124.19,
+   "ganho_db": 1.5
+  },
+  {
+   "frase": 32,
+   "palavra": "shopping",
+   "i": 368,
+   "ini": 132.72,
+   "fim": 133.0,
+   "ganho_db": 1.5
+  }
+ ],
+ "pausas": [
+  {
+   "ini": 1.96,
+   "fim": 2.56,
+   "dur": 0.6,
+   "depois_de": "BRASIL",
+   "antes_de": "Imagine",
+   "funcao": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 5.25,
+   "fim": 5.4,
+   "dur": 0.15,
+   "depois_de": "Julius",
+   "antes_de": "o",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 9.97,
+   "fim": 10.42,
+   "dur": 0.45,
+   "depois_de": "Brasil",
+   "antes_de": "No",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 11.66,
+   "fim": 11.84,
+   "dur": 0.18,
+   "depois_de": "governo",
+   "antes_de": "ele",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 14.05,
+   "fim": 14.42,
+   "dur": 0.37,
+   "depois_de": "anuncia",
+   "antes_de": "Acabou",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 15.2,
+   "fim": 15.45,
+   "dur": 0.25,
+   "depois_de": "farra",
+   "antes_de": "A",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 16.35,
+   "fim": 16.68,
+   "dur": 0.33,
+   "depois_de": "hoje",
+   "antes_de": "ninguém",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 18.99,
+   "fim": 19.24,
+   "dur": 0.25,
+   "depois_de": "autorização",
+   "antes_de": "Sua",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 21.32,
+   "fim": 21.58,
+   "dur": 0.26,
+   "depois_de": "o",
+   "antes_de": "ar-condicionado",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 23.04,
+   "fim": 23.34,
+   "dur": 0.3,
+   "depois_de": "públicos",
+   "antes_de": "Segundo",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 29.21,
+   "fim": 29.81,
+   "dur": 0.6,
+   "depois_de": "consegue",
+   "antes_de": "Depois",
+   "funcao": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 30.31,
+   "fim": 30.79,
+   "dur": 0.48,
+   "depois_de": "Depois",
+   "antes_de": "descobriu",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 33.92,
+   "fim": 34.65,
+   "dur": 0.73,
+   "depois_de": "oficiais",
+   "antes_de": "Julius",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 35.59,
+   "fim": 36.32,
+   "dur": 0.73,
+   "depois_de": "indignado",
+   "antes_de": "Cancelou",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 40.76,
+   "fim": 41.36,
+   "dur": 0.6,
+   "depois_de": "ônibus",
+   "antes_de": "e",
+   "funcao": "pausa de suspense"
+  },
+  {
+   "ini": 42.77,
+   "fim": 43.07,
+   "dur": 0.3,
+   "depois_de": "casa",
+   "antes_de": "Mas",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 43.87,
+   "fim": 44.03,
+   "dur": 0.16,
+   "depois_de": "economia",
+   "antes_de": "não",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 44.76,
+   "fim": 45.06,
+   "dur": 0.3,
+   "depois_de": "aí",
+   "antes_de": "Ele",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 46.01,
+   "fim": 46.19,
+   "dur": 0.18,
+   "depois_de": "desligar",
+   "antes_de": "todas",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 50.43,
+   "fim": 50.73,
+   "dur": 0.3,
+   "depois_de": "documentos",
+   "antes_de": "Quem",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 53.89,
+   "fim": 54.14,
+   "dur": 0.25,
+   "depois_de": "decorar",
+   "antes_de": "Na",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 54.83,
+   "fim": 55.03,
+   "dur": 0.2,
+   "depois_de": "economia",
+   "antes_de": "Julius",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 56.95,
+   "fim": 57.17,
+   "dur": 0.22,
+   "depois_de": "revolucionária",
+   "antes_de": "criou",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 58.79,
+   "fim": 59.09,
+   "dur": 0.3,
+   "depois_de": "Economia",
+   "antes_de": "A",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 61.34,
+   "fim": 61.56,
+   "dur": 0.22,
+   "depois_de": "gastar",
+   "antes_de": "o",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 63.97,
+   "fim": 64.27,
+   "dur": 0.3,
+   "depois_de": "centavos",
+   "antes_de": "O",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 67.4,
+   "fim": 67.65,
+   "dur": 0.25,
+   "depois_de": "descarga",
+   "antes_de": "Na",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 68.36,
+   "fim": 68.53,
+   "dur": 0.17,
+   "depois_de": "educação",
+   "antes_de": "Julius",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 70.88,
+   "fim": 71.18,
+   "dur": 0.3,
+   "depois_de": "escolares",
+   "antes_de": "As",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 73.34,
+   "fim": 73.78,
+   "dur": 0.44,
+   "depois_de": "giz",
+   "antes_de": "a",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 75.62,
+   "fim": 76.13,
+   "dur": 0.51,
+   "depois_de": "possível",
+   "antes_de": "construir",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 77.71,
+   "fim": 78.01,
+   "dur": 0.3,
+   "depois_de": "semana",
+   "antes_de": "Na",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 78.73,
+   "fim": 78.95,
+   "dur": 0.22,
+   "depois_de": "saúde",
+   "antes_de": "ele",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 80.55,
+   "fim": 80.77,
+   "dur": 0.22,
+   "depois_de": "polêmica",
+   "antes_de": "Remédio",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 81.48,
+   "fim": 81.86,
+   "dur": 0.38,
+   "depois_de": "caro",
+   "antes_de": "Então",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 84.07,
+   "fim": 84.32,
+   "dur": 0.25,
+   "depois_de": "cedo",
+   "antes_de": "Os",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 86.01,
+   "fim": 86.31,
+   "dur": 0.3,
+   "depois_de": "desesperados",
+   "antes_de": "Mas",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 87.63,
+   "fim": 87.93,
+   "dur": 0.3,
+   "depois_de": "vir",
+   "antes_de": "Um",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 89.08,
+   "fim": 89.51,
+   "dur": 0.43,
+   "depois_de": "perguntou",
+   "antes_de": "Presidente",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 90.28,
+   "fim": 90.5,
+   "dur": 0.22,
+   "depois_de": "Julius",
+   "antes_de": "o",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 93.59,
+   "fim": 93.97,
+   "dur": 0.38,
+   "depois_de": "Brasil",
+   "antes_de": "Julius",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 95.31,
+   "fim": 95.49,
+   "dur": 0.18,
+   "depois_de": "gravata",
+   "antes_de": "olhou",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 97.09,
+   "fim": 97.26,
+   "dur": 0.17,
+   "depois_de": "câmera",
+   "antes_de": "e",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 97.88,
+   "fim": 98.06,
+   "dur": 0.18,
+   "depois_de": "respondeu",
+   "antes_de": "Claro",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 98.4,
+   "fim": 98.65,
+   "dur": 0.25,
+   "depois_de": "Claro",
+   "antes_de": "Eu",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 100.97,
+   "fim": 101.27,
+   "dur": 0.3,
+   "depois_de": "dinheiro",
+   "antes_de": "Governar",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 104.59,
+   "fim": 105.04,
+   "dur": 0.45,
+   "depois_de": "diferente",
+   "antes_de": "Só",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 105.63,
+   "fim": 105.93,
+   "dur": 0.3,
+   "depois_de": "que",
+   "antes_de": "depois",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 106.64,
+   "fim": 106.91,
+   "dur": 0.27,
+   "depois_de": "dias",
+   "antes_de": "Julius",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 110.07,
+   "fim": 110.67,
+   "dur": 0.6,
+   "depois_de": "Alvorada",
+   "antes_de": "Quando",
+   "funcao": "pausa antes de surpresa"
+  },
+  {
+   "ini": 111.49,
+   "fim": 111.88,
+   "dur": 0.39,
+   "depois_de": "valor",
+   "antes_de": "ficou",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 112.31,
+   "fim": 112.82,
+   "dur": 0.51,
+   "depois_de": "branco",
+   "antes_de": "Olhou",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 114.23,
+   "fim": 114.4,
+   "dur": 0.17,
+   "depois_de": "Economia",
+   "antes_de": "e",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 115.02,
+   "fim": 115.24,
+   "dur": 0.22,
+   "depois_de": "perguntou",
+   "antes_de": "QUEM",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 117.44,
+   "fim": 117.82,
+   "dur": 0.38,
+   "depois_de": "ACESA",
+   "antes_de": "Naquela",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 118.8,
+   "fim": 119.24,
+   "dur": 0.44,
+   "depois_de": "noite",
+   "antes_de": "Julius",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 122.95,
+   "fim": 123.13,
+   "dur": 0.18,
+   "depois_de": "decisão",
+   "antes_de": "Estava",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 124.89,
+   "fim": 125.34,
+   "dur": 0.45,
+   "depois_de": "Presidência",
+   "antes_de": "E",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 126.95,
+   "fim": 127.13,
+   "dur": 0.18,
+   "depois_de": "motivo",
+   "antes_de": "ele",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 127.82,
+   "fim": 128.14,
+   "dur": 0.32,
+   "depois_de": "respondeu",
+   "antes_de": "Eu",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 129.74,
+   "fim": 130.34,
+   "dur": 0.6,
+   "depois_de": "dinheiro",
+   "antes_de": "mas",
+   "funcao": "pausa de suspense"
+  },
+  {
+   "ini": 133.0,
+   "fim": 133.5,
+   "dur": 0.5,
+   "depois_de": "shopping",
+   "antes_de": "E",
+   "funcao": "respiro entre frases"
+  }
+ ],
+ "cortes_visuais": [
+  {
+   "t": 2.26,
+   "tipo": "corte entre frases",
+   "motivo": "Curiosidade → Descoberta/revelação"
+  },
+  {
+   "t": 5.325,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 2"
+  },
+  {
+   "t": 10.195,
+   "tipo": "corte entre frases",
+   "motivo": "Descoberta/revelação → Entusiasmo"
+  },
+  {
+   "t": 11.75,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 3"
+  },
+  {
+   "t": 15.325,
+   "tipo": "corte entre frases",
+   "motivo": "Entusiasmo → Entusiasmo"
+  },
+  {
+   "t": 16.515,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 4"
+  },
+  {
+   "t": 19.115,
+   "tipo": "corte entre frases",
+   "motivo": "Entusiasmo → Explicação"
+  },
+  {
+   "t": 21.45,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 5"
+  },
+  {
+   "t": 23.19,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 29.51,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Descoberta/revelação"
+  },
+  {
+   "t": 30.55,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 7"
+  },
+  {
+   "t": 34.285,
+   "tipo": "corte entre frases",
+   "motivo": "Descoberta/revelação → Entusiasmo"
+  },
+  {
+   "t": 35.955,
+   "tipo": "corte entre frases",
+   "motivo": "Entusiasmo → Suspense"
+  },
+  {
+   "t": 41.06,
+   "tipo": "corte entre frases",
+   "motivo": "Suspense → Explicação"
+  },
+  {
+   "t": 42.92,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 44.91,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 46.1,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 12"
+  },
+  {
+   "t": 50.58,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Entusiasmo"
+  },
+  {
+   "t": 54.015,
+   "tipo": "corte entre frases",
+   "motivo": "Entusiasmo → Explicação"
+  },
+  {
+   "t": 57.06,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 14"
+  },
+  {
+   "t": 58.94,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 61.45,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 15"
+  },
+  {
+   "t": 64.12,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Entusiasmo"
+  },
+  {
+   "t": 67.525,
+   "tipo": "corte entre frases",
+   "motivo": "Entusiasmo → Explicação"
+  },
+  {
+   "t": 71.03,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 73.56,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 18"
+  },
+  {
+   "t": 77.86,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Curiosidade"
+  },
+  {
+   "t": 81.67,
+   "tipo": "corte entre frases",
+   "motivo": "Curiosidade → Entusiasmo"
+  },
+  {
+   "t": 84.195,
+   "tipo": "corte entre frases",
+   "motivo": "Entusiasmo → Explicação"
+  },
+  {
+   "t": 86.16,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 87.78,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Curiosidade"
+  },
+  {
+   "t": 90.39,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 23"
+  },
+  {
+   "t": 93.78,
+   "tipo": "corte entre frases",
+   "motivo": "Curiosidade → Entusiasmo"
+  },
+  {
+   "t": 95.4,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 24"
+  },
+  {
+   "t": 98.525,
+   "tipo": "corte entre frases",
+   "motivo": "Entusiasmo → Explicação"
+  },
+  {
+   "t": 101.12,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Entusiasmo"
+  },
+  {
+   "t": 104.815,
+   "tipo": "corte entre frases",
+   "motivo": "Entusiasmo → Suspense"
+  },
+  {
+   "t": 106.775,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 27"
+  },
+  {
+   "t": 110.37,
+   "tipo": "corte entre frases",
+   "motivo": "Suspense → Surpresa"
+  },
+  {
+   "t": 112.565,
+   "tipo": "corte entre frases",
+   "motivo": "Surpresa → Curiosidade"
+  },
+  {
+   "t": 115.13,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 29"
+  },
+  {
+   "t": 117.63,
+   "tipo": "corte entre frases",
+   "motivo": "Curiosidade → Entusiasmo"
+  },
+  {
+   "t": 123.04,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 30"
+  },
+  {
+   "t": 125.115,
+   "tipo": "corte entre frases",
+   "motivo": "Entusiasmo → Suspense"
+  },
+  {
+   "t": 127.98,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 31"
+  },
+  {
+   "t": 130.04,
+   "tipo": "corte entre frases",
+   "motivo": "Suspense → Entusiasmo"
+  },
+  {
+   "t": 133.25,
+   "tipo": "corte entre frases",
+   "motivo": "Entusiasmo → Conclusão"
+  }
+ ],
+ "impactos": [
+  {
+   "t": 2.56,
+   "frase": 2,
+   "motivo": "início de descoberta/revelação"
+  },
+  {
+   "t": 7.04,
+   "frase": 2,
+   "motivo": "palavra de destaque: higiênico"
+  },
+  {
+   "t": 16.68,
+   "frase": 4,
+   "motivo": "palavra de destaque: ninguém"
+  },
+  {
+   "t": 26.39,
+   "frase": 6,
+   "motivo": "palavra de destaque: 38"
+  },
+  {
+   "t": 26.39,
+   "frase": 6,
+   "motivo": "palavra de destaque: 38"
+  },
+  {
+   "t": 29.81,
+   "frase": 7,
+   "motivo": "início de descoberta/revelação"
+  },
+  {
+   "t": 32.07,
+   "frase": 7,
+   "motivo": "palavra de destaque: milhões"
+  },
+  {
+   "t": 32.07,
+   "frase": 7,
+   "motivo": "palavra de destaque: milhões"
+  },
+  {
+   "t": 41.87,
+   "frase": 10,
+   "motivo": "palavra de destaque: marmita"
+  },
+  {
+   "t": 53.39,
+   "frase": 13,
+   "motivo": "palavra de destaque: decorar"
+  },
+  {
+   "t": 66.81,
+   "frase": 16,
+   "motivo": "palavra de destaque: descarga"
+  },
+  {
+   "t": 102.23,
+   "frase": 26,
+   "motivo": "palavra de destaque: milhões"
+  },
+  {
+   "t": 110.67,
+   "frase": 28,
+   "motivo": "início de surpresa"
+  },
+  {
+   "t": 111.96,
+   "frase": 28,
+   "motivo": "palavra de destaque: branco"
+  },
+  {
+   "t": 123.55,
+   "frase": 30,
+   "motivo": "palavra de destaque: renunciando"
+  },
+  {
+   "t": 132.72,
+   "frase": 32,
+   "motivo": "palavra de destaque: shopping"
+  }
+ ],
+ "espacos_para_sfx": [
+  {
+   "ini": 1.96,
+   "fim": 2.56,
+   "sugestao": "subida curta (riser) ou respiro de ambiente terminando na próxima palavra",
+   "motivo": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 29.21,
+   "fim": 29.81,
+   "sugestao": "subida curta (riser) ou respiro de ambiente terminando na próxima palavra",
+   "motivo": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 40.76,
+   "fim": 41.36,
+   "sugestao": "ambiente grave/tensão baixa",
+   "motivo": "pausa de suspense"
+  },
+  {
+   "ini": 110.07,
+   "fim": 110.67,
+   "sugestao": "subida curta (riser) ou respiro de ambiente terminando na próxima palavra",
+   "motivo": "pausa antes de surpresa"
+  },
+  {
+   "ini": 129.74,
+   "fim": 130.34,
+   "sugestao": "ambiente grave/tensão baixa",
+   "motivo": "pausa de suspense"
+  }
+ ],
+ "transicoes": [
+  {
+   "t": 2.26,
+   "de": "Curiosidade",
+   "para": "Descoberta/revelação"
+  },
+  {
+   "t": 10.195,
+   "de": "Descoberta/revelação",
+   "para": "Entusiasmo"
+  },
+  {
+   "t": 19.115,
+   "de": "Entusiasmo",
+   "para": "Explicação"
+  },
+  {
+   "t": 29.51,
+   "de": "Explicação",
+   "para": "Descoberta/revelação"
+  },
+  {
+   "t": 34.285,
+   "de": "Descoberta/revelação",
+   "para": "Entusiasmo"
+  },
+  {
+   "t": 35.955,
+   "de": "Entusiasmo",
+   "para": "Suspense"
+  },
+  {
+   "t": 41.06,
+   "de": "Suspense",
+   "para": "Explicação"
+  },
+  {
+   "t": 50.58,
+   "de": "Explicação",
+   "para": "Entusiasmo"
+  },
+  {
+   "t": 54.015,
+   "de": "Entusiasmo",
+   "para": "Explicação"
+  },
+  {
+   "t": 64.12,
+   "de": "Explicação",
+   "para": "Entusiasmo"
+  },
+  {
+   "t": 67.525,
+   "de": "Entusiasmo",
+   "para": "Explicação"
+  },
+  {
+   "t": 77.86,
+   "de": "Explicação",
+   "para": "Curiosidade"
+  },
+  {
+   "t": 81.67,
+   "de": "Curiosidade",
+   "para": "Entusiasmo"
+  },
+  {
+   "t": 84.195,
+   "de": "Entusiasmo",
+   "para": "Explicação"
+  },
+  {
+   "t": 87.78,
+   "de": "Explicação",
+   "para": "Curiosidade"
+  },
+  {
+   "t": 93.78,
+   "de": "Curiosidade",
+   "para": "Entusiasmo"
+  },
+  {
+   "t": 98.525,
+   "de": "Entusiasmo",
+   "para": "Explicação"
+  },
+  {
+   "t": 101.12,
+   "de": "Explicação",
+   "para": "Entusiasmo"
+  },
+  {
+   "t": 104.815,
+   "de": "Entusiasmo",
+   "para": "Suspense"
+  },
+  {
+   "t": 110.37,
+   "de": "Suspense",
+   "para": "Surpresa"
+  },
+  {
+   "t": 112.565,
+   "de": "Surpresa",
+   "para": "Curiosidade"
+  },
+  {
+   "t": 117.63,
+   "de": "Curiosidade",
+   "para": "Entusiasmo"
+  },
+  {
+   "t": 125.115,
+   "de": "Entusiasmo",
+   "para": "Suspense"
+  },
+  {
+   "t": 130.04,
+   "de": "Suspense",
+   "para": "Entusiasmo"
+  },
+  {
+   "t": 133.25,
+   "de": "Entusiasmo",
+   "para": "Conclusão"
+  }
+ ],
+ "observacao": "Tempos do áudio final. Sugestões para a edição audiovisual; nenhum efeito sonoro foi adicionado."
+}

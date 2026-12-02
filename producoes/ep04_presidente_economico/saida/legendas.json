@@ -1,0 +1,998 @@
+[
+ {
+  "ini": 0.15,
+  "fim": 0.58,
+  "txt": "E SE O",
+  "dest": []
+ },
+ {
+  "ini": 0.58,
+  "fim": 1.48,
+  "txt": "JULIUS FOSSE PRESIDENTE",
+  "dest": [
+   "JULIUS",
+   "PRESIDENTE"
+  ]
+ },
+ {
+  "ini": 1.48,
+  "fim": 2.56,
+  "txt": "DO BRASIL?",
+  "dest": []
+ },
+ {
+  "ini": 2.56,
+  "fim": 3.99,
+  "txt": "IMAGINE ACORDAR AMANHÃ",
+  "dest": []
+ },
+ {
+  "ini": 3.99,
+  "fim": 4.74,
+  "txt": "E DESCOBRIR QUE",
+  "dest": []
+ },
+ {
+  "ini": 4.74,
+  "fim": 5.4,
+  "txt": "JULIUS",
+  "dest": [
+   "JULIUS"
+  ]
+ },
+ {
+  "ini": 5.4,
+  "fim": 6.04,
+  "txt": "O HOMEM QUE",
+  "dest": []
+ },
+ {
+  "ini": 6.04,
+  "fim": 6.82,
+  "txt": "ECONOMIZA ATÉ NO",
+  "dest": []
+ },
+ {
+  "ini": 6.82,
+  "fim": 7.72,
+  "txt": "PAPEL HIGIÊNICO",
+  "dest": [
+   "HIGIÊNICO"
+  ]
+ },
+ {
+  "ini": 7.72,
+  "fim": 8.56,
+  "txt": "ACABOU DE SE",
+  "dest": []
+ },
+ {
+  "ini": 8.56,
+  "fim": 9.46,
+  "txt": "TORNAR PRESIDENTE",
+  "dest": [
+   "PRESIDENTE"
+  ]
+ },
+ {
+  "ini": 9.46,
+  "fim": 10.42,
+  "txt": "DO BRASIL",
+  "dest": []
+ },
+ {
+  "ini": 10.42,
+  "fim": 11.04,
+  "txt": "NO PRIMEIRO DIA",
+  "dest": []
+ },
+ {
+  "ini": 11.04,
+  "fim": 11.84,
+  "txt": "DE GOVERNO",
+  "dest": []
+ },
+ {
+  "ini": 11.84,
+  "fim": 12.75,
+  "txt": "ELE REÚNE TODOS",
+  "dest": []
+ },
+ {
+  "ini": 12.75,
+  "fim": 13.57,
+  "txt": "OS MINISTROS E",
+  "dest": []
+ },
+ {
+  "ini": 13.57,
+  "fim": 14.42,
+  "txt": "ANUNCIA",
+  "dest": []
+ },
+ {
+  "ini": 14.42,
+  "fim": 15.45,
+  "txt": "ACABOU A FARRA!",
+  "dest": [
+   "FARRA"
+  ]
+ },
+ {
+  "ini": 15.45,
+  "fim": 16.14,
+  "txt": "A PARTIR DE",
+  "dest": []
+ },
+ {
+  "ini": 16.14,
+  "fim": 16.68,
+  "txt": "HOJE",
+  "dest": []
+ },
+ {
+  "ini": 16.68,
+  "fim": 17.5,
+  "txt": "NINGUÉM GASTA UM",
+  "dest": []
+ },
+ {
+  "ini": 17.5,
+  "fim": 18.3,
+  "txt": "CENTAVO SEM MINHA",
+  "dest": [
+   "CENTAVO"
+  ]
+ },
+ {
+  "ini": 18.3,
+  "fim": 19.24,
+  "txt": "AUTORIZAÇÃO!",
+  "dest": []
+ },
+ {
+  "ini": 19.24,
+  "fim": 20.41,
+  "txt": "SUA PRIMEIRA MEDIDA",
+  "dest": []
+ },
+ {
+  "ini": 20.41,
+  "fim": 21.58,
+  "txt": "FOI CANCELAR O",
+  "dest": []
+ },
+ {
+  "ini": 21.58,
+  "fim": 22.22,
+  "txt": "AR-CONDICIONADO DOS",
+  "dest": []
+ },
+ {
+  "ini": 22.22,
+  "fim": 23.34,
+  "txt": "PRÉDIOS PÚBLICOS",
+  "dest": []
+ },
+ {
+  "ini": 23.34,
+  "fim": 24.33,
+  "txt": "SEGUNDO ELE",
+  "dest": []
+ },
+ {
+  "ini": 24.33,
+  "fim": 25.07,
+  "txt": "SE O BRASILEIRO",
+  "dest": []
+ },
+ {
+  "ini": 25.07,
+  "fim": 25.73,
+  "txt": "CONSEGUE TRABALHAR",
+  "dest": []
+ },
+ {
+  "ini": 25.73,
+  "fim": 26.91,
+  "txt": "DEBAIXO DE 38",
+  "dest": [
+   "38"
+  ]
+ },
+ {
+  "ini": 26.91,
+  "fim": 27.68,
+  "txt": "GRAUS",
+  "dest": [
+   "GRAUS"
+  ]
+ },
+ {
+  "ini": 27.68,
+  "fim": 29.81,
+  "txt": "MINISTRO TAMBÉM CONSEGUE",
+  "dest": []
+ },
+ {
+  "ini": 29.81,
+  "fim": 30.79,
+  "txt": "DEPOIS",
+  "dest": []
+ },
+ {
+  "ini": 30.79,
+  "fim": 31.25,
+  "txt": "DESCOBRIU QUE O",
+  "dest": []
+ },
+ {
+  "ini": 31.25,
+  "fim": 32.51,
+  "txt": "GOVERNO GASTAVA MILHÕES",
+  "dest": [
+   "MILHÕES"
+  ]
+ },
+ {
+  "ini": 32.51,
+  "fim": 34.52,
+  "txt": "COM VIAGENS OFICIAIS",
+  "dest": []
+ },
+ {
+  "ini": 34.65,
+  "fim": 36.19,
+  "txt": "JULIUS FICOU INDIGNADO!",
+  "dest": [
+   "JULIUS",
+   "INDIGNADO"
+  ]
+ },
+ {
+  "ini": 36.32,
+  "fim": 37.22,
+  "txt": "CANCELOU TODAS AS",
+  "dest": []
+ },
+ {
+  "ini": 37.22,
+  "fim": 38.17,
+  "txt": "PASSAGENS DE AVIÃO",
+  "dest": []
+ },
+ {
+  "ini": 38.17,
+  "fim": 38.95,
+  "txt": "E DETERMINOU QUE",
+  "dest": []
+ },
+ {
+  "ini": 38.95,
+  "fim": 40.23,
+  "txt": "OS MINISTROS VIAJASSEM",
+  "dest": []
+ },
+ {
+  "ini": 40.23,
+  "fim": 41.36,
+  "txt": "DE ÔNIBUS",
+  "dest": [
+   "ÔNIBUS"
+  ]
+ },
+ {
+  "ini": 41.36,
+  "fim": 42.31,
+  "txt": "E LEVANDO MARMITA",
+  "dest": [
+   "MARMITA"
+  ]
+ },
+ {
+  "ini": 42.31,
+  "fim": 43.07,
+  "txt": "DE CASA",
+  "dest": []
+ },
+ {
+  "ini": 43.07,
+  "fim": 44.03,
+  "txt": "MAS A ECONOMIA",
+  "dest": [
+   "ECONOMIA"
+  ]
+ },
+ {
+  "ini": 44.03,
+  "fim": 44.68,
+  "txt": "NÃO PAROU POR",
+  "dest": []
+ },
+ {
+  "ini": 44.68,
+  "fim": 45.06,
+  "txt": "AÍ",
+  "dest": []
+ },
+ {
+  "ini": 45.06,
+  "fim": 46.19,
+  "txt": "ELE MANDOU DESLIGAR",
+  "dest": []
+ },
+ {
+  "ini": 46.19,
+  "fim": 46.98,
+  "txt": "TODAS AS LUZES",
+  "dest": [
+   "LUZES"
+  ]
+ },
+ {
+  "ini": 46.98,
+  "fim": 47.64,
+  "txt": "DO PALÁCIO DO",
+  "dest": []
+ },
+ {
+  "ini": 47.64,
+  "fim": 48.72,
+  "txt": "PLANALTO E PROIBIU",
+  "dest": []
+ },
+ {
+  "ini": 48.72,
+  "fim": 49.58,
+  "txt": "OS FUNCIONÁRIOS DE",
+  "dest": []
+ },
+ {
+  "ini": 49.58,
+  "fim": 50.73,
+  "txt": "IMPRIMIR DOCUMENTOS",
+  "dest": []
+ },
+ {
+  "ini": 50.73,
+  "fim": 51.67,
+  "txt": "QUEM PRECISASSE DE",
+  "dest": []
+ },
+ {
+  "ini": 51.67,
+  "fim": 52.43,
+  "txt": "ALGUMA INFORMAÇÃO",
+  "dest": []
+ },
+ {
+  "ini": 52.43,
+  "fim": 54.14,
+  "txt": "TERIA QUE DECORAR!",
+  "dest": [
+   "DECORAR"
+  ]
+ },
+ {
+  "ini": 54.14,
+  "fim": 55.03,
+  "txt": "NA ECONOMIA",
+  "dest": [
+   "ECONOMIA"
+  ]
+ },
+ {
+  "ini": 55.03,
+  "fim": 55.92,
+  "txt": "JULIUS TEVE UMA",
+  "dest": [
+   "JULIUS"
+  ]
+ },
+ {
+  "ini": 55.92,
+  "fim": 57.17,
+  "txt": "IDEIA REVOLUCIONÁRIA",
+  "dest": []
+ },
+ {
+  "ini": 57.17,
+  "fim": 57.9,
+  "txt": "CRIOU O PROGRAMA",
+  "dest": []
+ },
+ {
+  "ini": 57.9,
+  "fim": 59.09,
+  "txt": "BOLSA ECONOMIA",
+  "dest": [
+   "BOLSA",
+   "ECONOMIA"
+  ]
+ },
+ {
+  "ini": 59.09,
+  "fim": 59.84,
+  "txt": "A CADA REAL",
+  "dest": []
+ },
+ {
+  "ini": 59.84,
+  "fim": 60.44,
+  "txt": "QUE O BRASILEIRO",
+  "dest": []
+ },
+ {
+  "ini": 60.44,
+  "fim": 61.56,
+  "txt": "DEIXASSE DE GASTAR",
+  "dest": []
+ },
+ {
+  "ini": 61.56,
+  "fim": 62.43,
+  "txt": "O GOVERNO PROMETIA",
+  "dest": []
+ },
+ {
+  "ini": 62.43,
+  "fim": 63.39,
+  "txt": "DEVOLVER CINQUENTA",
+  "dest": [
+   "CINQUENTA"
+  ]
+ },
+ {
+  "ini": 63.39,
+  "fim": 64.27,
+  "txt": "CENTAVOS",
+  "dest": []
+ },
+ {
+  "ini": 64.27,
+  "fim": 65.31,
+  "txt": "O PAÍS INTEIRO",
+  "dest": []
+ },
+ {
+  "ini": 65.31,
+  "fim": 66.43,
+  "txt": "COMEÇOU A ECONOMIZAR",
+  "dest": []
+ },
+ {
+  "ini": 66.43,
+  "fim": 67.65,
+  "txt": "ATÉ NA DESCARGA!",
+  "dest": [
+   "DESCARGA"
+  ]
+ },
+ {
+  "ini": 67.65,
+  "fim": 68.53,
+  "txt": "NA EDUCAÇÃO",
+  "dest": []
+ },
+ {
+  "ini": 68.53,
+  "fim": 69.65,
+  "txt": "JULIUS DECIDIU ACABAR",
+  "dest": [
+   "JULIUS"
+  ]
+ },
+ {
+  "ini": 69.65,
+  "fim": 70.39,
+  "txt": "COM OS GASTOS",
+  "dest": []
+ },
+ {
+  "ini": 70.39,
+  "fim": 71.18,
+  "txt": "ESCOLARES",
+  "dest": []
+ },
+ {
+  "ini": 71.18,
+  "fim": 72.09,
+  "txt": "AS CRIANÇAS TERIAM",
+  "dest": []
+ },
+ {
+  "ini": 72.09,
+  "fim": 72.67,
+  "txt": "QUE LEVAR O",
+  "dest": []
+ },
+ {
+  "ini": 72.67,
+  "fim": 73.78,
+  "txt": "PRÓPRIO GIZ",
+  "dest": [
+   "GIZ"
+  ]
+ },
+ {
+  "ini": 73.78,
+  "fim": 74.69,
+  "txt": "A PRÓPRIA CADEIRA",
+  "dest": [
+   "CADEIRA"
+  ]
+ },
+ {
+  "ini": 74.69,
+  "fim": 74.95,
+  "txt": "E",
+  "dest": []
+ },
+ {
+  "ini": 74.95,
+  "fim": 76.13,
+  "txt": "SE POSSÍVEL",
+  "dest": []
+ },
+ {
+  "ini": 76.13,
+  "fim": 76.79,
+  "txt": "CONSTRUIR A ESCOLA",
+  "dest": [
+   "ESCOLA"
+  ]
+ },
+ {
+  "ini": 76.79,
+  "fim": 77.39,
+  "txt": "NO FIM DE",
+  "dest": []
+ },
+ {
+  "ini": 77.39,
+  "fim": 78.01,
+  "txt": "SEMANA",
+  "dest": []
+ },
+ {
+  "ini": 78.01,
+  "fim": 78.95,
+  "txt": "NA SAÚDE",
+  "dest": []
+ },
+ {
+  "ini": 78.95,
+  "fim": 79.8,
+  "txt": "ELE ANUNCIOU UMA",
+  "dest": []
+ },
+ {
+  "ini": 79.8,
+  "fim": 80.77,
+  "txt": "MEDIDA POLÊMICA",
+  "dest": []
+ },
+ {
+  "ini": 80.77,
+  "fim": 81.86,
+  "txt": "REMÉDIO É CARO?",
+  "dest": []
+ },
+ {
+  "ini": 81.86,
+  "fim": 82.64,
+  "txt": "ENTÃO VAMOS BEBER",
+  "dest": []
+ },
+ {
+  "ini": 82.64,
+  "fim": 83.38,
+  "txt": "MAIS ÁGUA E",
+  "dest": [
+   "ÁGUA"
+  ]
+ },
+ {
+  "ini": 83.38,
+  "fim": 84.32,
+  "txt": "DORMIR CEDO!",
+  "dest": []
+ },
+ {
+  "ini": 84.32,
+  "fim": 85.21,
+  "txt": "OS MÉDICOS FICARAM",
+  "dest": []
+ },
+ {
+  "ini": 85.21,
+  "fim": 86.31,
+  "txt": "DESESPERADOS",
+  "dest": [
+   "DESESPERADOS"
+  ]
+ },
+ {
+  "ini": 86.31,
+  "fim": 86.8,
+  "txt": "MAS O PIOR",
+  "dest": []
+ },
+ {
+  "ini": 86.8,
+  "fim": 87.48,
+  "txt": "AINDA ESTAVA POR",
+  "dest": []
+ },
+ {
+  "ini": 87.48,
+  "fim": 87.93,
+  "txt": "VIR",
+  "dest": []
+ },
+ {
+  "ini": 87.93,
+  "fim": 89.51,
+  "txt": "UM JORNALISTA PERGUNTOU",
+  "dest": []
+ },
+ {
+  "ini": 89.51,
+  "fim": 90.5,
+  "txt": "PRESIDENTE JULIUS",
+  "dest": [
+   "PRESIDENTE",
+   "JULIUS"
+  ]
+ },
+ {
+  "ini": 90.5,
+  "fim": 91.22,
+  "txt": "O SENHOR ACREDITA",
+  "dest": []
+ },
+ {
+  "ini": 91.22,
+  "fim": 91.9,
+  "txt": "QUE SUAS MEDIDAS",
+  "dest": []
+ },
+ {
+  "ini": 91.9,
+  "fim": 92.78,
+  "txt": "VÃO RESOLVER OS",
+  "dest": []
+ },
+ {
+  "ini": 92.78,
+  "fim": 93.97,
+  "txt": "PROBLEMAS DO BRASIL?",
+  "dest": []
+ },
+ {
+  "ini": 93.97,
+  "fim": 94.89,
+  "txt": "JULIUS AJEITOU A",
+  "dest": [
+   "JULIUS"
+  ]
+ },
+ {
+  "ini": 94.89,
+  "fim": 95.49,
+  "txt": "GRAVATA",
+  "dest": [
+   "GRAVATA"
+  ]
+ },
+ {
+  "ini": 95.49,
+  "fim": 96.72,
+  "txt": "OLHOU SERIAMENTE PARA",
+  "dest": []
+ },
+ {
+  "ini": 96.72,
+  "fim": 97.5,
+  "txt": "A CÂMERA E",
+  "dest": []
+ },
+ {
+  "ini": 97.5,
+  "fim": 98.06,
+  "txt": "RESPONDEU",
+  "dest": []
+ },
+ {
+  "ini": 98.06,
+  "fim": 98.65,
+  "txt": "CLARO!",
+  "dest": [
+   "CLARO"
+  ]
+ },
+ {
+  "ini": 98.65,
+  "fim": 99.27,
+  "txt": "EU JÁ CONSEGUI",
+  "dest": []
+ },
+ {
+  "ini": 99.27,
+  "fim": 100.19,
+  "txt": "CRIAR TRÊS FILHOS",
+  "dest": [
+   "TRÊS"
+  ]
+ },
+ {
+  "ini": 100.19,
+  "fim": 101.27,
+  "txt": "COM POUCO DINHEIRO",
+  "dest": []
+ },
+ {
+  "ini": 101.27,
+  "fim": 102.23,
+  "txt": "GOVERNAR DUZENTOS",
+  "dest": [
+   "DUZENTOS"
+  ]
+ },
+ {
+  "ini": 102.23,
+  "fim": 103.27,
+  "txt": "MILHÕES DE BRASILEIROS",
+  "dest": [
+   "MILHÕES"
+  ]
+ },
+ {
+  "ini": 103.27,
+  "fim": 103.83,
+  "txt": "NÃO DEVE SER",
+  "dest": []
+ },
+ {
+  "ini": 103.83,
+  "fim": 105.04,
+  "txt": "TÃO DIFERENTE!",
+  "dest": []
+ },
+ {
+  "ini": 105.04,
+  "fim": 105.93,
+  "txt": "SÓ QUE",
+  "dest": []
+ },
+ {
+  "ini": 105.93,
+  "fim": 106.33,
+  "txt": "DEPOIS DE ALGUNS",
+  "dest": []
+ },
+ {
+  "ini": 106.33,
+  "fim": 106.91,
+  "txt": "DIAS",
+  "dest": []
+ },
+ {
+  "ini": 106.91,
+  "fim": 108.03,
+  "txt": "JULIUS RECEBEU A",
+  "dest": [
+   "JULIUS"
+  ]
+ },
+ {
+  "ini": 108.03,
+  "fim": 108.95,
+  "txt": "CONTA DE MANUTENÇÃO",
+  "dest": [
+   "CONTA"
+  ]
+ },
+ {
+  "ini": 108.95,
+  "fim": 109.63,
+  "txt": "DO PALÁCIO DA",
+  "dest": []
+ },
+ {
+  "ini": 109.63,
+  "fim": 110.67,
+  "txt": "ALVORADA",
+  "dest": []
+ },
+ {
+  "ini": 110.67,
+  "fim": 111.18,
+  "txt": "QUANDO VIU O",
+  "dest": []
+ },
+ {
+  "ini": 111.18,
+  "fim": 111.88,
+  "txt": "VALOR",
+  "dest": []
+ },
+ {
+  "ini": 111.88,
+  "fim": 112.82,
+  "txt": "FICOU BRANCO",
+  "dest": [
+   "BRANCO"
+  ]
+ },
+ {
+  "ini": 112.82,
+  "fim": 113.3,
+  "txt": "OLHOU PARA O",
+  "dest": []
+ },
+ {
+  "ini": 113.3,
+  "fim": 114.4,
+  "txt": "MINISTRO DA ECONOMIA",
+  "dest": [
+   "ECONOMIA"
+  ]
+ },
+ {
+  "ini": 114.4,
+  "fim": 115.24,
+  "txt": "E PERGUNTOU",
+  "dest": []
+ },
+ {
+  "ini": 115.24,
+  "fim": 115.81,
+  "txt": "QUEM FOI O",
+  "dest": []
+ },
+ {
+  "ini": 115.81,
+  "fim": 116.61,
+  "txt": "IDIOTA QUE DEIXOU",
+  "dest": [
+   "IDIOTA"
+  ]
+ },
+ {
+  "ini": 116.61,
+  "fim": 117.82,
+  "txt": "ESSA LUZ ACESA?",
+  "dest": [
+   "LUZ"
+  ]
+ },
+ {
+  "ini": 117.82,
+  "fim": 119.24,
+  "txt": "NAQUELA MESMA NOITE",
+  "dest": []
+ },
+ {
+  "ini": 119.24,
+  "fim": 120.02,
+  "txt": "JULIUS CONVOCOU UMA",
+  "dest": [
+   "JULIUS"
+  ]
+ },
+ {
+  "ini": 120.02,
+  "fim": 121.11,
+  "txt": "REUNIÃO DE EMERGÊNCIA",
+  "dest": []
+ },
+ {
+  "ini": 121.11,
+  "fim": 122.12,
+  "txt": "E ANUNCIOU SUA",
+  "dest": []
+ },
+ {
+  "ini": 122.12,
+  "fim": 123.13,
+  "txt": "ÚLTIMA DECISÃO",
+  "dest": []
+ },
+ {
+  "ini": 123.13,
+  "fim": 124.19,
+  "txt": "ESTAVA RENUNCIANDO",
+  "dest": [
+   "RENUNCIANDO"
+  ]
+ },
+ {
+  "ini": 124.19,
+  "fim": 125.34,
+  "txt": "À PRESIDÊNCIA!",
+  "dest": []
+ },
+ {
+  "ini": 125.34,
+  "fim": 126.36,
+  "txt": "E QUANDO PERGUNTARAM",
+  "dest": []
+ },
+ {
+  "ini": 126.36,
+  "fim": 127.13,
+  "txt": "O MOTIVO",
+  "dest": []
+ },
+ {
+  "ini": 127.13,
+  "fim": 128.14,
+  "txt": "ELE RESPONDEU",
+  "dest": []
+ },
+ {
+  "ini": 128.14,
+  "fim": 128.77,
+  "txt": "EU ACHEI QUE",
+  "dest": []
+ },
+ {
+  "ini": 128.77,
+  "fim": 130.34,
+  "txt": "IA ECONOMIZAR DINHEIRO",
+  "dest": []
+ },
+ {
+  "ini": 130.34,
+  "fim": 130.98,
+  "txt": "MAS ESSE PAÍS",
+  "dest": []
+ },
+ {
+  "ini": 130.98,
+  "fim": 131.78,
+  "txt": "GASTA MAIS QUE",
+  "dest": []
+ },
+ {
+  "ini": 131.78,
+  "fim": 132.3,
+  "txt": "O CHRIS QUANDO",
+  "dest": []
+ },
+ {
+  "ini": 132.3,
+  "fim": 133.5,
+  "txt": "VAI AO SHOPPING!",
+  "dest": [
+   "SHOPPING"
+  ]
+ },
+ {
+  "ini": 133.5,
+  "fim": 134.3,
+  "txt": "E ASSIM TERMINOU",
+  "dest": []
+ },
+ {
+  "ini": 134.3,
+  "fim": 135.16,
+  "txt": "O GOVERNO MAIS",
+  "dest": []
+ },
+ {
+  "ini": 135.16,
+  "fim": 136.1,
+  "txt": "ECONÔMICO DA HISTÓRIA",
+  "dest": [
+   "ECONÔMICO"
+  ]
+ },
+ {
+  "ini": 136.1,
+  "fim": 136.93,
+  "txt": "DO BRASIL",
+  "dest": []
+ }
+]

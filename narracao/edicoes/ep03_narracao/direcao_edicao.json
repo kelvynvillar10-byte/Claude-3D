@@ -1,0 +1,914 @@
+{
+ "versao": 1,
+ "revisado": true,
+ "frases": [
+  {
+   "n": 1,
+   "texto": "E se amanhã você acordasse e descobrisse que o Brasil simplesmente deixou de existir?",
+   "c0": 0,
+   "c1": 85,
+   "palavras": [
+    0,
+    13
+   ],
+   "intencao": "descoberta",
+   "justificativa": "Claude: revisado — rascunho por regra (\\bdescobri)",
+   "pausa_antes_s": 0.6,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [
+    {
+     "i": 13,
+     "w": "existir",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 2,
+   "texto": "Calma!",
+   "c0": 86,
+   "c1": 92,
+   "palavras": [
+    14,
+    14
+   ],
+   "intencao": "entusiasmo",
+   "justificativa": "Claude: revisado — rascunho por regra (!\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 3,
+   "texto": "Não aconteceu nenhuma invasão alienígena…",
+   "c0": 93,
+   "c1": 134,
+   "palavras": [
+    15,
+    19
+   ],
+   "intencao": "suspense",
+   "justificativa": "Claude: revisado — rascunho por regra (\\.\\.\\.|…)",
+   "pausa_antes_s": 0.45,
+   "pausa_depois_s": 0.6,
+   "virgula_s": [
+    0.16,
+    0.32
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 4,
+   "texto": "pelo menos por enquanto!",
+   "c0": 135,
+   "c1": 159,
+   "palavras": [
+    20,
+    23
+   ],
+   "intencao": "entusiasmo",
+   "justificativa": "Claude: revisado — rascunho por regra (!\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 5,
+   "texto": "Imagine que as cinco regiões brasileiras se separassem e virassem países independentes.",
+   "c0": 160,
+   "c1": 247,
+   "palavras": [
+    24,
+    35
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "Claude: revisado — rascunho por regra (\\bimagin)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 6,
+   "texto": "Agora teríamos cinco governos, cinco economias e, provavelmente, cinco seleções disputando quem é o verdadeiro dono do futebol!",
+   "c0": 248,
+   "c1": 375,
+   "palavras": [
+    36,
+    53
+   ],
+   "intencao": "entusiasmo",
+   "justificativa": "Claude: revisado — rascunho por regra (!\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 7,
+   "texto": "Mas qual deles seria o mais poderoso?",
+   "c0": 376,
+   "c1": 413,
+   "palavras": [
+    54,
+    60
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "Claude: revisado — rascunho por regra (\\?\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [
+    {
+     "i": 60,
+     "w": "poderoso",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 8,
+   "texto": "Começando pelo Sudeste!",
+   "c0": 414,
+   "c1": 437,
+   "palavras": [
+    61,
+    63
+   ],
+   "intencao": "entusiasmo",
+   "justificativa": "Claude: revisado — rascunho por regra (!\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [
+    {
+     "i": 63,
+     "w": "Sudeste",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 9,
+   "texto": "São Paulo, Rio de Janeiro, Minas Gerais e Espírito Santo formariam uma potência econômica.",
+   "c0": 438,
+   "c1": 528,
+   "palavras": [
+    64,
+    77
+   ],
+   "intencao": "explicacao",
+   "justificativa": "Claude: revisado — rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 10,
+   "texto": "São Paulo provavelmente seria o cérebro financeiro desse novo país.",
+   "c0": 529,
+   "c1": 596,
+   "palavras": [
+    78,
+    87
+   ],
+   "intencao": "explicacao",
+   "justificativa": "Claude: revisado — rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 11,
+   "texto": "Dinheiro, indústrias, bancos e empresas para todo lado!",
+   "c0": 597,
+   "c1": 652,
+   "palavras": [
+    88,
+    95
+   ],
+   "intencao": "entusiasmo",
+   "justificativa": "Claude: revisado — rascunho por regra (!\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 12,
+   "texto": "Mas existe um problema: ser rico não significa conseguir produzir tudo sozinho.",
+   "c0": 653,
+   "c1": 732,
+   "palavras": [
+    96,
+    107
+   ],
+   "intencao": "explicacao",
+   "justificativa": "Claude: revisado — rascunho por regra (\\bsozinh)",
+   "pausa_antes_s": 0.4,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.14,
+    0.28
+   ],
+   "destaques": [
+    {
+     "i": 106,
+     "w": "tudo",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 13,
+   "texto": "Até o país mais rico precisaria negociar comida, energia e matérias-primas.",
+   "c0": 733,
+   "c1": 808,
+   "palavras": [
+    108,
+    118
+   ],
+   "intencao": "explicacao",
+   "justificativa": "Claude: revisado — rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 14,
+   "texto": "Já o Sul teria uma economia forte, com indústria, agricultura e exportações.",
+   "c0": 809,
+   "c1": 885,
+   "palavras": [
+    119,
+    130
+   ],
+   "intencao": "explicacao",
+   "justificativa": "Claude: revisado — rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 15,
+   "texto": "Enquanto isso, o Centro-Oeste poderia virar o supermercado do planeta!",
+   "c0": 886,
+   "c1": 956,
+   "palavras": [
+    131,
+    140
+   ],
+   "intencao": "entusiasmo",
+   "justificativa": "Claude: revisado — rascunho por regra (!\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [
+    {
+     "i": 138,
+     "w": "supermercado",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 16,
+   "texto": "Soja, milho e carne em quantidades absurdas!",
+   "c0": 957,
+   "c1": 1001,
+   "palavras": [
+    141,
+    147
+   ],
+   "intencao": "entusiasmo",
+   "justificativa": "Claude: revisado — rascunho por regra (!\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 17,
+   "texto": "O problema?",
+   "c0": 1002,
+   "c1": 1013,
+   "palavras": [
+    148,
+    149
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "Claude: revisado — rascunho por regra (\\?\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 18,
+   "texto": "Seria um país sem saída direta para o mar.",
+   "c0": 1014,
+   "c1": 1056,
+   "palavras": [
+    150,
+    158
+   ],
+   "intencao": "explicacao",
+   "justificativa": "Claude: revisado — rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 19,
+   "texto": "Ou seja, para exportar seus produtos, teria que negociar com os vizinhos.",
+   "c0": 1057,
+   "c1": 1130,
+   "palavras": [
+    159,
+    170
+   ],
+   "intencao": "explicacao",
+   "justificativa": "Claude: revisado — rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 20,
+   "texto": "Imagina o preço do frete nessa brincadeira!",
+   "c0": 1131,
+   "c1": 1174,
+   "palavras": [
+    171,
+    177
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "Claude: revisado — rascunho por regra (\\bimagin)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [
+    {
+     "i": 175,
+     "w": "frete",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 21,
+   "texto": "O Nordeste poderia se transformar em uma potência energética e turística, aproveitando os seus ventos, sol, praias e localização estratégica.",
+   "c0": 1175,
+   "c1": 1316,
+   "palavras": [
+    178,
+    197
+   ],
+   "intencao": "explicacao",
+   "justificativa": "Claude: revisado — rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 22,
+   "texto": "Já o Norte teria uma das maiores riquezas naturais do planeta: a Amazônia!",
+   "c0": 1317,
+   "c1": 1391,
+   "palavras": [
+    198,
+    210
+   ],
+   "intencao": "entusiasmo",
+   "justificativa": "Claude: revisado — rascunho por regra (!\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [
+    {
+     "i": 210,
+     "w": "Amazônia",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 23,
+   "texto": "Água, biodiversidade, minérios e um patrimônio ambiental gigantesco.",
+   "c0": 1392,
+   "c1": 1460,
+   "palavras": [
+    211,
+    218
+   ],
+   "intencao": "entusiasmo",
+   "justificativa": "Claude: revisado — rascunho por regra (\\bgigante)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 24,
+   "texto": "O mundo inteiro teria interesse em negociar com esse país.",
+   "c0": 1461,
+   "c1": 1519,
+   "palavras": [
+    219,
+    228
+   ],
+   "intencao": "explicacao",
+   "justificativa": "Claude: revisado — rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 25,
+   "texto": "Mas agora imagine o que aconteceria depois de alguns anos...",
+   "c0": 1520,
+   "c1": 1580,
+   "palavras": [
+    229,
+    238
+   ],
+   "intencao": "suspense",
+   "justificativa": "Claude: revisado — rascunho por regra (\\.\\.\\.|…)",
+   "pausa_antes_s": 0.45,
+   "pausa_depois_s": 0.6,
+   "virgula_s": [
+    0.16,
+    0.32
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 26,
+   "texto": "O Centro-Oeste ameaça parar de vender alimentos.",
+   "c0": 1581,
+   "c1": 1629,
+   "palavras": [
+    239,
+    245
+   ],
+   "intencao": "explicacao",
+   "justificativa": "Claude: revisado — rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 27,
+   "texto": "O Sudeste aumenta as tarifas comerciais.",
+   "c0": 1630,
+   "c1": 1670,
+   "palavras": [
+    246,
+    251
+   ],
+   "intencao": "explicacao",
+   "justificativa": "Claude: revisado — rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 28,
+   "texto": "O Norte exige mais dinheiro pelos seus recursos naturais.",
+   "c0": 1671,
+   "c1": 1728,
+   "palavras": [
+    252,
+    260
+   ],
+   "intencao": "explicacao",
+   "justificativa": "Claude: revisado — rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 29,
+   "texto": "E o Nordeste começa a negociar energia com outros continentes!",
+   "c0": 1729,
+   "c1": 1791,
+   "palavras": [
+    261,
+    270
+   ],
+   "intencao": "entusiasmo",
+   "justificativa": "Claude: revisado — rascunho por regra (!\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 30,
+   "texto": "Pronto!",
+   "c0": 1792,
+   "c1": 1799,
+   "palavras": [
+    271,
+    271
+   ],
+   "intencao": "entusiasmo",
+   "justificativa": "Claude: revisado — rascunho por regra (!\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 31,
+   "texto": "Cinco países que antes eram irmãos agora estão disputando poder, dinheiro e influência!",
+   "c0": 1800,
+   "c1": 1887,
+   "palavras": [
+    272,
+    284
+   ],
+   "intencao": "entusiasmo",
+   "justificativa": "Claude: revisado — rascunho por regra (!\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 32,
+   "texto": "Mas aqui vem a grande questão...",
+   "c0": 1888,
+   "c1": 1920,
+   "palavras": [
+    285,
+    290
+   ],
+   "intencao": "suspense",
+   "justificativa": "Claude: revisado — rascunho por regra (\\.\\.\\.|…)",
+   "pausa_antes_s": 0.45,
+   "pausa_depois_s": 0.6,
+   "virgula_s": [
+    0.16,
+    0.32
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 33,
+   "texto": "Qual desses cinco países seria realmente o mais poderoso?",
+   "c0": 1921,
+   "c1": 1978,
+   "palavras": [
+    291,
+    299
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "Claude: revisado — rascunho por regra (\\?\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [
+    {
+     "i": 299,
+     "w": "poderoso",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 34,
+   "texto": "O mais rico?",
+   "c0": 1979,
+   "c1": 1991,
+   "palavras": [
+    300,
+    302
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "Claude: revisado — rascunho por regra (\\?\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 35,
+   "texto": "O mais desenvolvido?",
+   "c0": 1992,
+   "c1": 2012,
+   "palavras": [
+    303,
+    305
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "Claude: revisado — rascunho por regra (\\?\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 36,
+   "texto": "Ou aquele que consegue sobreviver sem depender dos outros?",
+   "c0": 2013,
+   "c1": 2071,
+   "palavras": [
+    306,
+    314
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "Claude: revisado — rascunho por regra (\\?\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 37,
+   "texto": "Uma coisa é certa: separados, eles poderiam descobrir que ser gigante é muito bom…",
+   "c0": 2072,
+   "c1": 2154,
+   "palavras": [
+    315,
+    328
+   ],
+   "intencao": "descoberta",
+   "justificativa": "Claude: revisado — rascunho por regra (\\bdescobri)",
+   "pausa_antes_s": 0.6,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 38,
+   "texto": "Mas ser gigante junto talvez seja ainda melhor!",
+   "c0": 2155,
+   "c1": 2202,
+   "palavras": [
+    329,
+    336
+   ],
+   "intencao": "descoberta",
+   "justificativa": "Claude: revisado — rascunho por regra (!\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [
+    {
+     "i": 332,
+     "w": "junto",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 39,
+   "texto": "E você, em qual desses cinco países moraria?",
+   "c0": 2203,
+   "c1": 2247,
+   "palavras": [
+    337,
+    344
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "Claude: revisado — rascunho por regra (\\?\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 40,
+   "texto": "Comenta aqui embaixo e não esquece de se inscrever no Modo Curioso!",
+   "c0": 2248,
+   "c1": 2315,
+   "palavras": [
+    345,
+    356
+   ],
+   "intencao": "entusiasmo",
+   "justificativa": "Claude: revisado — rascunho por regra (!\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  }
+ ],
+ "ajustes_pausa": {},
+ "regras": {
+  "teto_geral_s": 0.7,
+  "tetos_por_intencao_s": {
+   "suspense": 0.7,
+   "descoberta": 0.7,
+   "surpresa": 0.5,
+   "acao": 0.15
+  },
+  "pausa_inicio_s": 0.15,
+  "pausa_final_s": 0.5,
+  "pausa_sem_pontuacao_inadequada_s": 0.25,
+  "pausa_sem_pontuacao_alvo_s": 0.1
+ }
+}

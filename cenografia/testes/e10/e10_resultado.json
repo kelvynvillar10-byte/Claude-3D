@@ -1,0 +1,101 @@
+{
+ "planos": {
+  "A_despertar": {
+   "rotulo": "em cima do edredom: os travesseiros viram montanhas",
+   "chave": "bac408ac1821d6c8",
+   "cache": true,
+   "render_s": 0.1,
+   "foco_m": 0.224,
+   "abertura_f": 4.0,
+   "heitor_altura_px_placa": 363.5,
+   "heitor_dist_camera_m": 0.218,
+   "flutuando": [],
+   "textos_3d": []
+  },
+  "B_cama_predio": {
+   "rotulo": "do chão: a cama vira um prédio de 14 m na escala dele",
+   "chave": "1d49a89cc8de1bb2",
+   "cache": false,
+   "render_s": 453.9,
+   "foco_m": 0.256,
+   "abertura_f": 5.6,
+   "heitor_altura_px_placa": 264.7,
+   "heitor_dist_camera_m": 0.221,
+   "flutuando": [],
+   "textos_3d": []
+  },
+  "C_moeda": {
+   "rotulo": "no chão: moeda de 27 mm, gotas, migalhas e poeira",
+   "chave": "98f241c55e4bb30c",
+   "cache": true,
+   "render_s": 0.1,
+   "foco_m": 0.173,
+   "abertura_f": 4.0,
+   "heitor_altura_px_placa": 643.4,
+   "heitor_dist_camera_m": 0.178,
+   "flutuando": [],
+   "textos_3d": []
+  },
+  "D_celular": {
+   "rotulo": "no criado-mudo: o celular de pé vira um painel de 4 m",
+   "chave": "af881f2f44d5082e",
+   "cache": true,
+   "render_s": 0.1,
+   "foco_m": 0.199,
+   "abertura_f": 4.0,
+   "heitor_altura_px_placa": 413.1,
+   "heitor_dist_camera_m": 0.192,
+   "flutuando": [],
+   "textos_3d": []
+  },
+  "E_escada_base": {
+   "rotulo": "pé da escada: cada degrau de 18 cm é um paredão de 5 m na escala dele",
+   "chave": "bc86ebdb74c13944",
+   "cache": true,
+   "render_s": 0.1,
+   "foco_m": 0.297,
+   "abertura_f": 4.0,
+   "heitor_altura_px_placa": 272.0,
+   "heitor_dist_camera_m": 0.254,
+   "flutuando": [],
+   "textos_3d": []
+  },
+  "F_degrau": {
+   "rotulo": "no meio da escada: o próximo espelho é um muro mais alto que ele",
+   "chave": "0a9c90b7f2b22f79",
+   "cache": true,
+   "render_s": 0.1,
+   "foco_m": 0.166,
+   "abertura_f": 4.0,
+   "heitor_altura_px_placa": 518.5,
+   "heitor_dist_camera_m": 0.144,
+   "flutuando": [],
+   "textos_3d": []
+  },
+  "G_sala_gato": {
+   "rotulo": "sala: o gato (personagem original 2D) agachado, caçando, diante do Heitor",
+   "chave": "7da3080437c2ac86",
+   "cache": true,
+   "render_s": 0.1,
+   "foco_m": 0.573,
+   "abertura_f": 5.6,
+   "heitor_altura_px_placa": 128.2,
+   "heitor_dist_camera_m": 0.564,
+   "flutuando": [],
+   "textos_3d": []
+  },
+  "H_aranha_canto": {
+   "rotulo": "canto do rodapé: a aranha (personagem original 2D) atrás do Heitor",
+   "chave": "76f0661c27e3a5c1",
+   "cache": true,
+   "render_s": 0.1,
+   "foco_m": 0.222,
+   "abertura_f": 4.0,
+   "heitor_altura_px_placa": 397.0,
+   "heitor_dist_camera_m": 0.221,
+   "flutuando": [],
+   "textos_3d": []
+  }
+ },
+ "rapido": false
+}

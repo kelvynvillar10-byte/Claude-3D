@@ -1,0 +1,607 @@
+[
+ {
+  "ini": 0.15,
+  "fim": 0.51,
+  "txt": "E SE SUA",
+  "dest": []
+ },
+ {
+  "ini": 0.51,
+  "fim": 1.17,
+  "txt": "NAMORADA CHEGASSE",
+  "dest": []
+ },
+ {
+  "ini": 1.17,
+  "fim": 1.63,
+  "txt": "EM CASA COM",
+  "dest": []
+ },
+ {
+  "ini": 1.63,
+  "fim": 2.27,
+  "txt": "UMA SURPRESA QUE",
+  "dest": [
+   "SURPRESA"
+  ]
+ },
+ {
+  "ini": 2.27,
+  "fim": 2.91,
+  "txt": "MUDARIA SUA VIDA",
+  "dest": []
+ },
+ {
+  "ini": 2.91,
+  "fim": 4.02,
+  "txt": "PARA SEMPRE?",
+  "dest": []
+ },
+ {
+  "ini": 4.02,
+  "fim": 5.14,
+  "txt": "JUCA ESTAVA TRANQUILAMENTE",
+  "dest": []
+ },
+ {
+  "ini": 5.14,
+  "fim": 6.04,
+  "txt": "NO SOFÁ QUANDO",
+  "dest": []
+ },
+ {
+  "ini": 6.04,
+  "fim": 7.04,
+  "txt": "ELA APARECEU SEGURANDO",
+  "dest": []
+ },
+ {
+  "ini": 7.04,
+  "fim": 8.18,
+  "txt": "UMA CAIXA ENORME",
+  "dest": [
+   "ENORME"
+  ]
+ },
+ {
+  "ini": 8.18,
+  "fim": 8.77,
+  "txt": "AO ABRIR",
+  "dest": []
+ },
+ {
+  "ini": 8.77,
+  "fim": 9.45,
+  "txt": "ELE ENCONTROU UM",
+  "dest": []
+ },
+ {
+  "ini": 9.45,
+  "fim": 10.91,
+  "txt": "PLAYSTATION 5 NOVINHO",
+  "dest": [
+   "PLAYSTATION",
+   "5"
+  ]
+ },
+ {
+  "ini": 10.91,
+  "fim": 11.69,
+  "txt": "EM FOLHA!",
+  "dest": []
+ },
+ {
+  "ini": 11.69,
+  "fim": 12.3,
+  "txt": "MAS",
+  "dest": []
+ },
+ {
+  "ini": 12.3,
+  "fim": 13.3,
+  "txt": "ESPERA",
+  "dest": []
+ },
+ {
+  "ini": 13.3,
+  "fim": 13.95,
+  "txt": "TINHA MAIS UMA",
+  "dest": []
+ },
+ {
+  "ini": 13.95,
+  "fim": 14.68,
+  "txt": "SURPRESA!",
+  "dest": [
+   "SURPRESA"
+  ]
+ },
+ {
+  "ini": 14.68,
+  "fim": 15.73,
+  "txt": "GTA 6 JÁ",
+  "dest": [
+   "GTA",
+   "6"
+  ]
+ },
+ {
+  "ini": 15.73,
+  "fim": 16.97,
+  "txt": "ESTAVA INSTALADO!",
+  "dest": [
+   "INSTALADO"
+  ]
+ },
+ {
+  "ini": 16.97,
+  "fim": 18.01,
+  "txt": "NAQUELE INSTANTE",
+  "dest": []
+ },
+ {
+  "ini": 18.01,
+  "fim": 18.87,
+  "txt": "JUCA DESCOBRIU O",
+  "dest": []
+ },
+ {
+  "ini": 18.87,
+  "fim": 19.83,
+  "txt": "VERDADEIRO SIGNIFICADO",
+  "dest": []
+ },
+ {
+  "ini": 19.83,
+  "fim": 20.93,
+  "txt": "DA FELICIDADE",
+  "dest": [
+   "FELICIDADE"
+  ]
+ },
+ {
+  "ini": 20.93,
+  "fim": 22.03,
+  "txt": "SEUS OLHOS BRILHARAM",
+  "dest": []
+ },
+ {
+  "ini": 22.03,
+  "fim": 23.22,
+  "txt": "SEU CORAÇÃO ACELEROU",
+  "dest": [
+   "CORAÇÃO"
+  ]
+ },
+ {
+  "ini": 23.22,
+  "fim": 23.83,
+  "txt": "E ELE ABRAÇOU",
+  "dest": []
+ },
+ {
+  "ini": 23.83,
+  "fim": 24.47,
+  "txt": "O VIDEOGAME COMO",
+  "dest": [
+   "VIDEOGAME"
+  ]
+ },
+ {
+  "ini": 24.47,
+  "fim": 25.29,
+  "txt": "SE TIVESSE ENCONTRADO",
+  "dest": []
+ },
+ {
+  "ini": 25.29,
+  "fim": 26.65,
+  "txt": "UM TESOURO PERDIDO",
+  "dest": [
+   "TESOURO"
+  ]
+ },
+ {
+  "ini": 26.65,
+  "fim": 27.71,
+  "txt": "ELE SIMPLESMENTE NÃO",
+  "dest": []
+ },
+ {
+  "ini": 27.71,
+  "fim": 28.47,
+  "txt": "CONSEGUIA ACREDITAR",
+  "dest": []
+ },
+ {
+  "ini": 28.47,
+  "fim": 29.16,
+  "txt": "NAQUILO!",
+  "dest": []
+ },
+ {
+  "ini": 29.16,
+  "fim": 29.9,
+  "txt": "JUCA LIGOU O",
+  "dest": []
+ },
+ {
+  "ini": 29.9,
+  "fim": 30.33,
+  "txt": "CONSOLE",
+  "dest": []
+ },
+ {
+  "ini": 30.33,
+  "fim": 31.19,
+  "txt": "PEGOU O CONTROLE",
+  "dest": []
+ },
+ {
+  "ini": 31.19,
+  "fim": 31.82,
+  "txt": "E COMEÇOU SUA",
+  "dest": []
+ },
+ {
+  "ini": 31.82,
+  "fim": 32.6,
+  "txt": "AVENTURA EM VICE",
+  "dest": [
+   "VICE"
+  ]
+ },
+ {
+  "ini": 32.6,
+  "fim": 33.12,
+  "txt": "CITY",
+  "dest": [
+   "CITY"
+  ]
+ },
+ {
+  "ini": 33.12,
+  "fim": 33.92,
+  "txt": "CADA CARRO",
+  "dest": []
+ },
+ {
+  "ini": 33.92,
+  "fim": 34.85,
+  "txt": "CADA RUA E",
+  "dest": []
+ },
+ {
+  "ini": 34.85,
+  "fim": 35.47,
+  "txt": "CADA DETALHE DO",
+  "dest": []
+ },
+ {
+  "ini": 35.47,
+  "fim": 36.04,
+  "txt": "JOGO",
+  "dest": []
+ },
+ {
+  "ini": 36.04,
+  "fim": 37.32,
+  "txt": "PARECIAM INCRÍVEIS",
+  "dest": []
+ },
+ {
+  "ini": 37.32,
+  "fim": 38.01,
+  "txt": "ELE ESTAVA TÃO",
+  "dest": []
+ },
+ {
+  "ini": 38.01,
+  "fim": 38.86,
+  "txt": "IMPRESSIONADO QUE",
+  "dest": []
+ },
+ {
+  "ini": 38.86,
+  "fim": 39.58,
+  "txt": "NEM PERCEBEU O",
+  "dest": []
+ },
+ {
+  "ini": 39.58,
+  "fim": 40.79,
+  "txt": "TEMPO PASSANDO",
+  "dest": []
+ },
+ {
+  "ini": 40.79,
+  "fim": 41.92,
+  "txt": "DUAS HORAS DEPOIS",
+  "dest": [
+   "DUAS"
+  ]
+ },
+ {
+  "ini": 41.92,
+  "fim": 43.14,
+  "txt": "A NAMORADA PERCEBEU",
+  "dest": []
+ },
+ {
+  "ini": 43.14,
+  "fim": 43.68,
+  "txt": "QUE ELE AINDA",
+  "dest": []
+ },
+ {
+  "ini": 43.68,
+  "fim": 44.68,
+  "txt": "ESTAVA JOGANDO",
+  "dest": []
+ },
+ {
+  "ini": 44.68,
+  "fim": 45.87,
+  "txt": "CINCO HORAS DEPOIS",
+  "dest": [
+   "CINCO"
+  ]
+ },
+ {
+  "ini": 45.87,
+  "fim": 46.49,
+  "txt": "A COMIDA JÁ",
+  "dest": []
+ },
+ {
+  "ini": 46.49,
+  "fim": 47.26,
+  "txt": "ESTAVA FRIA",
+  "dest": [
+   "FRIA"
+  ]
+ },
+ {
+  "ini": 47.26,
+  "fim": 48.41,
+  "txt": "DEZ HORAS DEPOIS",
+  "dest": [
+   "DEZ"
+  ]
+ },
+ {
+  "ini": 48.41,
+  "fim": 49.69,
+  "txt": "JUCA CONTINUAVA",
+  "dest": []
+ },
+ {
+  "ini": 49.69,
+  "fim": 50.81,
+  "txt": "EXATAMENTE NO MESMO",
+  "dest": []
+ },
+ {
+  "ini": 50.81,
+  "fim": 51.41,
+  "txt": "LUGAR",
+  "dest": []
+ },
+ {
+  "ini": 51.41,
+  "fim": 52.33,
+  "txt": "O SOFÁ JÁ",
+  "dest": []
+ },
+ {
+  "ini": 52.33,
+  "fim": 53.05,
+  "txt": "PARECIA TER SE",
+  "dest": []
+ },
+ {
+  "ini": 53.05,
+  "fim": 53.87,
+  "txt": "TORNADO SUA NOVA",
+  "dest": []
+ },
+ {
+  "ini": 53.87,
+  "fim": 55.1,
+  "txt": "RESIDÊNCIA OFICIAL",
+  "dest": [
+   "RESIDÊNCIA"
+  ]
+ },
+ {
+  "ini": 55.1,
+  "fim": 56.01,
+  "txt": "QUANDO AMANHECEU",
+  "dest": [
+   "AMANHECEU"
+  ]
+ },
+ {
+  "ini": 56.01,
+  "fim": 56.92,
+  "txt": "JUCA AINDA ESTAVA",
+  "dest": []
+ },
+ {
+  "ini": 56.92,
+  "fim": 57.9,
+  "txt": "JOGANDO",
+  "dest": []
+ },
+ {
+  "ini": 57.9,
+  "fim": 58.65,
+  "txt": "A NAMORADA COMEÇOU",
+  "dest": []
+ },
+ {
+  "ini": 58.65,
+  "fim": 59.33,
+  "txt": "A PERCEBER QUE",
+  "dest": []
+ },
+ {
+  "ini": 59.33,
+  "fim": 60.17,
+  "txt": "AQUELE PRESENTE TALVEZ",
+  "dest": []
+ },
+ {
+  "ini": 60.17,
+  "fim": 60.87,
+  "txt": "TIVESSE SIDO UM",
+  "dest": []
+ },
+ {
+  "ini": 60.87,
+  "fim": 61.59,
+  "txt": "DOS MAIORES ERROS",
+  "dest": [
+   "ERROS"
+  ]
+ },
+ {
+  "ini": 61.59,
+  "fim": 62.6,
+  "txt": "DA SUA VIDA",
+  "dest": []
+ },
+ {
+  "ini": 62.6,
+  "fim": 63.21,
+  "txt": "AFINAL",
+  "dest": []
+ },
+ {
+  "ini": 63.21,
+  "fim": 64.0,
+  "txt": "ELA QUERIA AGRADAR",
+  "dest": []
+ },
+ {
+  "ini": 64.0,
+  "fim": 65.09,
+  "txt": "O NAMORADO",
+  "dest": []
+ },
+ {
+  "ini": 65.09,
+  "fim": 66.09,
+  "txt": "MAS ACABOU CRIANDO",
+  "dest": []
+ },
+ {
+  "ini": 66.09,
+  "fim": 67.13,
+  "txt": "UM VERDADEIRO MORADOR",
+  "dest": []
+ },
+ {
+  "ini": 67.13,
+  "fim": 68.06,
+  "txt": "DE VICE CITY!",
+  "dest": [
+   "VICE",
+   "CITY"
+  ]
+ },
+ {
+  "ini": 68.06,
+  "fim": 68.47,
+  "txt": "E O MAIS",
+  "dest": []
+ },
+ {
+  "ini": 68.47,
+  "fim": 69.65,
+  "txt": "IMPRESSIONANTE?",
+  "dest": []
+ },
+ {
+  "ini": 69.83,
+  "fim": 70.67,
+  "txt": "JUCA AINDA ESTAVA",
+  "dest": []
+ },
+ {
+  "ini": 70.67,
+  "fim": 72.02,
+  "txt": "NA PRIMEIRA MISSÃO!",
+  "dest": [
+   "PRIMEIRA",
+   "MISSÃO"
+  ]
+ },
+ {
+  "ini": 72.11,
+  "fim": 73.15,
+  "txt": "AGORA IMAGINE RECEBER",
+  "dest": []
+ },
+ {
+  "ini": 73.15,
+  "fim": 74.59,
+  "txt": "UM PRESENTE DESSES",
+  "dest": []
+ },
+ {
+  "ini": 74.59,
+  "fim": 75.66,
+  "txt": "VOCÊ CONSEGUIRIA DESLIGAR",
+  "dest": []
+ },
+ {
+  "ini": 75.66,
+  "fim": 76.34,
+  "txt": "O VIDEOGAME PARA",
+  "dest": [
+   "VIDEOGAME"
+  ]
+ },
+ {
+  "ini": 76.34,
+  "fim": 76.98,
+  "txt": "DAR ATENÇÃO À",
+  "dest": []
+ },
+ {
+  "ini": 76.98,
+  "fim": 77.85,
+  "txt": "SUA NAMORADA?",
+  "dest": []
+ },
+ {
+  "ini": 77.85,
+  "fim": 78.94,
+  "txt": "OU TAMBÉM",
+  "dest": []
+ },
+ {
+  "ini": 78.94,
+  "fim": 79.7,
+  "txt": "DESAPARECERIA DA VIDA",
+  "dest": [
+   "DESAPARECERIA"
+  ]
+ },
+ {
+  "ini": 79.7,
+  "fim": 80.72,
+  "txt": "REAL PARA MORAR",
+  "dest": []
+ },
+ {
+  "ini": 80.72,
+  "fim": 81.7,
+  "txt": "EM VICE CITY?",
+  "dest": [
+   "VICE",
+   "CITY"
+  ]
+ }
+]

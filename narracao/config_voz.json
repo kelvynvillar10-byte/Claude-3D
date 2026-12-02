@@ -1,0 +1,47 @@
+{
+ "fornecedor": "MiniMax T2A V2 (síncrono, HTTP)",
+ "host": "https://api.minimax.io",
+ "host_alternativo_china": "https://api.minimaxi.com",
+ "regiao_confirmada": false,
+ "caminho_t2a": "/v1/t2a_v2",
+ "caminho_consulta_vozes": "/v1/get_voice",
+ "group_id": "2124897865217090146",
+ "enviar_group_id": false,
+ "modelo": "speech-2.8-hd",
+ "modelos_permitidos": ["speech-2.8-hd", "speech-2.6-hd"],
+ "voz": {
+  "voice_id": "Portuguese_CaptivatingStoryteller",
+  "nome_na_api": "Captivating Storyteller",
+  "tipo": "voz do sistema MiniMax (system_voice)",
+  "descricao_oficial": "A captivating middle-aged male narrator's voice in Portuguese, ideal for storytelling.",
+  "origem": "escolhida pelo diretor entre as 73 vozes em português listadas pela API (narracao/vozes_portugues_minimax.json)",
+  "acesso_pela_api": "listada pela consulta de vozes em 26/11/2026 (api.minimax.io); uso em síntese ainda NÃO testado (T2)",
+  "sotaque": "não informado pela descrição oficial; conferir no T2",
+  "status": "candidata oficial escolhida pelo diretor em 26/11/2026 — síntese ainda não testada",
+  "definida_pelo_diretor_em": "2026-11-26",
+  "perfil_alvo": "masculina, brasileira, jovem-adulta na percepção, médio-grave, encorpada, cinematográfica, natural e expressiva; curiosidade, entusiasmo, suspense e emoção, sem locução comercial nem leitura robótica"
+ },
+ "troca_automatica_de_voz": false,
+ "vozes_alternativas": [],
+ "vozes_proibidas": {
+  "moss_audio_f28d61d6-e90b-11f1-b491-2a43200a7deb": "clone (derivado da voz Matheus) retirado pelo diretor em 26/11/2026: não usar nem como substituta"
+ },
+ "historico_vozes": [
+  "moss_audio_f28d61d6-e90b-11f1-b491-2a43200a7deb: proibida antes por decisão do diretor; liberada e definida como voz principal candidata pelo diretor em 26/11/2026 (escolha de configuração, não aprovação de qualidade nem de licença)",
+  "ttv-voice-2026112700223026-9zUmd7PO (Voice Design, 'Kelvyn 3' no painel): candidata anterior; não listada pela API em 26/11/2026; retirada das alternativas em 26/11/2026",
+  "Portuguese_Matureresearcher: pedida pelo diretor em 26/11/2026; não encontrada na consulta de vozes da API; não configurada",
+  "moss_audio_f28d61d6-e90b-11f1-b491-2a43200a7deb: voltou a ser proibida em 26/11/2026, quando o diretor escolheu Portuguese_CaptivatingStoryteller"
+ ],
+ "padrao_voz": {"speed": 1.0, "vol": 1.0, "pitch": 0},
+ "limites": {"speed": [0.5, 2.0], "vol_max": 10.0, "pitch": [-12, 12], "texto_max_caracteres": 9999},
+ "emocoes_documentadas": ["happy", "sad", "angry", "fearful", "disgusted", "surprised", "calm", "fluent", "whisper"],
+ "emocoes_aceitas_pela_voz": [],
+ "audio": {"sample_rate": 44100, "bitrate": 128000, "format": "mp3", "channel": 1},
+ "language_boost": "Portuguese",
+ "tempos_por_palavra": {"subtitle_enable": true, "subtitle_type": "word"},
+ "output_format": "hex",
+ "preco_referencia_usd_por_milhao_caracteres": 100,
+ "preco_confirmado": false,
+ "timeout_s": 60,
+ "fontes": ["espelho da documentação oficial (speech.md, errors.md) em github.com/hkai-ai/LLM_OFFICIAL_DOCUMENTATION", "github.com/MiniMax-AI/MiniMax-MCP"]
+}

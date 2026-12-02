@@ -1,0 +1,675 @@
+{
+ "versao": 1,
+ "revisado": true,
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Imagine acordar amanhã…",
+   "c0": 0,
+   "c1": 23,
+   "palavras": [
+    0,
+    2
+   ],
+   "intencao": "misterio",
+   "justificativa": "abertura: convite ao mistério; a reticência segura a revelação",
+   "pausa_antes_s": 0.4,
+   "pausa_depois_s": 0.4,
+   "virgula_s": [
+    0.14,
+    0.28
+   ],
+   "destaques": [],
+   "ganho_db": 0,
+   "nota": ""
+  },
+  {
+   "n": 2,
+   "texto": "e descobrir que você tem apenas 5 centímetros de altura.",
+   "c0": 24,
+   "c1": 80,
+   "palavras": [
+    3,
+    12
+   ],
+   "intencao": "surpresa",
+   "justificativa": "revelação do tamanho: pausa antes e destaque no número",
+   "pausa_antes_s": 0.5,
+   "pausa_depois_s": 0.35,
+   "virgula_s": [
+    0.1,
+    0.2
+   ],
+   "destaques": [
+    {
+     "i": 9,
+     "w": "5",
+     "db": 1.5
+    },
+    {
+     "i": 10,
+     "w": "centímetros",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0,
+   "nota": ""
+  },
+  {
+   "n": 3,
+   "texto": "Sua cama seria como um prédio, seu celular pareceria uma televisão gigante, e até sair do quarto poderia se transformar em uma missão impossível.",
+   "c0": 81,
+   "c1": 226,
+   "palavras": [
+    13,
+    36
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "três imagens de escala numa frase só (cama, celular, quarto)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [
+    {
+     "i": 18,
+     "w": "prédio",
+     "db": 1.5
+    },
+    {
+     "i": 36,
+     "w": "impossível",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0,
+   "nota": ""
+  },
+  {
+   "n": 4,
+   "texto": "Mas o pior ainda estaria por vir…",
+   "c0": 227,
+   "c1": 260,
+   "palavras": [
+    37,
+    43
+   ],
+   "intencao": "suspense",
+   "justificativa": "gancho da cena 1 para a 2",
+   "pausa_antes_s": 0.45,
+   "pausa_depois_s": 0.6,
+   "virgula_s": [
+    0.16,
+    0.32
+   ],
+   "destaques": [
+    {
+     "i": 39,
+     "w": "pior",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0,
+   "nota": ""
+  },
+  {
+   "n": 5,
+   "texto": "Com apenas 5 centímetros, uma simples gota de água poderia se tornar um obstáculo enorme.",
+   "c0": 261,
+   "c1": 350,
+   "palavras": [
+    44,
+    58
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "início da cena 2 (mundo gigante)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [
+    {
+     "i": 58,
+     "w": "enorme",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0,
+   "nota": ""
+  },
+  {
+   "n": 6,
+   "texto": "Uma moeda no chão seria quase uma montanha.",
+   "c0": 351,
+   "c1": 394,
+   "palavras": [
+    59,
+    66
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "imagem de escala",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [
+    {
+     "i": 66,
+     "w": "montanha",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0,
+   "nota": ""
+  },
+  {
+   "n": 7,
+   "texto": "E aquela escada que você sobe todos os dias?",
+   "c0": 395,
+   "c1": 439,
+   "palavras": [
+    67,
+    75
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "pergunta que puxa a resposta",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.4,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0,
+   "nota": ""
+  },
+  {
+   "n": 8,
+   "texto": "Agora seria uma sequência de paredões que você precisaria escalar.",
+   "c0": 440,
+   "c1": 506,
+   "palavras": [
+    76,
+    85
+   ],
+   "intencao": "descoberta",
+   "justificativa": "resposta: a escada vira paredões",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [
+    {
+     "i": 81,
+     "w": "paredões",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0,
+   "nota": ""
+  },
+  {
+   "n": 9,
+   "texto": "Mas existe um perigo ainda maior: os animais da sua própria casa.",
+   "c0": 507,
+   "c1": 572,
+   "palavras": [
+    86,
+    97
+   ],
+   "intencao": "suspense",
+   "justificativa": "virada para o perigo (cena 3)",
+   "pausa_antes_s": 0.55,
+   "pausa_depois_s": 0.6,
+   "virgula_s": [
+    0.16,
+    0.32
+   ],
+   "destaques": [
+    {
+     "i": 89,
+     "w": "perigo",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0,
+   "nota": ""
+  },
+  {
+   "n": 10,
+   "texto": "Uma aranha poderia parecer assustadora.",
+   "c0": 573,
+   "c1": 612,
+   "palavras": [
+    98,
+    102
+   ],
+   "intencao": "tensao",
+   "justificativa": "primeira ameaça",
+   "pausa_antes_s": 0.15,
+   "pausa_depois_s": 0.2,
+   "virgula_s": [
+    0.06,
+    0.15
+   ],
+   "destaques": [
+    {
+     "i": 99,
+     "w": "aranha",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0,
+   "nota": ""
+  },
+  {
+   "n": 11,
+   "texto": "E um gato curioso, que antes parecia inofensivo, agora seria um verdadeiro predador.",
+   "c0": 613,
+   "c1": 697,
+   "palavras": [
+    103,
+    115
+   ],
+   "intencao": "suspense",
+   "justificativa": "o gato como predador",
+   "pausa_antes_s": 0.45,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.16,
+    0.32
+   ],
+   "destaques": [
+    {
+     "i": 115,
+     "w": "predador",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 1.0,
+   "nota": "nível 1,8 dB abaixo da mediana"
+  },
+  {
+   "n": 12,
+   "texto": "Um único movimento errado…",
+   "c0": 698,
+   "c1": 724,
+   "palavras": [
+    116,
+    119
+   ],
+   "intencao": "suspense",
+   "justificativa": "frase curta de tensão; segura antes da consequência",
+   "pausa_antes_s": 0.45,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.16,
+    0.32
+   ],
+   "destaques": [
+    {
+     "i": 118,
+     "w": "movimento",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0,
+   "nota": ""
+  },
+  {
+   "n": 13,
+   "texto": "e você poderia estar em perigo.",
+   "c0": 725,
+   "c1": 756,
+   "palavras": [
+    120,
+    125
+   ],
+   "intencao": "tensao",
+   "justificativa": "consequência",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.55,
+   "virgula_s": [
+    0.06,
+    0.15
+   ],
+   "destaques": [
+    {
+     "i": 125,
+     "w": "perigo",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0,
+   "nota": ""
+  },
+  {
+   "n": 14,
+   "texto": "Só que existe algo ainda mais curioso: seu corpo também mudaria de comportamento.",
+   "c0": 757,
+   "c1": 838,
+   "palavras": [
+    126,
+    138
+   ],
+   "intencao": "surpresa",
+   "justificativa": "virada para a ciência (cena 4)",
+   "pausa_antes_s": 0.5,
+   "pausa_depois_s": 0.35,
+   "virgula_s": [
+    0.1,
+    0.2
+   ],
+   "destaques": [
+    {
+     "i": 132,
+     "w": "curioso",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0,
+   "nota": ""
+  },
+  {
+   "n": 15,
+   "texto": "Ao diminuir de tamanho, seu peso cairia muito mais rapidamente do que a força dos seus músculos.",
+   "c0": 839,
+   "c1": 935,
+   "palavras": [
+    139,
+    155
+   ],
+   "intencao": "explicacao",
+   "justificativa": "a lei do quadrado-cubo",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [
+    {
+     "i": 144,
+     "w": "peso",
+     "db": 1.5
+    },
+    {
+     "i": 152,
+     "w": "força",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0,
+   "nota": ""
+  },
+  {
+   "n": 16,
+   "texto": "Isso faria você ficar proporcionalmente mais forte em relação ao próprio peso.",
+   "c0": 936,
+   "c1": 1014,
+   "palavras": [
+    156,
+    167
+   ],
+   "intencao": "descoberta",
+   "justificativa": "a consequência: mais forte em relação ao próprio peso",
+   "pausa_antes_s": 0.35,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [
+    {
+     "i": 162,
+     "w": "forte",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0,
+   "nota": ""
+  },
+  {
+   "n": 17,
+   "texto": "Mas não significa que seria invencível.",
+   "c0": 1015,
+   "c1": 1054,
+   "palavras": [
+    168,
+    173
+   ],
+   "intencao": "suspense",
+   "justificativa": "ponte para a sobrevivência (cena 5)",
+   "pausa_antes_s": 0.45,
+   "pausa_depois_s": 0.5,
+   "virgula_s": [
+    0.16,
+    0.32
+   ],
+   "destaques": [
+    {
+     "i": 173,
+     "w": "invencível",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0,
+   "nota": ""
+  },
+  {
+   "n": 18,
+   "texto": "Uma corrente de ar poderia desequilibrar você.",
+   "c0": 1055,
+   "c1": 1101,
+   "palavras": [
+    174,
+    180
+   ],
+   "intencao": "tensao",
+   "justificativa": "obstáculo: vento",
+   "pausa_antes_s": 0.15,
+   "pausa_depois_s": 0.2,
+   "virgula_s": [
+    0.06,
+    0.15
+   ],
+   "destaques": [
+    {
+     "i": 179,
+     "w": "desequilibrar",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0,
+   "nota": ""
+  },
+  {
+   "n": 19,
+   "texto": "Uma poça poderia dificultar sua passagem, e até encontrar comida e água se tornaria um desafio.",
+   "c0": 1102,
+   "c1": 1197,
+   "palavras": [
+    181,
+    196
+   ],
+   "intencao": "tensao",
+   "justificativa": "obstáculos: poça, comida e água",
+   "pausa_antes_s": 0.15,
+   "pausa_depois_s": 0.4,
+   "virgula_s": [
+    0.06,
+    0.15
+   ],
+   "destaques": [
+    {
+     "i": 196,
+     "w": "desafio",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0,
+   "nota": ""
+  },
+  {
+   "n": 20,
+   "texto": "E sabe qual seria a parte mais assustadora?",
+   "c0": 1198,
+   "c1": 1241,
+   "palavras": [
+    197,
+    204
+   ],
+   "intencao": "suspense",
+   "justificativa": "pergunta da revelação final (cena 6)",
+   "pausa_antes_s": 0.55,
+   "pausa_depois_s": 0.55,
+   "virgula_s": [
+    0.16,
+    0.32
+   ],
+   "destaques": [
+    {
+     "i": 204,
+     "w": "assustadora",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0,
+   "nota": ""
+  },
+  {
+   "n": 21,
+   "texto": "Você não estaria em um mundo diferente.",
+   "c0": 1242,
+   "c1": 1281,
+   "palavras": [
+    205,
+    211
+   ],
+   "intencao": "emocao",
+   "justificativa": "reflexão",
+   "pausa_antes_s": 0.4,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.14,
+    0.28
+   ],
+   "destaques": [
+    {
+     "i": 211,
+     "w": "diferente",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0,
+   "nota": ""
+  },
+  {
+   "n": 22,
+   "texto": "Estaria exatamente no mesmo mundo de sempre…",
+   "c0": 1282,
+   "c1": 1326,
+   "palavras": [
+    212,
+    218
+   ],
+   "intencao": "emocao",
+   "justificativa": "reflexão; segura antes da frase final",
+   "pausa_antes_s": 0.4,
+   "pausa_depois_s": 0.6,
+   "virgula_s": [
+    0.14,
+    0.28
+   ],
+   "destaques": [
+    {
+     "i": 218,
+     "w": "sempre",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0,
+   "nota": ""
+  },
+  {
+   "n": 23,
+   "texto": "Só que, dessa vez, seria você quem teria se tornado pequeno demais para ele.",
+   "c0": 1327,
+   "c1": 1403,
+   "palavras": [
+    219,
+    232
+   ],
+   "intencao": "descoberta",
+   "justificativa": "revelação final: destaque em 'pequeno'",
+   "pausa_antes_s": 0.6,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [
+    {
+     "i": 229,
+     "w": "pequeno",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0,
+   "nota": ""
+  },
+  {
+   "n": 24,
+   "texto": "MODO CURIOSO.",
+   "c0": 1404,
+   "c1": 1417,
+   "palavras": [
+    233,
+    234
+   ],
+   "intencao": "conclusao",
+   "justificativa": "assinatura",
+   "pausa_antes_s": 0.5,
+   "pausa_depois_s": 0.0,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [],
+   "ganho_db": 0,
+   "nota": ""
+  }
+ ],
+ "ajustes_pausa": {
+  "8": {
+   "alvo_s": 0.22,
+   "motivo": "“apenas… 5 centímetros”: pausa expressiva antes do número"
+  },
+  "39": {
+   "alvo_s": 0.22,
+   "motivo": "“o pior… ainda estaria por vir”: suspense intencional, mantido curto"
+  }
+ },
+ "regras": {
+  "teto_geral_s": 0.7,
+  "tetos_por_intencao_s": {
+   "suspense": 0.7,
+   "descoberta": 0.7,
+   "surpresa": 0.5,
+   "acao": 0.15
+  },
+  "pausa_inicio_s": 0.15,
+  "pausa_final_s": 0.5,
+  "pausa_sem_pontuacao_inadequada_s": 0.25,
+  "pausa_sem_pontuacao_alvo_s": 0.1
+ },
+ "revisor": "Claude (diretor de áudio), 26/11/2026"
+}

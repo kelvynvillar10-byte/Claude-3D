@@ -1,0 +1,2722 @@
+{
+ "arquivo": "3aae3910-MiniMax_2026-11-26_15_51_32_Captivating_Storyteller.mp3",
+ "sha256": "a96fe516a78c4a684295372d23d3b41118ae56e8f5095f3b0e01f415433ebd7f",
+ "formato": {
+  "formato": "mp3",
+  "codec": "mp3",
+  "taxa_hz": 44100,
+  "canais": 1,
+  "duracao_s": 111.778,
+  "bitrate": 128033
+ },
+ "duracao_s": 111.744,
+ "segmentacao": {
+  "limiar_db": -58.0,
+  "nivel_fala_p95_db": -23.1
+ },
+ "falas": [
+  [
+   0.15,
+   1.79
+  ],
+  [
+   2.2,
+   2.97
+  ],
+  [
+   3.35,
+   4.38
+  ],
+  [
+   4.68,
+   5.29
+  ],
+  [
+   5.46,
+   7.02
+  ],
+  [
+   7.5,
+   9.48
+  ],
+  [
+   9.75,
+   11.23
+  ],
+  [
+   11.5,
+   12.94
+  ],
+  [
+   13.33,
+   13.59
+  ],
+  [
+   13.68,
+   15.03
+  ],
+  [
+   15.38,
+   16.7
+  ],
+  [
+   16.98,
+   17.86
+  ],
+  [
+   18.01,
+   18.84
+  ],
+  [
+   19.31,
+   20.0
+  ],
+  [
+   20.33,
+   21.91
+  ],
+  [
+   22.35,
+   24.19
+  ],
+  [
+   24.55,
+   26.36
+  ],
+  [
+   26.43,
+   28.4
+  ],
+  [
+   28.47,
+   29.18
+  ],
+  [
+   29.53,
+   30.71
+  ],
+  [
+   30.96,
+   32.76
+  ],
+  [
+   33.17,
+   35.79
+  ],
+  [
+   36.11,
+   37.7
+  ],
+  [
+   37.8,
+   38.53
+  ],
+  [
+   38.63,
+   40.24
+  ],
+  [
+   40.65,
+   42.43
+  ],
+  [
+   42.85,
+   44.87
+  ],
+  [
+   45.34,
+   47.79
+  ],
+  [
+   48.05,
+   49.24
+  ],
+  [
+   49.46,
+   51.2
+  ],
+  [
+   51.41,
+   51.89
+  ],
+  [
+   52.1,
+   52.56
+  ],
+  [
+   52.83,
+   53.92
+  ],
+  [
+   54.14,
+   54.54
+  ],
+  [
+   54.61,
+   54.95
+  ],
+  [
+   55.41,
+   55.65
+  ],
+  [
+   55.74,
+   57.32
+  ],
+  [
+   57.66,
+   59.55
+  ],
+  [
+   59.99,
+   62.65
+  ],
+  [
+   63.04,
+   63.8
+  ],
+  [
+   64.02,
+   66.02
+  ],
+  [
+   66.42,
+   67.75
+  ],
+  [
+   67.94,
+   68.17
+  ],
+  [
+   68.24,
+   72.1
+  ],
+  [
+   72.49,
+   73.87
+  ],
+  [
+   73.94,
+   75.78
+  ],
+  [
+   76.02,
+   76.95
+  ],
+  [
+   77.01,
+   77.34
+  ],
+  [
+   77.41,
+   77.76
+  ],
+  [
+   78.21,
+   79.38
+  ],
+  [
+   79.61,
+   80.19
+  ],
+  [
+   80.3,
+   81.12
+  ],
+  [
+   81.56,
+   82.65
+  ],
+  [
+   82.77,
+   84.54
+  ],
+  [
+   85.12,
+   85.35
+  ],
+  [
+   85.43,
+   85.84
+  ],
+  [
+   86.05,
+   88.05
+  ],
+  [
+   88.54,
+   89.55
+  ],
+  [
+   89.61,
+   90.26
+  ],
+  [
+   90.53,
+   91.11
+  ],
+  [
+   91.37,
+   92.3
+  ],
+  [
+   92.5,
+   93.3
+  ],
+  [
+   93.76,
+   96.57
+  ],
+  [
+   97.02,
+   98.13
+  ],
+  [
+   98.2,
+   99.7
+  ],
+  [
+   100.13,
+   100.8
+  ],
+  [
+   100.87,
+   101.32
+  ],
+  [
+   101.42,
+   103.77
+  ],
+  [
+   104.24,
+   104.71
+  ],
+  [
+   104.92,
+   105.61
+  ],
+  [
+   105.87,
+   106.89
+  ],
+  [
+   107.14,
+   108.45
+  ],
+  [
+   108.54,
+   109.74
+  ],
+  [
+   110.1,
+   110.64
+  ],
+  [
+   110.87,
+   111.53
+  ]
+ ],
+ "silencios": [
+  [
+   0.0,
+   0.15
+  ],
+  [
+   1.79,
+   2.2
+  ],
+  [
+   2.97,
+   3.35
+  ],
+  [
+   4.38,
+   4.68
+  ],
+  [
+   5.29,
+   5.46
+  ],
+  [
+   7.02,
+   7.5
+  ],
+  [
+   9.48,
+   9.75
+  ],
+  [
+   11.23,
+   11.5
+  ],
+  [
+   12.94,
+   13.33
+  ],
+  [
+   13.59,
+   13.68
+  ],
+  [
+   15.03,
+   15.38
+  ],
+  [
+   16.7,
+   16.98
+  ],
+  [
+   17.86,
+   18.01
+  ],
+  [
+   18.84,
+   19.31
+  ],
+  [
+   20.0,
+   20.33
+  ],
+  [
+   21.91,
+   22.35
+  ],
+  [
+   24.19,
+   24.55
+  ],
+  [
+   26.36,
+   26.43
+  ],
+  [
+   28.4,
+   28.47
+  ],
+  [
+   29.18,
+   29.53
+  ],
+  [
+   30.71,
+   30.96
+  ],
+  [
+   32.76,
+   33.17
+  ],
+  [
+   35.79,
+   36.11
+  ],
+  [
+   37.7,
+   37.8
+  ],
+  [
+   38.53,
+   38.63
+  ],
+  [
+   40.24,
+   40.65
+  ],
+  [
+   42.43,
+   42.85
+  ],
+  [
+   44.87,
+   45.34
+  ],
+  [
+   47.79,
+   48.05
+  ],
+  [
+   49.24,
+   49.46
+  ],
+  [
+   51.2,
+   51.41
+  ],
+  [
+   51.89,
+   52.1
+  ],
+  [
+   52.56,
+   52.83
+  ],
+  [
+   53.92,
+   54.14
+  ],
+  [
+   54.54,
+   54.61
+  ],
+  [
+   54.95,
+   55.41
+  ],
+  [
+   55.65,
+   55.74
+  ],
+  [
+   57.32,
+   57.66
+  ],
+  [
+   59.55,
+   59.99
+  ],
+  [
+   62.65,
+   63.04
+  ],
+  [
+   63.8,
+   64.02
+  ],
+  [
+   66.02,
+   66.42
+  ],
+  [
+   67.75,
+   67.94
+  ],
+  [
+   68.17,
+   68.24
+  ],
+  [
+   72.1,
+   72.49
+  ],
+  [
+   73.87,
+   73.94
+  ],
+  [
+   75.78,
+   76.02
+  ],
+  [
+   76.95,
+   77.01
+  ],
+  [
+   77.34,
+   77.41
+  ],
+  [
+   77.76,
+   78.21
+  ],
+  [
+   79.38,
+   79.61
+  ],
+  [
+   80.19,
+   80.3
+  ],
+  [
+   81.12,
+   81.56
+  ],
+  [
+   82.65,
+   82.77
+  ],
+  [
+   84.54,
+   85.12
+  ],
+  [
+   85.35,
+   85.43
+  ],
+  [
+   85.84,
+   86.05
+  ],
+  [
+   88.05,
+   88.54
+  ],
+  [
+   89.55,
+   89.61
+  ],
+  [
+   90.26,
+   90.53
+  ],
+  [
+   91.11,
+   91.37
+  ],
+  [
+   92.3,
+   92.5
+  ],
+  [
+   93.3,
+   93.76
+  ],
+  [
+   96.57,
+   97.02
+  ],
+  [
+   98.13,
+   98.2
+  ],
+  [
+   99.7,
+   100.13
+  ],
+  [
+   100.8,
+   100.87
+  ],
+  [
+   101.32,
+   101.42
+  ],
+  [
+   103.77,
+   104.24
+  ],
+  [
+   104.71,
+   104.92
+  ],
+  [
+   105.61,
+   105.87
+  ],
+  [
+   106.89,
+   107.14
+  ],
+  [
+   108.45,
+   108.54
+  ],
+  [
+   109.74,
+   110.1
+  ],
+  [
+   110.64,
+   110.87
+  ],
+  [
+   111.53,
+   111.744
+  ]
+ ],
+ "respiracoes": [],
+ "piso_ruido_db": -63.3,
+ "cliques": [],
+ "bandas": {
+  "graves_20_80": -22.06,
+  "corpo_80_250": -3.0,
+  "lama_250_500": -7.75,
+  "medios_500_2k": -9.01,
+  "presenca_2k_5k": -9.9,
+  "sibilancia_5k_10k": -11.38,
+  "ar_10k_mais": -16.32
+ },
+ "loudness": {
+  "integrado_lufs": -27.9,
+  "faixa_lu": 3.0,
+  "pico_verdadeiro_dbtp": -4.6
+ },
+ "tom": {
+  "mediana_hz": 105.1,
+  "p10_hz": 80.1,
+  "p90_hz": 141.9,
+  "faixa_semitons": 9.9,
+  "quadros_com_voz": 6836
+ },
+ "por_frase": [
+  {
+   "n": 1,
+   "ini": 0.15,
+   "fim": 1.79,
+   "duracao_s": 1.64,
+   "palavras": 3,
+   "palavras_por_s": 1.83,
+   "tom_mediano_hz": 97.5,
+   "variacao_tom_semitons": 18.26,
+   "nivel_db": -28.1,
+   "maior_pausa_interna_s": 0.0,
+   "monotona": false,
+   "desvio_nivel_db": 1.1
+  },
+  {
+   "n": 2,
+   "ini": 2.2,
+   "fim": 7.02,
+   "duracao_s": 4.82,
+   "palavras": 10,
+   "palavras_por_s": 2.07,
+   "tom_mediano_hz": 125.0,
+   "variacao_tom_semitons": 14.64,
+   "nivel_db": -30.0,
+   "maior_pausa_interna_s": 0.38,
+   "monotona": false,
+   "desvio_nivel_db": -0.8
+  },
+  {
+   "n": 3,
+   "ini": 7.5,
+   "fim": 18.84,
+   "duracao_s": 11.34,
+   "palavras": 24,
+   "palavras_por_s": 2.12,
+   "tom_mediano_hz": 103.3,
+   "variacao_tom_semitons": 9.73,
+   "nivel_db": -29.3,
+   "maior_pausa_interna_s": 0.39,
+   "monotona": false,
+   "desvio_nivel_db": -0.1
+  },
+  {
+   "n": 4,
+   "ini": 19.31,
+   "fim": 21.91,
+   "duracao_s": 2.6,
+   "palavras": 7,
+   "palavras_por_s": 2.69,
+   "tom_mediano_hz": 94.7,
+   "variacao_tom_semitons": 9.38,
+   "nivel_db": -29.8,
+   "maior_pausa_interna_s": 0.33,
+   "monotona": false,
+   "desvio_nivel_db": -0.6
+  },
+  {
+   "n": 5,
+   "ini": 22.35,
+   "fim": 29.18,
+   "duracao_s": 6.83,
+   "palavras": 15,
+   "palavras_por_s": 2.2,
+   "tom_mediano_hz": 99.2,
+   "variacao_tom_semitons": 10.75,
+   "nivel_db": -30.0,
+   "maior_pausa_interna_s": 0.63,
+   "monotona": false,
+   "desvio_nivel_db": -0.8
+  },
+  {
+   "n": 6,
+   "ini": 29.53,
+   "fim": 32.76,
+   "duracao_s": 3.23,
+   "palavras": 8,
+   "palavras_por_s": 2.48,
+   "tom_mediano_hz": 114.6,
+   "variacao_tom_semitons": 7.7,
+   "nivel_db": -27.7,
+   "maior_pausa_interna_s": 0.25,
+   "monotona": false,
+   "desvio_nivel_db": 1.6
+  },
+  {
+   "n": 7,
+   "ini": 33.17,
+   "fim": 35.79,
+   "duracao_s": 2.62,
+   "palavras": 9,
+   "palavras_por_s": 3.44,
+   "tom_mediano_hz": 94.7,
+   "variacao_tom_semitons": 14.6,
+   "nivel_db": -30.6,
+   "maior_pausa_interna_s": 0.0,
+   "monotona": false,
+   "desvio_nivel_db": -1.4
+  },
+  {
+   "n": 8,
+   "ini": 36.34,
+   "fim": 40.24,
+   "duracao_s": 3.9,
+   "palavras": 10,
+   "palavras_por_s": 2.56,
+   "tom_mediano_hz": 106.3,
+   "variacao_tom_semitons": 6.59,
+   "nivel_db": -29.4,
+   "maior_pausa_interna_s": 0.1,
+   "monotona": false,
+   "desvio_nivel_db": -0.1
+  },
+  {
+   "n": 9,
+   "ini": 40.65,
+   "fim": 44.87,
+   "duracao_s": 4.22,
+   "palavras": 12,
+   "palavras_por_s": 2.84,
+   "tom_mediano_hz": 114.6,
+   "variacao_tom_semitons": 8.94,
+   "nivel_db": -28.5,
+   "maior_pausa_interna_s": 0.42,
+   "monotona": false,
+   "desvio_nivel_db": 0.8
+  },
+  {
+   "n": 10,
+   "ini": 45.34,
+   "fim": 47.79,
+   "duracao_s": 2.45,
+   "palavras": 5,
+   "palavras_por_s": 2.04,
+   "tom_mediano_hz": 90.9,
+   "variacao_tom_semitons": 8.03,
+   "nivel_db": -29.9,
+   "maior_pausa_interna_s": 0.0,
+   "monotona": false,
+   "desvio_nivel_db": -0.6
+  },
+  {
+   "n": 11,
+   "ini": 48.05,
+   "fim": 54.95,
+   "duracao_s": 6.9,
+   "palavras": 13,
+   "palavras_por_s": 1.88,
+   "tom_mediano_hz": 101.2,
+   "variacao_tom_semitons": 7.1,
+   "nivel_db": -31.0,
+   "maior_pausa_interna_s": 0.48,
+   "monotona": false,
+   "desvio_nivel_db": -1.8
+  },
+  {
+   "n": 12,
+   "ini": 55.41,
+   "fim": 57.32,
+   "duracao_s": 1.91,
+   "palavras": 4,
+   "palavras_por_s": 2.09,
+   "tom_mediano_hz": 119.3,
+   "variacao_tom_semitons": 15.96,
+   "nivel_db": -29.2,
+   "maior_pausa_interna_s": 0.09,
+   "monotona": false,
+   "desvio_nivel_db": 0.1
+  },
+  {
+   "n": 13,
+   "ini": 57.66,
+   "fim": 59.55,
+   "duracao_s": 1.89,
+   "palavras": 6,
+   "palavras_por_s": 3.17,
+   "tom_mediano_hz": 101.5,
+   "variacao_tom_semitons": 8.24,
+   "nivel_db": -28.8,
+   "maior_pausa_interna_s": 0.0,
+   "monotona": false,
+   "desvio_nivel_db": 0.4
+  },
+  {
+   "n": 14,
+   "ini": 59.99,
+   "fim": 66.02,
+   "duracao_s": 6.03,
+   "palavras": 13,
+   "palavras_por_s": 2.16,
+   "tom_mediano_hz": 102.7,
+   "variacao_tom_semitons": 10.0,
+   "nivel_db": -29.8,
+   "maior_pausa_interna_s": 0.39,
+   "monotona": false,
+   "desvio_nivel_db": -0.6
+  },
+  {
+   "n": 15,
+   "ini": 66.42,
+   "fim": 72.1,
+   "duracao_s": 5.68,
+   "palavras": 17,
+   "palavras_por_s": 2.99,
+   "tom_mediano_hz": 112.6,
+   "variacao_tom_semitons": 7.9,
+   "nivel_db": -29.1,
+   "maior_pausa_interna_s": 0.19,
+   "monotona": false,
+   "desvio_nivel_db": 0.1
+  },
+  {
+   "n": 16,
+   "ini": 72.49,
+   "fim": 77.76,
+   "duracao_s": 5.27,
+   "palavras": 12,
+   "palavras_por_s": 2.28,
+   "tom_mediano_hz": 98.0,
+   "variacao_tom_semitons": 8.3,
+   "nivel_db": -29.8,
+   "maior_pausa_interna_s": 0.24,
+   "monotona": false,
+   "desvio_nivel_db": -0.6
+  },
+  {
+   "n": 17,
+   "ini": 78.21,
+   "fim": 81.12,
+   "duracao_s": 2.91,
+   "palavras": 6,
+   "palavras_por_s": 2.06,
+   "tom_mediano_hz": 90.9,
+   "variacao_tom_semitons": 7.1,
+   "nivel_db": -30.3,
+   "maior_pausa_interna_s": 0.23,
+   "monotona": false,
+   "desvio_nivel_db": -1.1
+  },
+  {
+   "n": 18,
+   "ini": 81.56,
+   "fim": 84.54,
+   "duracao_s": 2.98,
+   "palavras": 7,
+   "palavras_por_s": 2.35,
+   "tom_mediano_hz": 109.7,
+   "variacao_tom_semitons": 7.91,
+   "nivel_db": -28.6,
+   "maior_pausa_interna_s": 0.12,
+   "monotona": false,
+   "desvio_nivel_db": 0.6
+  },
+  {
+   "n": 19,
+   "ini": 85.12,
+   "fim": 93.3,
+   "duracao_s": 8.18,
+   "palavras": 16,
+   "palavras_por_s": 1.96,
+   "tom_mediano_hz": 108.8,
+   "variacao_tom_semitons": 11.46,
+   "nivel_db": -28.9,
+   "maior_pausa_interna_s": 0.49,
+   "monotona": false,
+   "desvio_nivel_db": 0.4
+  },
+  {
+   "n": 20,
+   "ini": 93.76,
+   "fim": 96.57,
+   "duracao_s": 2.81,
+   "palavras": 8,
+   "palavras_por_s": 2.85,
+   "tom_mediano_hz": 108.2,
+   "variacao_tom_semitons": 10.8,
+   "nivel_db": -28.7,
+   "maior_pausa_interna_s": 0.0,
+   "monotona": false,
+   "desvio_nivel_db": 0.6
+  },
+  {
+   "n": 21,
+   "ini": 97.02,
+   "fim": 99.68,
+   "duracao_s": 2.66,
+   "palavras": 7,
+   "palavras_por_s": 2.63,
+   "tom_mediano_hz": 108.8,
+   "variacao_tom_semitons": 7.58,
+   "nivel_db": -28.4,
+   "maior_pausa_interna_s": 0.07,
+   "monotona": false,
+   "desvio_nivel_db": 0.9
+  },
+  {
+   "n": 22,
+   "ini": 100.38,
+   "fim": 103.77,
+   "duracao_s": 3.39,
+   "palavras": 7,
+   "palavras_por_s": 2.06,
+   "tom_mediano_hz": 129.4,
+   "variacao_tom_semitons": 9.42,
+   "nivel_db": -28.4,
+   "maior_pausa_interna_s": 0.07,
+   "monotona": false,
+   "desvio_nivel_db": 0.9
+  },
+  {
+   "n": 23,
+   "ini": 104.24,
+   "fim": 109.74,
+   "duracao_s": 5.5,
+   "palavras": 14,
+   "palavras_por_s": 2.55,
+   "tom_mediano_hz": 95.8,
+   "variacao_tom_semitons": 9.21,
+   "nivel_db": -30.3,
+   "maior_pausa_interna_s": 0.53,
+   "monotona": false,
+   "desvio_nivel_db": -1.1
+  },
+  {
+   "n": 24,
+   "ini": 110.1,
+   "fim": 111.53,
+   "duracao_s": 1.43,
+   "palavras": 2,
+   "palavras_por_s": 1.4,
+   "tom_mediano_hz": 114.3,
+   "variacao_tom_semitons": 5.43,
+   "nivel_db": -29.0,
+   "maior_pausa_interna_s": 0.23,
+   "monotona": false,
+   "desvio_nivel_db": 0.2
+  }
+ ],
+ "pausas_entre_palavras": [
+  {
+   "depois_de": "Imagine",
+   "antes_de": "acordar",
+   "ini": 0.7,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "acordar",
+   "antes_de": "amanhã",
+   "ini": 1.4,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "amanhã",
+   "antes_de": "e",
+   "ini": 1.79,
+   "dur": 0.41,
+   "tipo": "frase"
+  },
+  {
+   "depois_de": "e",
+   "antes_de": "descobrir",
+   "ini": 2.42,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "descobrir",
+   "antes_de": "que",
+   "ini": 2.97,
+   "dur": 0.38,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "que",
+   "antes_de": "você",
+   "ini": 3.5,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "você",
+   "antes_de": "tem",
+   "ini": 3.8,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "tem",
+   "antes_de": "apenas",
+   "ini": 3.94,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "apenas",
+   "antes_de": "5",
+   "ini": 4.38,
+   "dur": 0.3,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "5",
+   "antes_de": "centímetros",
+   "ini": 5.29,
+   "dur": 0.17,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "centímetros",
+   "antes_de": "de",
+   "ini": 6.38,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "de",
+   "antes_de": "altura",
+   "ini": 6.64,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "altura",
+   "antes_de": "Sua",
+   "ini": 7.02,
+   "dur": 0.48,
+   "tipo": "frase"
+  },
+  {
+   "depois_de": "Sua",
+   "antes_de": "cama",
+   "ini": 7.9,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "cama",
+   "antes_de": "seria",
+   "ini": 8.16,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "seria",
+   "antes_de": "como",
+   "ini": 8.58,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "como",
+   "antes_de": "um",
+   "ini": 8.9,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "um",
+   "antes_de": "prédio",
+   "ini": 9.16,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "prédio",
+   "antes_de": "seu",
+   "ini": 9.48,
+   "dur": 0.27,
+   "tipo": "virgula"
+  },
+  {
+   "depois_de": "seu",
+   "antes_de": "celular",
+   "ini": 10.0,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "celular",
+   "antes_de": "pareceria",
+   "ini": 10.54,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "pareceria",
+   "antes_de": "uma",
+   "ini": 11.23,
+   "dur": 0.27,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "uma",
+   "antes_de": "televisão",
+   "ini": 11.76,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "televisão",
+   "antes_de": "gigante",
+   "ini": 12.34,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "gigante",
+   "antes_de": "e",
+   "ini": 12.94,
+   "dur": 0.39,
+   "tipo": "virgula"
+  },
+  {
+   "depois_de": "e",
+   "antes_de": "até",
+   "ini": 13.59,
+   "dur": 0.09,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "até",
+   "antes_de": "sair",
+   "ini": 14.0,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "sair",
+   "antes_de": "do",
+   "ini": 14.38,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "do",
+   "antes_de": "quarto",
+   "ini": 14.6,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "quarto",
+   "antes_de": "poderia",
+   "ini": 15.03,
+   "dur": 0.35,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "poderia",
+   "antes_de": "se",
+   "ini": 15.78,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "se",
+   "antes_de": "transformar",
+   "ini": 16.18,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "transformar",
+   "antes_de": "em",
+   "ini": 16.7,
+   "dur": 0.28,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "em",
+   "antes_de": "uma",
+   "ini": 17.26,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "uma",
+   "antes_de": "missão",
+   "ini": 17.44,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "missão",
+   "antes_de": "impossível",
+   "ini": 17.86,
+   "dur": 0.15,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "impossível",
+   "antes_de": "Mas",
+   "ini": 18.84,
+   "dur": 0.47,
+   "tipo": "frase"
+  },
+  {
+   "depois_de": "Mas",
+   "antes_de": "o",
+   "ini": 19.54,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "o",
+   "antes_de": "pior",
+   "ini": 19.7,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "pior",
+   "antes_de": "ainda",
+   "ini": 20.0,
+   "dur": 0.33,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "ainda",
+   "antes_de": "estaria",
+   "ini": 20.96,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "estaria",
+   "antes_de": "por",
+   "ini": 21.42,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "por",
+   "antes_de": "vir",
+   "ini": 21.68,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "vir",
+   "antes_de": "Com",
+   "ini": 21.91,
+   "dur": 0.44,
+   "tipo": "frase"
+  },
+  {
+   "depois_de": "Com",
+   "antes_de": "apenas",
+   "ini": 22.58,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "apenas",
+   "antes_de": "5",
+   "ini": 23.06,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "5",
+   "antes_de": "centímetros",
+   "ini": 23.52,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "centímetros",
+   "antes_de": "uma",
+   "ini": 24.19,
+   "dur": 0.63,
+   "tipo": "virgula"
+  },
+  {
+   "depois_de": "uma",
+   "antes_de": "simples",
+   "ini": 24.94,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "simples",
+   "antes_de": "gota",
+   "ini": 25.4,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "gota",
+   "antes_de": "de",
+   "ini": 25.84,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "de",
+   "antes_de": "água",
+   "ini": 26.14,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "água",
+   "antes_de": "poderia",
+   "ini": 26.36,
+   "dur": 0.07,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "poderia",
+   "antes_de": "se",
+   "ini": 26.86,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "se",
+   "antes_de": "tornar",
+   "ini": 27.14,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "tornar",
+   "antes_de": "um",
+   "ini": 27.48,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "um",
+   "antes_de": "obstáculo",
+   "ini": 27.78,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "obstáculo",
+   "antes_de": "enorme",
+   "ini": 28.4,
+   "dur": 0.07,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "enorme",
+   "antes_de": "Uma",
+   "ini": 29.18,
+   "dur": 0.35,
+   "tipo": "frase"
+  },
+  {
+   "depois_de": "Uma",
+   "antes_de": "moeda",
+   "ini": 29.78,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "moeda",
+   "antes_de": "no",
+   "ini": 30.22,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "no",
+   "antes_de": "chão",
+   "ini": 30.46,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "chão",
+   "antes_de": "seria",
+   "ini": 30.71,
+   "dur": 0.25,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "seria",
+   "antes_de": "quase",
+   "ini": 31.34,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "quase",
+   "antes_de": "uma",
+   "ini": 31.88,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "uma",
+   "antes_de": "montanha",
+   "ini": 32.12,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "montanha",
+   "antes_de": "E",
+   "ini": 32.76,
+   "dur": 0.41,
+   "tipo": "frase"
+  },
+  {
+   "depois_de": "E",
+   "antes_de": "aquela",
+   "ini": 33.42,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "aquela",
+   "antes_de": "escada",
+   "ini": 33.68,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "escada",
+   "antes_de": "que",
+   "ini": 34.08,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "que",
+   "antes_de": "você",
+   "ini": 34.26,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "você",
+   "antes_de": "sobe",
+   "ini": 34.56,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "sobe",
+   "antes_de": "todos",
+   "ini": 34.86,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "todos",
+   "antes_de": "os",
+   "ini": 35.2,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "os",
+   "antes_de": "dias",
+   "ini": 35.46,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "dias",
+   "antes_de": "Agora",
+   "ini": 35.79,
+   "dur": 0.55,
+   "tipo": "frase"
+  },
+  {
+   "depois_de": "Agora",
+   "antes_de": "seria",
+   "ini": 36.58,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "seria",
+   "antes_de": "uma",
+   "ini": 36.9,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "uma",
+   "antes_de": "sequência",
+   "ini": 37.18,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "sequência",
+   "antes_de": "de",
+   "ini": 37.7,
+   "dur": 0.1,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "de",
+   "antes_de": "paredões",
+   "ini": 37.9,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "paredões",
+   "antes_de": "que",
+   "ini": 38.53,
+   "dur": 0.1,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "que",
+   "antes_de": "você",
+   "ini": 38.84,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "você",
+   "antes_de": "precisaria",
+   "ini": 39.2,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "precisaria",
+   "antes_de": "escalar",
+   "ini": 39.8,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "escalar",
+   "antes_de": "Mas",
+   "ini": 40.24,
+   "dur": 0.41,
+   "tipo": "frase"
+  },
+  {
+   "depois_de": "Mas",
+   "antes_de": "existe",
+   "ini": 40.88,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "existe",
+   "antes_de": "um",
+   "ini": 41.22,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "um",
+   "antes_de": "perigo",
+   "ini": 41.44,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "perigo",
+   "antes_de": "ainda",
+   "ini": 41.74,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "ainda",
+   "antes_de": "maior",
+   "ini": 42.0,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "maior",
+   "antes_de": "os",
+   "ini": 42.43,
+   "dur": 0.42,
+   "tipo": "virgula"
+  },
+  {
+   "depois_de": "os",
+   "antes_de": "animais",
+   "ini": 43.16,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "animais",
+   "antes_de": "da",
+   "ini": 43.64,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "da",
+   "antes_de": "sua",
+   "ini": 43.86,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "sua",
+   "antes_de": "própria",
+   "ini": 44.12,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "própria",
+   "antes_de": "casa",
+   "ini": 44.48,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "casa",
+   "antes_de": "Uma",
+   "ini": 44.87,
+   "dur": 0.47,
+   "tipo": "frase"
+  },
+  {
+   "depois_de": "Uma",
+   "antes_de": "aranha",
+   "ini": 45.58,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "aranha",
+   "antes_de": "poderia",
+   "ini": 45.98,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "poderia",
+   "antes_de": "parecer",
+   "ini": 46.4,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "parecer",
+   "antes_de": "assustadora",
+   "ini": 46.88,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "assustadora",
+   "antes_de": "E",
+   "ini": 47.79,
+   "dur": 0.26,
+   "tipo": "frase"
+  },
+  {
+   "depois_de": "E",
+   "antes_de": "um",
+   "ini": 48.24,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "um",
+   "antes_de": "gato",
+   "ini": 48.4,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "gato",
+   "antes_de": "curioso",
+   "ini": 48.68,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "curioso",
+   "antes_de": "que",
+   "ini": 49.24,
+   "dur": 0.22,
+   "tipo": "virgula"
+  },
+  {
+   "depois_de": "que",
+   "antes_de": "antes",
+   "ini": 49.66,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "antes",
+   "antes_de": "parecia",
+   "ini": 49.96,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "parecia",
+   "antes_de": "inofensivo",
+   "ini": 50.44,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "inofensivo",
+   "antes_de": "agora",
+   "ini": 51.2,
+   "dur": 0.48,
+   "tipo": "virgula"
+  },
+  {
+   "depois_de": "agora",
+   "antes_de": "seria",
+   "ini": 51.89,
+   "dur": 0.21,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "seria",
+   "antes_de": "um",
+   "ini": 52.56,
+   "dur": 0.27,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "um",
+   "antes_de": "verdadeiro",
+   "ini": 53.18,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "verdadeiro",
+   "antes_de": "predador",
+   "ini": 53.92,
+   "dur": 0.22,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "predador",
+   "antes_de": "Um",
+   "ini": 54.95,
+   "dur": 0.46,
+   "tipo": "frase"
+  },
+  {
+   "depois_de": "Um",
+   "antes_de": "único",
+   "ini": 55.65,
+   "dur": 0.09,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "único",
+   "antes_de": "movimento",
+   "ini": 56.22,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "movimento",
+   "antes_de": "errado",
+   "ini": 56.78,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "errado",
+   "antes_de": "e",
+   "ini": 57.32,
+   "dur": 0.34,
+   "tipo": "frase"
+  },
+  {
+   "depois_de": "e",
+   "antes_de": "você",
+   "ini": 57.78,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "você",
+   "antes_de": "poderia",
+   "ini": 58.22,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "poderia",
+   "antes_de": "estar",
+   "ini": 58.66,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "estar",
+   "antes_de": "em",
+   "ini": 58.96,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "em",
+   "antes_de": "perigo",
+   "ini": 59.18,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "perigo",
+   "antes_de": "Só",
+   "ini": 59.55,
+   "dur": 0.44,
+   "tipo": "frase"
+  },
+  {
+   "depois_de": "Só",
+   "antes_de": "que",
+   "ini": 60.28,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "que",
+   "antes_de": "existe",
+   "ini": 60.5,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "existe",
+   "antes_de": "algo",
+   "ini": 60.8,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "algo",
+   "antes_de": "ainda",
+   "ini": 61.24,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "ainda",
+   "antes_de": "mais",
+   "ini": 61.64,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "mais",
+   "antes_de": "curioso",
+   "ini": 62.1,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "curioso",
+   "antes_de": "seu",
+   "ini": 62.65,
+   "dur": 0.39,
+   "tipo": "virgula"
+  },
+  {
+   "depois_de": "seu",
+   "antes_de": "corpo",
+   "ini": 63.4,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "corpo",
+   "antes_de": "também",
+   "ini": 63.8,
+   "dur": 0.22,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "também",
+   "antes_de": "mudaria",
+   "ini": 64.42,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "mudaria",
+   "antes_de": "de",
+   "ini": 64.96,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "de",
+   "antes_de": "comportamento",
+   "ini": 65.3,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "comportamento",
+   "antes_de": "Ao",
+   "ini": 66.02,
+   "dur": 0.4,
+   "tipo": "frase"
+  },
+  {
+   "depois_de": "Ao",
+   "antes_de": "diminuir",
+   "ini": 66.64,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "diminuir",
+   "antes_de": "de",
+   "ini": 67.12,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "de",
+   "antes_de": "tamanho",
+   "ini": 67.34,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "tamanho",
+   "antes_de": "seu",
+   "ini": 67.75,
+   "dur": 0.19,
+   "tipo": "virgula"
+  },
+  {
+   "depois_de": "seu",
+   "antes_de": "peso",
+   "ini": 68.17,
+   "dur": 0.07,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "peso",
+   "antes_de": "cairia",
+   "ini": 68.48,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "cairia",
+   "antes_de": "muito",
+   "ini": 69.06,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "muito",
+   "antes_de": "mais",
+   "ini": 69.44,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "mais",
+   "antes_de": "rapidamente",
+   "ini": 69.76,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "rapidamente",
+   "antes_de": "do",
+   "ini": 70.38,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "do",
+   "antes_de": "que",
+   "ini": 70.54,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "que",
+   "antes_de": "a",
+   "ini": 70.7,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "a",
+   "antes_de": "força",
+   "ini": 70.78,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "força",
+   "antes_de": "dos",
+   "ini": 71.12,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "dos",
+   "antes_de": "seus",
+   "ini": 71.36,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "seus",
+   "antes_de": "músculos",
+   "ini": 71.58,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "músculos",
+   "antes_de": "Isso",
+   "ini": 72.1,
+   "dur": 0.39,
+   "tipo": "frase"
+  },
+  {
+   "depois_de": "Isso",
+   "antes_de": "faria",
+   "ini": 72.8,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "faria",
+   "antes_de": "você",
+   "ini": 73.2,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "você",
+   "antes_de": "ficar",
+   "ini": 73.54,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "ficar",
+   "antes_de": "proporcionalmente",
+   "ini": 73.87,
+   "dur": 0.07,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "proporcionalmente",
+   "antes_de": "mais",
+   "ini": 74.98,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "mais",
+   "antes_de": "forte",
+   "ini": 75.42,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "forte",
+   "antes_de": "em",
+   "ini": 75.78,
+   "dur": 0.24,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "em",
+   "antes_de": "relação",
+   "ini": 76.32,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "relação",
+   "antes_de": "ao",
+   "ini": 76.7,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "ao",
+   "antes_de": "próprio",
+   "ini": 76.95,
+   "dur": 0.06,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "próprio",
+   "antes_de": "peso",
+   "ini": 77.34,
+   "dur": 0.07,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "peso",
+   "antes_de": "Mas",
+   "ini": 77.76,
+   "dur": 0.45,
+   "tipo": "frase"
+  },
+  {
+   "depois_de": "Mas",
+   "antes_de": "não",
+   "ini": 78.44,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "não",
+   "antes_de": "significa",
+   "ini": 78.74,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "significa",
+   "antes_de": "que",
+   "ini": 79.38,
+   "dur": 0.23,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "que",
+   "antes_de": "seria",
+   "ini": 79.86,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "seria",
+   "antes_de": "invencível",
+   "ini": 80.19,
+   "dur": 0.11,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "invencível",
+   "antes_de": "Uma",
+   "ini": 81.12,
+   "dur": 0.44,
+   "tipo": "frase"
+  },
+  {
+   "depois_de": "Uma",
+   "antes_de": "corrente",
+   "ini": 81.82,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "corrente",
+   "antes_de": "de",
+   "ini": 82.24,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "de",
+   "antes_de": "ar",
+   "ini": 82.48,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "ar",
+   "antes_de": "poderia",
+   "ini": 82.65,
+   "dur": 0.12,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "poderia",
+   "antes_de": "desequilibrar",
+   "ini": 83.26,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "desequilibrar",
+   "antes_de": "você",
+   "ini": 84.16,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "você",
+   "antes_de": "Uma",
+   "ini": 84.54,
+   "dur": 0.58,
+   "tipo": "frase"
+  },
+  {
+   "depois_de": "Uma",
+   "antes_de": "poça",
+   "ini": 85.35,
+   "dur": 0.08,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "poça",
+   "antes_de": "poderia",
+   "ini": 85.84,
+   "dur": 0.21,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "poderia",
+   "antes_de": "dificultar",
+   "ini": 86.46,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "dificultar",
+   "antes_de": "sua",
+   "ini": 87.34,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "sua",
+   "antes_de": "passagem",
+   "ini": 87.5,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "passagem",
+   "antes_de": "e",
+   "ini": 88.05,
+   "dur": 0.49,
+   "tipo": "virgula"
+  },
+  {
+   "depois_de": "e",
+   "antes_de": "até",
+   "ini": 88.82,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "até",
+   "antes_de": "encontrar",
+   "ini": 89.02,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "encontrar",
+   "antes_de": "comida",
+   "ini": 89.55,
+   "dur": 0.06,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "comida",
+   "antes_de": "e",
+   "ini": 90.26,
+   "dur": 0.27,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "e",
+   "antes_de": "água",
+   "ini": 90.8,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "água",
+   "antes_de": "se",
+   "ini": 91.11,
+   "dur": 0.26,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "se",
+   "antes_de": "tornaria",
+   "ini": 91.68,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "tornaria",
+   "antes_de": "um",
+   "ini": 92.3,
+   "dur": 0.2,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "um",
+   "antes_de": "desafio",
+   "ini": 92.84,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "desafio",
+   "antes_de": "E",
+   "ini": 93.3,
+   "dur": 0.46,
+   "tipo": "frase"
+  },
+  {
+   "depois_de": "E",
+   "antes_de": "sabe",
+   "ini": 94.04,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "sabe",
+   "antes_de": "qual",
+   "ini": 94.24,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "qual",
+   "antes_de": "seria",
+   "ini": 94.54,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "seria",
+   "antes_de": "a",
+   "ini": 94.92,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "a",
+   "antes_de": "parte",
+   "ini": 95.02,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "parte",
+   "antes_de": "mais",
+   "ini": 95.4,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "mais",
+   "antes_de": "assustadora",
+   "ini": 95.86,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "assustadora",
+   "antes_de": "Você",
+   "ini": 96.57,
+   "dur": 0.45,
+   "tipo": "frase"
+  },
+  {
+   "depois_de": "Você",
+   "antes_de": "não",
+   "ini": 97.36,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "não",
+   "antes_de": "estaria",
+   "ini": 97.66,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "estaria",
+   "antes_de": "em",
+   "ini": 98.13,
+   "dur": 0.07,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "em",
+   "antes_de": "um",
+   "ini": 98.48,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "um",
+   "antes_de": "mundo",
+   "ini": 98.7,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "mundo",
+   "antes_de": "diferente",
+   "ini": 99.08,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "diferente",
+   "antes_de": "Estaria",
+   "ini": 99.68,
+   "dur": 0.7,
+   "tipo": "frase"
+  },
+  {
+   "depois_de": "Estaria",
+   "antes_de": "exatamente",
+   "ini": 100.8,
+   "dur": 0.07,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "exatamente",
+   "antes_de": "no",
+   "ini": 101.88,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "no",
+   "antes_de": "mesmo",
+   "ini": 102.3,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "mesmo",
+   "antes_de": "mundo",
+   "ini": 102.7,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "mundo",
+   "antes_de": "de",
+   "ini": 103.14,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "de",
+   "antes_de": "sempre",
+   "ini": 103.46,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "sempre",
+   "antes_de": "Só",
+   "ini": 103.77,
+   "dur": 0.47,
+   "tipo": "frase"
+  },
+  {
+   "depois_de": "Só",
+   "antes_de": "que",
+   "ini": 104.54,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "que",
+   "antes_de": "dessa",
+   "ini": 104.71,
+   "dur": 0.21,
+   "tipo": "virgula"
+  },
+  {
+   "depois_de": "dessa",
+   "antes_de": "vez",
+   "ini": 105.28,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "vez",
+   "antes_de": "seria",
+   "ini": 105.61,
+   "dur": 0.53,
+   "tipo": "virgula"
+  },
+  {
+   "depois_de": "seria",
+   "antes_de": "você",
+   "ini": 106.32,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "você",
+   "antes_de": "quem",
+   "ini": 106.89,
+   "dur": 0.25,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "quem",
+   "antes_de": "teria",
+   "ini": 107.32,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "teria",
+   "antes_de": "se",
+   "ini": 107.66,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "se",
+   "antes_de": "tornado",
+   "ini": 107.92,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "tornado",
+   "antes_de": "pequeno",
+   "ini": 108.26,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "pequeno",
+   "antes_de": "demais",
+   "ini": 108.9,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "demais",
+   "antes_de": "para",
+   "ini": 109.28,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "para",
+   "antes_de": "ele",
+   "ini": 109.58,
+   "dur": 0.0,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "ele",
+   "antes_de": "MODO",
+   "ini": 109.74,
+   "dur": 0.36,
+   "tipo": "frase"
+  },
+  {
+   "depois_de": "MODO",
+   "antes_de": "CURIOSO",
+   "ini": 110.64,
+   "dur": 0.23,
+   "tipo": "nenhuma"
+  }
+ ],
+ "pausas_suspeitas": [
+  {
+   "depois_de": "descobrir",
+   "antes_de": "que",
+   "ini": 2.97,
+   "dur": 0.38,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "apenas",
+   "antes_de": "5",
+   "ini": 4.38,
+   "dur": 0.3,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "pareceria",
+   "antes_de": "uma",
+   "ini": 11.23,
+   "dur": 0.27,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "quarto",
+   "antes_de": "poderia",
+   "ini": 15.03,
+   "dur": 0.35,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "transformar",
+   "antes_de": "em",
+   "ini": 16.7,
+   "dur": 0.28,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "pior",
+   "antes_de": "ainda",
+   "ini": 20.0,
+   "dur": 0.33,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "seria",
+   "antes_de": "um",
+   "ini": 52.56,
+   "dur": 0.27,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "comida",
+   "antes_de": "e",
+   "ini": 90.26,
+   "dur": 0.27,
+   "tipo": "nenhuma"
+  },
+  {
+   "depois_de": "água",
+   "antes_de": "se",
+   "ini": 91.11,
+   "dur": 0.26,
+   "tipo": "nenhuma"
+  }
+ ],
+ "alinhamento": {
+  "metodo": "whisper",
+  "diferencas_roteiro_x_fala": [],
+  "palavras_baixa_confianca": [
+   {
+    "w": "Imagine",
+    "ini": 0.15,
+    "confianca": 0.159
+   },
+   {
+    "w": "Uma",
+    "ini": 29.53,
+    "confianca": 0.22
+   },
+   {
+    "w": "e",
+    "ini": 57.66,
+    "confianca": 0.254
+   },
+   {
+    "w": "para",
+    "ini": 109.28,
+    "confianca": 0.544
+   }
+  ]
+ },
+ "picos": {
+  "amostra_max": 0.5762,
+  "clipadas": 0
+ }
+}
