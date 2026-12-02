@@ -146,7 +146,7 @@ CAMA_FRENTE = (0.15, 0.55, 0.0)          # em pé ao lado da cama, de frente par
 CELULAR = (0.0, 1.5, 0.58)
 JANELA = (-0.9, 1.9, 1.75)
 HB = (-0.05, 1.15, 0.0)                    # Heitor na frente do criado-mudo (placa QH_b)
-QUI_J = (0.0, 0.2, 0.0)                   # Jubileu no quintal
+QUI_J = (0.0, -2.6, 0.0)                   # Jubileu no quintal
 RUA = {"H": (-1.6, 6.0, 0.0), "J": (0.9, 6.4, 0.0), "D": (-0.35, 7.4, 0.0)}
 POSTE = (-3.95, 15.0, 7.2)                # transformador do poste (componente da E6)
 CEN_V = (0.3, 15.0, 0.0)                  # vilão no centro
@@ -324,10 +324,10 @@ def J15(tl, d):   # "Ao estender as mãos": no quintal, estende os braços para 
     trj.faz(tipo="funcao", t0=0.15, fn=lambda v, t, tl_: pose(JU, v, t, braco_d=-38 * suave(tl_ / 0.5) + 20, antebraco_d=-12, braco_e=38 * suave(tl_ / 0.5) - 20,
                                                               antebraco_e=12, mao_vista_d="palma", mao_vista_e="palma"), ease=0.3)
     trj.rosto(0.0, "pensativo", (0.0, 0.5)).rosto(0.7, "bravo", (0.0, 0.6))
-    return dict(placa="QUI_a", cam=cam(Pc, (0.0, 0.2, 1.0), tl, d, 1.35, 1.6), atores=[ator(trj, tl)])
+    return dict(placa="QUI_a", cam=cam(Pc, (0.0, -2.6, 0.95), tl, d, 1.35, 1.6), atores=[ator(trj, tl)])
 
 
-ROCHAS = [((-1.3, 1.2), 0.9, 0.0), ((1.4, 1.5), 1.1, 0.15), ((-0.2, 2.4), 1.4, 0.3), ((2.3, 3.0), 0.8, 0.45), ((-2.4, 2.8), 1.0, 0.25)]
+ROCHAS = [((-1.1, -1.7), 0.7, 0.0), ((1.2, -1.5), 0.85, 0.15), ((-0.3, -0.6), 1.2, 0.3), ((2.0, -0.4), 0.7, 0.45), ((-2.0, -0.5), 0.8, 0.25)]
 
 
 def _rochas(cv, X, tl, t0, k_max=1.0, flutuar=0.0):
@@ -347,7 +347,7 @@ def J16(tl, d):   # "enormes pedras começaram a sair da terra"
     trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(JU, v, t, braco_d=38 + 25 * suave((tl_ - te) / 0.3), antebraco_d=-12, braco_e=-38 - 25 * suave((tl_ - te) / 0.3),
                                                              antebraco_e=12, mao_vista_d="palma", mao_vista_e="palma", tronco=-4), ease=0.1)
     trj.rosto(0.0, "bravo").rosto(te + 0.5, "surpresa")
-    est = dict(placa="QUI_a", cam=cam(Pc, (0.0, 1.4, 1.0), tl, d, 1.25, 1.15, curva=saida), atores=[ator(trj, tl)], tremida=(te, te + 0.9),
+    est = dict(placa="QUI_a", cam=cam(Pc, (0.0, -1.8, 0.9), tl, d, 1.3, 1.15, curva=saida), atores=[ator(trj, tl)], tremida=(te, te + 0.9),
                rotulo_tela=("2.700 kg", "1 m³ DE ROCHA", 0.64, 0.26, (tl - te - 0.7) / 0.3))
     return fx(est, lambda cv, X: _rochas(cv, X, tl, te))
 
@@ -357,18 +357,18 @@ def J17(tl, d):   # "Ele descobriu que podia controlar o solo": as pedras flutua
     trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(JU, v, t, braco_d=40 + 40 * math.sin(tl_ * 3.4), antebraco_d=-25, braco_e=-40 - 40 * math.sin(tl_ * 3.4 + 0.6),
                                                              antebraco_e=25, mao_vista_d="palma", mao_vista_e="palma"), ease=0.3)
     trj.rosto(0.0, "surpresa").rosto(0.7, "alegria")
-    est = dict(placa="QUI_a", cam=cam(Pc, (0.2, 1.4, 1.0), tl, d, 1.2, 1.45), atores=[ator(trj, tl)])
+    est = dict(placa="QUI_a", cam=cam(Pc, (0.2, -1.8, 1.0), tl, d, 1.2, 1.45), atores=[ator(trj, tl)])
     return fx(est, lambda cv, X: _rochas(cv, X, tl + 3, 0.0, 1.0, flutuar=suave(tl / 0.8)))
 
 
 def J18(tl, d):   # "criar montanhas": vista alta, um morro de pedra subindo
-    Pc = placa("QUI_b"); trj = tr(JU, Pc, (-1.5, 0.2, 0.0), "tres_quartos", 1, "alegria")
+    Pc = placa("QUI_b"); trj = tr(JU, Pc, (-1.3, -3.2, 0.0), "tres_quartos", 1, "alegria")
     trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(JU, v, t, braco_d=100 + 50 * suave(tl_ / 0.6), antebraco_d=20, braco_e=-100 - 50 * suave(tl_ / 0.6), antebraco_e=-20,
                                                              dedos_d=JU.G.mao("punho"), dedos_e=JU.G.mao("punho")), ease=0.2)
-    est = dict(placa="QUI_b", cam=cam(Pc, (0.5, 2.5, 0.5), tl, d, 1.1, 1.3), atores=[ator(trj, tl)], tremida=(0.0, d), tremida_forca=0.5)
+    est = dict(placa="QUI_b", cam=cam(Pc, (0.0, -1.6, 0.5), tl, d, 1.25, 1.45), atores=[ator(trj, tl)], tremida=(0.0, d), tremida_forca=0.5)
 
     def morro(cv, X):
-        k = saida(tl / (d * 0.9)); b = X.tela((1.2, 3.2, 0.0)); top = X.tela((1.2, 3.2, 2.6 * k))
+        k = saida(tl / (d * 0.9)); b = X.tela((1.0, -0.6, 0.0)); top = X.tela((1.0, -0.6, 2.2 * k))
         hp = b[1] - top[1]
         for j, (dx, s) in enumerate(((-0.55, 0.7), (0.5, 0.75), (0.0, 1.0))):
             X.pedra(b[0] + dx * hp, b[1], hp * 1.6 * s, hp * s, semente=60 + j)
@@ -378,14 +378,14 @@ def J18(tl, d):   # "criar montanhas": vista alta, um morro de pedra subindo
 
 def J19(tl, d):   # "e até abrir crateras": o chão afunda; ele pula para trás
     Pc = placa("QUI_b"); te = wl("J19", "crateras")
-    trj = tr(JU, Pc, (-1.5, 0.2, 0.0), "tres_quartos", 1, "alegria")
+    trj = tr(JU, Pc, (-1.3, -3.2, 0.0), "tres_quartos", 1, "alegria")
     trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(JU, v, t, braco_d=-60, antebraco_d=-20, braco_e=60, antebraco_e=20, mao_vista_d="palma"), ease=0.2)
     trj.faz(tipo="pulo", t0=te + 0.05, dur=0.45, altura=0.3, bracos=60)
     trj.rosto(0.0, "bravo").rosto(te + 0.05, "medo").rosto(te + 0.8, "alegria")
-    est = dict(placa="QUI_b", cam=cam(Pc, (0.5, 2.6, 0.3), tl, d, 1.35, 1.1, curva=saida), atores=[ator(trj, tl)], tremida=(te, te + 0.7))
-    chao(est, lambda cv, X: X.cratera((0.8, 3.0, 0.0), 1.6, saida((tl - te) / 0.5)))
-    chao(est, lambda cv, X: X.rachaduras((0.8, 3.0, 0.0), 3.0, suave((tl - te + 0.3) / 0.5), 9))
-    return fx(est, lambda cv, X: X.detritos_mundo((0.8, 3.0, 0.0), tl, te, 5))
+    est = dict(placa="QUI_b", cam=cam(Pc, (0.0, -1.6, 0.3), tl, d, 1.45, 1.25, curva=saida), atores=[ator(trj, tl)], tremida=(te, te + 0.7))
+    chao(est, lambda cv, X: X.cratera((0.6, -0.8, 0.0), 1.0, saida((tl - te) / 0.5)))
+    chao(est, lambda cv, X: X.rachaduras((0.6, -0.8, 0.0), 1.9, suave((tl - te + 0.3) / 0.5), 9))
+    return fx(est, lambda cv, X: X.detritos_mundo((0.6, -0.8, 0.0), tl, te, 5))
 
 
 # ----------------------------------------------------------------------- Davi
@@ -415,7 +415,7 @@ def D22(tl, d):   # "seus pés simplesmente deixaram o chão": câmera baixa, os
     trj.faz(tipo="funcao", t0=te - 0.3, fn=lambda v, t, tl_: dict(voo("pairar", v, t), braco_d=30, braco_e=-30), ease=0.6)
     trj.rosto(0.0, "neutro", (0.0, 0.8)).rosto(te + 0.2, "surpresa", (0.0, 0.9))
     st = ator(trj, tl); st["pos"] = st["pos"] + [0, 0, _davi_sobe(tl, te - 0.1, 0.5, 0.45)]
-    return dict(placa="QD_b", cam=cam(Pc, (0.1, 0.4, 0.4), tl, d, 1.6, 1.85), atores=[st])
+    return dict(placa="QD_b", cam=cam(Pc, (0.1, 0.4, 0.55), tl, d, 1.3, 1.5), atores=[st])
 
 
 def D23(tl, d):   # "Ele estava voando!": sobe até o teto, bate a cabeça, e ri
@@ -501,9 +501,10 @@ def R27(tl, d):   # "E Davi podia voar!": passa voando pela câmera (cruzeiro)
 
 def R28(tl, d):   # "Animados, decidiram testar suas habilidades": fim de tarde; batem as mãos (high five) e saem
     Pc = placa("RUA_c"); trs = _tres_rua(Pc, tl, ("alegria", "alegria", "alegria"), {
-        "H": lambda v, t, tl_: pose(HE, v, t, braco_d=-150 * math.sin(math.pi * min(1, tl_ / 1.0)), antebraco_d=-15),
-        "J": lambda v, t, tl_: pose(JU, v, t, braco_e=150 * math.sin(math.pi * min(1, tl_ / 1.0)), antebraco_e=15),
-        "D": lambda v, t, tl_: pose(DA, v, t, braco_d=-150 * math.sin(math.pi * min(1, tl_ / 1.0)), antebraco_d=-15, braco_e=150 * math.sin(math.pi * min(1, tl_ / 1.0)), antebraco_e=15)})
+        "H": lambda v, t, tl_: pose(HE, v, t, braco_e=-150 * math.sin(math.pi * min(1, tl_ / 1.0)), antebraco_e=-15, dedos_e=HE.G.mao("aberta")),
+        "J": lambda v, t, tl_: pose(JU, v, t, braco_d=150 * math.sin(math.pi * min(1, tl_ / 1.0)), antebraco_d=15, dedos_d=JU.G.mao("aberta")),
+        "D": lambda v, t, tl_: pose(DA, v, t, braco_d=150 * math.sin(math.pi * min(1, tl_ / 1.0)), antebraco_d=15, braco_e=-150 * math.sin(math.pi * min(1, tl_ / 1.0)), antebraco_e=-15,
+                                    dedos_d=DA.G.mao("aberta"), dedos_e=DA.G.mao("aberta"))})
     for i, x in enumerate(trs):
         x.faz(tipo="pulo", t0=1.3 + 0.1 * i, dur=0.45, altura=0.25, bracos=50)
     return dict(placa="RUA_c", cam=cam(Pc, (-0.3, 6.6, 1.0), tl, d, 1.35, 1.6), atores=[ator(x, tl) for x in trs], palmas=(0.5, tl))
@@ -528,12 +529,12 @@ def R29b(tl, d):  # "no bairro inteiro": vista alta, todas as luzes apagam
 
 
 def Q30(tl, d):   # "Jubileu abriu um buraco gigantesco no quintal": recuo revelando a cratera enorme; ele sem graça
-    Pc = placa("QUI_b"); trj = tr(JU, Pc, (-2.6, -0.6, 0.0), "frente", 1, "preocupacao")
+    Pc = placa("QUI_b"); trj = tr(JU, Pc, (-1.6, -3.6, 0.0), "frente", 1, "preocupacao")
     trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(JU, v, t, braco_d=-120, antebraco_d=-120, mao_vista_d="palma", cabeca=-6 + 4 * math.sin(tl_ * 2)), ease=0.3)
     trj.rosto(0.0, "preocupacao").rosto(1.0, "convencido", None, {"sorriso": 0.2})
-    est = dict(placa="QUI_b", cam=cam(Pc, (0.3, 2.6, 0.3), tl, d, 1.7, 1.0, curva=saida), atores=[ator(trj, tl)],
+    est = dict(placa="QUI_b", cam=cam(Pc, (-1.2, -3.0, 0.6), tl, d, 1.8, 1.05, curva=saida), atores=[ator(trj, tl)],
                rotulo_tela=("6 m", "DE DIÂMETRO", 0.66, 0.30, (tl - 0.7) / 0.3))
-    chao(est, lambda cv, X: X.cratera((0.6, 3.2, 0.0), 3.0, 1.0))
+    chao(est, lambda cv, X: X.cratera((0.7, 0.6, 0.0), 2.4, 1.0))
     return est
 
 
@@ -629,7 +630,7 @@ def M36(tl, d):   # "uma enorme explosão": de costas, os três; a explosão ao 
         trj.faz(tipo="pulo", t0=te + 0.05, dur=0.35, altura=0.12, bracos=70)
         out.append(ator(trj, tl))
     est = dict(placa="RUA_c", cam=cam(Pc, (-0.3, 9.0, 2.5), tl, d, 1.25, 1.1, curva=saida), atores=out, tremida=(te, te + 0.8), tremida_forca=1.6,
-               explosao=(OW * 0.6, OH * 0.2, 170, tl - te + 0.1))
+               explosao=(OW * 0.6, OH * 0.22, 230, tl - te + 0.1))
     return est
 
 
@@ -1148,7 +1149,9 @@ def extras(cv, Pc, camr, est, tl, t):
             for st in est["atores"]:
                 x, y, u = cabeca_tela(Pc, camr, st); G5.celular(cv, x + 0.5 * u, y + 2.1 * u, u * 0.45, 0.2, vibra=1.0, t=t)
     if est.get("contador_altura") is not None:
-        h = est["contador_altura"]; GF.rotulo(cv, f"{h:.0f} m".replace(".", ","), "ALTITUDE", OW * 0.72, OH * 0.42, -1, k=min(1, h / 1.5))
+        h = est["contador_altura"]
+        if h > 0.3:
+            GF.rotulo(cv, f"{h:.0f} m".replace(".", ","), "ALTITUDE", OW * 0.72, OH * 0.42, -1, k=min(1, h / 1.5))
     if est.get("poeira_pouso"):
         t0, tl_ = est["poeira_pouso"]
         if tl_ > t0 - 0.1:

@@ -43,7 +43,7 @@ def receitas():
     qd = quarto("#f1e3c8", "#c9483f", "#f3e3b5", piso=("#a8774c", "#9a6a43", "#b5835a"))
     out["QD_a"] = rec("ep05_qd_a", "Quarto do Davi (geral).", "manha", {"pos": [-1.35, -1.75, 1.45], "alvo": [0.5, 1.1, 0.8], "lente_mm": 18}, qd, semente=53)
     out["QD_b"] = rec("ep05_qd_b", "Quarto do Davi (câmera baixa olhando para o teto).", "manha", {"pos": [-0.9, -1.5, 0.45], "alvo": [0.7, 1.2, 1.75], "lente_mm": 18}, qd, semente=53)
-    qui = [{"tipo": "terreno", "camada": "longe", "params": {"area": [-14, -10, 14, 8.2], "material": "grama", "cor": "#4f7a2e", "ondulacao": 0.08, "res": 70}},
+    qui = [{"tipo": "terreno", "camada": "longe", "params": {"area": [-14, -10, 14, 8.2], "material": "grama", "cor": "#4a6b30", "seca": 0.55, "ondulacao": 0.08, "res": 70}},
            {"tipo": "fachada_quadra", "camada": "longe", "params": {"y_fachada": 8.2, "lado": 1, "x0": -14.0, "x1": 14.0, "profundidade": 9.0,
                                                                     "estilos": {"residencial": 0.6, "sobrado": 0.4}, "nome": "casas_quintal"}},
            {"tipo": "arvore", "camada": "longe", "params": {"x": -5.5, "y": 5.0, "especie": "frondosa", "escala": 1.1}},
@@ -53,7 +53,7 @@ def receitas():
            {"tipo": "arbusto_vaso", "camada": "meio", "params": {"x": 4.6, "y": 1.2, "raio": 0.4}},
            {"tipo": "arvore", "camada": "meio", "params": {"x": -6.5, "y": -1.0, "especie": "frondosa", "escala": 0.8}},
            {"tipo": "arvore", "camada": "longe", "params": {"x": 1.5, "y": 7.2, "especie": "palmeira", "escala": 0.8}}]
-    out["QUI_a"] = rec("ep05_qui_a", "Quintal do Jubileu (altura do olho).", "manha", {"pos": [0.3, -6.0, 1.35], "alvo": [0.0, 6.0, 1.7], "lente_mm": 22}, qui, semente=54)
+    out["QUI_a"] = rec("ep05_qui_a", "Quintal do Jubileu (altura do olho).", "manha", {"pos": [0.3, -6.0, 1.35], "alvo": [0.0, 4.0, 1.2], "lente_mm": 22}, qui, semente=54)
     out["QUI_b"] = rec("ep05_qui_b", "Quintal do Jubileu (vista alta, para a cratera).", "manha", {"pos": [-1.5, -7.5, 6.5], "alvo": [0.0, 2.0, 0.0], "lente_mm": 22}, qui, semente=54)
     rua = R.carregar(REC / "e6_rua.json")
     for nome, preset, cam in (("RUA_a", "manha", {"pos": [-1.0, -3.0, 1.05], "alvo": [-0.3, 30.0, 1.7], "lente_mm": 24}),
