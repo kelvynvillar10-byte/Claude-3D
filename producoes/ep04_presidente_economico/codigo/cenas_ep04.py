@@ -60,6 +60,8 @@ def luz(est, Pc, t):
         pesos = dict(pesos); pesos["artificial"] = max(0.02, (1 - k) * fl) * 1.0; exp = 0.0
     elif h == "noite":
         exp = 0.0
+    elif "exp" not in est:   # dia: as salas internas pedem mais exposição (medido nos quadros de teste)
+        exp += {"REU_a": 0.45, "REU_b": 0.4, "COL": 0.6}.get(est.get("placa"), 0.0)
     if est.get("piscar_luz"):   # lâmpada piscando (luz acesa demais!)
         pesos = dict(pesos); pesos["artificial"] = pesos.get("artificial", 1.0) * (1.6 if int(t * 10) % 2 else 0.8)
     grade = dict(ET.GRADE); grade["exposicao"] = grade.get("exposicao", 0.0) + exp
@@ -102,7 +104,7 @@ def topo(P):
 # --- posições (mundo, m) por placa
 GAB_SENTADO = (0.0, 1.38, 0.0)
 REU_CAB = (0.0, 2.6, 0.0)
-REU_LADO = {"MA": ((-1.05, -0.8, 0.0), 1), "MB": ((1.05, -0.8, 0.0), -1), "MC": ((1.05, 1.6, 0.0), -1), "MA2": ((-1.05, 1.6, 0.0), 1)}
+REU_LADO = {"MA": ((-1.05, 0.4, 0.0), 1), "MB": ((1.05, 0.4, 0.0), -1), "MC": ((1.05, 1.6, 0.0), -1), "MA2": ((-1.05, 1.6, 0.0), 1)}
 COL_POD = (0.0, 2.55, 0.0)
 
 
@@ -118,7 +120,7 @@ def ministros_reu(Pc, tl, rosto="neutro", extra=None, abanar=0.0, mc_rosto=None)
                 p.update({"braco_d": -40 + 35 * math.sin(t * 9 + ph), "antebraco_d": -110, "dedos_d": P.G.mao("segurar")})
             p.update(extra or {}); return AE.parado(P, v, t, base=p)
         trj = tr(P, Pc, pos, "perfil", d, rosto=(mc_rosto if (nome == "MC" and mc_rosto) else rosto), base=base)
-        out.append(ator(trj, tl, item=("papel", "d") if abanar else None, suor=abanar))
+        out.append(ator(trj, tl, item=("papel", "d") if abanar else None, suor=abanar, prof_menos=1.4))
     return out
 
 
@@ -163,11 +165,11 @@ def J06(tl, d):   # "No primeiro dia de governo, ele reúne todos os ministros":
 
 
 def J07(tl, d):   # "e anuncia: Acabou a farra!": soco na mesa, os ministros pulam
-    Pc = placa("REU_b"); te = w("farra") - INI["J07"]
+    Pc = placa("REU_a"); te = w("farra") - INI["J07"]
     trj = tr(JU, Pc, REU_CAB, "tres_quartos", -1, "bravo")
     trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: ik(JU, v, t, {"d": (0.55, -1.5 + 0.35 * (1 - suave((tl_ - te + 0.25) / 0.2)))}, "punho", tronco=-12), ease=0.15)
     mins = ministros_reu(Pc, tl, "surpresa" if tl > te else "neutro", extra={"raiz": [0.0, PO.altura_sentado(MA) - 0.25 * max(0, math.sin(math.pi * min(1, max(0, (tl - te) / 0.3))))]})
-    return dict(placa="REU_b", cam=cam(Pc, (0.0, 0.5, 1.0), tl, d, 1.1, 1.3), atores=mins + [ator(trj, tl)], tremida=(te, te + 0.35))
+    return dict(placa="REU_a", cam=cam(Pc, (0.0, 1.5, 1.2), tl, d, 1.15, 1.35), atores=mins + [ator(trj, tl)], tremida=(te, te + 0.35))
 
 
 def J08(tl, d):   # "A partir de hoje, ninguém gasta um centavo sem minha autorização!": dedo em riste
@@ -194,7 +196,12 @@ def J10(tl, d):   # "o ar-condicionado dos prédios públicos": o ar para
 
 def J11(tl, d):   # "Segundo ele, se o brasileiro consegue trabalhar debaixo de": os ministros suando e se abanando
     Pc = placa("REU_a")
-    return dict(placa="REU_a", cam=cam(Pc, (0.0, -0.5, 1.0), tl, d, 1.25, 1.5), atores=ministros_reu(Pc, tl, "preocupacao", abanar=1.0))
+    return dict(placa="REU_a", cam=cam(Pc, (0.7, 1.0, 1.0), tl, d, 1.2, 1.35), atores=ministros_reu(Pc, tl, "preocupacao", abanar=1.0))
+
+
+def J11b(tl, d):  # "…consegue trabalhar debaixo de 38 graus": o Ministro Rui se abanando, suor escorrendo
+    Pc = placa("REU_a")
+    return dict(placa="REU_a", cam=cam(Pc, (-1.05, 0.4, 1.15), tl, d, 1.55, 1.8), atores=ministros_reu(Pc, tl + 1.7, "triste", abanar=1.0))
 
 
 def J12(tl, d):   # "38 graus": o termômetro sobe
@@ -231,7 +238,7 @@ def J16(tl, d):   # "Cancelou todas as passagens de avião"
 def _fila_onibus(Pc, tl, d):
     porta = V([3.2, 46.2, 0.0]); out = []
     for i, (P, t0) in enumerate(((MA, 0.0), (MB, 0.45), (MC, 0.9))):
-        ini = V([5.3, 42.2 - i * 1.3, 0.0]); dv = (porta - ini) / np.linalg.norm(porta - ini)
+        ini = V([4.0, 44.0 - i * 1.0, 0.0]); dv = (porta - ini) / np.linalg.norm(porta - ini)
         trj = tr(P, Pc, ini, "tres_quartos", -1, "triste")
         trj.faz(tipo="andar", t0=t0, dur=99, vista="tres_quartos", eixo_vet=dv, sentido=1, direcao=-1)
         st = ator(trj, tl, item=("marmita", "d"))
@@ -245,7 +252,7 @@ def _fila_onibus(Pc, tl, d):
 
 def J17(tl, d):   # "e determinou que os ministros viajassem de ônibus...": a fila de ternos entrando no ônibus
     Pc = placa("RUA")
-    return dict(placa="RUA", cam=cam(Pc, (3.6, 45.0, 1.4), tl, d, 1.15, 1.35), atores=_fila_onibus(Pc, tl, d), hora="dia", exp=0.1)
+    return dict(placa="RUA", cam=cam(Pc, (3.6, 44.4, 1.3), tl, d, 1.1, 1.3), atores=_fila_onibus(Pc, tl, d), hora="dia", exp=0.1)
 
 
 def J18(tl, d):   # "e levando marmita de casa.": close na marmita, cara triste
@@ -272,7 +279,7 @@ def J21(tl, d):   # "e proibiu os funcionários de imprimir documentos."
 def J22(tl, d):   # "Quem precisasse de alguma informação teria que decorar!": letras voando para a cabeça
     Pc = placa("REU_a")
     mins = ministros_reu(Pc, tl, "preocupacao", extra={"cabeca": 8 * math.sin(tl * 6)})
-    return dict(placa="REU_a", cam=cam(Pc, (-1.05, -0.8, 1.3), tl, d, 1.6, 2.1), atores=mins, letras=tl)
+    return dict(placa="REU_a", cam=cam(Pc, (-1.05, 0.4, 1.2), tl, d, 1.5, 1.85), atores=mins, letras=tl)
 
 
 def J23(tl, d):   # "Na economia, Julius teve uma ideia revolucionária:": a lâmpada acende
@@ -377,10 +384,10 @@ def J38(tl, d):   # "Um jornalista perguntou:": a Jandira com o microfone
 
 
 def J39(tl, d):   # "Presidente Julius, o senhor acredita…": close na jornalista
-    Pc = placa("COL"); jj = tr(JAN, Pc, (0.75, -0.2, 0.0), "perfil", -1, "desconfiada")
+    Pc = placa("COL"); jj = tr(JAN, Pc, (0.55, 0.7, 0.0), "perfil", -1, "desconfiada")
     jj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: dict(AE.parado(JAN, v, t), braco_d=-80, antebraco_d=-10, dedos_d=JAN.G.mao("segurar"), cabeca=5 * math.sin(tl_ * 4)), ease=0.2)
     jj.rosto(0.0, "desconfiada", None, {"abertura": 0.4})
-    return dict(placa="COL", cam=cam(Pc, (0.75, -0.2, 1.45), tl, d, 2.0, 2.4), atores=[ator(jj, tl, item=("microfone", "d"))])
+    return dict(placa="COL", cam=cam(Pc, (0.45, 0.9, 1.4), tl, d, 1.5, 1.75), atores=[ator(jj, tl, item=("microfone", "d"))])
 
 
 def J39b(tl, d):  # "…vão resolver os problemas do Brasil?": Julius ouve, pensativo
@@ -503,11 +510,11 @@ def J56(tl, d):   # cartela final
 
 # ---------------------------------------------------------------- planos extras (divisões para o ritmo de 1,5–2 s)
 def J08b(tl, d):  # "ninguém gasta um centavo sem minha autorização!": os ministros engolem seco
-    Pc = placa("REU_b"); k = (tl - (w("centavo") - INI["J08b"])) / 0.3
+    Pc = placa("REU_a"); k = (tl - (w("centavo") - INI["J08b"])) / 0.3
     mins = ministros_reu(Pc, tl, "medo", extra={"cabeca": -6 + 4 * math.sin(tl * 7)})
-    trj = tr(JU, Pc, REU_CAB, "tres_quartos", -1, "bravo")
+    trj = tr(JU, Pc, REU_CAB, "frente", 1, "bravo")
     trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: dict(AE.parado(JU, v, t), braco_d=70 + 8 * math.sin(tl_ * 8), antebraco_d=-50, dedos_d=JU.G.mao("apontar")), ease=0.2)
-    return dict(placa="REU_b", cam=cam(Pc, (-0.4, -0.2, 1.0), tl, d, 1.3, 1.55), atores=mins + [ator(trj, tl)], rotulo_tela=("R$ 0,01", "NEM UM CENTAVO", 0.7, 0.28, k))
+    return dict(placa="REU_a", cam=cam(Pc, (0.0, 1.2, 1.15), tl, d, 1.15, 1.3), atores=mins + [ator(trj, tl)], rotulo_tela=("R$ 0,01", "NEM UM CENTAVO", 0.7, 0.2, k))
 
 
 def J14b(tl, d):  # "…gastava milhões com viagens oficiais.": aviões cheios de dinheiro passando
@@ -577,7 +584,7 @@ def _c(pal, t_aprox, ant=0.1):
 def _planos():
     L = [("J01", 0.0, J01, None), ("J02", _c("Imagine", 2.6), J02, "chicote"), ("J03", _c("Julius", 4.7), J03, "corte"), ("J04", _c("economiza", 6.0), J04, "flash"),
          ("J05", _c("acabou", 7.7), J05, "corte"), ("J05b", _c("presidente", 8.9), corte("J05", J05, "J05b", 1.3), "corte"), ("J06", _c("No", 10.4), J06, "chicote"), ("J06b", _c("reúne", 12.1), corte("J06", J06, "J06b", 1.35), "corte"), ("J07", _c("anuncia", 13.6), J07, "corte"), ("J08", _c("A", 15.4), J08, "corte"), ("J08b", _c("ninguém", 16.7), J08b, "corte"),
-         ("J09", _c("Sua", 19.2), J09, "chicote"), ("J10", _c("ar-condicionado", 21.6), J10, "corte"), ("J11", _c("Segundo", 23.3), J11, "corte"), ("J11b", _c("consegue", 25.1), corte("J11", J11, "J11b", 1.4), "corte"), ("J12", _c("38", 26.4), J12, "corte"),
+         ("J09", _c("Sua", 19.2), J09, "chicote"), ("J10", _c("ar-condicionado", 21.6), J10, "corte"), ("J11", _c("Segundo", 23.3), J11, "corte"), ("J11b", _c("consegue", 25.1), J11b, "corte"), ("J12", _c("38", 26.4), J12, "corte"),
          ("J13", _c("ministro", 27.7), J13, "corte"), ("J14", _c("Depois", 29.8), J14, "chicote"), ("J14b", _c("milhões", 32.1, 0.25), J14b, "corte"), ("J15", _c("Julius", 34.6), J15, "corte"), ("J16", _c("Cancelou", 36.3), J16, "flash"),
          ("J17", _c("e", 38.2), J17, "chicote"), ("J17b", _c("viajassem", 39.6), corte("J17", J17, "J17b", 1.3), "corte"), ("J18", _c("levando", 41.6), J18, "corte"), ("J19", _c("Mas", 43.1), J19, "corte"), ("J20", _c("Ele", 45.1), J20, "chicote"), ("J20b", _c("Palácio", 47.1), corte("J20", J20, "J20b", 1.5), "corte"),
          ("J21", _c("proibiu", 48.4), J21, "flash"), ("J22", _c("Quem", 50.7), J22, "corte"), ("J22b", _c("teria", 52.4), corte("J22", J22, "J22b", 1.3), "corte"), ("J23", _c("Na", 54.1), J23, "chicote"), ("J23b", _c("revolucionária", 56.2), corte("J23", J23, "J23b", 1.3), "corte"), ("J24", _c("criou", 57.2), J24, "flash"),
@@ -710,12 +717,17 @@ def desenhar_ator(cv, st, x, y, tam, t):
 def cena_canvas(Pc, est, t):
     atores = [(st, *proj_ator(Pc, st)) for st in est.get("atores", [])]
     atores.sort(key=lambda r: -r[1][2])
+    # ministros sentados (prof_menos) junto com quem está em pé atrás da mesa: os sentados vão numa camada por cima
+    # (desenhar_sobre) e o teste de profundidade fica só com os outros — a mesa volta a cobrir as pernas do Julius
+    sobre = [r for r in atores if r[0].get("prof_menos")] if any(not r[0].get("prof_menos") for r in atores) else []
+    est["_sobre"] = sobre
+    base = [r for r in atores if r not in sobre]
 
     def desenhar(cv, proj):
-        for st, pe, tp in atores:
+        for st, pe, tp in base:
             x, y, _ = proj(*pe); _, yt, _ = proj(*tp)
             desenhar_ator(cv, st, x, y, y - yt, t)
-    perto = min((r[1][2] for r in atores), default=None)
+    perto = min((r[1][2] - r[0].get("prof_menos", 0.0) for r in base), default=None)   # sentado na cadeira: o encosto não cobre o corpo
     return desenhar, perto, atores
 
 
@@ -811,7 +823,10 @@ def quadro(n):
             _, rosto_y, _ = cabeca_tela(Pc, camr, st0)
         img = np.ascontiguousarray(AT.compor(Pc, camr, **kw))
         s = skia.Surface(OW, OH); cv = s.getCanvas(); cv.drawImage(GF.skimg(img), 0, 0)
-        sombras(cv, Pc, camr, est); extras(cv, Pc, camr, est, tl, t)
+        sombras(cv, Pc, camr, est)
+        for st, pe, tp in est.get("_sobre", []):
+            x, y = AT.tela(Pc, camr, pe); _, yt = AT.tela(Pc, camr, tp); desenhar_ator(cv, st, x, y, y - yt, t)
+        extras(cv, Pc, camr, est, tl, t)
         if est.get("relampago") is not None and 0.5 < est["relampago"] < 0.62:
             cv.drawRect(skia.Rect.MakeWH(OW, OH), GF.pt(0xFFFFFFFF, 0.7))
         img = GF.snap(s)
