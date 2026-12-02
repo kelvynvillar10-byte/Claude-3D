@@ -89,8 +89,24 @@ ffmpeg -i producoes/ep05_superpoderes/_cache/video_sem_audio.mp4 -i producoes/ep
 .venv/bin/python producoes/ep05_superpoderes/codigo/qa_ep05.py producoes/ep05_superpoderes/export/MC_ep05_superpoderes_v1.mp4
 ```
 
-## QA
-Ver `saida/qa_relatorio.json` e a seção "Resultado do QA" abaixo.
+## QA (`saida/qa_relatorio.json`) — 16/17
+| Verificação | Resultado medido |
+|---|---|
+| Formato | 1080×1920 · 30 qps · H.264 + AAC |
+| **Duração** | **FALHA: 131,5 s** (narração de 129,2 s + cartela final); a diretriz pede 60–120 s |
+| Ritmo | 75 planos · mediana 1,67 s · 34 cortes/min · 3 planos acima de 3 s (a mensagem, a frase final e a cartela) |
+| Movimento dos personagens | 97 % dos quadros com ação visível; plano com menos ação: 56 % |
+| Câmera | em movimento em 100 % dos quadros |
+| Mapa fala → imagem | 61 palavras-chave no plano certo |
+| Cotovelos | 10.494 braços verificados, 0 invertidos |
+| Rig do Heitor v2.2 | intacto (o elenco usa cópias) |
+| Pés | 0,00 mm de deslize no ciclo |
+| Loudness | −14,0 LUFS · pico −1,5 dBTP |
+| Números na tela | 8 rótulos grandes |
+| Legendas | 136 blocos · média 2,5 palavras · máx. 3 · amarelo em 39 % |
+| Identidade | marca d'água "MODO CURIOSO"; estampa/patch "Modo Curioso" em todo o elenco |
+| Cabeça | sem aceno contínuo (ângulo médio 2,3°) |
+| Final | cartela PARTE 2 / SEGUE AÍ! |
 
 ## Limitações (honestas)
 1. **Duração de 131,5 s**, acima do formato principal de 1 a 2 min. A narração tem 129,2 s de fala, e a regra é não acelerar nem cortar informação. Para caber em 120 s, o roteiro precisaria perder cerca de 12 s, por exemplo a frase "Em poucos minutos, os três perceberam…" e a recapitulação "Heitor controlava… Davi podia voar". Fica para você decidir.
