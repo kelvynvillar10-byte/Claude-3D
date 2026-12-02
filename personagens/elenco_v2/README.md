@@ -1,4 +1,4 @@
-# Elenco v2 e atuação natural (PROPOSTA, 02/12/2026)
+# Elenco v2.1 e atuação natural (PROPOSTA, 02/12/2026)
 
 **Status:** proposta aguardando a aprovação do diretor. Nada daqui entra em vídeo antes disso.
 
@@ -8,6 +8,7 @@
 - "Mostre os músculos de cada personagem também, sem ser muito extravagante."
 - "Quero bem parecido com a referência. O que pode mudar um pouco são essas marcas de músculos. Mas terei as minhas ideias de criação de vídeos."
 - "Fazer os braços e pernas mais grossos, como se fossem mais fortes."
+- "Aumentou muito o pescoço e o ombro está passando a camiseta. Faça bem detalhado, bem parecido com as referências: os olhos, os cabelos, o nariz, a cabeça, as expressões; os efeitos, a luminosidade, o brilho."
 
 Regra seguida: o **estilo** fica parecido com o das referências (proporção, corpo e jeito de se mexer). Personagens, rostos, cores, cenários e marca continuam do Modo Curioso. Não copiamos personagem, arte nem cena de outro criador.
 
@@ -53,6 +54,60 @@ Folhas de modelo:
 - A intensidade se ajusta em `elenco.py`, em `MUSCULO = {"volume": 0.16, "linha": 0.55}`. As larguras ficam em `modelos.json`.
 - A estampa "Modo Curioso" ocupa 56 % da largura do peito, dentro da faixa de 50–60 % da ID-002.
 
+## 2b. v2.1: pescoço, ombro e rosto no estilo das referências (`estilo_ref.py`)
+**Pescoço e ombro:**
+- O pescoço visível caiu de cerca de 0,4 para 0,1–0,15 cabeça, como nas referências. Os ombros subiram 0,2 H, e o vilão 0,15 H. A altura total não mudou.
+- O braço agora começa mais abaixo, dentro da manga, e a manga ficou da largura do braço. A ponta do braço não sai mais por cima da camiseta.
+
+**Rosto:** o que foi visto nos closes das referências (por exemplo `snaptik_7708013848229334280_v3.mp4`, 12 s e 54 s) e foi seguido como estilo:
+- cabeça redonda, mais cheia embaixo, sem contorno preto;
+- pele com degradê suave, sombra embaixo do queixo e do cabelo, brilho suave no lado da luz;
+- olhos: pontinho escuro com brilho branco; no susto, olho branco redondo com pupila pequena; na pálpebra pesada, linha, dobra e olheira;
+- sobrancelha grossa, curta e arredondada, desenhada por cima da franja;
+- nariz: tracinho curvo pequeno;
+- boca pequena; orelha pequena na altura dos olhos;
+- cabelo em bloco com sombra suave e um arco de brilho no alto.
+
+O que continua do Modo Curioso:
+- o corte de cada personagem (Heitor liso com franja lateral, Jubileu crespo, Davi espetado, vilão de capacete);
+- as cores e a estampa "Modo Curioso".
+
+Não copiamos o rosto, o cabelo nem a roupa de nenhum personagem das referências.
+
+**Corpo:**
+- O contorno ficou quase invisível: opacidade 0,22 e 80 % da espessura.
+- As sombras ganharam borda suave, que dá aspecto de volume.
+
+Ajustes em `ESTILO` (`estilo_ref.py`). Com `ROSTO=rig`, volta o rosto anterior.
+
+Folhas:
+- `folhas/folha_expressoes_{heitor,jubileu,davi}.png`: closes com 10 expressões;
+- as folhas de vistas, de poses e de comparação foram refeitas.
+
+## 2c. Luz e brilho como nas referências (`LUZ=ref`, no `cenas_ep06.py`)
+Medido em 48 quadros de 8 referências recentes, contra 24 quadros do EP06 entregue:
+
+| | Referências | EP06 entregue | EP06 com `LUZ=ref` (5 quadros de teste) |
+|---|---|---|---|
+| Luma média | 0,43 | 0,24 | 0,27 |
+| Saturação média | 0,36 | 0,45 | 0,38 |
+| Halo em volta das luzes (indicador de bloom) | 0,086 | 0,043 | 0,106 |
+| Vinheta (cantos/centro) | 0,65 | 0,61 | 0,70 |
+
+O modo `LUZ=ref` muda quatro coisas:
+- **bloom** mais forte e mais largo: 0,70 a partir de 0,70, contra 0,20 a partir de 1,0;
+- **saturação** 14 % menor;
+- **exposição** +0,5;
+- **cenas escuras** com mais +0,3.
+
+Limitações da medida:
+- O EP06 se passa quase todo à noite, com céu roxo, então a luma continua abaixo da das referências. Abrir mais apagaria o clima da história. O EP05, de dia, já mede 0,41.
+- O halo é um indicador grosseiro, porque as legendas brancas também entram nele. Mudar o bloom de 0,8 para 0,7 não alterou o número. Ele serve só para comparar a ordem de grandeza.
+
+Quadros antes e depois:
+- `teste/luz_antes_depois_planos.jpg` e `teste/luz_antes_depois_espiral.jpg`;
+- em cada par, a esquerda é o rosto e a luz anteriores e a direita é o v2.1 com `LUZ=ref`.
+
 ## 3. Atuação natural (`atuacao_natural.py`), no lugar da tabela MOV
 As referências animam pose a pose (`docs/MANUAL_ANIMACAO.md`, 2.1 e 2.4):
 - o personagem troca de pose numa batida da fala;
@@ -93,7 +148,8 @@ Como fica no código:
 
 ## Como testar
 ```
-ELENCO=v2 ATUACAO=natural .venv/bin/python producoes/ep06_superpoderes_parte2/codigo/cenas_ep06.py --seg saida.mp4 --de 330 --ate 810
+ELENCO=v2 ATUACAO=natural LUZ=ref .venv/bin/python producoes/ep06_superpoderes_parte2/codigo/cenas_ep06.py --seg saida.mp4 --de 330 --ate 810
+ELENCO=v2 ATUACAO=natural LUZ=ref .venv/bin/python producoes/ep06_superpoderes_parte2/codigo/cenas_ep06.py --png pasta --quadros 160,1200
 .venv/bin/python personagens/elenco_v2/folhas.py
 ```
 Sem as variáveis `ELENCO` e `ATUACAO`, o EP06 continua como foi entregue.

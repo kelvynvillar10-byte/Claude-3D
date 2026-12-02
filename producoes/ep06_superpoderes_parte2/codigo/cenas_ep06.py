@@ -97,7 +97,24 @@ def luz(est, Pc, t):
         if ce:
             pesos["ceu"] = (max(0.03, 1.0 - 0.95 * ce), "#3a1a5a"); pesos["sol"] = pesos.get("sol", 1.0) * (1 - ce) if not isinstance(pesos.get("sol"), tuple) else pesos["sol"]
     grade = dict(ET.GRADE); grade["exposicao"] = grade.get("exposicao", 0.0) + exp
+    if LUZ_REF:
+        grade = luz_ref(grade, h)
     return pesos, grade
+
+
+# LUZ=ref (PROPOSTA, 02/12/2026): luz e brilho medidos nas referências (luma 0,43, saturação 0,36, halo do bloom 0,086;
+# EP06 entregue: 0,24 / 0,45 / 0,043). Mais bloom (halo maior em volta das luzes), um pouco menos de saturação e as
+# cenas escuras menos fechadas. Sem a variável, o EP06 fica como foi entregue.
+LUZ_REF = os.environ.get("LUZ") == "ref"
+REF = {"bloom": 0.7, "bloom_limiar": 0.7, "saturacao_fator": 0.86, "exposicao_extra": 0.5, "abre_escuro": 0.3}
+
+
+def luz_ref(grade, hora):
+    g = dict(grade)
+    g["bloom"] = REF["bloom"]; g["bloom_limiar"] = REF["bloom_limiar"]
+    g["saturacao"] = g.get("saturacao", 1.0) * REF["saturacao_fator"]
+    g["exposicao"] = g["exposicao"] + REF["exposicao_extra"] + (REF["abre_escuro"] if hora in ("escuro", "apagado", "apagando") else 0.0)
+    return g
 
 
 # ======================================================================= atores

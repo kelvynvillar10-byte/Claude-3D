@@ -19,7 +19,7 @@ def txt(c, s, x, y, f=FS, cor=TXT, centro=True):
 
 def comparacao():
     W, Hh = 4400, 2100; s = skia.Surface(W, Hh); c = s.getCanvas(); c.clear(FUNDO)
-    txt(c, "Elenco v2 (PROPOSTA): mais altos (5,4–6,6 cabeças, como nas referências) e músculos discretos — atual × v2, mesma escala", 60, 70, F, centro=False)
+    txt(c, "Elenco v2.1 (PROPOSTA): mais altos (5,4–6,6 cabeças), mais fortes, rosto e acabamento no estilo das referências — atual × v2.1, mesma escala", 60, 70, F, centro=False)
     chao = 1930; m = 1500 / 1.95
     pares = [("Heitor", RC.heitor_forte(), 1.40, EL.carregar("heitor"), "alegria"),
              ("Jubileu", RC.carregar("jubileu"), 1.32, EL.carregar("jubileu"), "alegria"),
@@ -42,7 +42,7 @@ def comparacao():
 def vistas(nome, rosto="neutro"):
     P = EL.carregar(nome); H = P.H
     W, Hh = 3800, 1900; s = skia.Surface(W, Hh); c = s.getCanvas(); c.clear(FUNDO)
-    txt(c, f"{P.nome.upper()} v2 — vistas (PROPOSTA)", 60, 70, F, centro=False)
+    txt(c, f"{P.nome.upper()} v2.1 — vistas (PROPOSTA)", 60, 70, F, centro=False)
     chao = 1760; alt = 1550
     vs = [("frente", 1), ("tres_quartos", 1), ("perfil", 1), ("costas", 1), ("tres_quartos", -1), ("perfil", -1)]
     for i, (v, d) in enumerate(vs):
@@ -55,7 +55,7 @@ def poses(nome):
     """Poses comuns das referências: braços para cima (espreguiçar), mão na cabeça, braço flexionado (força), apontar."""
     P = EL.carregar(nome); H, G = P.H, P.G
     W, Hh = 3000, 1900; s = skia.Surface(W, Hh); c = s.getCanvas(); c.clear(FUNDO)
-    txt(c, f"{P.nome.upper()} v2 — poses de teste", 60, 70, F, centro=False)
+    txt(c, f"{P.nome.upper()} v2.1 — poses de teste", 60, 70, F, centro=False)
     chao = 1780; alt = 1400; hH = P.altura_H
     lista = []
     sx = lambda v, l: -G.lado_tela(v, l)          # x de tela (H) para o lado de fora desse braço
@@ -79,8 +79,28 @@ def poses(nome):
     s.makeImageSnapshot().save(str(OUT / f"folha_poses_{nome}.png"), skia.kPNG)
 
 
+def expressoes(nome, lista=None):
+    """Closes do rosto (busto) com as expressões, como os closes de reação das referências."""
+    P = EL.carregar(nome); H = P.H
+    lista = lista or ["neutro", "alegria", "surpresa", "medo", "bravo", "preocupacao", "triste", "pensativo", "sonolento", "convencido"]
+    lista = [r for r in lista if r in H.EXPRESSOES]
+    cols = 5; lin = (len(lista) + cols - 1) // cols
+    W, Hh = 3000, 140 + lin * 820; s = skia.Surface(W, Hh); c = s.getCanvas(); c.clear(0xFFB8C6D4)
+    txt(c, f"{P.nome.upper()} v2.1 — expressões (PROPOSTA, estilo das referências)", 60, 80, F, centro=False)
+    alt = 2300                                              # escala de close: só cabeça e ombros aparecem
+    for i, r in enumerate(lista):
+        cx = 300 + (i % cols) * 600; top = 140 + (i // cols) * 820
+        c.save(); c.clipRect(skia.Rect.MakeXYWH(cx - 290, top, 580, 760))
+        u = alt / P.altura_H
+        H.desenhar(c, cx, top + 50 + alt, alt, vista="tres_quartos" if i % 2 else "frente", rosto=r)
+        c.restore(); txt(c, r, cx, top + 800)
+    s.makeImageSnapshot().save(str(OUT / f"folha_expressoes_{nome}.png"), skia.kPNG)
+
+
 if __name__ == "__main__":
     comparacao()
+    for n in ("heitor", "jubileu", "davi"):
+        expressoes(n)
     for n in ("heitor", "jubileu", "davi"):
         vistas(n)
     vistas("vilao", "sorriso_mau")

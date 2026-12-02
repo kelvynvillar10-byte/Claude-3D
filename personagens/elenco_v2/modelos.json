@@ -1,5 +1,5 @@
 {
- "_nota": "ELENCO v2 — PROPOSTA (02/12/2026). Pedido do diretor: personagens mais altos e bem parecidos com as referências (proporção medida: 5,5–6 cabeças em pé, de frente), músculos discretos, movimento natural. Nenhum rig aprovado é alterado: tudo carrega cópias (rig adulto v1.1, derivado do Heitor v2.2). Atualização (02/12/2026): braços e pernas ~55 % (braços) e ~45 % (pernas) mais grossos, a pedido do diretor (\"como se fossem mais fortes\").",
+ "_nota": "ELENCO v2 — PROPOSTA (02/12/2026). Pedido do diretor: personagens mais altos e bem parecidos com as referências (proporção medida: 5,5–6 cabeças em pé, de frente), músculos discretos, movimento natural. Nenhum rig aprovado é alterado: tudo carrega cópias (rig adulto v1.1, derivado do Heitor v2.2). Atualização (02/12/2026): braços e pernas ~55 % (braços) e ~45 % (pernas) mais grossos, a pedido do diretor (\"como se fossem mais fortes\"). v2.1 (02/12/2026): pescoço curto (ombros 0,2 H mais altos) e manga que cobre o ombro.",
  "heitor_v2e": {
   "nome": "Heitor",
   "cabelo": "heitor",
@@ -19,14 +19,14 @@
    "queixo": 4.6,
    "pescoco": 4.52,
    "largura_cabeca": 0.92,
-   "ombro": 4.25,
+   "ombro": 4.45,
    "largura_ombros": 1.0,
    "barra_camisa": 2.951,
    "quadril_junta": 2.901,
    "joelho": 1.551,
    "tornozelo": 0.25,
    "chao": 0.0,
-   "ombro_braco": 4.15
+   "ombro_braco": 4.35
   },
   "ossos_H": {
    "braco": 0.98,
@@ -52,7 +52,7 @@
     0.075,
     0.2
    ],
-   "pescoco_largura": 0.1,
+   "pescoco_largura": 0.125,
    "ombro": 0.57,
    "cintura": 0.44,
    "barra": 0.44,
@@ -76,13 +76,13 @@
     0.31
    ],
    "escala_mao": 1.4,
-   "pescoco_baixo": 0.3,
+   "pescoco_baixo": 0.06,
    "braco_ang": 3.0,
    "escala_pe": 1.3
   },
   "crianca": true,
   "manga_barra": {
-   "manga_r": 0.271,
+   "manga_r": 0.209,
    "barra": 0.264
   }
  },
@@ -126,14 +126,14 @@
    "queixo": 4.4,
    "pescoco": 4.32,
    "largura_cabeca": 0.92,
-   "ombro": 4.05,
+   "ombro": 4.25,
    "largura_ombros": 1.0,
    "barra_camisa": 2.846,
    "quadril_junta": 2.796,
    "joelho": 1.496,
    "tornozelo": 0.25,
    "chao": 0.0,
-   "ombro_braco": 3.95
+   "ombro_braco": 4.15
   },
   "ossos_H": {
    "braco": 0.945,
@@ -159,7 +159,7 @@
     0.075,
     0.2
    ],
-   "pescoco_largura": 0.1,
+   "pescoco_largura": 0.125,
    "ombro": 0.61,
    "cintura": 0.48,
    "barra": 0.48,
@@ -183,12 +183,12 @@
     0.34
    ],
    "escala_mao": 1.4,
-   "pescoco_baixo": 0.3,
+   "pescoco_baixo": 0.06,
    "braco_ang": 3.0,
    "escala_pe": 1.3
   },
   "manga_barra": {
-   "manga_r": 0.31,
+   "manga_r": 0.238,
    "barra": 0.289
   }
  },
@@ -232,14 +232,14 @@
    "queixo": 4.8,
    "pescoco": 4.72,
    "largura_cabeca": 0.92,
-   "ombro": 4.45,
+   "ombro": 4.65,
    "largura_ombros": 1.0,
    "barra_camisa": 3.057,
    "quadril_junta": 3.007,
    "joelho": 1.607,
    "tornozelo": 0.25,
    "chao": 0.0,
-   "ombro_braco": 4.35
+   "ombro_braco": 4.55
   },
   "ossos_H": {
    "braco": 1.015,
@@ -265,7 +265,7 @@
     0.075,
     0.2
    ],
-   "pescoco_largura": 0.1,
+   "pescoco_largura": 0.125,
    "ombro": 0.55,
    "cintura": 0.42,
    "barra": 0.42,
@@ -289,12 +289,12 @@
     0.287
    ],
    "escala_mao": 1.4,
-   "pescoco_baixo": 0.3,
+   "pescoco_baixo": 0.06,
    "braco_ang": 3.0,
    "escala_pe": 1.3
   },
   "manga_barra": {
-   "manga_r": 0.252,
+   "manga_r": 0.194,
    "barra": 0.244
   }
  },
@@ -345,14 +345,14 @@
    "queixo": 5.6,
    "pescoco": 5.52,
    "largura_cabeca": 0.92,
-   "ombro": 5.22,
+   "ombro": 5.37,
    "largura_ombros": 1.0,
    "barra_camisa": 3.498,
    "quadril_junta": 3.448,
    "joelho": 1.848,
    "tornozelo": 0.25,
    "chao": 0.0,
-   "ombro_braco": 5.12
+   "ombro_braco": 5.27
   },
   "ossos_H": {
    "braco": 1.155,
@@ -396,8 +396,8 @@
    ],
    "estampa_y": 0.5,
    "escala_mao": 1.55,
-   "pescoco_largura": 0.15,
-   "pescoco_baixo": 0.33,
+   "pescoco_largura": 0.17,
+   "pescoco_baixo": 0.2,
    "braco_ang": 3.0,
    "escala_pe": 1.2
   },

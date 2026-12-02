@@ -20,7 +20,7 @@ Uso:
     HE = EL.carregar("heitor")      # .H (rig), .A (animação), .G (gestos), .altura_H, .altura_m
     HE.H.desenhar(canvas, x_pe, y_pe, altura_px, vista="frente", direcao=1, pose=None, rosto="alegria")
 """
-import json, sys
+import json, os, sys
 from pathlib import Path
 import skia
 
@@ -76,7 +76,7 @@ def _musculos(P):
     def reg(p, k):
         tipo[id(p)] = (k, p); return p
 
-    H.forma_braco = lambda: reg(_forma(H.OSS["braco"], lb[0], lb[1], [(0.18, v * 1.1, 0), (0.55, v * 1.2, 1), (0.5, v * 0.6, -1)], topo=0.06), "braco")
+    H.forma_braco = lambda: reg(_forma(H.OSS["braco"], lb[0], lb[1], [(0.18, v * 1.1, 0), (0.55, v * 1.2, 1), (0.5, v * 0.6, -1)], topo=0.13), "braco")
     H.forma_antebraco = lambda: reg(_forma(H.OSS["antebraco"] + 0.02, la[0], la[1], [(0.22, v * 1.5, 0)]), "antebraco")
     H.forma_coxa = lambda: reg(_forma(H.OSS["coxa"] + 0.04, lc[0], lc[1], [(0.35, v * 0.8, 1), (0.45, v * 0.5, -1)]), "coxa")
     H.forma_canela = lambda: reg(_forma(H.OSS["canela"] - 0.02, lk[0], lk[1], [(0.28, v * 1.4, -1)], topo=-0.04), "canela")
@@ -137,6 +137,8 @@ def _escalas(P):
 
 
 _CACHE = {}
+# v2.1: rosto e acabamento no estilo das referências (estilo_ref.py). ROSTO=rig volta ao rosto do rig.
+ROSTO_REF = os.environ.get("ROSTO", "ref") != "rig"
 
 
 def carregar(nome):
@@ -150,6 +152,9 @@ def carregar(nome):
         P = RC.carregar(chave)
     _musculos(P)
     _escalas(P)
+    if ROSTO_REF:
+        import estilo_ref
+        estilo_ref.aplicar(P, esp.get("cabelo"))
     P.altura_m = esp.get("altura_m", 1.5)
     _CACHE[chave] = P
     return P
