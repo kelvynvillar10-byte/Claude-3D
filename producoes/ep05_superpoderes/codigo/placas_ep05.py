@@ -37,25 +37,28 @@ def receitas():
     out = {}
     qh = quarto("#cfe0e6", "#5b8fd0", "#f0d9a8", extra=[{"tipo": "carrinho", "camada": "perto", "params": {"x": -0.9, "y": 0.5, "giro_graus": 35}}])
     out["QH_a"] = rec("ep05_qh_a", "Quarto do Heitor (geral, da porta).", "manha", {"pos": [-1.35, -1.75, 1.5], "alvo": [0.55, 1.1, 0.75], "lente_mm": 18}, qh)
-    out["QH_b"] = rec("ep05_qh_b", "Quarto do Heitor (cama e criado-mudo, plano médio).", "manha", {"pos": [-0.55, 0.1, 1.05], "alvo": [0.55, 1.5, 0.75], "lente_mm": 24}, qh)
+    out["QH_b"] = rec("ep05_qh_b", "Quarto do Heitor (cama e criado-mudo, plano médio).", "manha", {"pos": [-1.0, -0.6, 1.1], "alvo": [0.2, 1.45, 0.8], "lente_mm": 26}, qh)
     qj = quarto("#e8dcc0", "#5f8f4a", "#c9d6a8", piso=("#8c6a48", "#7d5d3e", "#9a7652"))
     out["QJ"] = rec("ep05_qj", "Quarto do Jubileu (geral).", "manha", {"pos": [-1.35, -1.75, 1.45], "alvo": [0.5, 1.1, 0.7], "lente_mm": 18}, qj, semente=52)
     qd = quarto("#f1e3c8", "#c9483f", "#f3e3b5", piso=("#a8774c", "#9a6a43", "#b5835a"))
     out["QD_a"] = rec("ep05_qd_a", "Quarto do Davi (geral).", "manha", {"pos": [-1.35, -1.75, 1.45], "alvo": [0.5, 1.1, 0.8], "lente_mm": 18}, qd, semente=53)
     out["QD_b"] = rec("ep05_qd_b", "Quarto do Davi (câmera baixa olhando para o teto).", "manha", {"pos": [-0.9, -1.5, 0.45], "alvo": [0.7, 1.2, 1.75], "lente_mm": 18}, qd, semente=53)
-    qui = [{"tipo": "terreno", "camada": "longe", "params": {"area": [-14, -10, 14, 8.2], "material": "grama", "cor": "#5c8a34", "ondulacao": 0.05, "res": 70}},
+    qui = [{"tipo": "terreno", "camada": "longe", "params": {"area": [-14, -10, 14, 8.2], "material": "grama", "cor": "#4f7a2e", "ondulacao": 0.08, "res": 70}},
            {"tipo": "fachada_quadra", "camada": "longe", "params": {"y_fachada": 8.2, "lado": 1, "x0": -14.0, "x1": 14.0, "profundidade": 9.0,
                                                                     "estilos": {"residencial": 0.6, "sobrado": 0.4}, "nome": "casas_quintal"}},
            {"tipo": "arvore", "camada": "longe", "params": {"x": -5.5, "y": 5.0, "especie": "frondosa", "escala": 1.1}},
            {"tipo": "arvore", "camada": "longe", "params": {"x": 6.0, "y": 6.0, "especie": "ipe", "escala": 0.9}},
            {"tipo": "arbusto_vaso", "camada": "meio", "params": {"x": -2.8, "y": 3.2, "raio": 0.5}},
-           {"tipo": "banco", "camada": "meio", "params": {"x": 3.2, "y": 3.6, "comprimento": 1.6}}]
-    out["QUI_a"] = rec("ep05_qui_a", "Quintal do Jubileu (altura do olho).", "manha", {"pos": [0.3, -6.0, 1.35], "alvo": [0.0, 4.0, 0.9], "lente_mm": 22}, qui, semente=54)
+           {"tipo": "banco", "camada": "meio", "params": {"x": 3.2, "y": 3.6, "comprimento": 1.6}},
+           {"tipo": "arbusto_vaso", "camada": "meio", "params": {"x": 4.6, "y": 1.2, "raio": 0.4}},
+           {"tipo": "arvore", "camada": "meio", "params": {"x": -6.5, "y": -1.0, "especie": "frondosa", "escala": 0.8}},
+           {"tipo": "arvore", "camada": "longe", "params": {"x": 1.5, "y": 7.2, "especie": "palmeira", "escala": 0.8}}]
+    out["QUI_a"] = rec("ep05_qui_a", "Quintal do Jubileu (altura do olho).", "manha", {"pos": [0.3, -6.0, 1.35], "alvo": [0.0, 6.0, 1.7], "lente_mm": 22}, qui, semente=54)
     out["QUI_b"] = rec("ep05_qui_b", "Quintal do Jubileu (vista alta, para a cratera).", "manha", {"pos": [-1.5, -7.5, 6.5], "alvo": [0.0, 2.0, 0.0], "lente_mm": 22}, qui, semente=54)
     rua = R.carregar(REC / "e6_rua.json")
-    for nome, preset, cam in (("RUA_a", "manha", {"pos": [1.2, -4.0, 1.0], "alvo": [0.6, 30.0, 1.6], "lente_mm": 26}),
+    for nome, preset, cam in (("RUA_a", "manha", {"pos": [-1.0, -3.0, 1.05], "alvo": [-0.3, 30.0, 1.7], "lente_mm": 24}),
                               ("RUA_alta", "manha", {"pos": [-2.5, -6.0, 10.5], "alvo": [0.5, 28.0, 1.0], "lente_mm": 24}),
-                              ("RUA_c", "crepusculo", {"pos": [1.2, -4.0, 1.0], "alvo": [0.6, 30.0, 1.6], "lente_mm": 26}),
+                              ("RUA_c", "crepusculo", {"pos": [-1.0, -3.0, 1.05], "alvo": [-0.3, 30.0, 1.7], "lente_mm": 24}),
                               ("RUA_calta", "crepusculo", {"pos": [-2.5, -6.0, 10.5], "alvo": [0.5, 28.0, 1.0], "lente_mm": 24})):
         r = copy.deepcopy(rua); r["camera"] = cam; r["luz"] = dict(r["luz"], preset=preset); r["nome"] = f"ep05_{nome.lower()}"
         out[nome] = r
@@ -66,7 +69,7 @@ def receitas():
                                                                             "lado": 1, "acesas": 0.45, "passo": (2.4, 3.2), "nome": f"alto_{i}"}})
     cen["componentes"] = cen["componentes"] + altos
     for nome, cam in (("CEN_a", {"pos": [0.6, -2.0, 1.1], "alvo": [0.4, 40.0, 3.5], "lente_mm": 24}),
-                      ("CEN_b", {"pos": [1.5, 8.0, 0.55], "alvo": [0.4, 20.0, 2.6], "lente_mm": 24}),
+                      ("CEN_b", {"pos": [-1.0, 8.0, 0.55], "alvo": [-0.2, 20.0, 2.6], "lente_mm": 24}),
                       ("CEN_longe", {"pos": [-1.5, -30.0, 7.0], "alvo": [0.5, 60.0, 14.0], "lente_mm": 30})):
         r = copy.deepcopy(cen); r["camera"] = cam; r["luz"] = dict(r["luz"], preset="crepusculo"); r["nome"] = f"ep05_{nome.lower()}"
         out[nome] = r
