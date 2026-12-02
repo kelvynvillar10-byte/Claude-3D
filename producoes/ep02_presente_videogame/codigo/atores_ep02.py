@@ -27,7 +27,7 @@ def altura(P):
 def vel(P, tipo):
     """Velocidade do ciclo do rig convertida para m/s (H/s × altura/5): o pé de apoio não desliza."""
     v = P.A.CAMINHADA["v"] if tipo == "caminhada" else P.A.CORRIDA["v"]
-    return v * altura(P) / 5.0
+    return v * altura(P) / getattr(P, "altura_H", 5.0)      # Heitor tem 4 H; os adultos, 5 H
 
 
 BRACOS = ("braco_d", "braco_e", "antebraco_d", "antebraco_e")
