@@ -746,7 +746,7 @@ def C46b(tl, d):  # "e revelou algo assustador:": os três em posição de luta,
     Pc = placa("CEN_a"); kids = _criancas_cen(Pc, tl, vista="costas")
     v = ator(_vilao_silhueta(Pc, tl, "sorriso_mau"), tl)
     est = dict(placa="CEN_a", cam=cam(Pc, (0.2, 12.0, 1.3), tl, d, 1.6, 1.8), atores=[v] + [ator(x, tl) for x in kids], hora="escuro", brilho_armadura=1.0)
-    return fx(est, lambda cv, X: X.arcos_mao(3, "d", 22, tl, 0.7))
+    return fx(est, lambda cv, X: X.arcos_mao(1, "d", 22, tl, 0.7))
 
 
 def C47(tl, d):   # "Vocês acham que ganharam esses poderes por acaso?": ele anda na direção deles, mão aberta
@@ -1177,9 +1177,51 @@ def extras(cv, Pc, camr, est, tl, t):
         txt, sub, fx_, fy, k = est["rotulo_tela"]; GF.rotulo(cv, txt, sub, OW * fx_, OH * fy + 160, -1 if fx_ > 0.6 else 1, k=k)
 
 
+# Movimento com intenção nos planos de diálogo/reação (pedido do diretor: dinâmico, mas sem a cabeça balançando o tempo
+# todo). Cada tipo é uma ação reconhecível, somada à pose do plano: guarda de luta (saltita), medo (treme e encolhe),
+# fala (o braço acompanha as batidas da fala), poder (mãos tremendo de energia, o corpo se firma), inquieto (troca o peso).
+MOV = {"C39": "medo", "C46": "fala", "C46b": "guarda", "C41": "fala", "C41b": "fala", "C48b": "medo", "J16b": "poder", "M33": "inquieto",
+       "M33b": "inquieto", "M33c": "inquieto", "H11b": "poder", "M35": "inquieto", "C43": "poder", "R25": "poder", "A06": "inquieto", "H10": "medo",
+       "Q30": "inquieto", "C40": "poder", "C42": "fala", "H07b": "inquieto", "J13": "inquieto", "C48": "fala", "C44": "guarda", "R26": "guarda",
+       "M36": "medo", "R29": "poder", "J15": "poder", "C47b": "fala", "R28b": "guarda", "J19": "inquieto", "H09": "inquieto", "H08": "inquieto",
+       "C49": "medo", "J16": "poder", "R24b": "guarda", "J17": "poder", "D21": "inquieto", "J14": "medo", "C47": "fala", "H12b": "poder", "H09b": "poder", "D20": "inquieto", "D20b": "inquieto", "H11": "poder",
+       "C50": "fala", "J18": "poder", "H12": "poder"}
+
+
+def mover(st, tipo, t, i):
+    p = dict(st["pose"]); sg = -1 if st["vista"] == "costas" else 1; ph = i * 1.7
+    def soma(k, v):
+        p[k] = p.get(k, 0.0) + v
+    r = list(p.get("raiz", [0.0, 0.0]))
+    if tipo == "guarda":
+        r[1] += 0.05 * abs(math.sin(2 * math.pi * 1.6 * t + ph)); soma("tronco", 2.5 * math.sin(2 * math.pi * 0.8 * t + ph))
+        soma("braco_d", sg * 8 * math.sin(2 * math.pi * 1.6 * t + ph)); soma("braco_e", -sg * 8 * math.sin(2 * math.pi * 1.6 * t + ph + 1.0))
+    elif tipo == "medo":
+        r[0] += 0.012 * math.sin(2 * math.pi * 7 * t + ph); r[1] += 0.03 + 0.01 * math.sin(2 * math.pi * 3 * t)
+        soma("braco_d", sg * (10 + 6 * math.sin(2 * math.pi * 4 * t + ph))); soma("braco_e", -sg * (10 + 6 * math.sin(2 * math.pi * 4.3 * t + ph)))
+        soma("tronco", 3 * math.sin(2 * math.pi * 2.5 * t + ph))
+    elif tipo == "fala":
+        b = math.sin(2 * math.pi * 0.9 * t + ph); soma("braco_d", sg * 14 * b); soma("antebraco_d", sg * 18 * max(0.0, b))
+        soma("tronco", 3 * math.sin(2 * math.pi * 0.45 * t + ph))
+    elif tipo == "poder":
+        r[1] += 0.04 * min(1.0, st.get("_tl", 1.0)); soma("tronco", 2 * math.sin(2 * math.pi * 1.1 * t + ph))
+        soma("braco_d", sg * 5 * math.sin(2 * math.pi * 6 * t + ph)); soma("braco_e", -sg * 5 * math.sin(2 * math.pi * 6.4 * t + ph))
+    elif tipo == "inquieto":
+        r[0] += 0.03 * math.sin(2 * math.pi * 0.7 * t + ph); soma("tronco", 3 * math.sin(2 * math.pi * 0.7 * t + ph))
+        soma("braco_d", sg * 7 * math.sin(2 * math.pi * 0.9 * t + ph)); soma("braco_e", -sg * 7 * math.sin(2 * math.pi * 0.9 * t + ph + 2.0))
+    p["raiz"] = r
+    G = st["P"].G
+    if not any(G.cotovelo_invertido(p, st["vista"], l)[0] for l in "de"):
+        st["pose"] = p
+
+
 def estado(n):
     t = n / FPS; pid, ini, fim, fn, ent = plano_em(t); tl = t - ini
     est = fn(tl, fim - ini); est.update(id=pid, tl=tl, entrada=ent, t=t, dur=fim - ini)
+    if pid in MOV:
+        for i, st in enumerate(est.get("atores", [])):
+            if st.get("incl") is None and st["pos"][2] < 0.05:
+                st["_tl"] = tl; mover(st, MOV[pid], t, i)
     if est.get("cam"):
         est["cam"] = dict(est["cam"], zoom=est["cam"]["zoom"] * (1 + 0.03 * tl / (fim - ini)))
     return est
