@@ -63,7 +63,7 @@ def carregar(nome):
 # ====================================================================== aplicação do modelo
 def _aplicar(H, esp):
     mod = copy.deepcopy(H.MOD)
-    mod["nome"] = esp["nome"]; mod["versao"] = esp["versao"]; mod["barba_base"] = esp.get("barba_base", 0.0)
+    mod["nome"] = esp["nome"]; mod["versao"] = esp["versao"]; mod["barba_base"] = esp.get("barba_base", 0.0); mod["barba_alpha"] = esp.get("barba_alpha", 0.30); mod["barba_forma"] = esp.get("barba_forma")
     mod["paleta"].update(esp["paleta"]); mod["proporcoes_H"] = esp["proporcoes_H"]; mod["ossos_H"].update(esp["ossos_H"])
     H.MOD = mod
     H.C = {k: _hex(v) for k, v in mod["paleta"].items()}
@@ -158,7 +158,9 @@ def _desenhar_tronco(H, esp, c, vista, lado_luz, espelhado):
     C = H.C; L = esp["larguras_H"]
     tr = _forma_tronco(H, esp, vista); top = H.OMBRO_TRONCO_Y - 0.1
     c.drawPath(tr, H.tinta(C["camisa"]))
-    if vista in ("frente", "tres_quartos"):
+    if esp.get("roupa") == "terno":
+        _terno(H, esp, c, vista, top, espelhado)
+    elif vista in ("frente", "tres_quartos"):
         larg = 0.56 * 0.86 * (2 * L["ombro"] / 0.97) * (H.MOD["estampa"]["tres_quartos"]["compressao"] if vista == "tres_quartos" else 1.0)
         cx = 0.0 if vista == "frente" else 0.07
         H._estampa(c, cx, top + L["estampa_y"], larg, curva=0.6 if vista == "frente" else 0.9,
@@ -202,6 +204,14 @@ def _desenhar_quadril(H, esp, c, vista, lado_luz):
             for s in (-1, 1):
                 pth = skia.Path(); pth.moveTo(s * 0.04, 0.03); pth.quadTo(s * 0.07, 0.12, s * 0.05, 0.2)
                 c.drawPath(pth, H.traco(0xFFF2EFE8, 0.016))
+        c.drawPath(q, H.contorno())
+    elif esp["calca"] == "social":   # calça social: cinto com fivela e vinco
+        c.drawRect(skia.Rect.MakeLTRB(-w, -0.02, w, 0.05), H.tinta(0xFF16161A))
+        if vista in ("frente", "tres_quartos"):
+            c.drawRect(skia.Rect.MakeLTRB(-0.05, -0.025, 0.05, 0.055), H.tinta(0xFFC9B26A))
+        for s in (-1, 1):
+            if vista == "frente":
+                c.drawLine(s * 0.2, 0.07, s * 0.22, 0.26, H.traco(C["jeans_s"], 0.01))
         c.drawPath(q, H.contorno())
     else:
         if vista == "frente":
@@ -258,6 +268,49 @@ def _chinelo(H, c, vista, lado_luz, distante=False):
         c.drawLine(0.05, 0.07, 0.2, 0.14, H.traco(tira, 0.04))
         if vista == "tres_quartos":
             c.restore()
+
+
+def _terno(H, esp, c, vista, top, espelhado):
+    """Paletó (cor 'camisa'), camisa branca em V, gravata e lapelas; o patch bordado 'Modo Curioso' fica no peito (ID-002)."""
+    C = H.C; L = esp["larguras_H"]
+    if vista in ("frente", "tres_quartos"):
+        k = 1.0 if vista == "frente" else 0.84; cx = 0.0 if vista == "frente" else 0.06
+        v = skia.Path(); v.moveTo(cx - 0.17 * k, top - 0.02); v.lineTo(cx + 0.17 * k, top - 0.02); v.lineTo(cx, top + 0.62); v.close()
+        c.drawPath(v, H.tinta(C["camisa_social"]))
+        g = skia.Path(); g.moveTo(cx - 0.035, top + 0.06); g.lineTo(cx + 0.035, top + 0.06); g.lineTo(cx + 0.055, top + 0.5); g.lineTo(cx, top + 0.58)
+        g.lineTo(cx - 0.055, top + 0.5); g.close()
+        c.drawPath(g, H.tinta(C["gravata"])); c.drawPath(g, H.contorno(0.01))
+        c.drawPath(H.rrect(cx - 0.05, top - 0.01, cx + 0.05, top + 0.08, 0.02), H.tinta(C["gravata"]))
+        for s in (-1, 1):   # lapelas
+            lp = skia.Path(); lp.moveTo(cx + s * 0.17 * k, top - 0.02); lp.lineTo(cx + s * 0.27 * k, top + 0.22); lp.lineTo(cx + s * 0.08 * k, top + 0.3)
+            lp.lineTo(cx, top + 0.62); c.drawPath(lp, H.traco(C["camisa_s"], 0.022))
+        for b in range(2):
+            c.drawCircle(cx + 0.02, top + 0.78 + b * 0.22, 0.022, H.tinta(0xFF16161A))
+        # patch bordado "Modo Curioso" no peito esquerdo do personagem (direita da tela, de frente)
+        px = cx + 0.33 * k * (-1 if espelhado else 1); py = top + 0.36; pw_ = 0.30 * k
+        c.drawPath(H.rrect(px - pw_ / 2, py - 0.07, px + pw_ / 2, py + 0.03, 0.03), H.tinta(0xFF1F2A44))
+        H._estampa(c, px, py, pw_ * 0.86, curva=0.0, perspectiva=0.0 if vista == "frente" else 0.18, espelhado=espelhado)
+    elif vista == "perfil":
+        c.drawLine(0.08, top + 0.0, 0.16, top + 0.45, H.traco(C["camisa_s"], 0.02))
+
+
+def _punho_social(H, c, lado_luz, dist):
+    L = H.OSS["antebraco"]
+    c.drawPath(H.rrect(-0.085, L - 0.04, 0.085, L + 0.02, 0.02), H.tinta(H.C["camisa_social"] if not dist else 0xFFD6D2CC))
+
+
+def _oculos(H, c, vista, hy, rw, sh):
+    aro = H.traco(0xFF1A1A1E, 0.022); y = hy + 0.06
+    if vista == "frente":
+        for x in (-0.205, 0.205):
+            c.drawPath(H.rrect(x - 0.1, y - 0.075, x + 0.1, y + 0.075, 0.035), aro)
+        c.drawLine(-0.105, y - 0.01, 0.105, y - 0.01, aro)
+    elif vista == "tres_quartos":
+        for x, ex in ((-0.2 + sh, 1.0), (0.2 + sh * 0.8, 0.78)):
+            c.drawPath(H.rrect(x - 0.1 * ex, y - 0.075, x + 0.1 * ex, y + 0.075, 0.035), aro)
+        c.drawLine(-0.1 + sh, y - 0.01, 0.12 + sh * 0.8, y - 0.01, aro)
+    else:
+        x = rw * 0.55; c.drawPath(H.rrect(x - 0.06, y - 0.075, x + 0.07, y + 0.075, 0.03), aro); c.drawLine(x - 0.06, y - 0.01, -0.05, y - 0.03, aro)
 
 
 # ====================================================================== cabeça
@@ -403,7 +456,8 @@ def _desenhar_cabeca(H, esp, c, vista, e, lado_luz):
     C = H.C
     hy = -0.58; rw, rh = H.PROP["largura_cabeca"] / 2, 0.5
     pb = esp["larguras_H"].get("pescoco_baixo", 0.14)          # v1.1: pescoço desce até a gola (ombro mais baixo)
-    pesc = H.rrect(-0.11, -0.12, 0.11, pb, 0.04)
+    pw = esp["larguras_H"].get("pescoco_largura", 0.11)
+    pesc = H.rrect(-pw, -0.12, pw, pb, 0.04)
     c.drawPath(pesc, H.tinta(C["pele_s"]))
     sh = {"frente": 0.0, "tres_quartos": 0.12, "perfil": 0.26, "costas": 0.0}[vista]
 
@@ -462,6 +516,13 @@ def _desenhar_cabeca(H, esp, c, vista, e, lado_luz):
             H._sobrancelha(c, rw * 0.55, olho_y - 0.17, e["sobr_e"] or e["sobr"], 1, 0.7)
             H._boca(c, rw * 0.66, hy + 0.32, e, 0.5)
             c.restore()
+    if esp.get("oculos") and vista != "costas":
+        _oculos(H, c, vista, hy, rw, sh)
+    if e.get("palido", 0) > 0 and vista != "costas":   # "ficou branco": o rosto empalidece
+        pp = H.tinta(0xFFF2EEE8); pp.setAlphaf(0.75 * e["palido"]); c.drawPath(cab, pp)
+    if esp["cabelo"] == "careca":                     # careca: só o brilho no topo da cabeça
+        br = H.oval(-0.12 + sh * 0.4, hy - 0.33, 0.15, 0.07); bp = H.tinta(0xFFFFFFFF); bp.setAlphaf(0.28); c.drawPath(br, bp)
+        return
     if esp["cabelo"] == "crespo_curto":
         cb, _, _ = _cabelo_juca(H, vista, hy, rw)
     else:
@@ -521,9 +582,19 @@ def _barba(H, c, vista, e, hy, rw, sh, cab):
         z = H.oval(sh * 0.8, hy + 0.3, rw * 0.7, 0.26)
     else:
         z = H.oval(rw * 0.5, hy + 0.3, rw * 0.55, 0.25)
+    if H.MOD.get("barba_forma") == "curta":   # barba curta: só queixo e linha da mandíbula, com bigode fino
+        if vista == "frente":
+            z = H.oval(0, hy + 0.40, rw * 0.62, 0.16)
+        elif vista == "tres_quartos":
+            z = H.oval(sh * 0.8, hy + 0.40, rw * 0.56, 0.16)
+        else:
+            z = H.oval(rw * 0.55, hy + 0.40, rw * 0.42, 0.15)
+        bx = 0.0 if vista == "frente" else (sh * 0.9 if vista == "tres_quartos" else rw * 0.66)
+        big = H.rrect(bx - 0.075 * (1 if vista != "perfil" else 0.5), hy + 0.245, bx + 0.075 * (1 if vista != "perfil" else 0.5), hy + 0.275, 0.015)
+        z = skia.Op(z, big, skia.PathOp.kUnion_PathOp) or z
     z = skia.Op(z, H.oval(0, hy - 0.2, rw * 1.2, 0.42), skia.PathOp.kDifference_PathOp) or z
     z = _inter(z, cab)
-    c.drawPath(z, H.tinta(H.C["cabelo"], 0.30 * k))
+    c.drawPath(z, H.tinta(H.C.get("barba", H.C["cabelo"]), H.MOD.get("barba_alpha", 0.30) * k))
 
 
 # ====================================================================== montagem
@@ -561,8 +632,12 @@ def _desenhar(H, esp, c, x_pe, y_pe, altura_px, vista="frente", direcao=1, pose=
             s = nome[-1]
             mv = pose.get(f"mao_vista_{s}") or H.VISTA_MAO[vista]
             espelho_mao = (s == "e") if vista in ("frente", "tres_quartos", "perfil") else (s == "d")
+            longa = esp.get("manga_longa", False)
             H.membro(c, [(M[f"antebraco_{s}"], H.forma_antebraco(), H._lado_luz(M[f"antebraco_{s}"], luz_local)),
-                         (M[f"braco_{s}"], H.forma_braco(), H._lado_luz(M[f"braco_{s}"], luz_local))], H.C["pele"], H.C["pele_s"], dist)
+                         (M[f"braco_{s}"], H.forma_braco(), H._lado_luz(M[f"braco_{s}"], luz_local))],
+                     H.C["camisa"] if longa else H.C["pele"], H.C["camisa_s"] if longa else H.C["pele_s"], dist)
+            if longa:   # punho da camisa social aparecendo na manga do paletó
+                com(M[f"antebraco_{s}"], lambda ll: _punho_social(H, c, ll, dist))
             com(M[f"mao_{s}"], lambda ll: H.desenhar_mao(c, pose[f"dedos_{s}"], mv, espelho_mao, ll, pose.get(f"objeto_{s}")))
             com(M[f"braco_{s}"], lambda ll: H.desenhar_manga(c, ll, dist))
     c.restore()

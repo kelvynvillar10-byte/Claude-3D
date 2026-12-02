@@ -180,5 +180,106 @@
    "estampa_y": 0.48,
    "escala_mao": 1.05
   }
+ },
+ "presidente": {
+  "nome": "Presidente (nome a definir)",
+  "versao": "rig adulto v1.1 — PROPOSTA (02/12/2026): personagem ORIGINAL do canal para o episódio do presidente econômico; não é cópia de personagem de terceiros",
+  "descricao": "adulto, ~45 anos, careca, pele negra, alto e forte, barba curta grisalha, óculos de aro escuro, terno azul-marinho, camisa branca, gravata vinho, patch bordado 'Modo Curioso' no peito, calça social, sapato preto",
+  "cabelo": "careca",
+  "cilios": false,
+  "queixo": 0.14,
+  "calca": "social",
+  "calcado": "tenis",
+  "multiplicar_sombra": "#b9bdc8",
+  "paleta": {
+   "pele": "#7d4f35",
+   "pele_s": "#5f3a25",
+   "cabelo": "#1a1311",
+   "cabelo_s": "#0f0a08",
+   "cabelo_b": "#3b2c25",
+   "olho": "#3a2214",
+   "pupila": "#170c06",
+   "camisa": "#26324f",
+   "camisa_s": "#1b2440",
+   "gola": "#151c33",
+   "jeans": "#2a2e38",
+   "jeans_s": "#1d2028",
+   "barra": "#2a2e38",
+   "tenis": "#1c1c22",
+   "tenis_s": "#101014",
+   "tenis_faixa": "#1c1c22",
+   "sola": "#0c0c0f",
+   "boca": "#4a1f18",
+   "boca_interna": "#2e100c",
+   "barba": "#b9b9bd",
+   "camisa_social": "#f4f2ee",
+   "gravata": "#7a1f2b"
+  },
+  "proporcoes_H": {
+   "topo_cabeca": 5.0,
+   "centro_cabeca": 4.5,
+   "linha_olhos": 4.44,
+   "queixo": 3.96,
+   "pescoco": 3.92,
+   "largura_cabeca": 0.92,
+   "ombro": 3.72,
+   "largura_ombros": 1.2,
+   "barra_camisa": 2.25,
+   "quadril_junta": 2.23,
+   "joelho": 1.23,
+   "tornozelo": 0.22,
+   "chao": 0.0,
+   "ombro_braco": 3.62
+  },
+  "ossos_H": {
+   "braco": 0.78,
+   "antebraco": 0.7,
+   "coxa": 1.0,
+   "canela": 1.01,
+   "pe": 0.3
+  },
+  "larguras_H": {
+   "ombro": 0.7,
+   "cintura": 0.64,
+   "barra": 0.6,
+   "braco_x": 0.66,
+   "coxa_x": 0.24,
+   "quadril": 0.52,
+   "braco": [
+    0.28,
+    0.24
+   ],
+   "antebraco": [
+    0.24,
+    0.19
+   ],
+   "coxa": [
+    0.42,
+    0.36
+   ],
+   "canela": [
+    0.34,
+    0.3
+   ],
+   "perfil_frente": [
+    0.32,
+    0.33,
+    0.3
+   ],
+   "perfil_costas": [
+    0.28,
+    0.26,
+    0.28
+   ],
+   "estampa_y": 0.5,
+   "escala_mao": 1.25,
+   "pescoco_largura": 0.15
+  },
+  "barba_base": 1.0,
+  "roupa": "terno",
+  "manga_longa": true,
+  "oculos": true,
+  "barba_alpha": 0.85,
+  "barba_forma": "curta"
  }
 }

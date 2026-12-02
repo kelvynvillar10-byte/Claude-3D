@@ -21,3 +21,12 @@ abaixar um pouco mais o braço para o ombro não ficar muito em cima"**. Versão
 - o topo arredondado do braço começa 0,06 H abaixo da junta (fica escondido dentro da manga).
 Antes × depois: `folhas/proposta_v1_1_ombros_antes_depois.jpg`. Folhas regeneradas; 0 cotovelos invertidos nas poses do EP02.
 Obs.: o EP02 foi renderizado com a v1; renderizar o EP02 de novo agora usaria a v1.1.
+
+## Presidente (nome a definir) — PROPOSTA (02/12/2026)
+Personagem **original** do canal para o episódio "E se … fosse presidente do Brasil?". Pedido do diretor: "careca, negro, alto e
+forte". **Não é cópia** de personagem de terceiros nem da aparência de um ator (regra fixa do canal): traços próprios —
+barba curta grisalha, óculos de aro escuro, terno azul-marinho, gravata vinho e patch bordado "Modo Curioso" no peito (ID-002).
+Rig adulto v1.1 com: `cabelo: careca` (brilho no topo), `oculos`, `roupa: terno` (camisa branca em V, gravata, lapelas,
+botões), `manga_longa` (punho da camisa), `calca: social` (cinto com fivela), sapato preto, `barba_forma: curta`, ombros e braços
+mais largos, mãos 25 % maiores; em cena, 1,90 m. Parâmetro de rosto novo `palido` (0–1) para o "ficou branco".
+Folhas: `folhas/folha_modelo_presidente.png`, `folhas/folha_expressoes_presidente.png`.
