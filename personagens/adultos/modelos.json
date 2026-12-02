@@ -182,9 +182,9 @@
   }
  },
  "presidente": {
-  "nome": "Presidente (nome a definir)",
-  "versao": "rig adulto v1.1 — PROPOSTA (02/12/2026): personagem ORIGINAL do canal para o episódio do presidente econômico; não é cópia de personagem de terceiros",
-  "descricao": "adulto, ~45 anos, careca, pele negra, alto e forte, barba curta grisalha, óculos de aro escuro, terno azul-marinho, camisa branca, gravata vinho, patch bordado 'Modo Curioso' no peito, calça social, sapato preto",
+  "nome": "Julius",
+  "versao": "rig adulto v1.1 — PROPOSTA (02/12/2026): personagem do episódio do presidente; nome 'Julius' e visual sem barba e sem óculos por decisão do diretor",
+  "descricao": "adulto, ~45 anos, careca, pele negra, alto e forte, terno azul-marinho, camisa branca, gravata vinho, patch bordado 'Modo Curioso' no peito, calça social, sapato preto; 1,90 m em cena",
   "cabelo": "careca",
   "cilios": false,
   "queixo": 0.14,
@@ -275,11 +275,11 @@
    "escala_mao": 1.25,
    "pescoco_largura": 0.15
   },
-  "barba_base": 1.0,
+  "barba_base": 0.0,
   "roupa": "terno",
   "manga_longa": true,
-  "oculos": true,
+  "oculos": false,
   "barba_alpha": 0.85,
-  "barba_forma": "curta"
+  "barba_forma": null
  }
 }
