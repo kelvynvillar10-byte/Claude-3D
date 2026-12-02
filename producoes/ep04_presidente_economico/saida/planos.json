@@ -26,14 +26,26 @@
  {
   "id": "J05",
   "ini": 7.62,
+  "fim": 8.8,
+  "entrada": "corte"
+ },
+ {
+  "id": "J05b",
+  "ini": 8.8,
   "fim": 10.32,
   "entrada": "corte"
  },
  {
   "id": "J06",
   "ini": 10.32,
-  "fim": 13.47,
+  "fim": 12.01,
   "entrada": "chicote"
+ },
+ {
+  "id": "J06b",
+  "ini": 12.01,
+  "fim": 13.47,
+  "entrada": "corte"
  },
  {
   "id": "J07",
@@ -68,6 +80,12 @@
  {
   "id": "J11",
   "ini": 23.24,
+  "fim": 24.97,
+  "entrada": "corte"
+ },
+ {
+  "id": "J11b",
+  "ini": 24.97,
   "fim": 26.29,
   "entrada": "corte"
  },
@@ -110,8 +128,14 @@
  {
   "id": "J17",
   "ini": 38.07,
-  "fim": 41.53,
+  "fim": 39.49,
   "entrada": "chicote"
+ },
+ {
+  "id": "J17b",
+  "ini": 39.49,
+  "fim": 41.53,
+  "entrada": "corte"
  },
  {
   "id": "J18",
@@ -128,8 +152,14 @@
  {
   "id": "J20",
   "ini": 44.96,
-  "fim": 48.28,
+  "fim": 47.04,
   "entrada": "chicote"
+ },
+ {
+  "id": "J20b",
+  "ini": 47.04,
+  "fim": 48.28,
+  "entrada": "corte"
  },
  {
   "id": "J21",
@@ -140,14 +170,26 @@
  {
   "id": "J22",
   "ini": 50.63,
+  "fim": 52.33,
+  "entrada": "corte"
+ },
+ {
+  "id": "J22b",
+  "ini": 52.33,
   "fim": 54.04,
   "entrada": "corte"
  },
  {
   "id": "J23",
   "ini": 54.04,
-  "fim": 57.07,
+  "fim": 56.1,
   "entrada": "chicote"
+ },
+ {
+  "id": "J23b",
+  "ini": 56.1,
+  "fim": 57.07,
+  "entrada": "corte"
  },
  {
   "id": "J24",
@@ -206,14 +248,26 @@
  {
   "id": "J32",
   "ini": 74.85,
+  "fim": 76.03,
+  "entrada": "corte"
+ },
+ {
+  "id": "J32b",
+  "ini": 76.03,
   "fim": 77.91,
   "entrada": "corte"
  },
  {
   "id": "J33",
   "ini": 77.91,
-  "fim": 80.67,
+  "fim": 79.12,
   "entrada": "chicote"
+ },
+ {
+  "id": "J33b",
+  "ini": 79.12,
+  "fim": 80.67,
+  "entrada": "corte"
  },
  {
   "id": "J34",
@@ -272,6 +326,12 @@
  {
   "id": "J42",
   "ini": 97.96,
+  "fim": 100.09,
+  "entrada": "corte"
+ },
+ {
+  "id": "J42b",
+  "ini": 100.09,
   "fim": 101.17,
   "entrada": "corte"
  },
@@ -326,8 +386,14 @@
  {
   "id": "J49",
   "ini": 117.72,
-  "fim": 121.01,
+  "fim": 119.4,
   "entrada": "chicote"
+ },
+ {
+  "id": "J49b",
+  "ini": 119.4,
+  "fim": 121.01,
+  "entrada": "corte"
  },
  {
   "id": "J50",
@@ -344,8 +410,14 @@
  {
   "id": "J52",
   "ini": 125.24,
-  "fim": 128.04,
+  "fim": 127.03,
   "entrada": "chicote"
+ },
+ {
+  "id": "J52b",
+  "ini": 127.03,
+  "fim": 128.04,
+  "entrada": "corte"
  },
  {
   "id": "J53",

@@ -23,15 +23,15 @@
  {
   "palavra": "presidente",
   "t": 8.9,
-  "plano": "J05",
-  "plano_no_instante": "J05",
+  "plano": "J05b",
+  "plano_no_instante": "J05b",
   "acao": "a faixa presidencial e os punhos para cima"
  },
  {
   "palavra": "ministros",
   "t": 13.05,
-  "plano": "J06",
-  "plano_no_instante": "J06",
+  "plano": "J06b",
+  "plano_no_instante": "J06b",
   "acao": "entra na reunião com os ministros"
  },
  {
@@ -65,8 +65,8 @@
  {
   "palavra": "trabalhar",
   "t": 25.37,
-  "plano": "J11",
-  "plano_no_instante": "J11",
+  "plano": "J11b",
+  "plano_no_instante": "J11b",
   "acao": "os ministros suando e se abanando"
  },
  {
@@ -107,8 +107,8 @@
  {
   "palavra": "ônibus",
   "t": 40.37,
-  "plano": "J17",
-  "plano_no_instante": "J17",
+  "plano": "J17b",
+  "plano_no_instante": "J17b",
   "acao": "a fila de ternos entra no ônibus"
  },
  {
@@ -135,8 +135,8 @@
  {
   "palavra": "decorar",
   "t": 53.39,
-  "plano": "J22",
-  "plano_no_instante": "J22",
+  "plano": "J22b",
+  "plano_no_instante": "J22b",
   "acao": "letras voando para a cabeça dos ministros"
  },
  {
@@ -198,15 +198,15 @@
  {
   "palavra": "escola",
   "t": 76.57,
-  "plano": "J32",
-  "plano_no_instante": "J32",
+  "plano": "J32b",
+  "plano_no_instante": "J32b",
   "acao": "capacete e tijolos; SÁBADO"
  },
  {
   "palavra": "polêmica",
   "t": 80.04,
-  "plano": "J33",
-  "plano_no_instante": "J33",
+  "plano": "J33b",
+  "plano_no_instante": "J33b",
   "acao": "no púlpito, flashes"
  },
  {
@@ -303,8 +303,8 @@
  {
   "palavra": "emergência",
   "t": 120.54,
-  "plano": "J49",
-  "plano_no_instante": "J49",
+  "plano": "J49b",
+  "plano_no_instante": "J49b",
   "acao": "reunião de emergência à noite"
  },
  {

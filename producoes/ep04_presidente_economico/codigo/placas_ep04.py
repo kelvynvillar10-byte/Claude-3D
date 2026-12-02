@@ -29,7 +29,7 @@ def receitas():
            {"tipo": "estante", "camada": "longe", "params": {"x0": -2.2, "x1": -0.9, "y": 2.6, "z0": 1.0, "prateleiras": 3}},
            {"tipo": "quadro", "camada": "longe", "params": {"x": 0.3, "y": 2.6, "z": 1.75, "largura": 0.9, "altura": 0.6}},
            {"tipo": "ar_condicionado", "camada": "longe", "params": {"x": 1.7, "y_parede": 2.6, "z": 2.35}},
-           {"tipo": "tapete", "camada": "perto", "params": {"x0": -1.6, "y0": -1.2, "x1": 1.6, "y1": 1.9, "cor": "#7a2f2f", "cor_listra": "#c9a85a"}},
+           {"tipo": "tapete", "camada": "perto", "params": {"x0": -1.6, "y0": -1.2, "x1": 1.6, "y1": 1.9, "cor": "#7a2f2f", "cor_listra": "#8c3d38"}},
            {"tipo": "mobiliario", "camada": "meio", "params": {"tipo": "vaso", "x": 2.2, "y": 2.1, "z": 0.0}},
            {"tipo": "luminaria_teto", "camada": "longe", "params": {"x": 0.0, "y": 0.0, "z": 2.9, "watts": 160}},
            {"tipo": "luminaria_pe", "camada": "meio", "params": {"x": -2.2, "y": 1.9, "watts": 90}}]

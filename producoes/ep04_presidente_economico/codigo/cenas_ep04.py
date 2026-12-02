@@ -549,6 +549,25 @@ def J55b(tl, d):  # "…o governo mais econômico da história do Brasil.": a ú
     return dict(placa="PAL", cam=cam(Pc, (0.0, 60.0, 6.0), tl, d, 1.0, 0.9, curva=saida), atores=[], hora="apagando", apaga=0.75 + 0.25 * suave(tl / (d * 0.8)))
 
 
+SUBS = {}   # plano filho → plano pai (corte para outro enquadramento DENTRO da mesma ação)
+
+
+def corte(pai_id, pai_fn, filho_id, fator, desloc=(0.0, 0.0)):
+    """Plano que continua a ação do plano pai (mesmo tempo da cena) com outro enquadramento: aproximação (fator > 1)
+    ou recuo (fator < 1) e um leve deslocamento — o corte de câmera dentro da cena, como numa edição multicâmera."""
+    SUBS[filho_id] = pai_id
+
+    def f(tl, d):
+        off = INI[filho_id] - INI[pai_id]; est = pai_fn(tl + off, d + off)
+        if est.get("cam"):
+            c = dict(est["cam"]); c["zoom"] = c["zoom"] * fator; px, py = c.get("pan", (0.0, 0.0)); c["pan"] = (px + desloc[0], py + desloc[1]); est["cam"] = c
+        for k in ("tremida",):
+            if est.get(k):
+                est[k] = (est[k][0] - off, est[k][1] - off)
+        return est
+    return f
+
+
 def _c(pal, t_aprox, ant=0.1):
     """Início do plano: a ocorrência da palavra mais perto do instante aproximado, menos uma folga."""
     cands = [p["ini"] for p in PAL if p["w"].lower().strip('.,!?…"') == pal.lower()]
@@ -557,18 +576,18 @@ def _c(pal, t_aprox, ant=0.1):
 
 def _planos():
     L = [("J01", 0.0, J01, None), ("J02", _c("Imagine", 2.6), J02, "chicote"), ("J03", _c("Julius", 4.7), J03, "corte"), ("J04", _c("economiza", 6.0), J04, "flash"),
-         ("J05", _c("acabou", 7.7), J05, "corte"), ("J06", _c("No", 10.4), J06, "chicote"), ("J07", _c("anuncia", 13.6), J07, "corte"), ("J08", _c("A", 15.4), J08, "corte"), ("J08b", _c("ninguém", 16.7), J08b, "corte"),
-         ("J09", _c("Sua", 19.2), J09, "chicote"), ("J10", _c("ar-condicionado", 21.6), J10, "corte"), ("J11", _c("Segundo", 23.3), J11, "corte"), ("J12", _c("38", 26.4), J12, "corte"),
+         ("J05", _c("acabou", 7.7), J05, "corte"), ("J05b", _c("presidente", 8.9), corte("J05", J05, "J05b", 1.3), "corte"), ("J06", _c("No", 10.4), J06, "chicote"), ("J06b", _c("reúne", 12.1), corte("J06", J06, "J06b", 1.35), "corte"), ("J07", _c("anuncia", 13.6), J07, "corte"), ("J08", _c("A", 15.4), J08, "corte"), ("J08b", _c("ninguém", 16.7), J08b, "corte"),
+         ("J09", _c("Sua", 19.2), J09, "chicote"), ("J10", _c("ar-condicionado", 21.6), J10, "corte"), ("J11", _c("Segundo", 23.3), J11, "corte"), ("J11b", _c("consegue", 25.1), corte("J11", J11, "J11b", 1.4), "corte"), ("J12", _c("38", 26.4), J12, "corte"),
          ("J13", _c("ministro", 27.7), J13, "corte"), ("J14", _c("Depois", 29.8), J14, "chicote"), ("J14b", _c("milhões", 32.1, 0.25), J14b, "corte"), ("J15", _c("Julius", 34.6), J15, "corte"), ("J16", _c("Cancelou", 36.3), J16, "flash"),
-         ("J17", _c("e", 38.2), J17, "chicote"), ("J18", _c("levando", 41.6), J18, "corte"), ("J19", _c("Mas", 43.1), J19, "corte"), ("J20", _c("Ele", 45.1), J20, "chicote"),
-         ("J21", _c("proibiu", 48.4), J21, "flash"), ("J22", _c("Quem", 50.7), J22, "corte"), ("J23", _c("Na", 54.1), J23, "chicote"), ("J24", _c("criou", 57.2), J24, "flash"),
+         ("J17", _c("e", 38.2), J17, "chicote"), ("J17b", _c("viajassem", 39.6), corte("J17", J17, "J17b", 1.3), "corte"), ("J18", _c("levando", 41.6), J18, "corte"), ("J19", _c("Mas", 43.1), J19, "corte"), ("J20", _c("Ele", 45.1), J20, "chicote"), ("J20b", _c("Palácio", 47.1), corte("J20", J20, "J20b", 1.5), "corte"),
+         ("J21", _c("proibiu", 48.4), J21, "flash"), ("J22", _c("Quem", 50.7), J22, "corte"), ("J22b", _c("teria", 52.4), corte("J22", J22, "J22b", 1.3), "corte"), ("J23", _c("Na", 54.1), J23, "chicote"), ("J23b", _c("revolucionária", 56.2), corte("J23", J23, "J23b", 1.3), "corte"), ("J24", _c("criou", 57.2), J24, "flash"),
          ("J25a", _c("A", 59.1), J25a, "corte"), ("J25b", _c("o", 61.6), J25b, "corte"), ("J27", _c("O", 64.3), J27, "chicote"), ("J28", _c("até", 66.4), J28, "flash"), ("J29", _c("Na", 67.7), J29, "chicote"), ("J29b", _c("decidiu", 69.0), J29b, "corte"),
-         ("J30", _c("As", 71.2), J30, "corte"), ("J31", _c("a", 73.8), J31, "corte"), ("J32", _c("se", 75.0), J32, "corte"), ("J33", _c("Na", 78.0), J33, "chicote"),
+         ("J30", _c("As", 71.2), J30, "corte"), ("J31", _c("a", 73.8), J31, "corte"), ("J32", _c("se", 75.0), J32, "corte"), ("J32b", _c("construir", 76.1), corte("J32", J32, "J32b", 0.8), "corte"), ("J33", _c("Na", 78.0), J33, "chicote"), ("J33b", _c("anunciou", 79.2), corte("J33", J33, "J33b", 1.4), "corte"),
          ("J34", _c("Remédio", 80.8), J34, "corte"), ("J35", _c("Então", 81.9), J35, "corte"), ("J36", _c("Os", 84.3), J36, "chicote"), ("J37", _c("Mas", 86.3), J37, "corte"),
          ("J38", _c("Um", 87.9), J38, "chicote"), ("J39", _c("Presidente", 89.5), J39, "corte"), ("J39b", _c("suas", 91.4), J39b, "corte"), ("J40", _c("Julius", 94.0), J40, "corte"),
-         ("J41", _c("olhou", 95.5), J41, "corte"), ("J42", _c("Claro", 98.1), J42, "corte"), ("J43", _c("Governar", 101.3), J43, "flash"), ("J43b", _c("não", 103.3), J43b, "corte"), ("J44", _c("Só", 105.0), J44, "chicote"),
+         ("J41", _c("olhou", 95.5), J41, "corte"), ("J42", _c("Claro", 98.1), J42, "corte"), ("J42b", _c("com", 100.2), corte("J42", J42, "J42b", 1.3), "corte"), ("J43", _c("Governar", 101.3), J43, "flash"), ("J43b", _c("não", 103.3), J43b, "corte"), ("J44", _c("Só", 105.0), J44, "chicote"),
          ("J45", _c("Julius", 106.9), J45, "corte"), ("J45b", _c("conta", 108.0), J45b, "corte"), ("J46", _c("Quando", 110.7), J46, "corte"), ("J47", _c("Olhou", 112.8), J47, "corte"), ("J48", _c("QUEM", 115.2), J48, "flash"),
-         ("J49", _c("Naquela", 117.8), J49, "chicote"), ("J50", _c("e", 121.1), J50, "corte"), ("J51", _c("Estava", 123.1), J51, "flash"), ("J52", _c("E", 125.3), J52, "chicote"),
+         ("J49", _c("Naquela", 117.8), J49, "chicote"), ("J49b", _c("convocou", 119.5), corte("J49", J49, "J49b", 1.35), "corte"), ("J50", _c("e", 121.1), J50, "corte"), ("J51", _c("Estava", 123.1), J51, "flash"), ("J52", _c("E", 125.3), J52, "chicote"), ("J52b", _c("ele", 127.1), corte("J52", J52, "J52b", 1.4), "corte"),
          ("J53", _c("Eu", 128.1), J53, "corte"), ("J54", _c("mas", 130.3), J54, "flash"), ("J55", _c("E", 133.5), J55, "chicote"), ("J55b", _c("governo", 134.3), J55b, "corte"), ("J56", round(FIM_VOZ + 0.35, 3), J56, "flash")]
     out = []
     for i, (pid, ini, fn, ent) in enumerate(L):
@@ -830,8 +849,10 @@ def main():
     for item in MAPA:
         pal, pid, acao = item[:3]; ini = INI[pid]
         cands = [p["ini"] for p in PAL if p["w"].lower().strip('.,!?…"') == pal.lower() and p["ini"] >= ini - 0.05]
-        tt = min(cands) if cands else w(pal)
-        mapa.append(dict(palavra=pal, t=round(tt, 3), plano=pid, plano_no_instante=plano_em(tt)[0], acao=acao))
+        tt = min(cands) if cands else w(pal); real = plano_em(tt)[0]
+        if SUBS.get(real) == pid:   # a palavra caiu no corte de câmera da mesma cena
+            pid = real
+        mapa.append(dict(palavra=pal, t=round(tt, 3), plano=pid, plano_no_instante=real, acao=acao))
     (sd / "mapa_fala_imagem.json").write_text(json.dumps(mapa, ensure_ascii=False, indent=1) + "\n")
     (sd / "legendas.json").write_text(json.dumps(LEG.b, ensure_ascii=False, indent=1) + "\n")
     (sd / "planos.json").write_text(json.dumps([dict(id=p[0], ini=p[1], fim=round(p[2], 3), entrada=p[4]) for p in PLANOS], ensure_ascii=False, indent=1) + "\n")
