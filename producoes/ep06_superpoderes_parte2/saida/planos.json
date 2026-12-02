@@ -1,0 +1,488 @@
+[
+ {
+  "id": "P00",
+  "ini": 0.0,
+  "fim": 2.98,
+  "entrada": null
+ },
+ {
+  "id": "P01",
+  "ini": 2.98,
+  "fim": 3.69,
+  "entrada": "flash"
+ },
+ {
+  "id": "P01b",
+  "ini": 3.69,
+  "fim": 4.89,
+  "entrada": "corte"
+ },
+ {
+  "id": "P01h",
+  "ini": 4.89,
+  "fim": 5.66,
+  "entrada": "corte"
+ },
+ {
+  "id": "P01j",
+  "ini": 5.66,
+  "fim": 6.44,
+  "entrada": "corte"
+ },
+ {
+  "id": "P01d",
+  "ini": 6.44,
+  "fim": 7.42,
+  "entrada": "corte"
+ },
+ {
+  "id": "P02",
+  "ini": 7.42,
+  "fim": 10.1,
+  "entrada": "chicote"
+ },
+ {
+  "id": "P02b",
+  "ini": 10.1,
+  "fim": 10.9,
+  "entrada": "corte"
+ },
+ {
+  "id": "P03",
+  "ini": 10.9,
+  "fim": 13.6,
+  "entrada": "corte"
+ },
+ {
+  "id": "P03b",
+  "ini": 13.6,
+  "fim": 14.91,
+  "entrada": "corte"
+ },
+ {
+  "id": "P04",
+  "ini": 14.91,
+  "fim": 17.27,
+  "entrada": "chicote"
+ },
+ {
+  "id": "P04b",
+  "ini": 17.27,
+  "fim": 18.8,
+  "entrada": "corte"
+ },
+ {
+  "id": "P05",
+  "ini": 18.8,
+  "fim": 20.37,
+  "entrada": "chicote"
+ },
+ {
+  "id": "P05b",
+  "ini": 20.37,
+  "fim": 22.81,
+  "entrada": "corte"
+ },
+ {
+  "id": "V06",
+  "ini": 22.81,
+  "fim": 24.77,
+  "entrada": "corte"
+ },
+ {
+  "id": "V06c",
+  "ini": 24.77,
+  "fim": 25.51,
+  "entrada": "corte"
+ },
+ {
+  "id": "V06b",
+  "ini": 25.51,
+  "fim": 28.09,
+  "entrada": "corte"
+ },
+ {
+  "id": "V07",
+  "ini": 28.09,
+  "fim": 30.37,
+  "entrada": "chicote"
+ },
+ {
+  "id": "V07b",
+  "ini": 30.37,
+  "fim": 32.3,
+  "entrada": "flash"
+ },
+ {
+  "id": "V08",
+  "ini": 32.3,
+  "fim": 33.87,
+  "entrada": "corte"
+ },
+ {
+  "id": "V08b",
+  "ini": 33.87,
+  "fim": 35.82,
+  "entrada": "corte"
+ },
+ {
+  "id": "V09",
+  "ini": 35.82,
+  "fim": 38.03,
+  "entrada": "flash"
+ },
+ {
+  "id": "V10",
+  "ini": 38.03,
+  "fim": 39.31,
+  "entrada": "corte"
+ },
+ {
+  "id": "V10c",
+  "ini": 39.31,
+  "fim": 40.91,
+  "entrada": "corte"
+ },
+ {
+  "id": "V10b",
+  "ini": 40.91,
+  "fim": 42.58,
+  "entrada": "corte"
+ },
+ {
+  "id": "K11",
+  "ini": 42.58,
+  "fim": 45.4,
+  "entrada": "chicote"
+ },
+ {
+  "id": "K11b",
+  "ini": 45.4,
+  "fim": 46.58,
+  "entrada": "corte"
+ },
+ {
+  "id": "K11c",
+  "ini": 46.58,
+  "fim": 47.94,
+  "entrada": "corte"
+ },
+ {
+  "id": "K12",
+  "ini": 47.94,
+  "fim": 50.71,
+  "entrada": "chicote"
+ },
+ {
+  "id": "K13",
+  "ini": 50.71,
+  "fim": 52.87,
+  "entrada": "corte"
+ },
+ {
+  "id": "K13b",
+  "ini": 52.87,
+  "fim": 54.32,
+  "entrada": "corte"
+ },
+ {
+  "id": "K14",
+  "ini": 54.32,
+  "fim": 56.32,
+  "entrada": "chicote"
+ },
+ {
+  "id": "K14b",
+  "ini": 56.32,
+  "fim": 58.2,
+  "entrada": "corte"
+ },
+ {
+  "id": "K15",
+  "ini": 58.2,
+  "fim": 59.5,
+  "entrada": "corte"
+ },
+ {
+  "id": "K16",
+  "ini": 59.5,
+  "fim": 61.54,
+  "entrada": "corte"
+ },
+ {
+  "id": "K16b",
+  "ini": 61.54,
+  "fim": 62.91,
+  "entrada": "corte"
+ },
+ {
+  "id": "K17",
+  "ini": 62.91,
+  "fim": 64.64,
+  "entrada": "corte"
+ },
+ {
+  "id": "K18",
+  "ini": 64.64,
+  "fim": 66.32,
+  "entrada": "corte"
+ },
+ {
+  "id": "K18b",
+  "ini": 66.32,
+  "fim": 69.14,
+  "entrada": "corte"
+ },
+ {
+  "id": "K19",
+  "ini": 69.14,
+  "fim": 71.94,
+  "entrada": "flash"
+ },
+ {
+  "id": "L20",
+  "ini": 71.94,
+  "fim": 74.45,
+  "entrada": "corte"
+ },
+ {
+  "id": "L21",
+  "ini": 74.45,
+  "fim": 76.13,
+  "entrada": "corte"
+ },
+ {
+  "id": "L21b",
+  "ini": 76.13,
+  "fim": 79.04,
+  "entrada": "corte"
+ },
+ {
+  "id": "L22",
+  "ini": 79.04,
+  "fim": 82.5,
+  "entrada": "flash"
+ },
+ {
+  "id": "L23",
+  "ini": 82.5,
+  "fim": 83.9,
+  "entrada": "chicote"
+ },
+ {
+  "id": "L23b",
+  "ini": 83.9,
+  "fim": 85.58,
+  "entrada": "corte"
+ },
+ {
+  "id": "L24",
+  "ini": 85.58,
+  "fim": 87.5,
+  "entrada": "corte"
+ },
+ {
+  "id": "L24b2",
+  "ini": 87.5,
+  "fim": 89.18,
+  "entrada": "corte"
+ },
+ {
+  "id": "L24b",
+  "ini": 89.18,
+  "fim": 90.72,
+  "entrada": "corte"
+ },
+ {
+  "id": "L25",
+  "ini": 90.72,
+  "fim": 92.31,
+  "entrada": "corte"
+ },
+ {
+  "id": "L25b",
+  "ini": 92.31,
+  "fim": 94.96,
+  "entrada": "corte"
+ },
+ {
+  "id": "L26",
+  "ini": 94.96,
+  "fim": 96.71,
+  "entrada": "chicote"
+ },
+ {
+  "id": "L26b",
+  "ini": 96.71,
+  "fim": 98.12,
+  "entrada": "corte"
+ },
+ {
+  "id": "L27",
+  "ini": 98.12,
+  "fim": 100.78,
+  "entrada": "corte"
+ },
+ {
+  "id": "G28",
+  "ini": 100.78,
+  "fim": 102.05,
+  "entrada": "corte"
+ },
+ {
+  "id": "G28c",
+  "ini": 102.05,
+  "fim": 103.35,
+  "entrada": "corte"
+ },
+ {
+  "id": "G28b",
+  "ini": 103.35,
+  "fim": 105.6,
+  "entrada": "corte"
+ },
+ {
+  "id": "G29",
+  "ini": 105.6,
+  "fim": 107.82,
+  "entrada": "corte"
+ },
+ {
+  "id": "G29b",
+  "ini": 107.82,
+  "fim": 109.68,
+  "entrada": "corte"
+ },
+ {
+  "id": "G29c",
+  "ini": 109.68,
+  "fim": 110.9,
+  "entrada": "corte"
+ },
+ {
+  "id": "Z30h",
+  "ini": 110.9,
+  "fim": 111.63,
+  "entrada": "chicote"
+ },
+ {
+  "id": "Z30j",
+  "ini": 111.63,
+  "fim": 112.29,
+  "entrada": "corte"
+ },
+ {
+  "id": "Z30d",
+  "ini": 112.29,
+  "fim": 112.89,
+  "entrada": "corte"
+ },
+ {
+  "id": "Z30",
+  "ini": 112.89,
+  "fim": 113.51,
+  "entrada": "corte"
+ },
+ {
+  "id": "Z30c",
+  "ini": 113.51,
+  "fim": 115.21,
+  "entrada": "corte"
+ },
+ {
+  "id": "Z30b",
+  "ini": 115.21,
+  "fim": 117.1,
+  "entrada": "corte"
+ },
+ {
+  "id": "Z31",
+  "ini": 117.1,
+  "fim": 119.8,
+  "entrada": "corte"
+ },
+ {
+  "id": "Z31b",
+  "ini": 119.8,
+  "fim": 120.89,
+  "entrada": "corte"
+ },
+ {
+  "id": "Z31c",
+  "ini": 120.89,
+  "fim": 123.26,
+  "entrada": "corte"
+ },
+ {
+  "id": "Z32",
+  "ini": 123.26,
+  "fim": 125.51,
+  "entrada": "corte"
+ },
+ {
+  "id": "Z32b",
+  "ini": 125.51,
+  "fim": 128.66,
+  "entrada": "corte"
+ },
+ {
+  "id": "Z33",
+  "ini": 128.66,
+  "fim": 130.54,
+  "entrada": "corte"
+ },
+ {
+  "id": "Z34j",
+  "ini": 130.54,
+  "fim": 132.77,
+  "entrada": "corte"
+ },
+ {
+  "id": "Z34jb",
+  "ini": 132.77,
+  "fim": 133.78,
+  "entrada": "corte"
+ },
+ {
+  "id": "Z34d",
+  "ini": 133.78,
+  "fim": 134.66,
+  "entrada": "corte"
+ },
+ {
+  "id": "Z35",
+  "ini": 134.66,
+  "fim": 137.16,
+  "entrada": "corte"
+ },
+ {
+  "id": "Z35b",
+  "ini": 137.16,
+  "fim": 139.06,
+  "entrada": "corte"
+ },
+ {
+  "id": "Z36",
+  "ini": 139.06,
+  "fim": 141.25,
+  "entrada": "flash"
+ },
+ {
+  "id": "Z37",
+  "ini": 141.25,
+  "fim": 143.89,
+  "entrada": "corte"
+ },
+ {
+  "id": "Z38",
+  "ini": 143.89,
+  "fim": 146.07,
+  "entrada": "flash"
+ },
+ {
+  "id": "Z39",
+  "ini": 146.07,
+  "fim": 149.81,
+  "entrada": "flash"
+ }
+]

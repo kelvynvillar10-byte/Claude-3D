@@ -1,0 +1,954 @@
+{
+ "versao": 1,
+ "revisado": true,
+ "frases": [
+  {
+   "n": 1,
+   "texto": "PARTE 2 — O VERDADEIRO DONO DOS PODERES\nA energia misteriosa envolveu Heitor, Jubileu e Davi.",
+   "c0": 0,
+   "c1": 93,
+   "palavras": [
+    0,
+    14
+   ],
+   "intencao": "misterio",
+   "justificativa": "rascunho por regra (\\bmist[eé]ri)",
+   "pausa_antes_s": 0.4,
+   "pausa_depois_s": 0.4,
+   "virgula_s": [
+    0.14,
+    0.28
+   ],
+   "destaques": [
+    {
+     "i": 1,
+     "w": "2",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 2,
+   "texto": "Em segundos, os três foram arremessados contra o chão!",
+   "c0": 94,
+   "c1": 148,
+   "palavras": [
+    15,
+    23
+   ],
+   "intencao": "acao",
+   "justificativa": "revisado pelo Claude: acao",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.15,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [
+    {
+     "i": 5,
+     "w": "arremessados",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 3,
+   "texto": "Heitor tentou lançar uma descarga elétrica, mas nada aconteceu.",
+   "c0": 149,
+   "c1": 212,
+   "palavras": [
+    24,
+    32
+   ],
+   "intencao": "acao",
+   "justificativa": "revisado pelo Claude: acao",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.15,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [
+    {
+     "i": 7,
+     "w": "nada",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 4,
+   "texto": "Jubileu tentou levantar uma enorme rocha, mas a terra não respondeu.",
+   "c0": 213,
+   "c1": 281,
+   "palavras": [
+    33,
+    43
+   ],
+   "intencao": "acao",
+   "justificativa": "revisado pelo Claude: acao",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.15,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [
+    {
+     "i": 10,
+     "w": "respondeu",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 5,
+   "texto": "E Davi tentou voar, mas perdeu completamente seus poderes!",
+   "c0": 282,
+   "c1": 340,
+   "palavras": [
+    44,
+    52
+   ],
+   "intencao": "acao",
+   "justificativa": "revisado pelo Claude: acao",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.15,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [
+    {
+     "i": 3,
+     "w": "voar",
+     "db": 1.5
+    },
+    {
+     "i": 5,
+     "w": "perdeu",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 6,
+   "texto": "O homem da armadura começou a liberar uma energia roxa cada vez mais intensa.",
+   "c0": 341,
+   "c1": 418,
+   "palavras": [
+    53,
+    66
+   ],
+   "intencao": "surpresa",
+   "justificativa": "revisado pelo Claude: surpresa",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [
+    {
+     "i": 9,
+     "w": "roxa",
+     "db": 1.5
+    },
+    {
+     "i": 13,
+     "w": "intensa",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 7,
+   "texto": "Ele revelou que havia criado os poderes dos três como parte de um experimento.",
+   "c0": 419,
+   "c1": 497,
+   "palavras": [
+    67,
+    80
+   ],
+   "intencao": "suspense",
+   "justificativa": "revisado pelo Claude: suspense",
+   "pausa_antes_s": 0.6,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [
+    {
+     "i": 13,
+     "w": "experimento",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 8,
+   "texto": "Mas existia um segredo que eles ainda não conheciam...",
+   "c0": 498,
+   "c1": 552,
+   "palavras": [
+    81,
+    89
+   ],
+   "intencao": "descoberta",
+   "justificativa": "revisado pelo Claude: descoberta",
+   "pausa_antes_s": 0.45,
+   "pausa_depois_s": 0.6,
+   "virgula_s": [
+    0.16,
+    0.32
+   ],
+   "destaques": [
+    {
+     "i": 3,
+     "w": "segredo",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 9,
+   "texto": "Os poderes estavam conectados!",
+   "c0": 553,
+   "c1": 583,
+   "palavras": [
+    90,
+    93
+   ],
+   "intencao": "suspense",
+   "justificativa": "revisado pelo Claude: suspense",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [
+    {
+     "i": 3,
+     "w": "conectados",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 10,
+   "texto": "E quanto mais os três permanecessem juntos, mais fortes ficariam.",
+   "c0": 584,
+   "c1": 649,
+   "palavras": [
+    94,
+    103
+   ],
+   "intencao": "descoberta",
+   "justificativa": "revisado pelo Claude: descoberta",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [
+    {
+     "i": 6,
+     "w": "juntos",
+     "db": 1.5
+    },
+    {
+     "i": 8,
+     "w": "fortes",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 11,
+   "texto": "Heitor, determinado a não desistir, começou a liberar pequenas faíscas pelas mãos.",
+   "c0": 650,
+   "c1": 732,
+   "palavras": [
+    104,
+    115
+   ],
+   "intencao": "acao",
+   "justificativa": "revisado pelo Claude: acao",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.15,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [
+    {
+     "i": 9,
+     "w": "faíscas",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 12,
+   "texto": "Jubileu percebeu e colocou as mãos no chão, fazendo uma enorme rachadura surgir debaixo dos pés do vilão.",
+   "c0": 733,
+   "c1": 838,
+   "palavras": [
+    116,
+    133
+   ],
+   "intencao": "acao",
+   "justificativa": "revisado pelo Claude: acao",
+   "pausa_antes_s": 0.15,
+   "pausa_depois_s": 0.15,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [
+    {
+     "i": 11,
+     "w": "rachadura",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 13,
+   "texto": "Davi aproveitou a distração, recuperou sua capacidade de voar e atacou por cima!",
+   "c0": 839,
+   "c1": 919,
+   "palavras": [
+    134,
+    146
+   ],
+   "intencao": "acao",
+   "justificativa": "revisado pelo Claude: acao",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.15,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [
+    {
+     "i": 8,
+     "w": "voar",
+     "db": 1.5
+    },
+    {
+     "i": 10,
+     "w": "atacou",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 14,
+   "texto": "Pela primeira vez, o homem da armadura foi obrigado a recuar.",
+   "c0": 920,
+   "c1": 981,
+   "palavras": [
+    147,
+    157
+   ],
+   "intencao": "acao",
+   "justificativa": "revisado pelo Claude: acao",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.15,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [
+    {
+     "i": 10,
+     "w": "recuar",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 15,
+   "texto": "Mas a vitória durou pouco.",
+   "c0": 982,
+   "c1": 1008,
+   "palavras": [
+    158,
+    162
+   ],
+   "intencao": "suspense",
+   "justificativa": "revisado pelo Claude: suspense",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [
+    {
+     "i": 4,
+     "w": "pouco",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 16,
+   "texto": "Ele levantou os braços e liberou uma gigantesca explosão de energia roxa, lançando os três amigos para longe.",
+   "c0": 1009,
+   "c1": 1118,
+   "palavras": [
+    163,
+    180
+   ],
+   "intencao": "acao",
+   "justificativa": "revisado pelo Claude: acao",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.15,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [
+    {
+     "i": 8,
+     "w": "explosão",
+     "db": 1.5
+    },
+    {
+     "i": 11,
+     "w": "roxa",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 17,
+   "texto": "Foi então que revelou seu verdadeiro plano.",
+   "c0": 1119,
+   "c1": 1162,
+   "palavras": [
+    181,
+    187
+   ],
+   "intencao": "suspense",
+   "justificativa": "revisado pelo Claude: suspense",
+   "pausa_antes_s": 0.6,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [
+    {
+     "i": 6,
+     "w": "plano",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 18,
+   "texto": "Ele precisava dos poderes de Heitor, Jubileu e Davi para abrir um portal e libertar uma criatura que estava presa há milhares de anos.",
+   "c0": 1163,
+   "c1": 1297,
+   "palavras": [
+    188,
+    211
+   ],
+   "intencao": "descoberta",
+   "justificativa": "revisado pelo Claude: descoberta",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [
+    {
+     "i": 12,
+     "w": "portal",
+     "db": 1.5
+    },
+    {
+     "i": 16,
+     "w": "criatura",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 19,
+   "texto": "De repente, o céu começou a escurecer.",
+   "c0": 1298,
+   "c1": 1336,
+   "palavras": [
+    212,
+    218
+   ],
+   "intencao": "suspense",
+   "justificativa": "revisado pelo Claude: suspense",
+   "pausa_antes_s": 0.5,
+   "pausa_depois_s": 0.35,
+   "virgula_s": [
+    0.1,
+    0.2
+   ],
+   "destaques": [
+    {
+     "i": 6,
+     "w": "escurecer",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 20,
+   "texto": "Uma enorme rachadura roxa surgiu entre as nuvens, iluminando toda a cidade.",
+   "c0": 1337,
+   "c1": 1412,
+   "palavras": [
+    219,
+    230
+   ],
+   "intencao": "acao",
+   "justificativa": "revisado pelo Claude: acao",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.15,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [
+    {
+     "i": 2,
+     "w": "rachadura",
+     "db": 1.5
+    },
+    {
+     "i": 3,
+     "w": "roxa",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 21,
+   "texto": "E uma sombra gigantesca começou a aparecer do outro lado do portal.",
+   "c0": 1413,
+   "c1": 1480,
+   "palavras": [
+    231,
+    242
+   ],
+   "intencao": "suspense",
+   "justificativa": "revisado pelo Claude: suspense",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [
+    {
+     "i": 2,
+     "w": "sombra",
+     "db": 1.5
+    },
+    {
+     "i": 11,
+     "w": "portal",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 22,
+   "texto": "O vilão parecia finalmente ter conseguido o que queria.",
+   "c0": 1481,
+   "c1": 1536,
+   "palavras": [
+    243,
+    251
+   ],
+   "intencao": "suspense",
+   "justificativa": "revisado pelo Claude: suspense",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 23,
+   "texto": "Mas algo deu terrivelmente errado.",
+   "c0": 1537,
+   "c1": 1571,
+   "palavras": [
+    252,
+    256
+   ],
+   "intencao": "surpresa",
+   "justificativa": "revisado pelo Claude: surpresa",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [
+    {
+     "i": 4,
+     "w": "errado",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 24,
+   "texto": "Uma mão gigantesca atravessou o portal e agarrou o próprio homem da armadura!",
+   "c0": 1572,
+   "c1": 1649,
+   "palavras": [
+    257,
+    269
+   ],
+   "intencao": "acao",
+   "justificativa": "revisado pelo Claude: acao",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.15,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [
+    {
+     "i": 1,
+     "w": "mão",
+     "db": 1.5
+    },
+    {
+     "i": 5,
+     "w": "portal",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 25,
+   "texto": "Sua armadura começou a rachar enquanto ele era arrastado para dentro da abertura.",
+   "c0": 1650,
+   "c1": 1731,
+   "palavras": [
+    270,
+    282
+   ],
+   "intencao": "acao",
+   "justificativa": "revisado pelo Claude: acao",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.15,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [
+    {
+     "i": 4,
+     "w": "rachar",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 26,
+   "texto": "Heitor, Jubileu e Davi ficaram completamente paralisados diante daquela criatura.",
+   "c0": 1732,
+   "c1": 1813,
+   "palavras": [
+    283,
+    292
+   ],
+   "intencao": "suspense",
+   "justificativa": "revisado pelo Claude: suspense",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [
+    {
+     "i": 6,
+     "w": "paralisados",
+     "db": 1.5
+    },
+    {
+     "i": 9,
+     "w": "criatura",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 27,
+   "texto": "Então, ela olhou diretamente para os três e revelou que estava procurando por eles há muito tempo.",
+   "c0": 1814,
+   "c1": 1912,
+   "palavras": [
+    293,
+    309
+   ],
+   "intencao": "suspense",
+   "justificativa": "revisado pelo Claude: suspense",
+   "pausa_antes_s": 0.6,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [
+    {
+     "i": 3,
+     "w": "diretamente",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 28,
+   "texto": "Naquele instante, uma misteriosa luz vermelha começou a surgir no peito de Heitor.",
+   "c0": 1913,
+   "c1": 1995,
+   "palavras": [
+    310,
+    322
+   ],
+   "intencao": "suspense",
+   "justificativa": "revisado pelo Claude: suspense",
+   "pausa_antes_s": 0.4,
+   "pausa_depois_s": 0.4,
+   "virgula_s": [
+    0.14,
+    0.28
+   ],
+   "destaques": [
+    {
+     "i": 5,
+     "w": "vermelha",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 29,
+   "texto": "E o mais assustador...",
+   "c0": 1996,
+   "c1": 2018,
+   "palavras": [
+    323,
+    326
+   ],
+   "intencao": "suspense",
+   "justificativa": "revisado pelo Claude: suspense",
+   "pausa_antes_s": 0.45,
+   "pausa_depois_s": 0.6,
+   "virgula_s": [
+    0.16,
+    0.32
+   ],
+   "destaques": [
+    {
+     "i": 3,
+     "w": "assustador",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 30,
+   "texto": "A mesma luz também começou a aparecer no peito de Jubileu e Davi!",
+   "c0": 2019,
+   "c1": 2084,
+   "palavras": [
+    327,
+    339
+   ],
+   "intencao": "surpresa",
+   "justificativa": "revisado pelo Claude: surpresa",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 31,
+   "texto": "Parece que os três amigos tinham um segredo muito maior do que imaginavam.",
+   "c0": 2085,
+   "c1": 2159,
+   "palavras": [
+    340,
+    352
+   ],
+   "intencao": "misterio",
+   "justificativa": "rascunho por regra (\\bsegredo)",
+   "pausa_antes_s": 0.4,
+   "pausa_depois_s": 0.4,
+   "virgula_s": [
+    0.14,
+    0.28
+   ],
+   "destaques": [
+    {
+     "i": 7,
+     "w": "segredo",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 32,
+   "texto": "CONTINUA NA PARTE 3!",
+   "c0": 2160,
+   "c1": 2180,
+   "palavras": [
+    353,
+    356
+   ],
+   "intencao": "entusiasmo",
+   "justificativa": "rascunho por regra (!\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [
+    {
+     "i": 3,
+     "w": "3",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 33,
+   "texto": "Segue o Modo Curioso para descobrir quem é essa criatura e qual é o verdadeiro segredo dos três amigos!",
+   "c0": 2181,
+   "c1": 2284,
+   "palavras": [
+    357,
+    375
+   ],
+   "intencao": "descoberta",
+   "justificativa": "rascunho por regra (\\bdescobri)",
+   "pausa_antes_s": 0.6,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [
+    {
+     "i": 9,
+     "w": "criatura",
+     "db": 1.5
+    },
+    {
+     "i": 15,
+     "w": "segredo",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  }
+ ],
+ "ajustes_pausa": {},
+ "regras": {
+  "teto_geral_s": 0.7,
+  "tetos_por_intencao_s": {
+   "suspense": 0.7,
+   "descoberta": 0.7,
+   "surpresa": 0.5,
+   "acao": 0.15
+  },
+  "pausa_inicio_s": 0.15,
+  "pausa_final_s": 0.5,
+  "pausa_sem_pontuacao_inadequada_s": 0.25,
+  "pausa_sem_pontuacao_alvo_s": 0.1
+ }
+}
