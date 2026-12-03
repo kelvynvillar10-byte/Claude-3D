@@ -177,8 +177,20 @@ def rz(P, v, dy=0.0):
     return [0.0, PO.sentado(P, v)["raiz"][1] + dy]
 
 
+JOGO_LENTO = 0.3    # o "jogando" do EP02 balança os braços a ~3 Hz (tremor no padrão novo): o corpo vai a 30 % disso; polegares no ritmo real
+
+
 def jogando(P, intensidade=1.0):
-    return AE.base_jogando(P, intensidade)
+    def f(v, t):
+        p, _, _ = PO.jogando(P, v, t * JOGO_LENTO, intensidade=intensidade)
+        if v == "costas":      # de costas a mão no controle seria desenhada por cima das costas: braços soltos, um pouco abertos
+            for l, sg in (("d", -1), ("e", 1)):
+                p[f"braco_{l}"] = sg * 14.0; p[f"antebraco_{l}"] = sg * 8.0; p[f"dedos_{l}"] = P.G.mao("relaxada")
+            return p
+        for l, fase in (("d", 0.0), ("e", 1.7)):
+            p[f"dedos_{l}"]["polegar"] = [30 + 25 * max(0, math.sin(t * 11 + fase)), 25]
+        return p
+    return f
 
 
 # sala do EP02: onde ficam os pés de quem está sentado no sofá (o sofá vai de x −1,0 a 1,0, assento em y ≈ −1,7)
@@ -186,6 +198,7 @@ def sofa(x, vista="frente"):
     return {"frente": (x, -1.12, 0.0), "perfil": (x, -1.55, 0.0), "costas": (x - 0.12, -1.2, 0.0), "tres_quartos": (x, -1.2, 0.0)}[vista]
 
 
+GAB_SENTADO = (0.0, 1.38, 0.0)     # gabinete do EP04: cadeira atrás da mesa (câmera GAB_b)
 TV_CANTOS = [(-0.613, 2.128, 1.393), (0.613, 2.128, 1.393), (0.613, 2.128, 0.707), (-0.613, 2.128, 0.707)]
 RELOGIO = (1.55, -2.19, 1.95)
 MESA = (0.0, -0.5, 0.4)
@@ -232,11 +245,14 @@ def maos_cabeca(P, v, t, k=1.0):
     p = pose(P, v, t, cabeca=-4 * k)
     if k <= 0:
         return p
-    hH = P.altura_H
+    # a pose final sai da IK; a subida interpola os ângulos (a IK nos alvos intermediários trocava de solução: cotovelo pulando)
+    f = pose(P, v, t); hH = P.altura_H
     for l in "de":
         sx = -P.G.lado_tela(v, l)
-        alvo = (sx * (0.85 - 0.15 * k), -(hH - 0.2) * k - (hH * 0.5) * (1 - k))
-        P.G.ik_braco(p, v, l, alvo, cotovelo=None); p[f"dedos_{l}"] = P.G.mao("aberta")
+        P.G.ik_braco(f, v, l, (sx * 0.70, -(hH - 0.2)), cotovelo=None)
+        for j in (f"braco_{l}", f"antebraco_{l}"):
+            p[j] = p.get(j, 0.0) + (f[j] - p.get(j, 0.0)) * k
+        p[f"dedos_{l}"] = P.G.mao("aberta")
     return p
 
 
@@ -294,12 +310,12 @@ def deitar(st, giro):
 # ======================================================================= planos
 # 1. a ideia
 def A01(tl, d):   # "José estava cansado de trabalhar todos os dias": no trabalho, exausto; a pilha de papel cresce; o calendário vira
-    Pc = placa("GAB_b"); pos = (0.25, 0.25, 0.0); tt = wl("A01", "todos")
-    trj = tr(JU, Pc, pos, "tres_quartos", -1, "exausto")
-    trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(JU, v, t, tronco=6, cabeca=10, raiz=[0.0, 0.04]), ease=0.3)
-    trj.faz(tipo="funcao", t0=1.1, fn=lambda v, t, tl_: pose(JU, v, t, tronco=4, cabeca=-6 + 4 * math.sin(tl_ * 2)), ease=0.35)   # boceja
+    Pc = placa("GAB_b"); pos = GAB_SENTADO; tt = wl("A01", "todos")
+    trj = tr(JU, Pc, pos, "frente", 1, "exausto", base=sentado(JU))
+    trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(JU, v, t, base=PO.sentado(JU, v), tronco=6, cabeca=10), ease=0.3)
+    trj.faz(tipo="funcao", t0=1.1, fn=lambda v, t, tl_: pose(JU, v, t, base=PO.sentado(JU, v), tronco=4, cabeca=-6), ease=0.35)   # boceja
     trj.rosto(0.0, "exausto").rosto(1.1, "sonolento", extra={"olheira": 1.0, "abertura": 0.6, "boca": "o"}).rosto(1.9, "exausto")
-    est = dict(placa="GAB_b", cam=cam(Pc, (0.1, 0.4, 1.35), tl, d, 1.35, 1.7), atores=[ator(trj, tl)])
+    est = dict(placa="GAB_b", cam=cam(Pc, (0.0, 1.4, 1.3), tl, d, 1.25, 1.6), atores=[ator(trj, tl)])
 
     def pilha(cv, X):
         x, y = X.tela((-0.45, 0.85, 0.76)); _, y2 = X.tela((-0.45, 0.85, 0.96)); u = (y - y2) * 2.6
@@ -504,7 +520,7 @@ def F18(tl, d):   # "e aproveitando a vida": esparramado, pé para cima, comendo
     Pc = placa("C2_sofa")
     trj = tr(JC, Pc, sofa(0.0), "frente", 1, "alegria", base=sentado(JC))
     trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: mao_a_frente(JC, pose(JC, v, t, base=PO.sentado(JC, v), braco_e=-55, antebraco_e=-70, tronco=-6, cabeca=-4,
-                                                                         raiz=rz(JC, v, 0.05)), v, 0.7 + 0.3 * math.sin(tl_ * 5), ante=-120.0), ease=0.25)
+                                                                         raiz=rz(JC, v, 0.05)), v, 0.6 + 0.4 * suave(min(1.0, tl_ / 0.6)), ante=-120.0), ease=0.25)
     st = ator(trj, tl, item=("pizza", "d"))
     est = dict(placa="C2_sofa", cam=cam(Pc, (0.0, -1.25, 1.05), tl, d, 1.65, 1.8), atores=[st])
     return fx(est, lambda cv, X: GF.brilhos(cv, *X.cabeca(0)[:2], 260, tl, n=10))
@@ -522,9 +538,9 @@ def F19(tl, d):   # "No começo, tudo parecia perfeito": joinha para a câmera
 # 6. o clone no trabalho
 def G20(tl, d):   # "O clone trabalhava": a pilha de papel some, uma folha atrás da outra, para a pilha de "feito"
     Pc = placa("GAB_b")
-    trj = tr(CU, Pc, (0.25, 0.25, 0.0), "tres_quartos", -1, "sorriso")
-    trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: segura(CU, v, t, 0.6 + 0.4 * abs(math.sin(tl_ * 7))), ease=0.15)
-    est = dict(placa="GAB_b", cam=cam(Pc, (0.1, 0.4, 1.3), tl, d, 1.3, 1.5), atores=[ator(trj, tl)])
+    trj = tr(CU, Pc, GAB_SENTADO, "frente", 1, "sorriso", base=sentado(CU))
+    trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: segura(CU, v, t, 0.7 + 0.3 * abs(math.sin(tl_ * 3)), base=PO.sentado(CU, v)), ease=0.15)
+    est = dict(placa="GAB_b", cam=cam(Pc, (0.0, 1.4, 1.3), tl, d, 1.3, 1.5), atores=[ator(trj, tl)])
 
     def pilhas(cv, X):
         x, y = X.tela((-0.45, 0.85, 0.76)); _, y2 = X.tela((-0.45, 0.85, 0.96)); u = (y - y2) * 2.6
@@ -551,7 +567,7 @@ def G22(tl, d):   # "e ainda recebia elogios do chefe": o chefe aplaude e faz jo
     Pc = placa("GAB_a")
     cl = tr(CU, Pc, (-0.9, 1.7, 0.0), "tres_quartos", 1, "convencido")
     ch = tr(CH, Pc, (0.6, 1.2, 0.0), "tres_quartos", -1, "alegria")
-    ch.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(CH, v, t, braco_d=50, antebraco_d=100 + 25 * math.sin(tl_ * 14), braco_e=-50, antebraco_e=-100 - 25 * math.sin(tl_ * 14)), ease=0.2)
+    ch.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(CH, v, t, braco_d=50, antebraco_d=100 + 22 * math.sin(tl_ * 7), braco_e=-50, antebraco_e=-100 - 22 * math.sin(tl_ * 7)), ease=0.2)
     ch.faz(tipo="funcao", t0=1.0, fn=lambda v, t, tl_: pose(CH, v, t, braco_d=55, antebraco_d=100, dedos_d=CH.G.mao("joinha")), ease=0.2)
     est = dict(placa="GAB_a", cam=cam(Pc, (-0.15, 1.5, 1.35), tl, d, 1.25, 1.4), atores=[ator(cl, tl), ator(ch, tl)])
     obj(est, lambda cv, X: G8.grafico_subindo(cv, [X.tela(p) for p in QUADRO_GAB], 1.0, tl))
@@ -570,7 +586,7 @@ def H23(tl, d):   # "Mas, depois de alguns dias": a sala passa por vários dias 
 def H24(tl, d):   # "as coisas começaram a ficar estranhas": câmera entra devagar; ele estranha
     Pc = placa("C2_sofa")
     trj = tr(JC, Pc, sofa(0.0), "frente", 1, "neutro", base=jogando(JC, 0.5))
-    trj.faz(tipo="funcao", t0=0.5, fn=lambda v, t, tl_: pose(JC, v, t, base=PO.jogando(JC, v, t, intensidade=0.2)[0], cabeca=6), ease=0.4)
+    trj.faz(tipo="funcao", t0=0.5, fn=lambda v, t, tl_: pose(JC, v, t, base=jogando(JC, 0.2)(v, t), cabeca=6), ease=0.4)
     trj.rosto(0.0, "neutro").rosto(0.6, "curioso", (0.5, 0.0)).rosto(1.3, "curioso")
     return dict(placa="C2_sofa", cam=cam(Pc, (0.0, -1.25, 1.1), tl, d, 1.6, 2.2, curva=suave), atores=[ator(trj, tl, controle=True)], dessatura=0.6 * suave(tl / d))
 
@@ -620,7 +636,7 @@ def I28(tl, d):   # "fazia compras": entra pela porta com a sacola cheia
 
 def I29(tl, d):   # "e nunca esquecia uma data especial": entrega as flores; ela se derrete; corações
     Pc = placa("C1_geral"); te = wl("I29", "data")
-    es = tr(ES, Pc, par_c1(0.34), "perfil", -1, "surpresa")
+    es = tr(ES, Pc, par_c1(0.34), "perfil", -1, "sorriso")
     es.rosto(0.0, "sorriso").rosto(te, "apaixonada")
     es.faz(tipo="funcao", t0=te, fn=lambda v, t, tl_: segura(ES, v, t, 1.0), ease=0.25)
     cl = tr(CU, Pc, par_c1(-0.34), "perfil", 1, "sorriso")
@@ -635,7 +651,7 @@ def J30(tl, d):   # "José não deu importância": jogando, dá de ombros sem ti
     Pc = placa("C2_sofa")
     trj = tr(JC, Pc, sofa(0.0), "frente", 1, "convencido", base=jogando(JC))
     trj.faz(tipo="funcao", t0=0.3, fn=lambda v, t, tl_: (lambda p: dict(p, raiz=[p["raiz"][0], p["raiz"][1] - 0.08 * math.sin(math.pi * min(1.0, tl_ / 0.7))],
-                                                                    cabeca=6 * math.sin(math.pi * min(1.0, tl_ / 0.7))))(PO.jogando(JC, v, t)[0]), ease=0.1)
+                                                                    cabeca=6 * math.sin(math.pi * min(1.0, tl_ / 0.7))))(jogando(JC)(v, t)), ease=0.1)
     return dict(placa="C2_sofa", cam=cam(Pc, (0.0, -1.25, 1.0), tl, d, 1.65, 1.75), atores=[ator(trj, tl, controle=True)])
 
 
@@ -662,8 +678,8 @@ def K32(tl, d):   # "e encontrou sua esposa abraçada com o clone no sofá": ele
     Pc = placa("C2_sofa"); tc = wl("K32", "abraçada")
     es, cl = _abracados(Pc, tl)
     jo = tr(JC, Pc, (-0.75, -0.15, 0.0), "costas", 1, None)
-    jo.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: segura(JC, v, t, 0.6, lado="e"), ease=0.1)
-    jo.faz(tipo="funcao", t0=tc, fn=lambda v, t, tl_: pose(JC, v, t, braco_d=-20, braco_e=20, raiz=[0.0, 0.05]), ease=0.15)
+    jo.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(JC, v, t, braco_d=8, antebraco_d=4, braco_e=-12, antebraco_e=-6), ease=0.1)
+    jo.faz(tipo="funcao", t0=tc, fn=lambda v, t, tl_: pose(JC, v, t, braco_d=20, antebraco_d=8, braco_e=-20, antebraco_e=-8, raiz=[0.0, 0.05]), ease=0.15)
     est = dict(placa="C2_sofa", cam=cam(Pc, (0.05, -1.2, 1.05), tl, d, 1.5, 1.6, curva=suave), atores=[ator(es, tl), ator(cl, tl), ator(jo, tl, item=("salgadinho", "e") if tl < tc else None)])
     if tl >= tc:
         def cai(cv, X):
@@ -1191,7 +1207,7 @@ def desenhar_ator(cv, st, x, y, tam, t):
     if st.get("item"):
         _item(cv, st, x, y, u, t)
     if st.get("controle") and st["vista"] in ("frente", "tres_quartos"):
-        _, (cx, cy), ang = PO.jogando(P, "frente", t)
+        _, (cx, cy), ang = PO.jogando(P, "frente", t * JOGO_LENTO)
         PO.controle(cv, x + cx * 0.9 * u * dr, y + cy * u, u, ang * dr)
     if camada:
         cv.restore()
