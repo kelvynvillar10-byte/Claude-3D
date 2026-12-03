@@ -1207,8 +1207,11 @@ def desenhar_ator(cv, st, x, y, tam, t):
     if st.get("item"):
         _item(cv, st, x, y, u, t)
     if st.get("controle") and st["vista"] in ("frente", "tres_quartos"):
-        _, (cx, cy), ang = PO.jogando(P, "frente", t * JOGO_LENTO)
-        PO.controle(cv, x + cx * 0.9 * u * dr, y + cy * u, u, ang * dr)
+        # o controle vai entre as mãos de verdade (o corpo do elenco v2 é mais largo que o do EP02): centro e largura do vão
+        (ax, ay), (bx, by) = (P.G.encaixe_mundo(st["pose"], st["vista"], l) for l in "de")
+        esc = max(0.8, min(1.6, abs(bx - ax) / 0.40))
+        ang = math.degrees(math.atan2((by - ay), (bx - ax) * dr)) if abs(bx - ax) > 1e-3 else 0.0
+        PO.controle(cv, x + (ax + bx) / 2 * u * dr, y + (ay + by) / 2 * u, u * esc, ang)
     if camada:
         cv.restore()
     cv.restore()
