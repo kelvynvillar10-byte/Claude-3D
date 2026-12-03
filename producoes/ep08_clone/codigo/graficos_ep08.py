@@ -49,7 +49,9 @@ def caixa_clone(cv, cantos_frente, fundo, abre, t, luz=1.0):
     quad(cv, cantos_frente, 0xFF1B2236)
     if luz > 0 and abre > 0:
         cx = (se[0] + idd[0]) / 2; cy = (se[1] + idd[1]) / 2; h = idd[1] - se[1]
-        cv.drawCircle(cx, cy, h * 0.6, pt(CIANO, 0.45 * luz * abre, MaskFilter=_blur(h * 0.25)))
+        fr = skia.Path(); fr.moveTo(*se); fr.lineTo(*sd); fr.lineTo(*idd); fr.lineTo(*ie); fr.close()
+        cv.save(); cv.clipPath(fr, doAntiAlias=True)          # o brilho fica DENTRO da caixa (sobre o fundo opaco: sem borda semitransparente)
+        cv.drawCircle(cx, cy, h * 0.6, pt(CIANO, 0.45 * luz * abre, MaskFilter=_blur(h * 0.25))); cv.restore()
     if abre < 1.0:
         k = ease(abre); hh = (ie[1] - se[1]) * math.cos(k * math.pi / 2)
         tampa = [(se[0], ie[1] - hh), (sd[0], idd[1] - hh), idd, ie]

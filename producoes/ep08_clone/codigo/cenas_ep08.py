@@ -374,20 +374,19 @@ def C06(tl, d):   # "e três dias depois": cartela
 
 
 def C07(tl, d):   # "recebeu seu próprio clone": a caixa na porta se abre e o clone sai; o José leva o susto
-    Pc = placa("C5_porta"); ta = 0.35
-    jo = tr(JC, Pc, (-0.9, 0.05, 0.0), "tres_quartos", -1, "curioso")
+    Pc = placa("C5_porta"); ta = 0.35; B = V((-2.05, 0.45, 0.0))
+    jo = tr(JC, Pc, (-1.35, 1.5, 0.0), "tres_quartos", -1, "curioso")
     jo.faz(tipo="funcao", t0=ta + 0.2, fn=lambda v, t, tl_: pose(JC, v, t, braco_d=35, antebraco_d=40, braco_e=-35, antebraco_e=-40, raiz=[0.0, 0.06], tronco=-6), ease=0.12)
     jo.rosto(0.0, "curioso").rosto(ta + 0.2, "surpresa")
-    cl = tr(CC, Pc, (-2.15, 0.72, 0.0), "frente", 1, "neutro")
+    cl = tr(CC, Pc, B + [-0.1, 0.0, 0.0], "frente", 1, "neutro")
     cl.faz(tipo="funcao", t0=ta + 0.3, fn=lambda v, t, tl_: pose(CC, v, t, braco_d=25 * suave(tl_ / 0.4), antebraco_d=90 * suave(tl_ / 0.4), dedos_d=CC.G.mao("acenar")), ease=0.2)
     cl.rosto(0.0, "neutro").rosto(ta + 0.5, "sorriso")
-    st_c = ator(cl, tl); st_c["pos"] = V(st_c["pos"], float) + [0.35 * suave((tl - ta - 0.4) / 0.5), 0, 0]
-    est = dict(placa="C5_porta", cam=cam(Pc, (-1.6, 0.55, 1.1), tl, d, 1.2, 1.45), atores=[st_c, ator(jo, tl)])
+    st_c = ator(cl, tl); st_c["pos"] = V(st_c["pos"], float) + [0.45 * suave((tl - ta - 0.4) / 0.5), 0, 0]
+    sts = ([st_c] if tl > ta + 0.12 else []) + [ator(jo, tl)]      # o clone só aparece com a tampa caindo
+    est = dict(placa="C5_porta", cam=cam(Pc, (-1.75, 0.95, 1.1), tl, d, 1.0, 1.2), atores=sts)
 
     def caixa(cv, X):
-        c = [X.tela(p) for p in ((-2.25, 0.2, 2.05), (-2.25, 1.25, 2.05), (-2.25, 1.25, 0.0), (-2.25, 0.2, 0.0))]
-        c = [(x, y) for x, y in c]
-        # a caixa fica atrás do clone (ele sai de dentro): face da frente e um lado
+        c = [X.tela(p) for p in ((-2.0, 0.0, 2.05), (-2.0, 0.9, 2.05), (-2.0, 0.9, 0.0), (-2.0, 0.0, 0.0))]
         G8.caixa_clone(cv, c, (-0.12 * (c[1][0] - c[0][0]), -0.05 * (c[2][1] - c[1][1])), suave((tl - ta) / 0.3), tl)
     return obj(est, caixa)
 
@@ -461,15 +460,15 @@ def E13(tl, d):   # "entregou seu uniforme": o uniforme dobrado passa da mão do
 
 def E14(tl, d):   # "e mandou o clone trabalhar": aponta a porta; o clone (de uniforme) sai por ela
     Pc = placa("C5_porta"); porta = V((-2.45, 0.75, 0.0)); ini = V((-1.1, 0.1, 0.0))
-    jo = tr(JC, Pc, (-0.3, -0.45, 0.0), "tres_quartos", -1, "convencido")
-    jo.faz(tipo="funcao", t0=0.1, fn=lambda v, t, tl_: apontar(JC, v, t, suave(tl_ / 0.3), alto=0.2), ease=0.2)
+    jo = tr(JC, Pc, (-0.7, -0.75, 0.0), "tres_quartos", -1, "convencido")
+    jo.faz(tipo="funcao", t0=0.1, fn=lambda v, t, tl_: apontar(JC, v, t, 0.8 * suave(tl_ / 0.3), alto=0.1), ease=0.2)
     dv = porta - ini; L = float(np.linalg.norm(dv)); dv /= L; da = L / AE.vel(CU, "caminhada")
     cl = tr(CU, Pc, ini, "costas", 1, "sorriso")
     cl.faz(tipo="andar", t0=0.4, dur=da, vista="costas", eixo_vet=dv, sentido=1)
     st = ator(cl, tl); dist = float(np.linalg.norm(V(st["pos"]) - porta))
     st["alfa"] = min(1.0, dist / 0.45)
     sts = ([st] if st["alfa"] > 0.02 else []) + [ator(jo, tl)]
-    return dict(placa="C5_porta", cam=cam(Pc, (-1.4, 0.3, 1.1), tl, d, 1.15, 1.3), atores=sts)
+    return dict(placa="C5_porta", cam=cam(Pc, (-1.4, 0.3, 1.1), tl, d, 0.95, 1.05), atores=sts)
 
 
 # 5. a vida boa
@@ -496,8 +495,8 @@ def F16(tl, d):   # "dormindo até tarde": deitado no sofá, roncando; o relógi
 
 def F17(tl, d):   # "jogando videogame": de costas, no sofá, a TV com o jogo
     Pc = placa("C4_ombro")
-    trj = tr(JC, Pc, sofa(0.0, "costas"), "costas", 1, None, base=jogando(JC, 1.3))
-    est = dict(placa="C4_ombro", cam=cam(Pc, (0.0, 1.0, 1.0), tl, d, 1.05, 1.2), atores=[ator(trj, tl)], tv=("jogo", tl))
+    trj = tr(JC, Pc, sofa(0.09, "costas"), "costas", 1, None, base=jogando(JC, 1.3))
+    est = dict(placa="C4_ombro", cam=cam(Pc, (0.0, 1.0, 1.0), tl, d, 0.95, 1.08), atores=[ator(trj, tl)], tv=("jogo", tl))
     return est
 
 
@@ -565,7 +564,7 @@ def H23(tl, d):   # "Mas, depois de alguns dias": a sala passa por vários dias 
     trj = tr(JC, Pc, sofa(0.0), "frente", 1, "alegria", base=jogando(JC))
     est = dict(placa="C2_sofa", cam=cam(Pc, (0.0, -1.25, 1.0), tl, d, 1.6, 1.7), atores=[ator(trj, tl, controle=True)], hora="noite" if dia < 0.35 else None,
                exp=0.25 - 0.4 * (1 - dia))
-    return fx(est, lambda cv, X: GF.cartela_tempo(cv, str(min(9, 2 + int(ciclo * 2.5))), "DIAS", min(1.0, tl / 0.3), y=0.2))
+    return fx(est, lambda cv, X: GF.cartela_tempo(cv, str(min(9, 2 + int(ciclo * 2.5))), "DIAS", min(1.0, tl / 0.3), y=0.6))
 
 
 def H24(tl, d):   # "as coisas começaram a ficar estranhas": câmera entra devagar; ele estranha
@@ -614,7 +613,7 @@ def I27(tl, d):   # "arrumava a casa": varrendo; a poeira sobe
 def I28(tl, d):   # "fazia compras": entra pela porta com a sacola cheia
     Pc = placa("C5_porta"); ini = V((-2.2, 0.6, 0.0)); r = V((0.40, 0.92, 0.0)); r /= np.linalg.norm(r); r = V((0.0, -1.0, 0.0))
     trj = tr(CU, Pc, ini, "perfil", -1, "sorriso")
-    trj.faz(tipo="andar", t0=0.0, dur=d, vista="perfil", eixo_vet=r, sentido=1, bracos=lambda v, tt: segura(CU, v, 0.0, 0.6))
+    trj.faz(tipo="andar", t0=0.0, dur=d, vista="perfil", eixo_vet=r, sentido=1)
     return dict(placa="C5_porta", cam=cam(Pc, lambda s: ini + r * AE.vel(CU, "caminhada") * s + [0, 0, 1.0], tl, d, 1.3, 1.4, atraso=0.2),
                 atores=[ator(trj, tl, item=("sacola", "d"))])
 
@@ -644,7 +643,7 @@ def J30(tl, d):   # "José não deu importância": jogando, dá de ombros sem ti
 def K31(tl, d):   # "Até que um dia chegou em casa": entra pela porta com um saquinho de salgadinho, de bom humor
     Pc = placa("C5_porta"); ini = V((-2.25, 0.75, 0.0)); r = V((0.0, -1.0, 0.0))
     trj = tr(JC, Pc, ini, "perfil", -1, "alegria")
-    trj.faz(tipo="andar", t0=0.1, dur=d - 0.5, vista="perfil", eixo_vet=r, sentido=1, bracos=lambda v, tt: segura(JC, v, 0.0, 0.6))
+    trj.faz(tipo="andar", t0=0.1, dur=d - 0.5, vista="perfil", eixo_vet=r, sentido=1)
     trj.faz(tipo="parar", t0=d - 0.4, dur=0.2, vista="perfil")
     return dict(placa="C5_porta", cam=cam(Pc, lambda s: ini + r * AE.vel(JC, "caminhada") * min(s, d - 0.5) + [0, 0, 1.0], tl, d, 1.3, 1.4, atraso=0.2),
                 atores=[ator(trj, tl, item=("salgadinho", "d"))])
