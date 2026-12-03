@@ -205,7 +205,7 @@ MESA = (0.0, -0.5, 0.4)
 # casa (placas CASA_*): portão social no muro, malas na calçada, varanda do 2º andar
 PORTAO = (-6.85, 8.15, 0.15); CALCADA_X = -5.6
 MALAS = [(-6.25, 9.05, 0.15), (-6.15, 9.55, 0.15)]
-VARANDA = {"x": -9.05, "y": (8.8, 10.4), "piso": 3.15, "grade": 4.15}
+VARANDA = {"x": -8.9, "y": (8.8, 10.4), "piso": 3.15, "grade": 4.15, "frente": -8.65}   # sobrado: casa em x −9,45, laje de 0,8 m, grade de 1,0 m
 
 
 R_C1 = V((-0.70, 0.72, 0.0)) / np.linalg.norm((-0.70, 0.72))      # C1_geral: direção da direita da tela no chão
@@ -939,7 +939,7 @@ def _varanda(Pc, tl, quem, rostos, fns):
         trj = tr(P, Pc, (VARANDA["x"], y, VARANDA["piso"]), "frente", 1, r)
         if fn:
             trj.faz(tipo="funcao", t0=0.0, fn=fn, ease=0.2)
-        st = ator(trj, tl); st["clip_z"] = VARANDA["grade"]; sts.append(st)
+        st = ator(trj, tl); st["clip_z"] = VARANDA["grade"]; st["clip_x"] = VARANDA["frente"]; sts.append(st)
     return sts
 
 
@@ -948,14 +948,14 @@ def acena(P, alto=1.0):
 
 
 def T50(tl, d):   # "Mas o pior aconteceu quando o clone apareceu na janela": ele sai na varanda (de terno) e olha para baixo
-    Pc = placa("CASA_b"); y0 = 10.9; y1 = 9.25; k = suave(tl / 0.8)
-    sts = _varanda(Pc, tl, [(CG, lerp(y0, y1, k))], ["convencido"], [None])
+    Pc = placa("CASA_b"); y0 = 9.75; y1 = 9.25; k = suave(tl / 0.8)      # sai pela porta-janela (centro da varanda)
+    sts = _varanda(Pc, tl, [(CG, lerp(y0, y1, k))], ["convencido"], [None]); sts[0]["alfa"] = min(1.0, tl / 0.3)
     return dict(placa="CASA_b", cam=cam(Pc, (VARANDA["x"], 9.5, 4.6), tl, d, 1.2, 1.4), atores=sts)
 
 
 def T51(tl, d):   # "abraçado com sua esposa": ela aparece e encosta nele; corações
     Pc = placa("CASA_b"); k = suave(tl / 0.6)
-    sts = _varanda(Pc, tl, [(CG, 9.25), (ES, lerp(10.9, 9.85, k))], ["convencido", "apaixonada"], [None, None])
+    sts = _varanda(Pc, tl, [(CG, 9.25), (ES, lerp(9.6, 9.85, k))], ["convencido", "apaixonada"], [None, None]); sts[1]["alfa"] = min(1.0, tl / 0.3)
     est = dict(placa="CASA_b", cam=cam(Pc, (VARANDA["x"], 9.55, 4.7), tl, d, 1.4, 1.6), atores=sts)
     return fx(est, lambda cv, X: G8.coracoes(cv, *X.cabeca(1, 0.0, -0.3), tl, min(1.0, tl / 0.4)))
 
@@ -1193,7 +1193,12 @@ def _item(cv, st, x, y, u, t):
 def desenhar_ator(cv, st, x, y, tam, t):
     P = st["P"]; u = tam / P.altura_H; pose_ = dict(st["pose"]); dr = st["direcao"]
     cv.save()
-    if st.get("clip_y") is not None:
+    if st.get("clip_linha") is not None:
+        (ax, ay), (bx, by) = st["clip_linha"]; m = (by - ay) / (bx - ax) if abs(bx - ax) > 1e-6 else 0.0
+        pth = skia.Path(); pth.moveTo(-9999, -99999); pth.lineTo(9999, -99999)
+        pth.lineTo(9999, ay + m * (9999 - ax)); pth.lineTo(-9999, ay + m * (-9999 - ax)); pth.close()
+        cv.clipPath(pth, doAntiAlias=True)
+    elif st.get("clip_y") is not None:
         cv.clipRect(skia.Rect.MakeLTRB(-9999, -9999, 9999, st["clip_y"]))
     if st.get("incl"):
         px, py = pelve_px(st, x, y, tam); cv.translate(px, py); cv.rotate(st["incl"] * dr); cv.translate(-px, -py)
@@ -1233,7 +1238,12 @@ def cena_canvas(Pc, est, t):
         for st, pe, tp in ordem:
             x, y, _ = proj(*pe); _, yt, _ = proj(*tp)
             if st.get("clip_z") is not None:
-                pos = V(st["pos"], float); _, yc, _ = proj(*ET.projetar(Pc, (pos[0], pos[1], st["clip_z"]))); st["clip_y"] = yc
+                # o corpo some abaixo do CORRIMÃO DA FRENTE (a grade fica entre a câmera e o personagem)
+                pos = V(st["pos"], float); xc = st.get("clip_x", pos[0])
+                _, yc, _ = proj(*ET.projetar(Pc, (xc, pos[1], st["clip_z"]))); st["clip_y"] = yc
+                if st.get("clip_x") is not None:      # o corrimão aparece inclinado na perspectiva: o corte segue a linha dele
+                    a = proj(*ET.projetar(Pc, (xc, pos[1] - 0.5, st["clip_z"]))); b = proj(*ET.projetar(Pc, (xc, pos[1] + 0.5, st["clip_z"])))
+                    st["clip_linha"] = ((a[0], a[1]), (b[0], b[1]))
             desenhar_ator(cv, st, x, y, y - yt, t)
         for f in est.get("objs_frente", []):
             f(cv, X)
