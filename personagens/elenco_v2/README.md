@@ -58,6 +58,12 @@ Folhas de modelo:
   - o afastamento das coxas subiu para 0,285 H (0,365 H no vilão);
   - o ângulo se ajusta em `perna_ang`, no `modelos.json`.
 
+  Na terceira rodada ("reduzir um pouco o vão e tirar esse relevo de marcação no joelho"):
+  - o ângulo caiu para 1,6° e o afastamento para 0,27 H (0,345 H no vilão);
+  - na calça, coxa e canela viraram uma forma só, com uma sombra só e a emenda arredondada, então não há mais marca no joelho;
+  - o volume da coxa e da panturrilha embaixo do jeans diminuiu;
+  - nos braços (pele à mostra), a definição do músculo continua.
+
   Em 03/12/2026 os braços foram afinados 16 % ("ficaram muito grossos, pode afinar um pouco, não muito fino"). As pernas ficaram iguais.
 
   Valores anteriores: Heitor com braço 0,22 e coxa 0,36.

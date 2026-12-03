@@ -78,11 +78,23 @@ def _musculos(P):
 
     H.forma_braco = lambda: reg(_forma(H.OSS["braco"], lb[0], lb[1], [(0.18, v * 1.1, 0), (0.55, v * 1.2, 1), (0.5, v * 0.6, -1)], topo=0.13), "braco")
     H.forma_antebraco = lambda: reg(_forma(H.OSS["antebraco"] + 0.02, la[0], la[1], [(0.22, v * 1.5, 0)]), "antebraco")
-    H.forma_coxa = lambda: reg(_forma(H.OSS["coxa"] + 0.04, lc[0], lc[1], [(0.35, v * 0.8, 1), (0.45, v * 0.5, -1)]), "coxa")
-    H.forma_canela = lambda: reg(_forma(H.OSS["canela"] - 0.02, lk[0], lk[1], [(0.28, v * 1.4, -1)], topo=-0.04), "canela")
+    H.forma_coxa = lambda: reg(_forma(H.OSS["coxa"] + 0.04, lc[0], lc[1], [(0.35, v * 0.5, 1), (0.45, v * 0.3, -1)]), "coxa")
+    H.forma_canela = lambda: reg(_forma(H.OSS["canela"] - 0.02, lk[0], lk[1], [(0.28, v * 0.5, -1)], topo=-0.04), "canela")
     _membro = H.membro
 
     def membro(c, segs, cor, cor_s, distante=False):
+        if cor in (H.C["jeans"], H.C["jeans_s"]) and not distante:
+            # perna de calça: a coxa e a canela formam UMA forma, com uma sombra só (sem marca no joelho)
+            uni = None
+            for m, forma, ll in segs:
+                w = skia.Path(forma); w.transform(m)
+                uni = w if uni is None else (skia.Op(uni, w, skia.PathOp.kUnion_PathOp) or uni)
+            pl = skia.Paint(); pl.setPathEffect(skia.CornerPathEffect.Make(0.35))   # arredonda a quina da emenda coxa/canela
+            liso = skia.Path()
+            if pl.getFillPath(uni, liso):
+                uni = liso
+            c.drawPath(uni, H.tinta(cor)); H.sombra(c, uni, cor_s, segs[-1][2], 0.25); c.drawPath(uni, H.contorno())
+            tipo.clear(); return
         _membro(c, segs, cor, cor_s, distante)
         if distante or cor != H.C["pele"]:
             tipo.clear(); return      # só na pele à mostra (jeans e manga longa: só o volume do contorno)
