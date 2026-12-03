@@ -179,6 +179,11 @@ Como fica no código:
   - O QA (`braco_cruzando`, na vista de costas) reprova mão dentro da faixa do tronco entre o ombro e o quadril e cotovelo mais de 0,15 cabeça para dentro da linha do ombro (`mao_nas_costas`).
   - "Olhar a mão" e "segurar um objeto" de frente/3/4: o antebraço vem para a câmera, com escorço (`esc_antebraco_d`) e cotovelo baixo junto do corpo. A IK 2D deixava o braço aberto na horizontal com o antebraço dobrado para dentro.
   - Caminhada (`locomocao`): de frente e de costas, o braço que vai à frente dobra um pouco o cotovelo e o que vai atrás fica solto (antes os dois balançavam juntos para o mesmo lado). O ciclo de frente do rig quase não mexe as pernas, então **toda caminhada que precisa se ler como passo vai de PERFIL**, depois `parar` e `virar`. Testei o 3/4 com as pernas do perfil em escorço e reprovei: o joelho dobrava de lado e o braço cruzava o corpo. O 3/4 fica com o ciclo do rig.
+- **Olho branco só no susto (03/12/2026, pedido do diretor depois do EP07 v2):**
+  - O olho branco arregalado ("surpresa", "medo") só aparece em susto ou espanto de verdade.
+  - Descoberta, dúvida, poder falhando e coisa aparecendo usam **"curioso"** (`instalar_curioso`): sobrancelha erguida, boca em "o", olho normal.
+  - Tensão usa "preocupacao".
+  - Cada episódio lista os planos de susto (`SUSTO`) e o QA reprova olho branco fora deles. No EP07: 42 % → 8 % dos rostos visíveis.
   - O QA (`braco_cruzando`) passou a reprovar também cotovelo atravessando o corpo e braços (ombro→cotovelo) se cruzando.
 
 ### Medido no EP06 inteiro, mesmas cenas, só trocando o modo (4.494 quadros)

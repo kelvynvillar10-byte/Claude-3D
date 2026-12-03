@@ -60,6 +60,7 @@ Base: 21 vídeos de referência medidos quadro a quadro (≈36 min, ≈105 mil q
     - de costas, mão ou antebraço por cima das costas (parece a mão dobrada para trás): de costas a reação é ombros subindo e braços soltos um pouco abertos, nunca mão à frente do peito.
   - Olhar a mão ou segurar um objeto de frente/3/4: antebraço vindo para a câmera (escorço), cotovelo baixo junto do corpo, mão do próprio lado.
   - Caminhada que precisa se ler como passo: de PERFIL (pé plantado, braço oposto à perna), depois parar e virar. De frente, o ciclo quase não mexe as pernas: use só para poucos passos.
+  - Olho branco arregalado (surpresa/medo): SÓ em susto ou espanto de verdade (pedido do diretor, 03/12/2026). Descoberta, dúvida, poder que falha e coisa aparecendo usam "curioso": sobrancelha erguida, boca em "o", olho normal. Tensão usa "preocupacao". Cada episódio lista os planos de susto e o QA reprova olho branco fora deles.
   - O QA (`braco_cruzando`, com a mão nas costas, e `tremor`) roda no vídeo inteiro antes da entrega.
 - Nível acima (referência v21, a mais animada: movimento local 3× a mediana, 19 % da tela em movimento): bonecos 2D recortados com membros girando nas juntas e interpolação suave com easing, animados NO 1 (todo quadro muda, nada de quadro repetido).
   - Sempre vivo: mesmo parado, respira (sem balançar a cabeça e sem tremor; ver "Atuação natural").

@@ -1,7 +1,7 @@
 # EP07 — Parte 3: "A primeira missão"
 
 **Status:** produzido a pedido do diretor (03/12/2026: narração e texto da Parte 3, "utiliza os novos gráficos").
-**v2 entregue (mãos e caminhada, pedido do diretor de 03/12/2026), aguardando avaliação do diretor.**
+**v3 entregue (olho branco só no susto, pedido do diretor de 03/12/2026), aguardando avaliação do diretor.** A v2 (mãos e caminhada) foi aprovada pelo diretor ("ficou bom").
 
 É o primeiro episódio no **padrão novo aprovado em 03/12/2026**, com as três variáveis ligadas por padrão em `codigo/cenas_ep07.py`:
 - `ELENCO=v2`: elenco v2.1;
@@ -12,6 +12,25 @@
 - QA: **20/20** (`saida/qa_relatorio.json`)
 - Folha de contato: `saida/folha_contato_1qps.jpg`
 - Mapa fala → imagem: `saida/mapa_fala_imagem.json` (44 palavras-chave)
+
+## v3 (03/12/2026): olho branco só no susto
+Pedido do diretor: "esse olho branco arregalado por várias vezes, só quero que usem esse olho quando for em uma situação de susto ou espanto".
+
+**Vídeo: `export/MC_ep07_superpoderes_parte3_v3.mp4`**. Tem tudo o que a v2 tem e só troca expressões. Mesma narração, mixagem, planos e duração.
+
+O olho branco arregalado vem das expressões "surpresa" e "medo". Na v2 ele estava em **1.381 de 3.266 rostos visíveis (42 %)**: a espiral, o poder falhando, as mãos, o dreno do vilão, o achado do aparelho, o holograma e o alerta.
+
+Na v3 está em **248 rostos (8 %)**, só nos 4 sustos (lista `SUSTO` no `cenas_ep07.py`):
+- A03: a espiral explode e os três são arremessados;
+- G28: a mão gigante agarra o vilão;
+- G29: o vilão preso, perdendo a energia;
+- H31: o Heitor vê a criatura livre (medo, depois decide).
+
+No resto:
+- **"curioso"** (nova): sobrancelha erguida, boca em "o", olho normal. Usada no poder que falha (P03–P05), nas mãos (N06), no achado do aparelho (D38), no holograma (D39) e no alerta (F43).
+- **"preocupacao"**: na espiral (A01, A02) e enquanto o vilão drena a energia (L21).
+
+O QA ganhou a verificação `olho_branco_so_susto`, que reprova olho branco fora da lista `SUSTO`. A expressão nova é acrescentada em tempo de execução (`atuacao_natural.instalar_curioso`), sem mexer no rig.
 
 ## v2 (03/12/2026): mãos e caminhada
 Pedido do diretor: "em algumas partes eles ficam dobrando a mão para as costas" e "na hora que forem caminhar tem que ser mais natural".
