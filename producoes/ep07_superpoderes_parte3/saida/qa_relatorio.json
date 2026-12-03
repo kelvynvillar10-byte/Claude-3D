@@ -1,5 +1,5 @@
 {
- "video": "MC_ep07_superpoderes_parte3_v2.mp4",
+ "video": "MC_ep07_superpoderes_parte3_v3.mp4",
  "verificacoes": [
   {
    "verificacao": "formato",
@@ -95,6 +95,11 @@
    "verificacao": "atuacao_sem_tremor",
    "ok": true,
    "detalhe": "71 planos × personagem medidos; com tremor (≥ 5 trocas de sentido/s): nenhum"
+  },
+  {
+   "verificacao": "olho_branco_so_susto",
+   "ok": true,
+   "detalhe": "olho branco arregalado em 248 de 3266 rostos visíveis (8 %), só nos sustos: A03 (117), G28 (67), G29 (46), H31 (18)"
   },
   {
    "verificacao": "bracos_sem_cruzar",

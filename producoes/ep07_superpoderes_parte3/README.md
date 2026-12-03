@@ -30,7 +30,7 @@ No resto:
 - **"curioso"** (nova): sobrancelha erguida, boca em "o", olho normal. Usada no poder que falha (P03–P05), nas mãos (N06), no achado do aparelho (D38), no holograma (D39) e no alerta (F43).
 - **"preocupacao"**: na espiral (A01, A02) e enquanto o vilão drena a energia (L21).
 
-O QA ganhou a verificação `olho_branco_so_susto`, que reprova olho branco fora da lista `SUSTO`. A expressão nova é acrescentada em tempo de execução (`atuacao_natural.instalar_curioso`), sem mexer no rig.
+O QA ganhou a verificação `olho_branco_so_susto`, que reprova olho branco fora da lista `SUSTO`. **QA da v3: 21/21**: as 20 verificações da v2 iguais (0 tremor, 0 braço cruzando, 0 cotovelo invertido) mais `olho_branco_so_susto`. O render bate: 2.869 quadros. Conferi os rostos nos quadros do vídeo final (A01, P03, N06, L21, H31, D38, D39, F43). Não ouvi o vídeo; o áudio é o mesmo da v2. A expressão nova é acrescentada em tempo de execução (`atuacao_natural.instalar_curioso`), sem mexer no rig.
 
 ## v2 (03/12/2026): mãos e caminhada
 Pedido do diretor: "em algumas partes eles ficam dobrando a mão para as costas" e "na hora que forem caminhar tem que ser mais natural".
