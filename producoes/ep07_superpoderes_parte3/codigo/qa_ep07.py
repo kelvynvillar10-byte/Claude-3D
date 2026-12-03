@@ -58,13 +58,18 @@ def movimento():
 
 def atuacao(N):
     """Padrão novo (03/12/2026): elenco v2.1, atuação natural, LUZ=ref; nenhum tremor e nenhum braço cruzando."""
-    AN = CE.AN; series = {}; cruz = {}; cruz_q = 0; tot = 0
+    AN = CE.AN; series = {}; cruz = {}; cruz_q = 0; tot = 0; branco = {}; rostos = 0
     for k in range(N):
         st = CE.estado(k)
         for i, a in enumerate(st.get("atores", [])):
             ch = (st["id"], i, a["P"].nome); s_ = series.setdefault(ch, {})
             for nome in ("braco_d", "braco_e", "antebraco_d", "antebraco_e", "cabeca", "tronco"):
                 s_.setdefault(nome, []).append(float(a["pose"].get(nome, 0.0)))
+            r = a.get("rosto"); e = r if isinstance(r, dict) else a["P"].H.EXPRESSOES.get(r or "neutro", {})
+            if a["vista"] != "costas":
+                rostos += 1
+                if e.get("branco"):
+                    branco[st["id"]] = branco.get(st["id"], 0) + 1
             if a.get("incl") is None:
                 tot += 1; pr = AN.braco_cruzando(a["P"], a["pose"], a["vista"])
                 if pr:
@@ -72,6 +77,9 @@ def atuacao(N):
     trem = sorted({f"{pid}/{nome}" for (pid, i, nome), s_ in series.items() if max(AN.tremor(v, CE.FPS) for v in s_.values()) >= AN.LIMITE_TREMOR})
     ok("padrao_elenco_v21", CE.ELENCO_V2 and CE.NATURAL and CE.LUZ_REF, "ELENCO=v2 (elenco v2.1) · ATUACAO=natural · LUZ=ref — padrão aprovado pelo diretor em 03/12/2026")
     ok("atuacao_sem_tremor", not trem, f"{len(series)} planos × personagem medidos; com tremor (≥ {AN.LIMITE_TREMOR} trocas de sentido/s): {trem or 'nenhum'}")
+    fora = {k: v for k, v in branco.items() if k not in CE.SUSTO}; nb = sum(branco.values())
+    ok("olho_branco_so_susto", not fora, f"olho branco arregalado em {nb} de {rostos} rostos visíveis ({100 * nb / max(1, rostos):.0f} %), só nos sustos: "
+       + ", ".join(f"{k} ({v})" for k, v in branco.items() if k in CE.SUSTO) + (f"; FORA do susto: {fora}" if fora else ""))
     ok("bracos_sem_cruzar", cruz_q == 0, f"{tot} poses de pé verificadas; {cruz_q} com braço/cotovelo cruzando ou mão no rosto" + (f" (planos: {', '.join(f'{k}: ' + '; '.join(sorted(v)) for k, v in cruz.items())})" if cruz else ""))
 
 

@@ -414,3 +414,16 @@ def atuar(P, base, vista, tipo, t, ini, fim, palavras, i=0, frente=1, cache=None
                     p = misturar(p, a2, curva_acao((t - b2) / DUR_TROCA))
     return p
 
+
+# ------------------------------------------------------------------ olho branco só no susto (diretor, 03/12/2026)
+def instalar_curioso(P):
+    """Expressão "curioso": a surpresa SEM o olho branco arregalado (sobrancelha erguida, boca em "o", olho normal).
+    Pedido do diretor: o olho branco ("surpresa", "medo") só em susto ou espanto de verdade; descoberta, dúvida, o poder
+    que falha e o holograma usam "curioso". Não altera o rig: acrescenta a chave ao dicionário de expressões carregado."""
+    E = P.H.EXPRESSOES
+    if "curioso" not in E:
+        e = copy.deepcopy(E["surpresa"])
+        e.update(branco=False, pupila=1.0, palp_sup=0.0, abertura=0.4, sobr=(0.08, 0.07, 0.05))
+        E["curioso"] = e
+    return P
+

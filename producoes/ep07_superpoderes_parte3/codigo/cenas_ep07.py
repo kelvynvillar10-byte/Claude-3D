@@ -39,7 +39,9 @@ if ELENCO_V2:
 AE.ALTURA.update({"Heitor": 1.40, "Jubileu": 1.32, "Davi": 1.46, "Vilão": 1.95})
 if ELENCO_V2:
     AE.ALTURA.update({P.nome: P.altura_m for P in (HE, JU, DA, VI)})
-if NATURAL:     # caminhada natural (03/12/2026): 3/4 com o passo de perfil; de frente, braço oposto com cotovelo (atuacao_natural.locomocao)
+for _P in (HE, JU, DA, VI):     # olho branco só no susto (diretor, 03/12/2026): "curioso" para descoberta e dúvida
+    AN.instalar_curioso(_P)
+if NATURAL:     # caminhada natural (03/12/2026): de frente/costas, braço oposto com cotovelo (atuacao_natural.locomocao); passo de verdade = perfil
     for _P in (HE, JU, DA, VI):
         if not getattr(_P.A, "_loc_natural", False):
             _P.A._loc_orig = _P.A.pose_locomocao; _P.A._loc_natural = True
@@ -251,7 +253,7 @@ def _vil(Pc, tl, rosto="sorriso_mau", vista="frente", direcao=1, fn=None, pos=CE
     return trj
 
 
-def _kids(Pc, tl, posd=CEN_K, rostos=("medo", "medo", "medo"), vista="costas", fns=None, direcoes=(1, 1, 1)):
+def _kids(Pc, tl, posd=CEN_K, rostos=("preocupacao", "preocupacao", "preocupacao"), vista="costas", fns=None, direcoes=(1, 1, 1)):
     out = []
     for (P, k), r, dr in zip(((HE, "H"), (JU, "J"), (DA, "D")), rostos, direcoes):
         trj = tr(P, Pc, posd[k], vista, dr, r)
@@ -342,7 +344,7 @@ def segurar_frente(P, v, t, k=1.0, **extra):
 # ======================================================================= 1. os poderes somem
 def A01(tl, d):   # "A energia roxa envolveu os três amigos": os três na espiral, flutuando (gancho no 1º segundo)
     Pc = placa("CEN_a")
-    kids = _kids(Pc, tl, rostos=("medo", "medo", "medo"), vista="frente", fns={
+    kids = _kids(Pc, tl, rostos=("preocupacao", "preocupacao", "preocupacao"), vista="frente", fns={      # tensão, não susto
         k: (lambda v, t, tl_, P=P, i=i: pose(P, v, t, braco_d=70 + 15 * math.sin(tl_ * 2.2 + i), antebraco_d=35, braco_e=-70 - 15 * math.sin(tl_ * 2.0 + i), antebraco_e=-35))
         for i, (k, P) in enumerate((("H", HE), ("J", JU), ("D", DA)))})
     sts = []
@@ -387,7 +389,7 @@ def P03(tl, d):   # "Heitor tentou soltar eletricidade,": a mão estende; só es
     trj = tr(HE, Pc, pos, "tres_quartos", 1, "bravo")
     trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: lancar_frente(HE, v, t, 0.45 + 0.55 * suave(tl_ / 0.4), raiz=[0.0, 0.25 * (1 - suave(tl_ / 0.5))], tronco=10), ease=0.2)
     trj.faz(tipo="funcao", t0=tn + 0.2, fn=lambda v, t, tl_: lancar_frente(HE, v, t, 0.45, cabeca=10), ease=0.35)   # baixa o braço olhando a mão (sem cruzar)
-    trj.rosto(0.0, "bravo").rosto(tn, "surpresa", (0.6, 0.4)).rosto(tn + 0.6, "preocupacao", (0.6, 0.4))
+    trj.rosto(0.0, "bravo").rosto(tn, "curioso", (0.6, 0.4)).rosto(tn + 0.6, "preocupacao", (0.6, 0.4))
     est = dict(placa="CEN_b", cam=cam(Pc, (pos[0], pos[1], 0.95), tl, d, 1.2, 1.45), atores=[ator(trj, tl)], hora="escuro")
     fx(est, lambda cv, X: X.arcos_mao(0, "d", 30, tl, max(0.0, 0.6 - abs(tl - tn + 0.5) / 0.4)))
     return fx(est, lambda cv, X: X.falha_mao(0, "d", tl, 1.0 if tl > tn - 0.1 else 0.0))
@@ -399,7 +401,7 @@ def P04(tl, d):   # "Jubileu tentou controlar a terra": força, a pedra treme e 
     trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(JU, v, t, braco_d=40 + 90 * suave(tl_ / 0.8), antebraco_d=30, braco_e=-40 - 90 * suave(tl_ / 0.8), antebraco_e=-30,
                                                              dedos_d=JU.G.mao("punho"), dedos_e=JU.G.mao("punho"), raiz=[0.0, 0.12]), ease=0.2)
     trj.faz(tipo="funcao", t0=tn, fn=lambda v, t, tl_: pose(JU, v, t, braco_d=15, braco_e=-15, cabeca=12, tronco=6), ease=0.4)
-    trj.rosto(0.0, "bravo").rosto(tn - 0.2, "surpresa").rosto(tn + 0.4, "triste")
+    trj.rosto(0.0, "bravo").rosto(tn - 0.2, "curioso").rosto(tn + 0.4, "triste")
     est = dict(placa="CEN_b", cam=cam(Pc, (pos[0], pos[1], 0.7), tl, d, 1.3, 1.55), atores=[ator(trj, tl)], hora="escuro")
 
     def pedra(cv, X):
@@ -415,7 +417,7 @@ def P05(tl, d):   # "e Davi tentou voar...": pula, tenta decolar e cai sentado
     trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: voo("impulso", v, t), ease=0.2)
     trj.faz(tipo="pulo", t0=0.35, dur=0.55, altura=0.45, bracos=20)
     trj.faz(tipo="funcao", t0=0.95, fn=lambda v, t, tl_: dict(PO.sentado(DA, v), braco_d=40, antebraco_d=20, braco_e=-40, antebraco_e=-20), ease=0.12)
-    trj.rosto(0.0, "bravo").rosto(0.8, "surpresa").rosto(tv + 0.4, "triste")
+    trj.rosto(0.0, "bravo").rosto(0.8, "curioso").rosto(tv + 0.4, "triste")
     est = dict(placa="CEN_b", cam=cam(Pc, (pos[0], pos[1], 0.9), tl, d, 1.15, 1.35), atores=[ator(trj, tl)], hora="escuro", tremida=(0.95, 1.2))
     return fx(est, lambda cv, X: X.poeira_mundo(pos, tl, max(0.0, 1 - (tl - 0.95) / 0.8) if tl > 0.95 else 0.0))
 
@@ -425,7 +427,7 @@ def N06(tl, d):   # "mas nada funcionava!": os três olham as próprias mãos, s
     kids = _kids(Pc, tl, posd=CHAO_K, rostos=("triste", "triste", "triste"), vista="frente", fns={
         k: (lambda v, t, tl_, P=P: olhar_mao(P, v, t, k=suave(tl_ / 0.5), cabeca=10 * suave(tl_ / 0.4))) for k, P in (("H", HE), ("J", JU), ("D", DA))})
     for x in kids:
-        x.rosto(0.0, "surpresa", (0.4, 0.8)).rosto(0.5, "triste", (0.4, 0.8))
+        x.rosto(0.0, "curioso", (0.4, 0.8)).rosto(0.5, "triste", (0.4, 0.8))
     return dict(placa="CEN_a", cam=cam(Pc, (0.1, 6.9, 1.0), tl, d, 1.25, 1.6, curva=saida), atores=[ator(x, tl) for x in kids], hora="escuro", luz_roxa=0.4)
 
 
@@ -440,7 +442,7 @@ def V07(tl, d):   # "O vilão revelou que precisava": anda até eles, imponente;
     trj.faz(tipo="andar", t0=0.0, dur=dur_a, vista="perfil", eixo_vet=V([-1.0, 0.0, 0.0]), sentido=1)
     trj.faz(tipo="parar", t0=dur_a, dur=0.15, vista="perfil")
     trj.faz(tipo="virar", t0=dur_a + 0.15, vistas=["perfil", "tres_quartos", "frente"], passo=0.1, direcao=1)
-    kids = _kids(Pc, tl, posd=CHAO_K, rostos=("medo", "medo", "medo"), vista="costas")
+    kids = _kids(Pc, tl, posd=CHAO_K, rostos=("preocupacao", "preocupacao", "preocupacao"), vista="costas")
     return dict(placa="CEN_a", cam=cam(Pc, lambda s: trj.estado(s)["pos"] + [0, 0, 1.5], tl, d, 1.2, 1.45, atraso=0.4), atores=[ator(trj, tl)] + [ator(x, tl) for x in kids],
                 hora="escuro", brilho_armadura=1.5)
 
@@ -448,7 +450,7 @@ def V07(tl, d):   # "O vilão revelou que precisava": anda até eles, imponente;
 def L21(tl, d):   # "dos poderes dos três para abrir um portal": ergue a mão e suga a energia que sobrou nos três
     Pc = placa("CEN_alto"); k = suave(tl / d)
     vil = _vil(Pc, tl, "ameaca", pos=(0.3, 10.2, 0.0), fn=lambda v, t, tl_: pose(VI, v, t, braco_d=150, antebraco_d=10, mao_vista_d="palma", dedos_d=VI.G.mao("aberta")))
-    kids = _kids(Pc, tl, posd=CHAO_K, rostos=("medo", "medo", "medo"), vista="frente")
+    kids = _kids(Pc, tl, posd=CHAO_K, rostos=("preocupacao", "preocupacao", "preocupacao"), vista="frente")   # sendo drenados: tensão
     est = dict(placa="CEN_alto", cam=cam(Pc, (0.2, 8.4, 0.4), tl, d, 1.1, 1.3), atores=[ator(vil, tl)] + [ator(x, tl) for x in kids], hora="escuro", brilho_armadura=2.0)
     return fx(est, lambda cv, X: X.drenar(0, [1, 2, 3], tl, k))
 
@@ -670,7 +672,7 @@ def D38(tl, d):   # "Mas, entre os destroços, Heitor encontrou um dispositivo m
     trj.faz(tipo="andar", t0=0.0, dur=dur_a, vista="perfil", eixo_vet=(fim - ini) / L, sentido=1)      # de perfil: passo de verdade
     trj.faz(tipo="parar", t0=dur_a, dur=0.25, vista="perfil")                                           # assenta o passo
     trj.faz(tipo="virar", t0=dur_a + 0.25, vistas=["perfil", "tres_quartos"], passo=0.12, direcao=-1)    # e se vira para o brilho
-    trj.rosto(0.0, "pensativo", (0.5, 0.6)).rosto(te, "surpresa", (0.6, 0.9))
+    trj.rosto(0.0, "pensativo", (0.5, 0.6)).rosto(te, "curioso", (0.6, 0.9))
     est = dict(placa="CEN_b", cam=cam(Pc, lambda s: trj.estado(s)["pos"] + [0.6, 0, 0.9], tl, d, 1.15, 1.35, atraso=0.3), atores=[ator(trj, tl)])
     chao(est, lambda cv, X: X.destrocos(DESTROCOS))
     return chao(est, lambda cv, X: X.dispositivo_chao(ACHADO, tl, 0.4))
@@ -685,9 +687,9 @@ def D39(tl, d):   # "Ao ativá-lo, apareceu uma mensagem": ele segura o aparelho
     pos = {"H": (0.35, 12.5, 0.0), "J": (-0.3, 13.6, 0.0), "D": (-0.85, 12.8, 0.0)}
     he = tr(HE, Pc, pos["H"], "tres_quartos", 1, "pensativo")
     he.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: segurar_aparelho(HE, v, t, suave(tl_ / 0.4)), ease=0.2)
-    he.rosto(0.0, "pensativo", (0.3, 0.9)).rosto(ta + 0.2, "surpresa", (0.0, -0.6))
-    ju = tr(JU, Pc, pos["J"], "tres_quartos", -1, "surpresa"); da = tr(DA, Pc, pos["D"], "tres_quartos", -1, "surpresa")
-    ju.rosto(0.0, "surpresa", (0.7, -0.5)); da.rosto(0.0, "surpresa", (0.7, -0.5))
+    he.rosto(0.0, "pensativo", (0.3, 0.9)).rosto(ta + 0.2, "curioso", (0.0, -0.6))
+    ju = tr(JU, Pc, pos["J"], "tres_quartos", -1, "curioso"); da = tr(DA, Pc, pos["D"], "tres_quartos", -1, "curioso")
+    ju.rosto(0.0, "curioso", (0.7, -0.5)); da.rosto(0.0, "curioso", (0.7, -0.5))
     kh = suave((tl - ta) / 0.5)
     est = dict(placa="CEN_b", cam=cam(Pc, (0.25, 12.9, 1.3), tl, d, 1.0, 1.15, curva=suave), atores=[ator(he, tl), ator(ju, tl), ator(da, tl)], luz_holo=0.5 * kh)
     return fx(est, lambda cv, X: X.dispositivo_mao(0, tl, 0.3 + 0.7 * kh, kh))
@@ -735,11 +737,11 @@ def F42(tl, d):   # "achavam que tinham vencido a batalha...": os três, aliviad
 def F43(tl, d):   # "Mas aquela era apenas a primeira missão!": o aparelho pisca vermelho; os três ficam sérios (crash-zoom)
     Pc = placa("CEN_a"); tp = wl("F43", "primeira")
     posd = {kk: tuple(V(CHAO_K[kk]) + [0, 0.5, 0]) for kk in "HJD"}
-    kids = _kids(Pc, tl, posd=posd, rostos=("surpresa", "surpresa", "surpresa"), vista="frente", fns={
+    kids = _kids(Pc, tl, posd=posd, rostos=("curioso", "curioso", "curioso"), vista="frente", fns={
         "H": lambda v, t, tl_: segurar_aparelho(HE, v, t, 1.0)})
     kids[0].vista0 = "tres_quartos"; kids[0].dir0 = -1        # o Heitor de 3/4, virado para os amigos, com o aparelho à frente
     for x in kids:
-        x.rosto(0.0, "surpresa", (0.0, 0.6)).rosto(tp - 0.3, "bravo", (0.0, 0.0))
+        x.rosto(0.0, "curioso", (0.0, 0.6)).rosto(tp - 0.3, "bravo", (0.0, 0.0))
     est = dict(placa="CEN_a", cam=cam(Pc, (0.0, 7.4, 1.1), tl, d, 1.25, 1.75, curva=saida), atores=[ator(x, tl) for x in kids],
                rotulo_tela=("1ª MISSÃO", None, 0.5, 0.18, (tl - tp) / 0.3))
     return fx(est, lambda cv, X: X.dispositivo_mao(0, tl, 1.0, 0.0, alerta=True))
@@ -1310,6 +1312,10 @@ def extras(cv, Pc, camr, est, tl, t):
 
 # Intenção de atuação por plano (ATUACAO=natural: pose a pose, nas batidas da fala). Tupla = um tipo por ator; None = o gesto
 # do próprio plano já é a atuação (segurar o aparelho, olhar a mão, braços erguidos), sem pose de reação por cima.
+# Olho branco arregalado ("surpresa", "medo") SÓ em susto ou espanto (diretor, 03/12/2026); o QA reprova fora destes planos
+SUSTO = {"A03": "a espiral explode e os três são arremessados", "G28": "a mão gigante agarra o vilão",
+         "G29": "o vilão preso na mão, perdendo a energia", "H31": "o Heitor vê a criatura livre (medo, depois decide)"}
+
 MOV = {"V07": (None, "medo", "medo", "medo"), "L21": (None, "medo", "medo", "medo"), "H31": "inquieto", "C30": "medo",
        "D39": (None, "inquieto", "inquieto"), "F42": (None, "inquieto", "inquieto"), "F43": (None, "guarda", "guarda"), "F42j": "inquieto", "F42d": "inquieto"}
 MOV_TODOS = {"debate", "voo"}
