@@ -36,6 +36,20 @@ O que mudou:
 - O QA de braços ganhou a checagem de costas: mão dentro da faixa do tronco, ou cotovelo mais de 0,15 cabeça para dentro da linha do ombro, reprova.
 - Testei também um 3/4 com as pernas do perfil em escorço e reprovei: o joelho dobrava de lado e o braço cruzava o corpo. Ficou de fora.
 
+### QA da v2: 20/20 (`saida/qa_relatorio.json`)
+- Vídeo: 95,6 s, 1080×1920, 30 qps, 2.869 quadros (a contagem do render bate). Áudio em −14,1 LUFS, pico em −1,5 dBTP.
+- Braços: 3.539 poses de pé, nenhuma com braço cruzando, mão no rosto ou mão/cotovelo por cima das costas. Inclui as 371 poses de costas, medidas com a checagem nova.
+- Tremor: nenhum, em 71 planos × personagem.
+- Cotovelos invertidos: nenhum, em 7.274 braços.
+- Pé deslizando: variação de 0,00 mm no pé de apoio, também na caminhada de perfil do vilão e do Heitor.
+- O resto (ação visível, câmera, ritmo, legendas, marca, estampas) dá o mesmo que na v1.
+- Conferi no vídeo final: N06, V07 (entrada e virada do vilão), C30, D38, D39, F42 e F43.
+
+Limitações da v2:
+- No começo do V07, por cerca de 0,3 s, o vilão está atrás do Jubileu. Ele aparece no meio do passo.
+- A medição antes/depois do problema da mão nas costas não foi feita no código da v1. O que digo da v1 vem do que vi nos quadros.
+- Não ouvi o vídeo. O áudio é o mesmo arquivo da v1 (`saida/mix.wav`).
+
 Detalhes no `personagens/elenco_v2/README.md` (seção 3) e na skill `modo-curioso-padrao`.
 
 ## Decupagem (55 planos, mediana 1,74 s, 34 cortes/min)
