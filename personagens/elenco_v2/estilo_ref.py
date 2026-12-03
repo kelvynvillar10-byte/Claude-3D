@@ -127,7 +127,7 @@ def _forma_cabelo(H, estilo, vista, hy, rw):
     if estilo == "heitor":   # a calota completa o alto da cabeça (sem pele aparecendo acima do cabelo)
         cal = skia.Path(); cal.addRect(skia.Rect.MakeLTRB(-1, hy - 1, 1, hy - 0.3))
         cal = skia.Op(H.oval(0.0, hy - 0.005, rw * 1.015, 0.505), cal, skia.PathOp.kIntersect_PathOp)
-        return _uniao(_cabelo_heitor(H, vista, hy, rw), cal) if vista != "costas" else _cabelo_heitor(H, vista, hy, rw)
+        return _uniao(_cabelo_heitor(H, vista, hy, rw), cal)
     return RC.CABELOS[estilo](H, vista, hy, rw)[0]
 
 

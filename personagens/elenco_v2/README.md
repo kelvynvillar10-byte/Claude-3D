@@ -50,6 +50,8 @@ Folhas de modelo:
   | Davi (o mais magro) | 0,27 → 0,23 | 0,25 → 0,18 | 0,49 → 0,39 | 0,40 → 0,29 |
   | Vilão | 0,40 → 0,34 | 0,36 → 0,27 | 0,66 → 0,53 | 0,53 → 0,43 |
 
+  Em 03/12/2026 as pernas ficaram um pouco mais abertas, a pedido do diretor ("um leve vão para não dar a sensação de ficar colada"). O afastamento das coxas passou de 0,22 para 0,255 H, e de 0,29 para 0,33 H no vilão. O quadril alargou junto, e há um vão leve do joelho para baixo.
+
   Em 03/12/2026 os braços foram afinados 16 % ("ficaram muito grossos, pode afinar um pouco, não muito fino"). As pernas ficaram iguais.
 
   Valores anteriores: Heitor com braço 0,22 e coxa 0,36.
