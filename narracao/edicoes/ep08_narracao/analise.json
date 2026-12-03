@@ -3790,5 +3790,34 @@
  "picos": {
   "amostra_max": 0.892,
   "clipadas": 0
- }
+ },
+ "emocao": [
+  {
+   "tipo": "grito",
+   "i0": 171,
+   "i1": 178,
+   "texto": "QUE PALHAÇADA É ESSA EU SOU O VERDADEIRO",
+   "nivel_rel_db": 5.4,
+   "alvo_db": 3.5,
+   "db": 0.0
+  },
+  {
+   "tipo": "fala_exclamada",
+   "i0": 186,
+   "i1": 199,
+   "texto": "Pelo menos ele trabalha me ajuda em casa e ainda presta atenção em mim",
+   "nivel_rel_db": 3.0,
+   "alvo_db": 1.5,
+   "db": 0.0
+  },
+  {
+   "tipo": "grito",
+   "i0": 307,
+   "i1": 316,
+   "texto": "IRMÃO PODE FICAR TRANQUILO EU VOU CUIDAR DA SUA VIDA",
+   "nivel_rel_db": 4.0,
+   "alvo_db": 3.5,
+   "db": 0.0
+  }
+ ]
 }

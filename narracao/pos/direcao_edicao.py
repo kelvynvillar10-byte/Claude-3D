@@ -122,6 +122,9 @@ def validar(d, n_palavras):
             erros.append(f"ajuste de pausa {k}: {a} s fora de [0, {TETO_GERAL}]")
         if not aj.get("motivo"):
             erros.append(f"ajuste de pausa {k}: falta o motivo")
+    for t in d.get("emocao", []):
+        if not 0 <= t.get("db", 0) <= GANHO_EMOCAO_MAX:
+            erros.append(f"emoção '{t.get('texto', '')[:30]}': ganho {t.get('db')} dB fora de [0, {GANHO_EMOCAO_MAX}]")
     if vistos != list(range(n_palavras)):
         erros.append("palavras faltando, repetidas ou fora de ordem nas frases")
     return erros
@@ -157,5 +160,45 @@ def expressivo(d):
     d["modo"] = "expressivo"
     for f in d["frases"]:
         f["destaques"] = []; f["ganho_db"] = 0.0; f["pausa_original"] = True
+    d.setdefault("emocao", [])
     return d
+
+
+# ------------------------------------------------------------------ expressividade dirigida (diretor, 03/12/2026)
+# Referência: a narração do EP08, que o diretor aprovou como padrão. Os gritos (texto em MAIÚSCULAS) ficaram +5,4 e +3,5 dB
+# acima da mediana das frases; a fala citada com exclamação, +3,3 dB. Numa narração que chegar sem essa emoção, o trecho
+# recebe ganho até chegar ao mínimo da referência (nunca acima de GANHO_EMOCAO_MAX). Não cria interpretação: só nível.
+EMOCAO_ALVO = {"grito": 3.5, "fala_exclamada": 1.5}
+GANHO_EMOCAO_MAX = 6.0
+MARGEM_LIMITADOR = 0.6     # o limitador de pico tira ~0,5 dB de um trecho que sobe (medido no teste de áudio sem emoção)
+
+
+def _maiusc(w):
+    l = [c for c in w if c.isalpha()]
+    return bool(l) and all(c.isupper() for c in l)
+
+
+def trechos_emocao(texto, palavras):
+    """Gritos (2+ palavras seguidas em MAIÚSCULAS) e falas citadas terminadas em "!" (entre aspas, sem maiúsculas)."""
+    out, cur = [], []
+    def fecha():
+        while cur and len(re.sub(r"\W", "", cur[-1]["w"])) <= 1:     # "E" solto no fim não é grito
+            cur.pop()
+        if len(cur) >= 2:
+            out.append({"tipo": "grito", "i0": cur[0]["i"], "i1": cur[-1]["i"], "texto": " ".join(p["w"] for p in cur)})
+    for p in palavras:
+        if _maiusc(p["w"]) and (len(re.sub(r"\W", "", p["w"])) > 1 or cur):
+            cur.append(p)
+        else:
+            fecha(); cur = []
+    fecha()
+    gritados = {i for t in out for i in range(t["i0"], t["i1"] + 1)}
+    for m in re.finditer(r"[\"“]([^\"”]+)[\"”]", texto):
+        dentro = m.group(1)
+        for sm in re.finditer(r"[^.!?…]+!+", dentro):
+            a = m.start(1) + sm.start(); b = m.start(1) + sm.end()
+            idx = [p["i"] for p in palavras if p["c0"] >= a and p["c1"] <= b]
+            if len(idx) >= 2 and not gritados.intersection(idx):
+                out.append({"tipo": "fala_exclamada", "i0": idx[0], "i1": idx[-1], "texto": " ".join(palavras[i]["w"] for i in idx)})
+    return sorted(out, key=lambda t: t["i0"])
 

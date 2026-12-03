@@ -61,6 +61,11 @@
    "detalhe": "nível de cada frase em relação à mediana, original → final: maior mudança -1.0 dB (frase 15; tolerância ±1.0 dB) · frases mais fortes: 16 +5.5 → +5.5 dB; 15 +4.8 → +3.8 dB; 23 +3.2 → +3.1 dB · faixa de loudness 5.2 → 4.8 LU"
   },
   {
+   "verificacao": "emocao_dirigida",
+   "ok": true,
+   "detalhe": "3 trecho(s) de emoção: grito “QUE PALHAÇADA É ESSA EU SOU ” +5.4 → +5.1 dB (mín. +3.5; ganho +0.0); fala_exclamada “Pelo menos ele trabalha me a” +3.0 → +3.1 dB (mín. +1.5; ganho +0.0); grito “IRMÃO PODE FICAR TRANQUILO E” +4.0 → +3.7 dB (mín. +3.5; ganho +0.0)"
+  },
+  {
    "verificacao": "sincronia_final",
    "ok": true,
    "detalhe": "deslocamento entre o áudio editado e o tratado: 0 amostra(s) (os tempos das palavras valem para o final)"

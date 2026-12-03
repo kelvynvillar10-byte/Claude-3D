@@ -71,6 +71,18 @@ def verificar(ctx):
            ("" if exige else "(informativo: preset com compressão) ") + f"nível de cada frase em relação à mediana, original → final: maior mudança {pior['mudanca_db']:+.1f} dB (frase {pior['n']}; "
            f"tolerância ±{tol} dB) · frases mais fortes: " + "; ".join(f"{f['n']} {f['rel_original_db']:+.1f} → {f['rel_final_db']:+.1f} dB" for f in altas)
            + f" · faixa de loudness {ex['lra_original']} → {ex['lra_final']} LU")
+    emo = ctx.get("emocao") or []
+    if emo and ex is not None:
+        sr_ = ctx["sr"]; pf_ = ctx["palavras_final"]
+        niv_f = [_nivel(ctx["final"][int(pf_[f["palavras"][0]]["ini"] * sr_):int(pf_[f["palavras"][1]]["fim"] * sr_)]) for f in ctx["frases"]]
+        med_f = float(np.median([v for v in niv_f if v is not None]))
+        res = []
+        for t in emo:
+            v = _nivel(ctx["final"][int(pf_[t["i0"]]["ini"] * sr_):int(pf_[t["i1"]]["fim"] * sr_)])
+            res.append((t, None if v is None else round(v - med_f, 1)))
+        falta = [(t, r) for t, r in res if r is None or r < t["alvo_db"] - 1.0]
+        ok("emocao_dirigida", not falta, f"{len(res)} trecho(s) de emoção: " + "; ".join(
+            f"{t['tipo']} “{t['texto'][:28]}” {t['nivel_rel_db']:+.1f} → {r:+.1f} dB (mín. {t['alvo_db']:+.1f}; ganho {t['db']:+.1f})" for t, r in res))
     import tratar as TR
     desl = TR._atraso(ctx["editado"], ctx["final"], sr)
     ok("sincronia_final", abs(desl) <= 1, f"deslocamento entre o áudio editado e o tratado: {desl} amostra(s) (os tempos das palavras valem para o final)")
@@ -94,10 +106,11 @@ def expressividade(ctx):
     if not fr:
         return None
     sr = ctx["sr"]; po, pf = ctx["palavras_orig"], ctx["palavras_final"]
+    ref = ctx.get("com_ganho", ctx["original"])       # o original JÁ com o ganho dirigido (emoção): mede só o tratamento
     o, f_ = [], []
     for f in fr:
         i, j = f["palavras"]
-        o.append(_nivel(ctx["original"][int(po[i]["ini"] * sr):int(po[j]["fim"] * sr)]))
+        o.append(_nivel(ref[int(po[i]["ini"] * sr):int(po[j]["fim"] * sr)]))
         f_.append(_nivel(ctx["final"][int(pf[i]["ini"] * sr):int(pf[j]["fim"] * sr)]))
     ok_ = [k for k in range(len(fr)) if o[k] is not None and f_[k] is not None]
     mo = float(np.median([o[k] for k in ok_])); mf = float(np.median([f_[k] for k in ok_]))

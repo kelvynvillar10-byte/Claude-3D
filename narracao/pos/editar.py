@@ -29,6 +29,8 @@ def _ganho(y, sr, palavras, direcao):
         aplica(palavras[f["palavras"][0]]["ini"], palavras[f["palavras"][1]]["fim"], float(f.get("ganho_db", 0)))
         for d in f["destaques"]:
             p = palavras[d["i"]]; aplica(p["ini"], p["fim"], float(d["db"]))
+    for tr_ in direcao.get("emocao", []):                # expressividade dirigida: grito/fala exclamada até o nível da referência
+        aplica(palavras[tr_["i0"]]["ini"], palavras[tr_["i1"]]["fim"], float(tr_.get("db", 0)))
     return (y * (10 ** (g / 20))).astype(np.float32), g
 
 

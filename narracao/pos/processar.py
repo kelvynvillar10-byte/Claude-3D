@@ -94,6 +94,21 @@ def analisar(caminho_audio, texto, nome, base=EDICOES, metodo="whisper"):
                           "palavras_baixa_confianca": [{"w": p["w"], "ini": p["ini"], "confianca": p.get("confianca")} for p in pal
                                                         if p.get("confianca") is not None and p["confianca"] < 0.6]},
           "picos": {"amostra_max": round(float(np.abs(y).max()), 4), "clipadas": int((np.abs(y) >= 0.999).sum())}}
+    if d.get("modo") == "expressivo":            # expressividade dirigida: mede cada grito/fala exclamada contra a mediana das frases
+        emo = []
+        for t in DE.trechos_emocao(texto, pal):
+            tr_ = y[int(pal[t["i0"]]["ini"] * SR):int(pal[t["i1"]]["fim"] * SR)]
+            e = AU.energia_db(tr_); e = e[e > e.max() - 30] if len(e) else e
+            niv = float(np.median(e)) if len(e) else None
+            fr_n = [AU.energia_db(y[int(p["ini"] * SR):int(p["fim"] * SR)]) for p in por_frase]
+            meds = [float(np.median(x[x > x.max() - 30])) for x in fr_n if len(x)]
+            rel = None if niv is None else round(niv - float(np.median(meds)), 1)
+            alvo = DE.EMOCAO_ALVO[t["tipo"]]
+            falta = 0.0 if rel is None else max(0.0, alvo - rel)
+            db = round(min(DE.GANHO_EMOCAO_MAX, falta + DE.MARGEM_LIMITADOR if falta > 0 else 0.0), 1)
+            emo.append(dict(t, nivel_rel_db=rel, alvo_db=alvo, db=db))
+        d["emocao"] = emo
+        an["emocao"] = emo
     _json(pasta / "analise.json", an)
     _json(pasta / "palavras_original.json", pal)
     if not (pasta / "direcao_edicao.json").exists() or not json.loads((pasta / "direcao_edicao.json").read_text()).get("revisado"):
@@ -127,7 +142,7 @@ def finalizar(nome, sem_revisao=False, base=EDICOES):
     _json(pasta / "palavras_final_detalhe.json", pf)
     mk = MK.gerar(pf, d, len(final) / SR)
     _json(pasta / "marcacoes.json", mk)
-    R, med = QA.verificar({"frases": d["frases"], "original": y, "com_ganho": com_ganho, "editado": editado, "final": final, "sr": SR, "palavras_orig": pal,
+    R, med = QA.verificar({"frases": d["frases"], "emocao": d.get("emocao", []), "original": y, "com_ganho": com_ganho, "editado": editado, "final": final, "sr": SR, "palavras_orig": pal,
                            "palavras_final": pf, "ops": ops, "preset": pr, "sha_registrado": an["sha256"], "caminho_original": orig, "trat": trat})
     _json(pasta / "qa.json", {"verificacoes": R, "medidas": med})
     AU.imagem_onda(pasta / "voz_final.wav", pasta / "imagens" / "final_onda.png")

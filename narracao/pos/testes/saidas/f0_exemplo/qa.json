@@ -58,7 +58,7 @@
   {
    "verificacao": "expressividade_preservada",
    "ok": true,
-   "detalhe": "(informativo: preset com compressão) nível de cada frase em relação à mediana, original → final: maior mudança -2.1 dB (frase 5; tolerância ±1.0 dB) · frases mais fortes: 5 +2.8 → +0.7 dB; 4 +0.7 → -0.2 dB; 3 +0.6 → +0.3 dB · faixa de loudness 2.4 → 1.7 LU"
+   "detalhe": "(informativo: preset com compressão) nível de cada frase em relação à mediana, original → final: maior mudança -1.8 dB (frase 5; tolerância ±1.0 dB) · frases mais fortes: 5 +2.5 → +0.7 dB; 3 +1.2 → +0.3 dB; 4 +0.4 → -0.2 dB · faixa de loudness 2.4 → 1.7 LU"
   },
   {
    "verificacao": "sincronia_final",
@@ -84,43 +84,43 @@
      "n": 2,
      "rel_original_db": 0.3,
      "rel_final_db": 0.3,
-     "mudanca_db": 0.0
+     "mudanca_db": -0.0
     },
     {
      "n": 3,
-     "rel_original_db": 0.6,
+     "rel_original_db": 1.2,
      "rel_final_db": 0.3,
-     "mudanca_db": -0.2
-    },
-    {
-     "n": 4,
-     "rel_original_db": 0.7,
-     "rel_final_db": -0.2,
      "mudanca_db": -0.9
     },
     {
+     "n": 4,
+     "rel_original_db": 0.4,
+     "rel_final_db": -0.2,
+     "mudanca_db": -0.6
+    },
+    {
      "n": 5,
-     "rel_original_db": 2.8,
+     "rel_original_db": 2.5,
      "rel_final_db": 0.7,
-     "mudanca_db": -2.1
+     "mudanca_db": -1.8
     },
     {
      "n": 6,
-     "rel_original_db": -0.8,
+     "rel_original_db": -1.1,
      "rel_final_db": -0.6,
-     "mudanca_db": 0.3
+     "mudanca_db": 0.6
     },
     {
      "n": 7,
-     "rel_original_db": -0.4,
+     "rel_original_db": -0.7,
      "rel_final_db": -0.1,
-     "mudanca_db": 0.3
+     "mudanca_db": 0.6
     },
     {
      "n": 8,
      "rel_original_db": -0.3,
      "rel_final_db": 0.1,
-     "mudanca_db": 0.3
+     "mudanca_db": 0.4
     }
    ],
    "lra_original": 2.4,

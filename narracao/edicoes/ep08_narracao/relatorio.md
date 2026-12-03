@@ -3,7 +3,7 @@
 - Original: `e7a68bb4-ElevenLabs_2026-12-03T10_03_23_Kelvyn_Villar_Rodrigues_100_eleven_v4.mp3` (mp3, 44100 Hz, 135.39 s), SHA-256 `b81ec181e8c46170…` — **preservado sem alterações**.
 - Final: `voz_final.wav` (48 kHz, 24 bits) e `voz_final.mp3` (320 kbps), 135.79 s (+0.40 s).
 - Direção de edição revisada: sim.
-- QA: **14/14** verificações OK.
+- QA: **15/15** verificações OK.
 
 ## 1. Análise da narração original (medido)
 
@@ -136,6 +136,7 @@ E foi assim que José descobriu que criar alguém para trabalhar no seu lugar ti
 - ✅ **tom_preservado**: tom mediano 123.5 → 125.7 Hz (+1.78 %); faixa 17.0 → 14.46 semitons
 - ✅ **timbre_sem_exagero**: variação por banda (dB, final − original): graves_20_80 -4.04, corpo_80_250 +0.04, lama_250_500 +0.18, medios_500_2k -0.36, presenca_2k_5k -0.01, sibilancia_5k_10k +0.23, ar_10k_mais +0.16
 - ✅ **expressividade_preservada**: nível de cada frase em relação à mediana, original → final: maior mudança -1.0 dB (frase 15; tolerância ±1.0 dB) · frases mais fortes: 16 +5.5 → +5.5 dB; 15 +4.8 → +3.8 dB; 23 +3.2 → +3.1 dB · faixa de loudness 5.2 → 4.8 LU
+- ✅ **emocao_dirigida**: 3 trecho(s) de emoção: grito “QUE PALHAÇADA É ESSA EU SOU ” +5.4 → +5.1 dB (mín. +3.5; ganho +0.0); fala_exclamada “Pelo menos ele trabalha me a” +3.0 → +3.1 dB (mín. +1.5; ganho +0.0); grito “IRMÃO PODE FICAR TRANQUILO E” +4.0 → +3.7 dB (mín. +3.5; ganho +0.0)
 - ✅ **sincronia_final**: deslocamento entre o áudio editado e o tratado: 0 amostra(s) (os tempos das palavras valem para o final)
 - ✅ **atraso_dos_filtros_compensado**: atraso medido e compensado: filtros -4 amostra(s), loudness 0 amostra(s)
 

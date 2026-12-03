@@ -22,6 +22,7 @@ Base: 21 vídeos de referência medidos quadro a quadro (≈36 min, ≈105 mil q
   - narração em −19 LUFS / −1,5 dBTP (a −16 LUFS o limitador achatava o grito);
   - o QA `expressividade_preservada` mede o nível de cada frase em relação à mediana, antes e depois (±1 dB);
   - na mixagem, a voz não leva compressão e a diferença entre fala e grito é medida no master.
+  - **emoção dirigida (vale para TODA narração nova, mesmo que chegue sem emoção):** grito (texto em MAIÚSCULAS) fica pelo menos +3,5 dB acima da mediana das frases e fala citada com "!" pelo menos +1,5 dB (referência: a narração do EP08). Quem ficar abaixo sobe até o mínimo (até +6 dB); QA `emocao_dirigida`. Isso devolve o volume da emoção, não a interpretação: o grito com voz de grito vem da geração (texto em MAIÚSCULAS, marcações de emoção do ElevenLabs).
 - Voz (regra anterior, de 26/11/2026, para narrações sem a interpretação final): pausas dirigidas por intenção na pós-produção (`narracao/pos/`): suspense e revelação até 0,7 s, surpresa até 0,5 s, ação até 0,15 s, nunca ≥ 0,8 s; pausa sem pontuação > 0,25 s vira 0,10 s. NUNCA acelerar com rubberband (gera eco/voz duplicada) nem mudar o tom; a velocidade se ajusta na geração.
 - Personagens reutilizáveis entre temas, trocando só a roupa.
 
