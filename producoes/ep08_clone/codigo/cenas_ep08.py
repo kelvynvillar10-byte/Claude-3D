@@ -842,7 +842,7 @@ def P42(tl, d):   # "Desesperado,": as mãos na cabeça
 
 
 def P43(tl, d):   # "ele correu até a empresa para provar que era o verdadeiro": correndo na calçada, de perfil
-    Pc = placa("CORRE"); ini = V((CALCADA_X, 14.6, 0.15)); r = V((0.0, 1.0, 0.0))
+    Pc = placa("CORRE"); r = V((0.0, 1.0, 0.0)); ini = V((-4.5, 17.9 - AE.vel(JC, "corrida") * d * 0.42, 0.15))   # passa pelo centro da placa, à frente do vaso
     trj = tr(JC, Pc, ini, "perfil", 1, "desespero")
     trj.faz(tipo="correr", t0=0.0, dur=d, vista="perfil", eixo_vet=r, sentido=1)
     return dict(placa="CORRE", cam=cam(Pc, lambda s: ini + r * AE.vel(JC, "corrida") * s + [0, 0, 1.0], tl, d, 1.25, 1.35, atraso=0.15),
@@ -888,10 +888,10 @@ def malas(est):
 
 
 def R46(tl, d):   # "encontrou suas malas na calçada": para; as malas, de perto; susto
-    Pc = placa("CASA_a"); pos = V((CALCADA_X, 7.1, 0.15))
+    Pc = placa("CASA_a"); pos = V((CALCADA_X, 8.15, 0.15))     # parou ao lado das malas
     trj = tr(JC, Pc, pos, "perfil", 1, "surpresa")
     trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(JC, v, t, braco_d=25, antebraco_d=30, raiz=[0.0, 0.05], tronco=-5), ease=0.12)
-    est = dict(placa="CASA_a", cam=cam(Pc, (-5.9, 8.4, 0.9), tl, d, 1.5, 1.75, curva=saida), atores=[ator(trj, tl)], tremida=(0.0, 0.15))
+    est = dict(placa="CASA_a", cam=cam(Pc, (-5.9, 8.75, 1.0), tl, d, 1.35, 1.55, curva=saida), atores=[ator(trj, tl)], tremida=(0.0, 0.15))
     return malas(est)
 
 
