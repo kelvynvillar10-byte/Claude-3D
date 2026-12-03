@@ -45,10 +45,12 @@ Folhas de modelo:
 
   | Personagem | braço | antebraço | coxa | canela |
   |---|---|---|---|---|
-  | Heitor | 0,35 → 0,30 | 0,32 → 0,23 | 0,53 → 0,43 | 0,43 → 0,31 |
-  | Jubileu (o mais forte) | 0,40 → 0,33 | 0,35 → 0,26 | 0,59 → 0,48 | 0,48 → 0,34 |
-  | Davi (o mais magro) | 0,32 → 0,28 | 0,29 → 0,22 | 0,49 → 0,39 | 0,40 → 0,29 |
-  | Vilão | 0,48 → 0,40 | 0,43 → 0,32 | 0,66 → 0,53 | 0,53 → 0,43 |
+  | Heitor | 0,29 → 0,25 | 0,27 → 0,19 | 0,53 → 0,43 | 0,43 → 0,31 |
+  | Jubileu (o mais forte) | 0,33 → 0,28 | 0,29 → 0,22 | 0,59 → 0,48 | 0,48 → 0,34 |
+  | Davi (o mais magro) | 0,27 → 0,23 | 0,25 → 0,18 | 0,49 → 0,39 | 0,40 → 0,29 |
+  | Vilão | 0,40 → 0,34 | 0,36 → 0,27 | 0,66 → 0,53 | 0,53 → 0,43 |
+
+  Em 03/12/2026 os braços foram afinados 16 % ("ficaram muito grossos, pode afinar um pouco, não muito fino"). As pernas ficaram iguais.
 
   Valores anteriores: Heitor com braço 0,22 e coxa 0,36.
 - A intensidade se ajusta em `elenco.py`, em `MUSCULO = {"volume": 0.16, "linha": 0.55}`. As larguras ficam em `modelos.json`.
@@ -83,6 +85,26 @@ Ajustes em `ESTILO` (`estilo_ref.py`). Com `ROSTO=rig`, volta o rosto anterior.
 Folhas:
 - `folhas/folha_expressoes_{heitor,jubileu,davi}.png`: closes com 10 expressões;
 - as folhas de vistas, de poses e de comparação foram refeitas.
+
+## 2b+. Cores da pele e do cabelo (03/12/2026)
+Pedido do diretor: "as cores dos personagens também, bem parecido; uma cor meio alaranjada, gostei bastante".
+
+Medido nos closes das referências:
+- pele pêssego-alaranjada, de `#f4bb6b` a `#febe81`, com a sombra quase da mesma cor;
+- cabelo escuro acinzentado, de `#4f506a` a `#685752`.
+
+O nosso Heitor tinha pele rosada (`#ffd9c2`) e cabelo marrom muito escuro (`#3a2316`). Cores novas (só na cópia do elenco v2; o rig oficial não muda):
+
+| Personagem | Pele / sombra | Cabelo |
+|---|---|---|
+| Heitor | `#fcc07a` / `#eaa362` | `#4a3833` (antes `#3a2316`) |
+| Davi | `#fdca8c` / `#ecad6e` | loiro `#bf8d4c` |
+| Jubileu | `#95603a` / `#774826` | `#2c2630` |
+| Vilão | `#d69c66` / `#b87f4d` | (capacete) |
+
+Ficaram iguais: as roupas e a estampa, que são da identidade do canal (ID-002).
+
+Na cena do EP06, a pele nova sai pêssego-alaranjada em vez de rosada (`teste/cores_antes_depois_cena.jpg`: à esquerda o antes, no meio o depois). O EP06 é noturno, com luz roxa. O alaranjado forte das referências aparece mais nas cenas de dia e de fim de tarde, e o tom de luz X1 (aprovado, sem ajuste) continua pegando a cor do cenário.
 
 ## 2c. Luz e brilho como nas referências (`LUZ=ref`, no `cenas_ep06.py`)
 Medido em 48 quadros de 8 referências recentes, contra 24 quadros do EP06 entregue:

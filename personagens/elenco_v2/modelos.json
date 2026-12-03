@@ -1,5 +1,5 @@
 {
- "_nota": "ELENCO v2 — PROPOSTA (02/12/2026). Pedido do diretor: personagens mais altos e bem parecidos com as referências (proporção medida: 5,5–6 cabeças em pé, de frente), músculos discretos, movimento natural. Nenhum rig aprovado é alterado: tudo carrega cópias (rig adulto v1.1, derivado do Heitor v2.2). Atualização (02/12/2026): braços e pernas ~55 % (braços) e ~45 % (pernas) mais grossos, a pedido do diretor (\"como se fossem mais fortes\"). v2.1 (02/12/2026): pescoço curto (ombros 0,2 H mais altos) e manga que cobre o ombro.",
+ "_nota": "ELENCO v2 — PROPOSTA (02/12/2026). Pedido do diretor: personagens mais altos e bem parecidos com as referências (proporção medida: 5,5–6 cabeças em pé, de frente), músculos discretos, movimento natural. Nenhum rig aprovado é alterado: tudo carrega cópias (rig adulto v1.1, derivado do Heitor v2.2). Atualização (02/12/2026): braços e pernas ~55 % (braços) e ~45 % (pernas) mais grossos, a pedido do diretor (\"como se fossem mais fortes\"). v2.1 (02/12/2026): pescoço curto (ombros 0,2 H mais altos) e manga que cobre o ombro. 03/12/2026: braços afinados 16 % (\"muito grossos, afinar um pouco, não muito fino\"); pele pêssego-alaranjada e cabelo mais acinzentado, medidos nos closes das referências.",
  "heitor_v2e": {
   "nome": "Heitor",
   "cabelo": "heitor",
@@ -8,7 +8,13 @@
   "calca": "jeans",
   "calcado": "tenis",
   "multiplicar_sombra": "#c8c0d0",
-  "paleta": {},
+  "paleta": {
+   "pele": "#fcc07a",
+   "pele_s": "#eaa362",
+   "cabelo": "#4a3833",
+   "cabelo_s": "#33272a",
+   "cabelo_b": "#75625b"
+  },
   "altura_m": 1.55,
   "versao": "elenco v2 — PROPOSTA: 5,6 H, músculos discretos",
   "descricao": "Heitor do canal (rosto, cabelo, cores e estampa do v2.2) na proporção das referências; 1,55 m em cena",
@@ -53,19 +59,19 @@
     0.2
    ],
    "pescoco_largura": 0.125,
-   "ombro": 0.57,
+   "ombro": 0.55,
    "cintura": 0.44,
    "barra": 0.44,
-   "braco_x": 0.5,
+   "braco_x": 0.48,
    "coxa_x": 0.22,
    "quadril": 0.45,
    "braco": [
-    0.348,
-    0.301
+    0.292,
+    0.253
    ],
    "antebraco": [
-    0.317,
-    0.229
+    0.266,
+    0.192
    ],
    "coxa": [
     0.532,
@@ -82,7 +88,7 @@
   },
   "crianca": true,
   "manga_barra": {
-   "manga_r": 0.209,
+   "manga_r": 0.175,
    "barra": 0.264
   }
  },
@@ -98,11 +104,11 @@
   "calcado": "tenis",
   "multiplicar_sombra": "#b9c4b0",
   "paleta": {
-   "pele": "#8a5a3c",
-   "pele_s": "#6c4229",
-   "cabelo": "#1b1210",
-   "cabelo_s": "#0d0807",
-   "cabelo_b": "#3a2a22",
+   "pele": "#95603a",
+   "pele_s": "#774826",
+   "cabelo": "#2c2630",
+   "cabelo_s": "#1c1820",
+   "cabelo_b": "#4d4756",
    "olho": "#3a2214",
    "pupila": "#170c06",
    "camisa": "#4f7a3a",
@@ -160,19 +166,19 @@
     0.2
    ],
    "pescoco_largura": 0.125,
-   "ombro": 0.61,
+   "ombro": 0.59,
    "cintura": 0.48,
    "barra": 0.48,
-   "braco_x": 0.54,
+   "braco_x": 0.52,
    "coxa_x": 0.22,
    "quadril": 0.49,
    "braco": [
-    0.397,
-    0.331
+    0.333,
+    0.278
    ],
    "antebraco": [
-    0.348,
-    0.257
+    0.292,
+    0.216
    ],
    "coxa": [
     0.587,
@@ -188,7 +194,7 @@
    "escala_pe": 1.3
   },
   "manga_barra": {
-   "manga_r": 0.238,
+   "manga_r": 0.2,
    "barra": 0.289
   }
  },
@@ -204,11 +210,11 @@
   "calcado": "tenis",
   "multiplicar_sombra": "#d0b8b8",
   "paleta": {
-   "pele": "#ffe0cc",
-   "pele_s": "#f0b99a",
-   "cabelo": "#b8823a",
-   "cabelo_s": "#8a5c22",
-   "cabelo_b": "#e0b061",
+   "pele": "#fdca8c",
+   "pele_s": "#ecad6e",
+   "cabelo": "#bf8d4c",
+   "cabelo_s": "#946a34",
+   "cabelo_b": "#e6bb78",
    "olho": "#3f6b3a",
    "pupila": "#1b2a17",
    "camisa": "#cf3f3a",
@@ -266,19 +272,19 @@
     0.2
    ],
    "pescoco_largura": 0.125,
-   "ombro": 0.55,
+   "ombro": 0.53,
    "cintura": 0.42,
    "barra": 0.42,
-   "braco_x": 0.48,
+   "braco_x": 0.46,
    "coxa_x": 0.22,
    "quadril": 0.43,
    "braco": [
-    0.323,
-    0.276
+    0.271,
+    0.232
    ],
    "antebraco": [
-    0.292,
-    0.215
+    0.245,
+    0.181
    ],
    "coxa": [
     0.487,
@@ -294,7 +300,7 @@
    "escala_pe": 1.3
   },
   "manga_barra": {
-   "manga_r": 0.194,
+   "manga_r": 0.163,
    "barra": 0.244
   }
  },
@@ -313,8 +319,8 @@
   "barba_base": 0.25,
   "barba_alpha": 0.35,
   "paleta": {
-   "pele": "#c99272",
-   "pele_s": "#a8735a",
+   "pele": "#d69c66",
+   "pele_s": "#b87f4d",
    "cabelo": "#14121a",
    "cabelo_s": "#0a090e",
    "cabelo_b": "#2a2633",
@@ -362,19 +368,19 @@
    "pe": 0.38
   },
   "larguras_H": {
-   "ombro": 0.93,
+   "ombro": 0.91,
    "cintura": 0.64,
    "barra": 0.64,
-   "braco_x": 0.86,
+   "braco_x": 0.84,
    "coxa_x": 0.29,
    "quadril": 0.61,
    "braco": [
-    0.476,
-    0.4
+    0.4,
+    0.336
    ],
    "antebraco": [
-    0.43,
-    0.323
+    0.361,
+    0.271
    ],
    "coxa": [
     0.66,
