@@ -46,14 +46,51 @@ Base: 21 vídeos de referência medidos quadro a quadro (≈36 min, ≈105 mil q
 ## 3. Personagens
 - 2D chapado (ou toon com cara de 2D): cores lisas, 1 tom de sombra, contorno fino escuro opcional; cabeça grande e redonda; olhos pequenos escuros com brilho que viram brancos e arregalados no susto; SOBRANCELHA GROSSA carrega a expressão; pálpebra meio fechada = tédio/convencido; boca simples (linha, "o", aberta).
 - Animação base: pose a pose com pose segurada; SEM sincronia labial (boca fixa no plano; a fala vai na legenda); piscada ocasional; o movimento vem muito da câmera e dos efeitos.
+- **Atuação natural (aprovada pelo diretor em 03/12/2026, padrão da Parte 3 em diante):** `personagens/elenco_v2/atuacao_natural.py`, que substitui a tabela `MOV`.
+  - Cada troca de pose cai numa batida da fala: antecipação, passa um pouco do ponto e assenta, em 0,42 s.
+  - Depois a pose fica SEGURADA de 1 a 2 s, só com a respiração; quem se mexe nesse tempo é a câmera.
+  - No máximo 2 trocas por cena de reação, separadas por ≥ 1,2 s. Em grupo, 0,07 s de diferença entre os personagens.
+  - Reações prontas: medo, guarda, fala, poder, inquieto, caído, voo.
+  - **Proibido:**
+    - tremor: 5 ou mais trocas de sentido por segundo, cada uma acima de 0,8°;
+    - cabeça balançando sem parar; a cabeça só acompanha a respiração e o peso, ±0,6°;
+    - braço cruzando o corpo: mão passando do meio do corpo, antebraços ou braços (ombro→cotovelo) em X, cotovelo atravessando o peito;
+    - mão de gesto tapando o rosto: a mão fica a ≥ 0,75 cabeça do centro do rosto;
+    - joelhos para dentro e pernas cruzadas.
+  - O QA (`braco_cruzando`, `tremor`) roda no vídeo inteiro antes da entrega.
 - Nível acima (referência v21, a mais animada: movimento local 3× a mediana, 19 % da tela em movimento): bonecos 2D recortados com membros girando nas juntas e interpolação suave com easing, animados NO 1 (todo quadro muda, nada de quadro repetido).
-  - Sempre vivo: mesmo parado, respira e balança a cabeça de leve.
+  - Sempre vivo: mesmo parado, respira (sem balançar a cabeça e sem tremor; ver "Atuação natural").
   - Expressão troca DENTRO do plano nas batidas da fala (surpreso → olhos apertados "><" → bravo), 2–3 trocas por close.
   - Toda ação tem antecipação → golpe → overshoot e assentamento; ciclos completos de corrida.
   - Soco termina em quadro de impacto (estilhaços brancos sobre azul-marinho, 1–2 quadros).
   - Use esse nível nos momentos de poder e ação; no resto, o nível base basta.
 - Antagonista pode ter mais detalhe que o herói. Multidões = mesmo modelo variando roupa, cabelo e pele.
-- Elenco do canal — **Heitor (v3)**: 10–12 anos, ~4 cabeças de altura, cabeça redonda, SEM bochecha rosada, cabelo liso castanho-escuro com franja lateral (#3a2316 / sombra #24140a / brilho #5c3a25), olhos castanhos (#6a3d20), pele #ffd9c2 (sombra #efb594), camiseta azul #3d80d8 (sombra #2b61b0, gola #2855a0) com a estampa "Modo Curioso" no peito ("Modo" #f2efe8, "Curioso" #ffc21f, Nunito ExtraBold), calça jeans #34507f (sombra #243a60) com barra dobrada #4a6b9f, tênis branco #f6f4f0 com faixa azul. Vistas: frente, 3/4, perfil, costas; expressões: neutro, feliz, surpreso, triste, assustado, preocupado, bravo, pensativo, sonolento.
+- **ELENCO PADRÃO: elenco v2.1 (aprovado pelo diretor em 03/12/2026, vale da Parte 3 em diante)**, em `personagens/elenco_v2/` (README com todas as medidas). Ative com `ELENCO=v2 ATUACAO=natural LUZ=ref`. São cópias dos rigs aprovados, que continuam intactos.
+  - **Proporção das referências:**
+
+    | Personagem | Altura | Cabeças |
+    |---|---|---|
+    | Heitor | 1,55 m | 5,6 |
+    | Jubileu (terra, o mais forte) | 1,48 m | 5,4 |
+    | Davi (voo, o mais comprido) | 1,62 m | 5,8 |
+    | Vilão de armadura (patch "Modo Curioso") | 1,95 m | 6,6 |
+
+    Pescoço curto (0,1–0,15 cabeça); a manga cobre o ombro.
+  - **Corpo:**
+    - braços e pernas fortes, com músculo discreto (volume no contorno e uma linha fina só na pele à mostra);
+    - pernas em leve "A" (1,6°), com um vão leve e os pés retos;
+    - calça sem marca no joelho.
+  - **Rosto no estilo das referências** (`estilo_ref.py`):
+    - sem contorno preto, sombra suave e pele em degradê;
+    - olho pontinho com brilho (branco redondo no susto) e sobrancelha grossa e curta, desenhada por cima da franja;
+    - nariz em tracinho, boca pequena;
+    - cabelo em bloco com arco de brilho.
+  - **Cores:**
+    - pele pêssego-alaranjada: Heitor #fcc07a / sombra #eaa362, Davi #fdca8c, Jubileu #95603a, vilão #d69c66;
+    - cabelo do Heitor #4a3833;
+    - roupas e estampa iguais (ID-002).
+  - Nunca copiar rosto, cabelo ou roupa de personagem das referências: o estilo é parecido, o personagem é nosso.
+- Elenco do canal — **Heitor (v3, rig base; no vídeo novo use a cópia do elenco v2.1 acima)**: 10–12 anos, ~4 cabeças de altura, cabeça redonda, SEM bochecha rosada, cabelo liso castanho-escuro com franja lateral (#3a2316 / sombra #24140a / brilho #5c3a25), olhos castanhos (#6a3d20), pele #ffd9c2 (sombra #efb594), camiseta azul #3d80d8 (sombra #2b61b0, gola #2855a0) com a estampa "Modo Curioso" no peito ("Modo" #f2efe8, "Curioso" #ffc21f, Nunito ExtraBold), calça jeans #34507f (sombra #243a60) com barra dobrada #4a6b9f, tênis branco #f6f4f0 com faixa azul. Vistas: frente, 3/4, perfil, costas; expressões: neutro, feliz, surpreso, triste, assustado, preocupado, bravo, pensativo, sonolento.
 - **Rig oficial do Heitor: v2.2** (v2 aprovado em 25/11/2026; v2.1 ombros arredondados e v2.2 braço encaixado um pouco abaixo da linha do ombro, para o ombro não subir — ambos aprovados em 27/11/2026), em `personagens/heitor/rig_v2/` no repositório Claude-3D. É vetor 2D por código (skia-python), com esqueleto, 4 vistas, 5 dedos por mão e rosto paramétrico. Nunca redesenhar o Heitor nem gerá-lo por IA de imagem: sempre posar o rig. Regras de animação verificadas por script:
   - Cotovelo só dobra no sentido anatômico. De perfil, o antebraço vai para a frente. De frente ou de costas, um cotovelo acima do ombro nunca aponta para a cabeça; aceno, "mãos ao alto" e punho erguido têm o antebraço PARA CIMA. Use a IK com escolha automática do cotovelo.
   - Pé de apoio plantado (deslize zero) em caminhada, corrida e parada.
@@ -116,6 +153,12 @@ Base: 21 vídeos de referência medidos quadro a quadro (≈36 min, ≈105 mil q
 - Sombras com tinta roxo-azulada (Lab a ≈ +7, b ≈ −10); altas luzes quentes (b ≈ +19).
 - Vinheta forte: cantos com ~62 % do brilho do centro (57–66 %).
 - Bloom nas luzes, poeira/partículas no feixe de luz, grão de filme leve.
+- **Luz padrão (aprovada em 03/12/2026): `LUZ=ref`.** Ajustes sobre a grade da cena:
+  - bloom 0,70 a partir de 0,70;
+  - saturação ×0,86;
+  - exposição +0,5, e mais +0,3 em cena escura.
+  - Medido: aproxima a saturação e o halo das referências. Em história noturna, a luma fica abaixo dos 0,43 das referências, para não apagar o clima.
+  - O tom de luz X1 continua sendo aplicado no personagem.
 
 ## 6. Câmera (nada fica parado: só 7,5 % dos planos sem movimento)
 | Movimento | % dos planos | Valores |
@@ -177,5 +220,11 @@ Base: 21 vídeos de referência medidos quadro a quadro (≈36 min, ≈105 mil q
 8. Marca d'água exatamente "MODO CURIOSO" (maiúsculas) + camisetas com exatamente "Modo Curioso" (M e C maiúsculos) + toda marca dentro do cenário com exatamente "MODO CURIOSO" (ID-004).
 9. Nenhum personagem, logo ou pessoa real de terceiros.
 10. Final com "Segue aí" + gancho de parte 2 ou pergunta para comentário.
-11. Personagem: só o rig oficial (Heitor v2), 0 cotovelos invertidos (`verificar_cotovelos.py`), pé de apoio sem deslize, estampa legível de frente e em 3/4.
+11. Personagem:
+    - elenco v2.1 (`ELENCO=v2 ATUACAO=natural LUZ=ref`), cópias dos rigs oficiais;
+    - 0 cotovelos invertidos (`verificar_cotovelos.py`);
+    - 0 quadros visíveis com braço, cotovelo ou mão cruzando o corpo, ou mão no rosto (`braco_cruzando`);
+    - 0 planos com tremor contínuo (`tremor`);
+    - pé de apoio sem deslize;
+    - estampa legível de frente e em 3/4.
 12. Marca dentro do cenário ("MODO CURIOSO") nunca cortada nem coberta pelo personagem ou por objetos: oclusão medida quadro a quadro = 0.

@@ -1,6 +1,6 @@
-# Elenco v2.1 e atuação natural (PROPOSTA, 02/12/2026)
+# Elenco v2.1 e atuação natural (APROVADO, 03/12/2026)
 
-**Status:** proposta aguardando a aprovação do diretor. Nada daqui entra em vídeo antes disso.
+**Status:** aprovado pelo diretor em 03/12/2026 ("achei bem melhor") como o novo padrão, a partir da Parte 3. Use `ELENCO=v2 ATUACAO=natural LUZ=ref` em toda produção nova. O EP06 não será refeito (decisão do diretor).
 
 ## Pedidos do diretor (02/12/2026)
 - "Mantenha personagens mais altos, até o Heitor e os outros."
