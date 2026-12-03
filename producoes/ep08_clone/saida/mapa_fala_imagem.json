@@ -1,0 +1,464 @@
+[
+ {
+  "palavra": "cansado",
+  "t": 0.89,
+  "plano": "A01",
+  "plano_no_instante": "A01",
+  "acao": "o José exausto no trabalho, a pilha de papel crescendo"
+ },
+ {
+  "palavra": "todos",
+  "t": 2.27,
+  "plano": "A01b",
+  "plano_no_instante": "A01b",
+  "acao": "o calendário virando SEG…DOM; a câmera fecha no rosto"
+ },
+ {
+  "palavra": "ideia",
+  "t": 4.39,
+  "plano": "B02",
+  "plano_no_instante": "B02",
+  "acao": "a lâmpada acende sobre a cabeça dele"
+ },
+ {
+  "palavra": "clone",
+  "t": 7.07,
+  "plano": "B03",
+  "plano_no_instante": "B03",
+  "acao": "uma cópia translúcida sai dele e vai embora"
+ },
+ {
+  "palavra": "internet",
+  "t": 10.73,
+  "plano": "C04",
+  "plano_no_instante": "C04",
+  "acao": "o notebook no colo, a luz da tela"
+ },
+ {
+  "palavra": "cópias",
+  "t": 12.2,
+  "plano": "C04b",
+  "plano_no_instante": "C04b",
+  "acao": "o anúncio CÓPIAS HUMANAS PERFEITAS"
+ },
+ {
+  "palavra": "fortuna",
+  "t": 15.05,
+  "plano": "C05",
+  "plano_no_instante": "C05",
+  "acao": "R$ 500.000,00, PAGAR, notas voando"
+ },
+ {
+  "palavra": "três",
+  "t": 15.8,
+  "plano": "C06",
+  "plano_no_instante": "C06",
+  "acao": "cartela 3 DIAS DEPOIS"
+ },
+ {
+  "palavra": "clone",
+  "t": 18.15,
+  "plano": "C07",
+  "plano_no_instante": "C07",
+  "acao": "a caixa abre e o clone sai acenando"
+ },
+ {
+  "palavra": "idênticos",
+  "t": 19.89,
+  "plano": "D08",
+  "plano_no_instante": "D08",
+  "acao": "frente a frente, como no espelho"
+ },
+ {
+  "palavra": "aparência",
+  "t": 21.47,
+  "plano": "D09",
+  "plano_no_instante": "D09",
+  "acao": "os dois rostos e o sinal de igual"
+ },
+ {
+  "palavra": "voz",
+  "t": 22.63,
+  "plano": "D10",
+  "plano_no_instante": "D10",
+  "acao": "falam juntos, a mesma onda de voz"
+ },
+ {
+  "palavra": "andar",
+  "t": 24.49,
+  "plano": "D11",
+  "plano_no_instante": "D11",
+  "acao": "andam lado a lado no mesmo passo"
+ },
+ {
+  "palavra": "rotina",
+  "t": 26.17,
+  "plano": "E12",
+  "plano_no_instante": "E12",
+  "acao": "a lista ROTINA sendo marcada"
+ },
+ {
+  "palavra": "uniforme",
+  "t": 27.45,
+  "plano": "E13",
+  "plano_no_instante": "E13",
+  "acao": "o uniforme passa para a mão do clone"
+ },
+ {
+  "palavra": "trabalhar",
+  "t": 28.91,
+  "plano": "E14",
+  "plano_no_instante": "E14",
+  "acao": "o clone sai pela porta"
+ },
+ {
+  "palavra": "casa",
+  "t": 31.29,
+  "plano": "F15",
+  "plano_no_instante": "F15",
+  "acao": "o José se joga no sofá"
+ },
+ {
+  "palavra": "dormindo",
+  "t": 31.91,
+  "plano": "F16",
+  "plano_no_instante": "F16",
+  "acao": "dormindo no sofá; relógio 13:00"
+ },
+ {
+  "palavra": "videogame",
+  "t": 33.45,
+  "plano": "F17",
+  "plano_no_instante": "F17",
+  "acao": "jogando, a TV com o jogo"
+ },
+ {
+  "palavra": "aproveitando",
+  "t": 34.31,
+  "plano": "F18",
+  "plano_no_instante": "F18",
+  "acao": "esparramado, comendo e rindo"
+ },
+ {
+  "palavra": "perfeito",
+  "t": 37.38,
+  "plano": "F19",
+  "plano_no_instante": "F19",
+  "acao": "joinha"
+ },
+ {
+  "palavra": "trabalhava",
+  "t": 38.83,
+  "plano": "G20",
+  "plano_no_instante": "G20",
+  "acao": "o clone zera a pilha de papel"
+ },
+ {
+  "palavra": "problemas",
+  "t": 40.27,
+  "plano": "G21",
+  "plano_no_instante": "G21",
+  "acao": "o gráfico sobe no quadro"
+ },
+ {
+  "palavra": "elogios",
+  "t": 42.15,
+  "plano": "G22",
+  "plano_no_instante": "G22",
+  "acao": "o chefe aplaude; estrelas"
+ },
+ {
+  "palavra": "dias",
+  "t": 45.09,
+  "plano": "H23",
+  "plano_no_instante": "H23",
+  "acao": "os dias passando na sala"
+ },
+ {
+  "palavra": "estranhas",
+  "t": 47.33,
+  "plano": "H24",
+  "plano_no_instante": "H24",
+  "acao": "a câmera entra; ele estranha"
+ },
+ {
+  "palavra": "organizado",
+  "t": 51.95,
+  "plano": "I25",
+  "plano_no_instante": "I25",
+  "acao": "✗ para o José, ✓ ORGANIZADO para o clone"
+ },
+ {
+  "palavra": "louça",
+  "t": 53.63,
+  "plano": "I26",
+  "plano_no_instante": "I26",
+  "acao": "a pia: a louça brilhando"
+ },
+ {
+  "palavra": "arrumava",
+  "t": 54.25,
+  "plano": "I27",
+  "plano_no_instante": "I27",
+  "acao": "o clone varrendo"
+ },
+ {
+  "palavra": "compras",
+  "t": 55.56,
+  "plano": "I28",
+  "plano_no_instante": "I28",
+  "acao": "entra com a sacola"
+ },
+ {
+  "palavra": "especial",
+  "t": 57.67,
+  "plano": "I29",
+  "plano_no_instante": "I29",
+  "acao": "as flores; corações"
+ },
+ {
+  "palavra": "importância",
+  "t": 59.41,
+  "plano": "J30",
+  "plano_no_instante": "J30",
+  "acao": "o José jogando, dá de ombros"
+ },
+ {
+  "palavra": "chegou",
+  "t": 61.31,
+  "plano": "K31",
+  "plano_no_instante": "K31",
+  "acao": "entra com o salgadinho"
+ },
+ {
+  "palavra": "abraçada",
+  "t": 63.17,
+  "plano": "K32",
+  "plano_no_instante": "K32",
+  "acao": "os dois juntinhos no sofá; o saquinho cai"
+ },
+ {
+  "palavra": "sofá",
+  "t": 64.67,
+  "plano": "K32b",
+  "plano_no_instante": "K32b",
+  "acao": "o susto do José"
+ },
+ {
+  "palavra": "furioso",
+  "t": 65.28,
+  "plano": "L33",
+  "plano_no_instante": "L33",
+  "acao": "vapor de raiva"
+ },
+ {
+  "palavra": "palhaçada",
+  "t": 67.11,
+  "plano": "L34",
+  "plano_no_instante": "L34",
+  "acao": "grita de braços abertos, a câmera treme"
+ },
+ {
+  "palavra": "verdadeiro",
+  "t": 69.15,
+  "plano": "L34b",
+  "plano_no_instante": "L34b",
+  "acao": "a mão no peito"
+ },
+ {
+  "palavra": "respondeu",
+  "t": 70.61,
+  "plano": "M35",
+  "plano_no_instante": "M35",
+  "acao": "ela se levanta"
+ },
+ {
+  "palavra": "amor",
+  "t": 71.43,
+  "plano": "M36",
+  "plano_no_instante": "M36",
+  "acao": "fala com carinho"
+ },
+ {
+  "palavra": "trabalha",
+  "t": 73.71,
+  "plano": "M36b",
+  "plano_no_instante": "M36b",
+  "acao": "aponta o clone; ícone da pasta"
+ },
+ {
+  "palavra": "ajuda",
+  "t": 74.57,
+  "plano": "M36b",
+  "plano_no_instante": "M36b",
+  "acao": "ícone da vassoura"
+ },
+ {
+  "palavra": "atenção",
+  "t": 75.99,
+  "plano": "M36b",
+  "plano_no_instante": "M36b",
+  "acao": "ícone do coração"
+ },
+ {
+  "palavra": "destruído",
+  "t": 78.99,
+  "plano": "N37",
+  "plano_no_instante": "N37",
+  "acao": "ombros caídos, nuvem de chuva"
+ },
+ {
+  "palavra": "expulsaria",
+  "t": 81.67,
+  "plano": "N38",
+  "plano_no_instante": "N38",
+  "acao": "o balão: o clone sendo posto para fora"
+ },
+ {
+  "palavra": "acordou",
+  "t": 84.55,
+  "plano": "O39",
+  "plano_no_instante": "O39",
+  "acao": "de manhã, acorda no sofá"
+ },
+ {
+  "palavra": "bilhete",
+  "t": 86.01,
+  "plano": "O40",
+  "plano_no_instante": "O40",
+  "acao": "o bilhete na mesinha"
+ },
+ {
+  "palavra": "obrigado",
+  "t": 88.02,
+  "plano": "O41",
+  "plano_no_instante": "O41",
+  "acao": "o bilhete lido linha a linha"
+ },
+ {
+  "palavra": "esposa",
+  "t": 93.03,
+  "plano": "O41b",
+  "plano_no_instante": "O41b",
+  "acao": "o susto lendo"
+ },
+ {
+  "palavra": "desesperado",
+  "t": 93.8,
+  "plano": "P42",
+  "plano_no_instante": "P42",
+  "acao": "mãos na cabeça"
+ },
+ {
+  "palavra": "correu",
+  "t": 95.01,
+  "plano": "P43",
+  "plano_no_instante": "P43",
+  "acao": "correndo na calçada"
+ },
+ {
+  "palavra": "promovido",
+  "t": 99.89,
+  "plano": "Q44",
+  "plano_no_instante": "Q44",
+  "acao": "o chefe aperta a mão do clone de terno; GERENTE; confete"
+ },
+ {
+  "palavra": "gerente",
+  "t": 100.59,
+  "plano": "Q44b",
+  "plano_no_instante": "Q44b",
+  "acao": "o susto do José"
+ },
+ {
+  "palavra": "voltou",
+  "t": 101.83,
+  "plano": "R45",
+  "plano_no_instante": "R45",
+  "acao": "volta andando, cabisbaixo"
+ },
+ {
+  "palavra": "malas",
+  "t": 103.71,
+  "plano": "R46",
+  "plano_no_instante": "R46",
+  "acao": "as malas na calçada; o susto"
+ },
+ {
+  "palavra": "porta",
+  "t": 106.33,
+  "plano": "S47",
+  "plano_no_instante": "S47",
+  "acao": "ela sai pelo portão"
+ },
+ {
+  "palavra": "escolhi",
+  "t": 109.13,
+  "plano": "S48",
+  "plano_no_instante": "S48",
+  "acao": "vira as costas e entra"
+ },
+ {
+  "palavra": "acreditar",
+  "t": 111.25,
+  "plano": "T49",
+  "plano_no_instante": "T49",
+  "acao": "olhar perdido, a folha voando"
+ },
+ {
+  "palavra": "janela",
+  "t": 114.79,
+  "plano": "T50",
+  "plano_no_instante": "T50",
+  "acao": "o clone na varanda"
+ },
+ {
+  "palavra": "abraçado",
+  "t": 115.53,
+  "plano": "T51",
+  "plano_no_instante": "T51",
+  "acao": "a esposa encosta nele; corações"
+ },
+ {
+  "palavra": "irmão",
+  "t": 117.84,
+  "plano": "T52",
+  "plano_no_instante": "T52",
+  "acao": "acena lá de cima, gritando"
+ },
+ {
+  "palavra": "vida",
+  "t": 121.09,
+  "plano": "T52b",
+  "plano_no_instante": "T52b",
+  "acao": "o José arrasado lá embaixo"
+ },
+ {
+  "palavra": "pior",
+  "t": 126.77,
+  "plano": "U53",
+  "plano_no_instante": "U53",
+  "acao": "sentado na mala; nuvem de chuva; a câmera se afasta"
+ },
+ {
+  "palavra": "emprego",
+  "t": 130.37,
+  "plano": "U54",
+  "plano_no_instante": "U54",
+  "acao": "o crachá riscado"
+ },
+ {
+  "palavra": "família",
+  "t": 132.33,
+  "plano": "U55",
+  "plano_no_instante": "U55",
+  "acao": "a casa e o coração riscados"
+ },
+ {
+  "palavra": "melhorada",
+  "t": 133.81,
+  "plano": "U55",
+  "plano_no_instante": "U55",
+  "acao": "o clone brilha: VERSÃO MELHORADA"
+ }
+]

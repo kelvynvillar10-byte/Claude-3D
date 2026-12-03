@@ -1,0 +1,627 @@
+[
+ {
+  "t": 3.43,
+  "tipo": "whoosh",
+  "dur": 0.25
+ },
+ {
+  "t": 4.39,
+  "tipo": "ding",
+  "dur": 0
+ },
+ {
+  "t": 6.55,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 7.07,
+  "tipo": "brilho",
+  "dur": 0
+ },
+ {
+  "t": 9.2,
+  "tipo": "whoosh",
+  "dur": 0.25
+ },
+ {
+  "t": 9.62,
+  "tipo": "clique",
+  "dur": 0
+ },
+ {
+  "t": 11.07,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 11.27,
+  "tipo": "brilho",
+  "dur": 0
+ },
+ {
+  "t": 13.95,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 14.81,
+  "tipo": "clique",
+  "dur": 0
+ },
+ {
+  "t": 14.85,
+  "tipo": "registradora",
+  "dur": 0
+ },
+ {
+  "t": 14.95,
+  "tipo": "moedas",
+  "dur": 0
+ },
+ {
+  "t": 15.51,
+  "tipo": "impacto_grave",
+  "dur": 0.25
+ },
+ {
+  "t": 15.51,
+  "tipo": "relogio",
+  "dur": 0
+ },
+ {
+  "t": 17.11,
+  "tipo": "whoosh",
+  "dur": 0.25
+ },
+ {
+  "t": 17.53,
+  "tipo": "caixa",
+  "dur": 0
+ },
+ {
+  "t": 17.58,
+  "tipo": "boing",
+  "dur": 0
+ },
+ {
+  "t": 18.89,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 21.21,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 21.31,
+  "tipo": "ding",
+  "dur": 0
+ },
+ {
+  "t": 22.41,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 22.99,
+  "tipo": "whoosh",
+  "dur": 0.25
+ },
+ {
+  "t": 23.11,
+  "tipo": "passos",
+  "dur": 2.0500000000000007
+ },
+ {
+  "t": 25.16,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 25.56,
+  "tipo": "papel",
+  "dur": 0
+ },
+ {
+  "t": 26.99,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 27.59,
+  "tipo": "papel",
+  "dur": 0
+ },
+ {
+  "t": 28.01,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 28.41,
+  "tipo": "passos",
+  "dur": 1.5
+ },
+ {
+  "t": 29.87,
+  "tipo": "whoosh",
+  "dur": 0.25
+ },
+ {
+  "t": 30.09,
+  "tipo": "baque",
+  "dur": 0
+ },
+ {
+  "t": 31.83,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 31.93,
+  "tipo": "ronco",
+  "dur": 0
+ },
+ {
+  "t": 33.01,
+  "tipo": "bipes",
+  "dur": 0.980000000000004
+ },
+ {
+  "t": 33.01,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 33.99,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 35.65,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 35.95,
+  "tipo": "brilho",
+  "dur": 0
+ },
+ {
+  "t": 38.23,
+  "tipo": "whoosh",
+  "dur": 0.25
+ },
+ {
+  "t": 38.35,
+  "tipo": "papel",
+  "dur": 0
+ },
+ {
+  "t": 38.75,
+  "tipo": "papel",
+  "dur": 0
+ },
+ {
+  "t": 39.15,
+  "tipo": "papel",
+  "dur": 0
+ },
+ {
+  "t": 39.71,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 40.01,
+  "tipo": "progresso",
+  "dur": 0
+ },
+ {
+  "t": 41.03,
+  "tipo": "aplausos",
+  "dur": 1.6
+ },
+ {
+  "t": 41.03,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 43.5,
+  "tipo": "whoosh",
+  "dur": 0.25
+ },
+ {
+  "t": 43.62,
+  "tipo": "relogio",
+  "dur": 0
+ },
+ {
+  "t": 45.89,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 46.19,
+  "tipo": "esfria",
+  "dur": 0
+ },
+ {
+  "t": 48.35,
+  "tipo": "whoosh",
+  "dur": 0.25
+ },
+ {
+  "t": 49.07,
+  "tipo": "erro",
+  "dur": 0
+ },
+ {
+  "t": 51.95,
+  "tipo": "ding",
+  "dur": 0
+ },
+ {
+  "t": 52.84,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 53.04,
+  "tipo": "brilho",
+  "dur": 0
+ },
+ {
+  "t": 54.17,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 54.17,
+  "tipo": "vassoura",
+  "dur": 1.0599999999999952
+ },
+ {
+  "t": 55.23,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 55.43,
+  "tipo": "sacola",
+  "dur": 0
+ },
+ {
+  "t": 56.01,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 57.67,
+  "tipo": "brilho",
+  "dur": 0
+ },
+ {
+  "t": 58.65,
+  "tipo": "bipes",
+  "dur": 1.5600000000000023
+ },
+ {
+  "t": 58.65,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 60.09,
+  "tipo": "whoosh",
+  "dur": 0.25
+ },
+ {
+  "t": 60.21,
+  "tipo": "passos",
+  "dur": 1.7800000000000011
+ },
+ {
+  "t": 61.99,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 63.17,
+  "tipo": "risco_disco",
+  "dur": 0
+ },
+ {
+  "t": 63.37,
+  "tipo": "queda",
+  "dur": 0
+ },
+ {
+  "t": 64.23,
+  "tipo": "impacto_grave",
+  "dur": 0
+ },
+ {
+  "t": 64.23,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 65.08,
+  "tipo": "whoosh",
+  "dur": 0.25
+ },
+ {
+  "t": 65.4,
+  "tipo": "vapor",
+  "dur": 0
+ },
+ {
+  "t": 66.64,
+  "tipo": "impacto_grave",
+  "dur": 0
+ },
+ {
+  "t": 66.64,
+  "tipo": "impacto_grave",
+  "dur": 0.25
+ },
+ {
+  "t": 68.31,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 68.41,
+  "tipo": "baque",
+  "dur": 0
+ },
+ {
+  "t": 70.09,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 71.35,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 72.79,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 73.71,
+  "tipo": "pop",
+  "dur": 0.2
+ },
+ {
+  "t": 74.57,
+  "tipo": "pop",
+  "dur": 0.2
+ },
+ {
+  "t": 75.99,
+  "tipo": "pop",
+  "dur": 0.2
+ },
+ {
+  "t": 77.08,
+  "tipo": "whoosh",
+  "dur": 0.25
+ },
+ {
+  "t": 77.4,
+  "tipo": "fracasso",
+  "dur": 0
+ },
+ {
+  "t": 77.4,
+  "tipo": "trovao",
+  "dur": 0
+ },
+ {
+  "t": 79.75,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 83.57,
+  "tipo": "whoosh",
+  "dur": 0.25
+ },
+ {
+  "t": 83.89,
+  "tipo": "passaros",
+  "dur": 0
+ },
+ {
+  "t": 85.55,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 85.75,
+  "tipo": "brilho",
+  "dur": 0
+ },
+ {
+  "t": 87.22,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 87.42,
+  "tipo": "papel",
+  "dur": 0
+ },
+ {
+  "t": 92.95,
+  "tipo": "impacto_grave",
+  "dur": 0
+ },
+ {
+  "t": 92.95,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 93.72,
+  "tipo": "esfria",
+  "dur": 0
+ },
+ {
+  "t": 93.72,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 94.81,
+  "tipo": "whoosh",
+  "dur": 0.25
+ },
+ {
+  "t": 94.93,
+  "tipo": "corrida",
+  "dur": 3.1099999999999994
+ },
+ {
+  "t": 97.92,
+  "tipo": "whoosh",
+  "dur": 0.25
+ },
+ {
+  "t": 99.89,
+  "tipo": "aplausos",
+  "dur": 1.5
+ },
+ {
+  "t": 99.89,
+  "tipo": "fanfarra",
+  "dur": 0
+ },
+ {
+  "t": 100.51,
+  "tipo": "impacto_grave",
+  "dur": 0
+ },
+ {
+  "t": 100.51,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 101.15,
+  "tipo": "whoosh",
+  "dur": 0.25
+ },
+ {
+  "t": 101.27,
+  "tipo": "passos",
+  "dur": 2.3599999999999994
+ },
+ {
+  "t": 103.63,
+  "tipo": "impacto_grave",
+  "dur": 0
+ },
+ {
+  "t": 103.63,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 104.95,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 105.05,
+  "tipo": "interruptor",
+  "dur": 0
+ },
+ {
+  "t": 107.39,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 109.73,
+  "tipo": "baque",
+  "dur": 0
+ },
+ {
+  "t": 110.33,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 110.33,
+  "tipo": "vento_folha",
+  "dur": 1.960000000000008
+ },
+ {
+  "t": 112.17,
+  "tipo": "whoosh",
+  "dur": 0.25
+ },
+ {
+  "t": 115.45,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 117.05,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 119.09,
+  "tipo": "brilho",
+  "dur": 0
+ },
+ {
+  "t": 119.75,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 120.05,
+  "tipo": "trombone",
+  "dur": 0
+ },
+ {
+  "t": 121.64,
+  "tipo": "whoosh",
+  "dur": 0.25
+ },
+ {
+  "t": 128.87,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 131.17,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 133.81,
+  "tipo": "pisca",
+  "dur": 0
+ },
+ {
+  "t": 135.44,
+  "tipo": "impacto_grave",
+  "dur": 0.25
+ },
+ {
+  "t": 135.54,
+  "tipo": "brilho",
+  "dur": 0
+ }
+]
