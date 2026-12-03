@@ -75,6 +75,11 @@
   "detalhe": "variação por banda (dB, final − original): graves_20_80 -1.36, corpo_80_250 +1.25, lama_250_500 -0.34, medios_500_2k -0.76, presenca_2k_5k +0.98, sibilancia_5k_10k +2.54, ar_10k_mais +0.86"
  },
  {
+  "teste": "qa:expressividade_preservada",
+  "ok": true,
+  "detalhe": "(informativo: preset com compressão) nível de cada frase em relação à mediana, original → final: maior mudança -2.1 dB (frase 5; tolerância ±1.0 dB) · frases mais fortes: 5 +2.8 → +0.7 dB; 4 +0.7 → -0.2 dB; 3 +0.6 → +0.3 dB · faixa de loudness 2.4 → 1.7 LU"
+ },
+ {
   "teste": "qa:sincronia_final",
   "ok": true,
   "detalhe": "deslocamento entre o áudio editado e o tratado: 0 amostra(s) (os tempos das palavras valem para o final)"
@@ -137,6 +142,6 @@
  {
   "teste": "alinhamento_audio_longo",
   "ok": true,
-  "detalhe": "158 s, 385 palavras em 8.7 s · erro médio 5 ms · p90 13 ms · máx 31 ms"
+  "detalhe": "158 s, 385 palavras em 7.6 s · erro médio 5 ms · p90 13 ms · máx 31 ms"
  }
 ]

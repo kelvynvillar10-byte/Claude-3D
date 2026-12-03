@@ -1,0 +1,46 @@
+{
+ "nome": "Assinatura sonora Modo Curioso — preset EXPRESSIVO (padrão do diretor desde 03/12/2026): a interpretação gerada é a direção; o grito fica mais alto que a fala, as pausas são as da gravação",
+ "direcao": {
+  "modo": "expressivo"
+ },
+ "taxa_hz": 48000,
+ "filtro_graves": {
+  "hz": 70,
+  "polos": 2
+ },
+ "cliques": {
+  "usar_se_detectados": true,
+  "janela_ms": 55,
+  "limiar": 4
+ },
+ "ruido": {
+  "usar_se_piso_acima_dbfs": -55,
+  "reducao_db": 6,
+  "piso_db": -60
+ },
+ "equalizacao": [],
+ "de_esser": {
+  "usar_se_sibilancia_acima_db": -14,
+  "intensidade": 0.3,
+  "frequencia": 0.55
+ },
+ "compressao": {
+  "usar": false,
+  "nivel_entrada_lufs": -20,
+  "limiar_db": -24,
+  "razao": 1.0,
+  "ataque_ms": 12,
+  "liberacao_ms": 140,
+  "joelho": 4
+ },
+ "loudness": {
+  "alvo_lufs": -19.0,
+  "pico_verdadeiro_dbtp": -1.5,
+  "faixa_lu": 11
+ },
+ "expressividade": {
+  "tolerancia_db": 1.0
+ },
+ "mp3_kbps": 320,
+ "observacao": "Sem compressão, sem equalização de timbre, sem destaque e sem ganho por frase. Só filtro de graves, limpeza condicional, ganho até -19 LUFS e limitador de pico verdadeiro em -1,5 dBTP. Alvo de -19 LUFS medido no EP08 (03/12/2026): a -16 LUFS o limitador achatava o grito do José em 2,2 dB (frase 15) e a faixa de loudness caía de 5,2 para 4,1 LU; a -19 LUFS a maior mudança é 1,0 dB e o 2º grito fica igual (+5,5 dB sobre a fala). O QA 'expressividade_preservada' mede o nível de cada frase em relação à mediana, antes e depois (±1 dB). Na mixagem do episódio, a voz não recebe compressão e o mesmo QA é medido no master."
+}

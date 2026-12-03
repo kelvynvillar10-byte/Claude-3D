@@ -3,7 +3,7 @@
 - Original: `narracao_teste.mp3` (mp3, 44100 Hz, 23.32 s), SHA-256 `4194e1c2b3fc5b7f…` — **preservado sem alterações**.
 - Final: `voz_final.wav` (48 kHz, 24 bits) e `voz_final.mp3` (320 kbps), 23.15 s (-0.17 s).
 - Direção de edição revisada: **NÃO** (execução de teste).
-- QA: **13/13** verificações OK.
+- QA: **14/14** verificações OK.
 
 ## 1. Análise da narração original (medido)
 
@@ -72,6 +72,7 @@ Alinhamento das palavras: **espeak**.
 - ✅ **sem_clipagem**: 0 amostra(s) em fundo de escala
 - ✅ **tom_preservado**: tom mediano 105.1 → 105.1 Hz (+0.00 %); faixa 4.8 → 4.8 semitons
 - ✅ **timbre_sem_exagero**: variação por banda (dB, final − original): graves_20_80 -1.36, corpo_80_250 +1.25, lama_250_500 -0.34, medios_500_2k -0.76, presenca_2k_5k +0.98, sibilancia_5k_10k +2.54, ar_10k_mais +0.86
+- ✅ **expressividade_preservada**: (informativo: preset com compressão) nível de cada frase em relação à mediana, original → final: maior mudança -2.1 dB (frase 5; tolerância ±1.0 dB) · frases mais fortes: 5 +2.8 → +0.7 dB; 4 +0.7 → -0.2 dB; 3 +0.6 → +0.3 dB · faixa de loudness 2.4 → 1.7 LU
 - ✅ **sincronia_final**: deslocamento entre o áudio editado e o tratado: 0 amostra(s) (os tempos das palavras valem para o final)
 - ✅ **atraso_dos_filtros_compensado**: atraso medido e compensado: filtros 1200 amostra(s), loudness 0 amostra(s)
 

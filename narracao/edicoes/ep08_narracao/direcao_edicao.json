@@ -1,0 +1,747 @@
+{
+ "versao": 1,
+ "revisado": true,
+ "frases": [
+  {
+   "n": 1,
+   "texto": "José estava cansado de trabalhar todos os dias, então teve uma ideia que parecia genial: criar um clone para fazer tudo no seu lugar.",
+   "c0": 0,
+   "c1": 133,
+   "palavras": [
+    0,
+    23
+   ],
+   "intencao": "explicacao",
+   "justificativa": "revisado (modo expressivo): sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.0,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 2,
+   "texto": "Ele encontrou uma empresa na internet que prometia criar cópias humanas perfeitas.",
+   "c0": 135,
+   "c1": 217,
+   "palavras": [
+    24,
+    35
+   ],
+   "intencao": "explicacao",
+   "justificativa": "revisado (modo expressivo): sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.0,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 3,
+   "texto": "Pagou uma fortuna e, três dias depois, recebeu seu próprio clone.",
+   "c0": 219,
+   "c1": 284,
+   "palavras": [
+    36,
+    46
+   ],
+   "intencao": "explicacao",
+   "justificativa": "revisado (modo expressivo): sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.0,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 4,
+   "texto": "Os dois eram idênticos.",
+   "c0": 286,
+   "c1": 309,
+   "palavras": [
+    47,
+    50
+   ],
+   "intencao": "explicacao",
+   "justificativa": "revisado (modo expressivo): sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.0,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 5,
+   "texto": "Mesma aparência, mesma voz e até o mesmo jeito de andar.",
+   "c0": 310,
+   "c1": 366,
+   "palavras": [
+    51,
+    61
+   ],
+   "intencao": "explicacao",
+   "justificativa": "revisado (modo expressivo): sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.0,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 6,
+   "texto": "José explicou sua rotina, entregou seu uniforme e mandou o clone trabalhar.",
+   "c0": 368,
+   "c1": 443,
+   "palavras": [
+    62,
+    73
+   ],
+   "intencao": "explicacao",
+   "justificativa": "revisado (modo expressivo): sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.0,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 7,
+   "texto": "Enquanto isso, ele ficou em casa, dormindo até tarde, jogando videogame e aproveitando a vida.",
+   "c0": 445,
+   "c1": 539,
+   "palavras": [
+    74,
+    88
+   ],
+   "intencao": "explicacao",
+   "justificativa": "revisado (modo expressivo): sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.0,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 8,
+   "texto": "No começo, tudo parecia perfeito.",
+   "c0": 541,
+   "c1": 574,
+   "palavras": [
+    89,
+    93
+   ],
+   "intencao": "explicacao",
+   "justificativa": "revisado (modo expressivo): sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.0,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 9,
+   "texto": "O clone trabalhava, resolvia os problemas da empresa e ainda recebia elogios do chefe.",
+   "c0": 576,
+   "c1": 662,
+   "palavras": [
+    94,
+    107
+   ],
+   "intencao": "explicacao",
+   "justificativa": "revisado (modo expressivo): sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.0,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 10,
+   "texto": "Mas, depois de alguns dias, as coisas começaram a ficar estranhas.",
+   "c0": 664,
+   "c1": 730,
+   "palavras": [
+    108,
+    118
+   ],
+   "intencao": "misterio",
+   "justificativa": "revisado (modo expressivo): rascunho por regra (\\bestranh)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.0,
+   "virgula_s": [
+    0.14,
+    0.28
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 11,
+   "texto": "A esposa de José começou a comentar que o clone era muito mais organizado.",
+   "c0": 732,
+   "c1": 806,
+   "palavras": [
+    119,
+    132
+   ],
+   "intencao": "explicacao",
+   "justificativa": "revisado (modo expressivo): sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.0,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 12,
+   "texto": "Ele lavava a louça, arrumava a casa, fazia compras e nunca esquecia uma data especial.",
+   "c0": 808,
+   "c1": 894,
+   "palavras": [
+    133,
+    147
+   ],
+   "intencao": "explicacao",
+   "justificativa": "revisado (modo expressivo): sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.0,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 13,
+   "texto": "José não deu importância.",
+   "c0": 896,
+   "c1": 921,
+   "palavras": [
+    148,
+    151
+   ],
+   "intencao": "explicacao",
+   "justificativa": "revisado (modo expressivo): sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.0,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 14,
+   "texto": "Até que um dia chegou em casa e encontrou sua esposa abraçada com o clone no sofá.",
+   "c0": 923,
+   "c1": 1005,
+   "palavras": [
+    152,
+    168
+   ],
+   "intencao": "suspense",
+   "justificativa": "revisado (modo expressivo): rascunho por regra (\\baté que\\b)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.0,
+   "virgula_s": [
+    0.16,
+    0.32
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 15,
+   "texto": "Furioso, gritou:\n\n\"QUE PALHAÇADA É ESSA?",
+   "c0": 1007,
+   "c1": 1047,
+   "palavras": [
+    169,
+    174
+   ],
+   "intencao": "tensao",
+   "justificativa": "revisado (modo expressivo): o grito do José começa: raiva",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.0,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 16,
+   "texto": "EU SOU O VERDADEIRO!",
+   "c0": 1048,
+   "c1": 1068,
+   "palavras": [
+    175,
+    178
+   ],
+   "intencao": "tensao",
+   "justificativa": "revisado (modo expressivo): grito do José (gerado mais alto: +6 dB)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.0,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 17,
+   "texto": "\"\n\nMas ela respondeu:\n\n\"Amor, não fica assim.",
+   "c0": 1068,
+   "c1": 1113,
+   "palavras": [
+    179,
+    185
+   ],
+   "intencao": "emocao",
+   "justificativa": "revisado (modo expressivo): a esposa responde, carinhosa",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.0,
+   "virgula_s": [
+    0.14,
+    0.28
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 18,
+   "texto": "Pelo menos ele trabalha, me ajuda em casa e ainda presta atenção em mim!",
+   "c0": 1114,
+   "c1": 1186,
+   "palavras": [
+    186,
+    199
+   ],
+   "intencao": "emocao",
+   "justificativa": "revisado (modo expressivo): a esposa justifica",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.0,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 19,
+   "texto": "\"\n\nJosé ficou completamente destruído.",
+   "c0": 1186,
+   "c1": 1224,
+   "palavras": [
+    200,
+    203
+   ],
+   "intencao": "emocao",
+   "justificativa": "revisado (modo expressivo): José destruído",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.0,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 20,
+   "texto": "Então decidiu que no dia seguinte expulsaria o clone de casa.",
+   "c0": 1226,
+   "c1": 1287,
+   "palavras": [
+    204,
+    214
+   ],
+   "intencao": "explicacao",
+   "justificativa": "revisado (modo expressivo): sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.0,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 21,
+   "texto": "Mas, quando acordou, encontrou um bilhete na mesa:\n\n\"José, obrigado por tudo.",
+   "c0": 1289,
+   "c1": 1366,
+   "palavras": [
+    215,
+    226
+   ],
+   "intencao": "explicacao",
+   "justificativa": "revisado (modo expressivo): sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.0,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 22,
+   "texto": "A partir de hoje, vou ficar com seu emprego, sua casa e sua esposa.",
+   "c0": 1367,
+   "c1": 1434,
+   "palavras": [
+    227,
+    240
+   ],
+   "intencao": "descoberta",
+   "justificativa": "revisado (modo expressivo): o bilhete do clone",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.0,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 23,
+   "texto": "\"\n\nDesesperado, ele correu até a empresa para provar que era o verdadeiro.",
+   "c0": 1434,
+   "c1": 1508,
+   "palavras": [
+    241,
+    252
+   ],
+   "intencao": "acao",
+   "justificativa": "revisado (modo expressivo): rascunho por regra (\\bcorr[eiu])",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.0,
+   "virgula_s": [
+    0.05,
+    0.12
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 24,
+   "texto": "Mas descobriu que o clone tinha sido promovido a gerente.",
+   "c0": 1510,
+   "c1": 1567,
+   "palavras": [
+    253,
+    262
+   ],
+   "intencao": "descoberta",
+   "justificativa": "revisado (modo expressivo): rascunho por regra (\\bdescobri)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.0,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 25,
+   "texto": "E quando voltou para casa, encontrou suas malas na calçada.",
+   "c0": 1569,
+   "c1": 1628,
+   "palavras": [
+    263,
+    272
+   ],
+   "intencao": "explicacao",
+   "justificativa": "revisado (modo expressivo): sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.0,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 26,
+   "texto": "Sua esposa apareceu na porta e disse:\n\n\"Não precisa mais voltar.",
+   "c0": 1630,
+   "c1": 1694,
+   "palavras": [
+    273,
+    283
+   ],
+   "intencao": "explicacao",
+   "justificativa": "revisado (modo expressivo): sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.0,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 27,
+   "texto": "Eu escolhi ele.",
+   "c0": 1695,
+   "c1": 1710,
+   "palavras": [
+    284,
+    286
+   ],
+   "intencao": "emocao",
+   "justificativa": "revisado (modo expressivo): a escolha da esposa",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.0,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 28,
+   "texto": "\"\n\nJosé ficou sem acreditar.",
+   "c0": 1710,
+   "c1": 1738,
+   "palavras": [
+    287,
+    290
+   ],
+   "intencao": "emocao",
+   "justificativa": "revisado (modo expressivo): José sem acreditar",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.0,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 29,
+   "texto": "Mas o pior aconteceu quando o clone apareceu na janela, abraçado com sua esposa, e gritou:\n\n\"IRMÃO, PODE FICAR TRANQUILO!",
+   "c0": 1740,
+   "c1": 1861,
+   "palavras": [
+    291,
+    310
+   ],
+   "intencao": "tensao",
+   "justificativa": "revisado (modo expressivo): o clone na janela",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.0,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 30,
+   "texto": "EU VOU CUIDAR DA SUA VIDA!",
+   "c0": 1862,
+   "c1": 1888,
+   "palavras": [
+    311,
+    316
+   ],
+   "intencao": "tensao",
+   "justificativa": "revisado (modo expressivo): grito do clone (gerado mais alto)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.0,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 31,
+   "texto": "\"\n\nE foi assim que José descobriu que criar alguém para trabalhar no seu lugar tinha sido a pior decisão da sua vida.",
+   "c0": 1888,
+   "c1": 2005,
+   "palavras": [
+    317,
+    338
+   ],
+   "intencao": "conclusao",
+   "justificativa": "revisado (modo expressivo): a moral",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.0,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 32,
+   "texto": "Porque ele não perdeu apenas o emprego...",
+   "c0": 2007,
+   "c1": 2048,
+   "palavras": [
+    339,
+    345
+   ],
+   "intencao": "suspense",
+   "justificativa": "revisado (modo expressivo): pausa antes do desfecho",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.0,
+   "virgula_s": [
+    0.16,
+    0.32
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 33,
+   "texto": "Perdeu até a própria família para uma versão melhorada de si mesmo!",
+   "c0": 2050,
+   "c1": 2117,
+   "palavras": [
+    346,
+    357
+   ],
+   "intencao": "conclusao",
+   "justificativa": "revisado (modo expressivo): desfecho",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.0,
+   "virgula_s": [
+    0.14,
+    0.28
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  }
+ ],
+ "ajustes_pausa": {},
+ "regras": {
+  "teto_geral_s": 0.7,
+  "tetos_por_intencao_s": {
+   "suspense": 0.7,
+   "descoberta": 0.7,
+   "surpresa": 0.5,
+   "acao": 0.15
+  },
+  "pausa_inicio_s": 0.15,
+  "pausa_final_s": 0.5,
+  "pausa_sem_pontuacao_inadequada_s": 0.25,
+  "pausa_sem_pontuacao_alvo_s": 0.1
+ },
+ "modo": "expressivo"
+}

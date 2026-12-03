@@ -119,6 +119,10 @@ def _tipo_fronteira(texto, p0, p1):
 
 def alvo_da_pausa(tipo, d, fa, fb):
     """Pausa-alvo (s) e o motivo, pela direção revisada."""
+    if fa.get("pausa_original") and (tipo != "frase" or fb.get("pausa_original")):
+        # modo expressivo (diretor, 03/12/2026): a pausa é a da interpretação gravada; só o teto aprovado de 0,7 s vale
+        t = min(d, DE.TETO_GERAL)
+        return t, f"pausa da interpretação mantida ({d:.2f} s" + (f" → teto {t:.2f} s)" if t < d else ")")
     if tipo == "frase":
         cands = [(fa["pausa_depois_s"], fa["intencao"], "depois"), (fb["pausa_antes_s"], fb["intencao"], "antes")]
         t, inten, lado = max(cands)

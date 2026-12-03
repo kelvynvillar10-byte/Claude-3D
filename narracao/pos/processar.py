@@ -63,6 +63,8 @@ def analisar(caminho_audio, texto, nome, base=EDICOES, metodo="whisper"):
         pal = AL.alinhar(texto, y, falas, sil)
     (pasta / "texto.txt").write_text(texto)
     d = DE.rascunho(texto, pal)
+    if TR.carregar_preset(os.environ.get("NARRACAO_PRESET") or TR.PRESET).get("direcao", {}).get("modo") == "expressivo":
+        d = DE.expressivo(d)
     por_frase = []
     for f in d["frases"]:
         a, b = pal[f["palavras"][0]]["ini"], pal[f["palavras"][1]]["fim"]
@@ -125,7 +127,7 @@ def finalizar(nome, sem_revisao=False, base=EDICOES):
     _json(pasta / "palavras_final_detalhe.json", pf)
     mk = MK.gerar(pf, d, len(final) / SR)
     _json(pasta / "marcacoes.json", mk)
-    R, med = QA.verificar({"original": y, "com_ganho": com_ganho, "editado": editado, "final": final, "sr": SR, "palavras_orig": pal,
+    R, med = QA.verificar({"frases": d["frases"], "original": y, "com_ganho": com_ganho, "editado": editado, "final": final, "sr": SR, "palavras_orig": pal,
                            "palavras_final": pf, "ops": ops, "preset": pr, "sha_registrado": an["sha256"], "caminho_original": orig, "trat": trat})
     _json(pasta / "qa.json", {"verificacoes": R, "medidas": med})
     AU.imagem_onda(pasta / "voz_final.wav", pasta / "imagens" / "final_onda.png")

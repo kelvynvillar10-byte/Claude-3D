@@ -148,3 +148,14 @@ def ficha_geracao(texto, cfg_voz, velocidade_base=1.0):
                       f"{TABELA[nome]['depois']:.2f} s |")
     linhas += ["", f"**Total:** {len(texto)} caracteres (inclui espaços e pontuação)."]
     return "\n".join(linhas)
+
+
+def expressivo(d):
+    """Modo EXPRESSIVO (padrão do diretor desde 03/12/2026, narração gerada no ElevenLabs): a interpretação gravada é a
+    direção. Sem destaque e sem ganho por frase (o grito fica mais alto que a fala, como foi gerado) e com as pausas da
+    própria gravação (só o teto de 0,7 s). A intenção de cada frase continua anotada para as marcações do vídeo."""
+    d["modo"] = "expressivo"
+    for f in d["frases"]:
+        f["destaques"] = []; f["ganho_db"] = 0.0; f["pausa_original"] = True
+    return d
+

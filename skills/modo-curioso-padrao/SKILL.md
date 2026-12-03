@@ -15,7 +15,14 @@ Base: 21 vídeos de referência medidos quadro a quadro (≈36 min, ≈105 mil q
 - Marca d'água em todo vídeo novo: exatamente **"MODO CURIOSO"**, tudo em maiúsculas, no canto superior direito ("MODO" branco com 60 % de opacidade, "CURIOSO" em amarelo #ffc21f, fonte condensada, ~30 px em 1080 de largura), fixa do início ao fim.
 - Camiseta de TODO personagem oficial: estampa exatamente **"Modo Curioso"** (M e C maiúsculos). Nunca o @ de outro produtor nem qualquer marca de terceiros. Marca DENTRO do cenário (telas, envelopes, fichas, placas, letreiros, faixas): exatamente **"MODO CURIOSO"**, tudo em maiúsculas (ID-004).
 - Efeitos sonoros baixos, por baixo da voz.
-- Voz (regra de 26/11/2026): pausas dirigidas por intenção na pós-produção (`narracao/pos/`): suspense e revelação até 0,7 s, surpresa até 0,5 s, ação até 0,15 s, nunca ≥ 0,8 s; pausa sem pontuação > 0,25 s vira 0,10 s. NUNCA acelerar com rubberband (gera eco/voz duplicada) nem mudar o tom; a velocidade se ajusta na geração.
+- **Voz (padrão do diretor desde 03/12/2026): preset EXPRESSIVO** (`NARRACAO_PRESET=narracao/pos/preset_expressivo.json`). A interpretação gerada pelo diretor é a direção:
+  - sem compressão, sem equalização de timbre, sem destaque e sem ganho por frase;
+  - pausas da própria gravação (só o teto de 0,7 s);
+  - o grito fica mais alto que a fala, como foi gerado;
+  - narração em −19 LUFS / −1,5 dBTP (a −16 LUFS o limitador achatava o grito);
+  - o QA `expressividade_preservada` mede o nível de cada frase em relação à mediana, antes e depois (±1 dB);
+  - na mixagem, a voz não leva compressão e a diferença entre fala e grito é medida no master.
+- Voz (regra anterior, de 26/11/2026, para narrações sem a interpretação final): pausas dirigidas por intenção na pós-produção (`narracao/pos/`): suspense e revelação até 0,7 s, surpresa até 0,5 s, ação até 0,15 s, nunca ≥ 0,8 s; pausa sem pontuação > 0,25 s vira 0,10 s. NUNCA acelerar com rubberband (gera eco/voz duplicada) nem mudar o tom; a velocidade se ajusta na geração.
 - Personagens reutilizáveis entre temas, trocando só a roupa.
 
 ## 0.1 Identidade oficial (decisões ID-001 a ID-004, de 25/11/2026 — prevalecem sobre qualquer instrução antiga)

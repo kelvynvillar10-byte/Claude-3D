@@ -29,6 +29,25 @@ texto exato. Este módulo transforma esse áudio na narração final do Modo Cur
 | `relatorio.md` | análise, direção, cada edição com o motivo, tratamento aplicado, QA e limitações |
 | `analise.json`, `direcao_edicao.json`, `qa.json`, `imagens/` | dados de apoio: forma de onda e espectro, antes e depois |
 
+## Padrão EXPRESSIVO (diretor, 03/12/2026): `preset_expressivo.json`
+Pedido do diretor, com a narração do EP08 gerada por ele no ElevenLabs (eleven_v4): "manter como padrão as expressividades em cada ponto e também quando solicitou o grito ele falou mais alto".
+```
+NARRACAO_PRESET=narracao/pos/preset_expressivo.json .venv/bin/python narracao/pos/processar.py analisar <audio> --texto <texto> --nome <nome>
+NARRACAO_PRESET=narracao/pos/preset_expressivo.json .venv/bin/python narracao/pos/processar.py finalizar <nome>
+```
+- **Direção:** o rascunho já sai em modo expressivo (`direcao_edicao.expressivo`): sem destaque, sem ganho por frase e com as pausas da gravação (`pausa_original`), só com o teto de 0,7 s. A intenção de cada frase continua anotada para as marcações do vídeo.
+- **Tratamento:** filtro de graves em 70 Hz, cliques e ruído só se a medição pedir, nenhuma equalização de timbre, sem compressão. Ganho até −19 LUFS e limitador de pico verdadeiro em −1,5 dBTP.
+- **Por que −19 LUFS** (medido no EP08): o grito "QUE PALHAÇADA É ESSA?" estava 4,8 dB acima da mediana das frases.
+
+  | Alvo | Grito (frase 15) | Faixa de loudness |
+  |---|---|---|
+  | original | +4,8 dB | 5,2 LU |
+  | −16 LUFS | +2,6 dB (o limitador achatou 2,2 dB) | 4,1 LU |
+  | −19 LUFS | +3,8 dB | 4,8 LU |
+
+  O 2º grito ("EU SOU O VERDADEIRO!") fica igual nos dois: +5,5 dB.
+- **QA `expressividade_preservada`:** nível de cada frase em relação à mediana das frases, no original e no final; reprova acima de ±1 dB de mudança. Nos presets antigos, com compressão, só informa. No teste F0, o `preset_v1` achata a frase mais forte em 2,1 dB.
+
 ## O que a edição faz e o que não faz
 - **Faz:**
   - pausas por intenção (tabela em `direcao_edicao.py`);

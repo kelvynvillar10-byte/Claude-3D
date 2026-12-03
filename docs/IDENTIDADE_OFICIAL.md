@@ -4,7 +4,7 @@ Registro das decisões de identidade do canal. Cada decisão tem número, data, 
 
 | ID | Decisão | Data | Status |
 |---|---|---|---|
-| ID-001 | Narração com voz sintética licenciada, de características semelhantes às referências, **sem clonar** a voz de terceiros | 25/11/2026 | **Atualizada em 27/11/2026: a voz padrão do canal é a do próprio diretor** (voz dele gerada por ele no MiniMax Audio; autorização do dono da voz). Continua proibido clonar a voz de terceiros |
+| ID-001 | Narração com voz sintética licenciada, de características semelhantes às referências, **sem clonar** a voz de terceiros | 25/11/2026 | **Atualizada em 27/11/2026: a voz padrão do canal é a do próprio diretor** (voz dele gerada por ele no MiniMax Audio; autorização do dono da voz). **03/12/2026: o diretor passou a gerar a mesma voz dele no ElevenLabs (eleven_v4) e pediu que a interpretação gerada (expressividade em cada ponto, grito mais alto que a fala) seja o padrão: pós-produção no preset expressivo, `narracao/pos/preset_expressivo.json`.** Continua proibido clonar a voz de terceiros |
 | ID-002 | Marca **"Modo Curioso"** estampada na camiseta de todos os personagens oficiais, no lugar da identificação de outro produtor | 25/11/2026 | **Aprovada e permanente** |
 | ID-003 | Grafia oficial da marca: **"Modo Curioso"** na camiseta (M e C maiúsculos) e **"MODO CURIOSO"** na marca d'água (tudo maiúsculo) | 25/11/2026 | **Confirmada e permanente** |
 | ID-004 | Marca dentro dos cenários (telas, envelopes, fichas, placas e elementos visuais de identificação): sempre **"MODO CURIOSO"**, tudo em maiúsculas | 25/11/2026 | **Aprovada e permanente** |
