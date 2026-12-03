@@ -512,6 +512,9 @@ def F16(tl, d):   # "dormindo até tarde": deitado no sofá, roncando; o relógi
 def F17(tl, d):   # "jogando videogame": de costas, no sofá, a TV com o jogo
     Pc = placa("C4_ombro")
     trj = tr(JC, Pc, sofa(0.09, "costas"), "costas", 1, None, base=jogando(JC, 1.3))
+    # o corpo inclina nas curvas do jogo (pose a pose: vai, segura, volta)
+    curva = lambda tl_: 10.0 * (suave(min(1.0, max(0.0, (tl_ - 0.1) / 0.35))) - 2.0 * suave(min(1.0, max(0.0, (tl_ - 0.6) / 0.35))))
+    trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: dict(jogando(JC, 1.3)(v, t), tronco=curva(tl_), cabeca=0.6 * curva(tl_)), ease=0.05)
     est = dict(placa="C4_ombro", cam=cam(Pc, (0.0, 1.0, 1.0), tl, d, 0.95, 1.08), atores=[ator(trj, tl)], tv=("jogo", tl))
     return est
 
@@ -890,7 +893,10 @@ def malas(est):
 def R46(tl, d):   # "encontrou suas malas na calçada": para; as malas, de perto; susto
     Pc = placa("CASA_a"); pos = V((CALCADA_X, 8.15, 0.15))     # parou ao lado das malas
     trj = tr(JC, Pc, pos, "perfil", 1, "surpresa")
-    trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(JC, v, t, braco_d=25, antebraco_d=30, raiz=[0.0, 0.05], tronco=-5), ease=0.12)
+    # o tranco do susto; depois olha para as malas e a mão sobe, sem acreditar
+    trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: dict(apontar(JC, v, t, 0.15 + 0.5 * suave(min(1.0, max(0.0, (tl_ - 0.7) / 0.45))), alto=-0.35),
+                                                              dedos_d=JC.G.mao("aberta"), raiz=[0.0, 0.05], tronco=-5,
+                                                              cabeca=14 * suave(min(1.0, max(0.0, (tl_ - 0.3) / 0.4)))), ease=0.12)
     est = dict(placa="CASA_a", cam=cam(Pc, (-5.9, 8.75, 1.0), tl, d, 1.35, 1.55, curva=saida), atores=[ator(trj, tl)], tremida=(0.0, 0.15))
     return malas(est)
 
@@ -969,7 +975,10 @@ def T52(tl, d):   # "e gritou: IRMÃO, PODE FICAR TRANQUILO!": acena lá de cima
 def T52b(tl, d):  # "EU VOU CUIDAR DA SUA VIDA!": o José lá embaixo, ouvindo, arrasado
     Pc = placa("CASA_a")
     trj = tr(JC, Pc, (CALCADA_X, 7.1, 0.15), "tres_quartos", 1, "destruido")
-    trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(JC, v, t, cabeca=-14, tronco=-3), ease=0.3)
+    # ouve olhando para cima; em "vida" a cabeça cai
+    tv = wl("T52b", "vida")
+    trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(JC, v, t, cabeca=-14 + 30 * suave(min(1.0, max(0.0, (tl_ - tv + 0.2) / 0.6))),
+                                                              tronco=-3 + 9 * suave(min(1.0, max(0.0, (tl_ - tv + 0.2) / 0.6)))), ease=0.3)
     trj.rosto(0.0, "destruido", (0.5, -0.7))
     est = dict(placa="CASA_a", cam=cam(Pc, (CALCADA_X, 7.1, 1.55), tl, d, 2.0, 2.3), atores=[ator(trj, tl)], dessatura=0.5)
     return malas(est)
@@ -1038,7 +1047,7 @@ def _c(pal, t_aprox, ant=0.08):
 
 
 def _planos():
-    L = [("A01", 0.0, A01, None), ("A01b", _c("todos", 2.27), corte("A01", A01, "A01b", 1.45), "corte"), ("B02", _c("então", 3.63), B02, "chicote"), ("B03", _c("criar", 6.63), B03, "corte"),
+    L = [("A01", 0.0, A01, None), ("A01b", _c("trabalhar", 1.85), corte("A01", A01, "A01b", 1.45), "corte"), ("B02", _c("então", 3.63), B02, "chicote"), ("B03", _c("criar", 6.63), B03, "corte"),
          ("C04", _c("ele", 9.40), C04, "chicote"), ("C04b", _c("que", 11.15), C04b, "corte"), ("C05", _c("pagou", 14.03), C05, "corte"),
          ("C06", _c("e", 15.59), C06, "flash"), ("C07", _c("recebeu", 17.31), C07, "chicote"),
          ("D08", _c("os", 18.97), D08, "corte"), ("D09", _c("mesma", 21.29), D09, "corte"), ("D10", _c("mesma", 22.49), D10, "corte"),
