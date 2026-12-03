@@ -328,7 +328,7 @@ def grafico_subindo(cv, cantos, k, t):
         a = (x0 + (x1 - x0) * u, y0 + (y1 - y0) * u); b = (x3 + (x2 - x3) * u, y3 + (y2 - y3) * u)
         return a[0] + (b[0] - a[0]) * v, a[1] + (b[1] - a[1]) * v
     pts = [(0.1, 0.85), (0.3, 0.7), (0.45, 0.75), (0.62, 0.48), (0.78, 0.4), (0.9, 0.15)]
-    n = max(2, int(len(pts) * min(1.0, k) + 1))
+    n = min(len(pts), max(2, int(len(pts) * min(1.0, k) + 1)))
     p = skia.Path(); p.moveTo(*em(*pts[0]))
     for q in pts[1:n]:
         p.lineTo(*em(*q))

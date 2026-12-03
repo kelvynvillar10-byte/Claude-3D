@@ -541,8 +541,8 @@ QUADRO_GAB = [(-0.15, 2.58, 2.05), (0.75, 2.58, 2.05), (0.75, 2.58, 1.45), (-0.1
 
 def G21(tl, d):   # "resolvia os problemas da empresa": aponta o gráfico no quadro, que sobe
     Pc = placa("GAB_a")
-    trj = tr(CU, Pc, (-0.9, 1.7, 0.0), "tres_quartos", 1, "convencido")
-    trj.faz(tipo="funcao", t0=0.2, fn=lambda v, t, tl_: apontar(CU, v, t, suave(tl_ / 0.3), alto=0.35), ease=0.2)
+    trj = tr(CU, Pc, (-0.3, 1.95, 0.0), "tres_quartos", -1, "convencido")
+    trj.faz(tipo="funcao", t0=0.2, fn=lambda v, t, tl_: apontar(CU, v, t, 0.85 * suave(tl_ / 0.3), alto=0.45), ease=0.2)
     est = dict(placa="GAB_a", cam=cam(Pc, (-0.2, 2.0, 1.4), tl, d, 1.35, 1.5), atores=[ator(trj, tl)])
     return obj(est, lambda cv, X: G8.grafico_subindo(cv, [X.tela(p) for p in QUADRO_GAB], suave(tl / (d * 0.8)), tl))
 
@@ -836,14 +836,13 @@ def P43(tl, d):   # "ele correu até a empresa para provar que era o verdadeiro"
 # 11. o gerente
 def Q44(tl, d):   # "Mas descobriu que o clone tinha sido promovido a gerente": o chefe aperta a mão do clone de terno; confete
     Pc = placa("GAB_a"); tp = wl("Q44", "promovido")
-    cl = tr(CG, Pc, (-0.35, 1.45, 0.0), "tres_quartos", 1, "convencido")
-    ch = tr(CH, Pc, (0.55, 1.15, 0.0), "tres_quartos", -1, "alegria")
-    aperto = lambda P: (lambda v, t, tl_: (lambda p: (P.G.ik_braco(p, v, "d", (-0.95 * (1 if v != "perfil" else -1), -(P.altura_H * 0.5) + 0.12 * math.sin(tl_ * 9)), cotovelo=None), p)[1])(pose(P, v, t)))
+    cl = tr(CG, Pc, (-0.3, 1.5, 0.0), "tres_quartos", -1, "convencido")
+    ch = tr(CH, Pc, (0.42, 1.35, 0.0), "tres_quartos", 1, "alegria")
+    aperto = lambda P: (lambda v, t, tl_: (lambda p: dict(p, dedos_d=P.G.mao("aberta")))(apontar(P, v, t, 0.55, alto=-0.55 + 0.06 * math.sin(tl_ * 9))))
     cl.faz(tipo="funcao", t0=0.0, fn=aperto(CG), ease=0.2)
     ch.faz(tipo="funcao", t0=0.0, fn=aperto(CH), ease=0.2)
-    jo = tr(JC, Pc, (1.05, -0.95, 0.0), "costas", 1, None)
-    est = dict(placa="GAB_a", cam=cam(Pc, (0.1, 0.8, 1.2), tl, d, 1.15, 1.3), atores=[ator(cl, tl), ator(ch, tl), ator(jo, tl)])
-    obj(est, lambda cv, X: G8.placa_mesa(cv, *X.tela((0.0, 0.55, 0.78)), abs(X.tela((0.35, 0.55, 0.78))[0] - X.tela((-0.35, 0.55, 0.78))[0])), frente=False)
+    est = dict(placa="GAB_a", cam=cam(Pc, (0.1, 0.8, 1.2), tl, d, 1.15, 1.3), atores=[ator(cl, tl), ator(ch, tl)])
+    obj(est, lambda cv, X: G8.placa_mesa(cv, *X.tela((0.0, 0.55, 0.78)), abs(X.tela((0.35, 0.55, 0.78))[0] - X.tela((-0.35, 0.55, 0.78))[0])), frente=True)
     return fx(est, lambda cv, X: G8.confete(cv, tl, min(1.0, max(0.0, (tl - tp) / 0.3))))
 
 
