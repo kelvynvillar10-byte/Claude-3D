@@ -1,0 +1,586 @@
+[
+ {
+  "ini": 0.15,
+  "fim": 1.14,
+  "txt": "A ENERGIA ROXA",
+  "dest": [
+   "ROXA"
+  ]
+ },
+ {
+  "ini": 1.14,
+  "fim": 2.0,
+  "txt": "ENVOLVEU OS TRÊS",
+  "dest": []
+ },
+ {
+  "ini": 2.0,
+  "fim": 3.11,
+  "txt": "AMIGOS E",
+  "dest": []
+ },
+ {
+  "ini": 3.11,
+  "fim": 4.18,
+  "txt": "EM SEGUNDOS",
+  "dest": []
+ },
+ {
+  "ini": 4.18,
+  "fim": 6.15,
+  "txt": "SEUS PODERES DESAPARECERAM!",
+  "dest": [
+   "DESAPARECERAM"
+  ]
+ },
+ {
+  "ini": 6.15,
+  "fim": 7.3,
+  "txt": "HEITOR TENTOU SOLTAR",
+  "dest": [
+   "HEITOR"
+  ]
+ },
+ {
+  "ini": 7.3,
+  "fim": 8.38,
+  "txt": "ELETRICIDADE",
+  "dest": [
+   "ELETRICIDADE"
+  ]
+ },
+ {
+  "ini": 8.38,
+  "fim": 9.78,
+  "txt": "JUBILEU TENTOU CONTROLAR",
+  "dest": [
+   "JUBILEU"
+  ]
+ },
+ {
+  "ini": 9.78,
+  "fim": 10.37,
+  "txt": "A TERRA E",
+  "dest": [
+   "TERRA"
+  ]
+ },
+ {
+  "ini": 10.37,
+  "fim": 12.02,
+  "txt": "DAVI TENTOU VOAR",
+  "dest": [
+   "DAVI",
+   "VOAR"
+  ]
+ },
+ {
+  "ini": 12.02,
+  "fim": 13.82,
+  "txt": "MAS NADA FUNCIONAVA!",
+  "dest": [
+   "NADA"
+  ]
+ },
+ {
+  "ini": 13.82,
+  "fim": 15.01,
+  "txt": "O VILÃO REVELOU",
+  "dest": []
+ },
+ {
+  "ini": 15.01,
+  "fim": 16.05,
+  "txt": "QUE PRECISAVA DOS",
+  "dest": []
+ },
+ {
+  "ini": 16.05,
+  "fim": 17.07,
+  "txt": "PODERES DOS TRÊS",
+  "dest": []
+ },
+ {
+  "ini": 17.07,
+  "fim": 18.0,
+  "txt": "PARA ABRIR UM",
+  "dest": []
+ },
+ {
+  "ini": 18.0,
+  "fim": 19.21,
+  "txt": "PORTAL E LIBERTAR",
+  "dest": [
+   "PORTAL",
+   "LIBERTAR"
+  ]
+ },
+ {
+  "ini": 19.21,
+  "fim": 21.24,
+  "txt": "UMA CRIATURA MONSTRUOSA!",
+  "dest": [
+   "MONSTRUOSA"
+  ]
+ },
+ {
+  "ini": 21.24,
+  "fim": 22.03,
+  "txt": "DE REPENTE",
+  "dest": []
+ },
+ {
+  "ini": 22.03,
+  "fim": 22.72,
+  "txt": "O CÉU FICOU",
+  "dest": []
+ },
+ {
+  "ini": 22.72,
+  "fim": 24.12,
+  "txt": "COMPLETAMENTE ESCURO",
+  "dest": [
+   "ESCURO"
+  ]
+ },
+ {
+  "ini": 24.12,
+  "fim": 24.92,
+  "txt": "E UMA ENORME",
+  "dest": []
+ },
+ {
+  "ini": 24.92,
+  "fim": 26.64,
+  "txt": "RACHADURA ROXA SURGIU",
+  "dest": [
+   "RACHADURA",
+   "ROXA"
+  ]
+ },
+ {
+  "ini": 26.64,
+  "fim": 27.85,
+  "txt": "ENTRE AS NUVENS!",
+  "dest": []
+ },
+ {
+  "ini": 27.85,
+  "fim": 28.74,
+  "txt": "MAS",
+  "dest": []
+ },
+ {
+  "ini": 28.74,
+  "fim": 29.63,
+  "txt": "QUANDO O PORTAL",
+  "dest": [
+   "PORTAL"
+  ]
+ },
+ {
+  "ini": 29.63,
+  "fim": 30.41,
+  "txt": "SE ABRIU",
+  "dest": []
+ },
+ {
+  "ini": 30.41,
+  "fim": 33.1,
+  "txt": "ALGO INESPERADO ACONTECEU",
+  "dest": [
+   "INESPERADO"
+  ]
+ },
+ {
+  "ini": 33.1,
+  "fim": 34.65,
+  "txt": "UMA CRIATURA GIGANTESCA",
+  "dest": [
+   "GIGANTESCA"
+  ]
+ },
+ {
+  "ini": 34.65,
+  "fim": 35.43,
+  "txt": "SAIU DE DENTRO",
+  "dest": []
+ },
+ {
+  "ini": 35.43,
+  "fim": 36.7,
+  "txt": "DELE E AGARROU",
+  "dest": [
+   "AGARROU"
+  ]
+ },
+ {
+  "ini": 36.7,
+  "fim": 38.16,
+  "txt": "O PRÓPRIO VILÃO",
+  "dest": []
+ },
+ {
+  "ini": 38.16,
+  "fim": 39.12,
+  "txt": "ABSORVENDO TODA A",
+  "dest": [
+   "ABSORVENDO"
+  ]
+ },
+ {
+  "ini": 39.12,
+  "fim": 39.88,
+  "txt": "ENERGIA DE SUA",
+  "dest": []
+ },
+ {
+  "ini": 39.88,
+  "fim": 41.0,
+  "txt": "ARMADURA!",
+  "dest": []
+ },
+ {
+  "ini": 41.0,
+  "fim": 42.01,
+  "txt": "AGORA",
+  "dest": []
+ },
+ {
+  "ini": 42.01,
+  "fim": 43.05,
+  "txt": "O VERDADEIRO INIMIGO",
+  "dest": []
+ },
+ {
+  "ini": 43.05,
+  "fim": 44.49,
+  "txt": "ESTAVA LIVRE!",
+  "dest": [
+   "LIVRE"
+  ]
+ },
+ {
+  "ini": 44.49,
+  "fim": 45.59,
+  "txt": "HEITOR PERCEBEU QUE",
+  "dest": [
+   "HEITOR"
+  ]
+ },
+ {
+  "ini": 45.59,
+  "fim": 46.35,
+  "txt": "A ÚNICA CHANCE",
+  "dest": []
+ },
+ {
+  "ini": 46.35,
+  "fim": 47.51,
+  "txt": "DE VENCER ERA",
+  "dest": []
+ },
+ {
+  "ini": 47.51,
+  "fim": 48.43,
+  "txt": "UNIR OS PODERES",
+  "dest": [
+   "UNIR"
+  ]
+ },
+ {
+  "ini": 48.43,
+  "fim": 49.43,
+  "txt": "DOS TRÊS",
+  "dest": []
+ },
+ {
+  "ini": 49.43,
+  "fim": 50.29,
+  "txt": "ELE LANÇOU UMA",
+  "dest": []
+ },
+ {
+  "ini": 50.29,
+  "fim": 51.29,
+  "txt": "DESCARGA ELÉTRICA",
+  "dest": [
+   "ELÉTRICA"
+  ]
+ },
+ {
+  "ini": 51.29,
+  "fim": 52.19,
+  "txt": "GIGANTESCA",
+  "dest": [
+   "GIGANTESCA"
+  ]
+ },
+ {
+  "ini": 52.19,
+  "fim": 53.96,
+  "txt": "JUBILEU LEVANTOU ENORMES",
+  "dest": [
+   "JUBILEU"
+  ]
+ },
+ {
+  "ini": 53.96,
+  "fim": 55.1,
+  "txt": "PILARES DE PEDRA",
+  "dest": [
+   "PILARES"
+  ]
+ },
+ {
+  "ini": 55.1,
+  "fim": 56.04,
+  "txt": "E DAVI CRIOU",
+  "dest": [
+   "DAVI"
+  ]
+ },
+ {
+  "ini": 56.04,
+  "fim": 56.84,
+  "txt": "UM TORNADO AO",
+  "dest": [
+   "TORNADO"
+  ]
+ },
+ {
+  "ini": 56.84,
+  "fim": 58.04,
+  "txt": "REDOR DA CRIATURA!",
+  "dest": []
+ },
+ {
+  "ini": 58.04,
+  "fim": 58.95,
+  "txt": "OS TRÊS PODERES",
+  "dest": []
+ },
+ {
+  "ini": 58.95,
+  "fim": 60.09,
+  "txt": "SE COMBINARAM E",
+  "dest": []
+ },
+ {
+  "ini": 60.09,
+  "fim": 61.11,
+  "txt": "FORMARAM UMA ESFERA",
+  "dest": [
+   "ESFERA"
+  ]
+ },
+ {
+  "ini": 61.11,
+  "fim": 61.96,
+  "txt": "DE ENERGIA!",
+  "dest": []
+ },
+ {
+  "ini": 61.96,
+  "fim": 62.67,
+  "txt": "COM UM ÚLTIMO",
+  "dest": []
+ },
+ {
+  "ini": 62.67,
+  "fim": 63.35,
+  "txt": "ATAQUE",
+  "dest": []
+ },
+ {
+  "ini": 63.35,
+  "fim": 64.29,
+  "txt": "CONSEGUIRAM DERROTAR",
+  "dest": [
+   "DERROTAR"
+  ]
+ },
+ {
+  "ini": 64.29,
+  "fim": 65.03,
+  "txt": "O MONSTRO E",
+  "dest": []
+ },
+ {
+  "ini": 65.03,
+  "fim": 66.17,
+  "txt": "FECHAR O PORTAL!",
+  "dest": [
+   "PORTAL"
+  ]
+ },
+ {
+  "ini": 66.17,
+  "fim": 67.13,
+  "txt": "A CIDADE ESTAVA",
+  "dest": []
+ },
+ {
+  "ini": 67.13,
+  "fim": 68.0,
+  "txt": "SALVA!",
+  "dest": [
+   "SALVA"
+  ]
+ },
+ {
+  "ini": 68.0,
+  "fim": 68.55,
+  "txt": "MAS",
+  "dest": []
+ },
+ {
+  "ini": 68.55,
+  "fim": 70.04,
+  "txt": "ENTRE OS DESTROÇOS",
+  "dest": []
+ },
+ {
+  "ini": 70.04,
+  "fim": 70.96,
+  "txt": "HEITOR ENCONTROU UM",
+  "dest": [
+   "HEITOR"
+  ]
+ },
+ {
+  "ini": 70.96,
+  "fim": 72.82,
+  "txt": "DISPOSITIVO MISTERIOSO",
+  "dest": [
+   "DISPOSITIVO"
+  ]
+ },
+ {
+  "ini": 72.82,
+  "fim": 74.38,
+  "txt": "AO ATIVÁ-LO",
+  "dest": []
+ },
+ {
+  "ini": 74.38,
+  "fim": 75.42,
+  "txt": "APARECEU UMA MENSAGEM",
+  "dest": [
+   "MENSAGEM"
+  ]
+ },
+ {
+  "ini": 75.42,
+  "fim": 76.7,
+  "txt": "REVELANDO QUE EXISTIAM",
+  "dest": []
+ },
+ {
+  "ini": 76.7,
+  "fim": 77.84,
+  "txt": "OUTROS JOVENS COM",
+  "dest": []
+ },
+ {
+  "ini": 77.84,
+  "fim": 79.3,
+  "txt": "SUPERPODERES ESPALHADOS",
+  "dest": [
+   "SUPERPODERES"
+  ]
+ },
+ {
+  "ini": 79.3,
+  "fim": 80.45,
+  "txt": "PELO MUNDO!",
+  "dest": [
+   "MUNDO"
+  ]
+ },
+ {
+  "ini": 80.45,
+  "fim": 81.55,
+  "txt": "E O PIOR",
+  "dest": []
+ },
+ {
+  "ini": 81.61,
+  "fim": 82.57,
+  "txt": "ALGUÉM ESTAVA PROCURANDO",
+  "dest": [
+   "PROCURANDO"
+  ]
+ },
+ {
+  "ini": 82.57,
+  "fim": 84.34,
+  "txt": "POR TODOS ELES!",
+  "dest": []
+ },
+ {
+  "ini": 84.34,
+  "fim": 85.35,
+  "txt": "HEITOR",
+  "dest": [
+   "HEITOR"
+  ]
+ },
+ {
+  "ini": 85.35,
+  "fim": 86.7,
+  "txt": "JUBILEU E DAVI",
+  "dest": [
+   "JUBILEU",
+   "DAVI"
+  ]
+ },
+ {
+  "ini": 86.7,
+  "fim": 87.91,
+  "txt": "ACHAVAM QUE TINHAM",
+  "dest": []
+ },
+ {
+  "ini": 87.91,
+  "fim": 89.54,
+  "txt": "VENCIDO A BATALHA",
+  "dest": [
+   "BATALHA"
+  ]
+ },
+ {
+  "ini": 89.54,
+  "fim": 90.22,
+  "txt": "MAS AQUELA ERA",
+  "dest": []
+ },
+ {
+  "ini": 90.22,
+  "fim": 90.96,
+  "txt": "APENAS A PRIMEIRA",
+  "dest": [
+   "PRIMEIRA"
+  ]
+ },
+ {
+  "ini": 90.96,
+  "fim": 91.96,
+  "txt": "MISSÃO!",
+  "dest": [
+   "MISSÃO"
+  ]
+ },
+ {
+  "ini": 92.04,
+  "fim": 92.68,
+  "txt": "SEGUE O MODO",
+  "dest": []
+ },
+ {
+  "ini": 92.68,
+  "fim": 93.68,
+  "txt": "CURIOSO",
+  "dest": []
+ }
+]

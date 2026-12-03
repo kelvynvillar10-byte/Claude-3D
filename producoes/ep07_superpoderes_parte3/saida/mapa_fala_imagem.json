@@ -1,0 +1,310 @@
+[
+ {
+  "palavra": "energia",
+  "t": 0.26,
+  "plano": "A01",
+  "plano_no_instante": "A01",
+  "acao": "a espiral roxa em volta dos três; etiqueta PARTE 3"
+ },
+ {
+  "palavra": "segundos",
+  "t": 3.25,
+  "plano": "A02h",
+  "plano_no_instante": "A02h",
+  "acao": "close do Heitor: os raios da mão se apagam"
+ },
+ {
+  "palavra": "poderes",
+  "t": 4.36,
+  "plano": "A02j",
+  "plano_no_instante": "A02j",
+  "acao": "close do Jubileu: a aura de terra se apaga"
+ },
+ {
+  "palavra": "desapareceram",
+  "t": 4.88,
+  "plano": "A03",
+  "plano_no_instante": "A03",
+  "acao": "a espiral explode e os três caem"
+ },
+ {
+  "palavra": "eletricidade",
+  "t": 7.3,
+  "plano": "P03",
+  "plano_no_instante": "P03",
+  "acao": "a mão do Heitor só estala e solta fumaça"
+ },
+ {
+  "palavra": "terra",
+  "t": 9.88,
+  "plano": "P04",
+  "plano_no_instante": "P04",
+  "acao": "a pedra treme e afunda"
+ },
+ {
+  "palavra": "voar",
+  "t": 11.1,
+  "plano": "P05",
+  "plano_no_instante": "P05",
+  "acao": "o Davi pula e cai sentado"
+ },
+ {
+  "palavra": "nada",
+  "t": 12.28,
+  "plano": "N06",
+  "plano_no_instante": "N06",
+  "acao": "os três olham as próprias mãos"
+ },
+ {
+  "palavra": "revelou",
+  "t": 14.28,
+  "plano": "V07",
+  "plano_no_instante": "V07",
+  "acao": "o vilão anda até eles"
+ },
+ {
+  "palavra": "precisava",
+  "t": 15.28,
+  "plano": "L21",
+  "plano_no_instante": "L21",
+  "acao": "ele suga a energia que sobrou nos três"
+ },
+ {
+  "palavra": "portal",
+  "t": 18.0,
+  "plano": "L22",
+  "plano_no_instante": "L22",
+  "acao": "holograma: a criatura acorrentada atrás da fenda"
+ },
+ {
+  "palavra": "libertar",
+  "t": 18.69,
+  "plano": "L22",
+  "plano_no_instante": "L22",
+  "acao": "as correntes se partem"
+ },
+ {
+  "palavra": "monstruosa",
+  "t": 19.87,
+  "plano": "L22b",
+  "plano_no_instante": "L22b",
+  "acao": "os olhos, de perto"
+ },
+ {
+  "palavra": "escuro",
+  "t": 23.48,
+  "plano": "L23b",
+  "plano_no_instante": "L23b",
+  "acao": "o céu fica preto"
+ },
+ {
+  "palavra": "rachadura",
+  "t": 24.92,
+  "plano": "L24",
+  "plano_no_instante": "L24",
+  "acao": "a fenda roxa abre entre as nuvens"
+ },
+ {
+  "palavra": "abriu",
+  "t": 29.97,
+  "plano": "L26b",
+  "plano_no_instante": "L26b",
+  "acao": "o vilão ri de braços abertos diante do portal"
+ },
+ {
+  "palavra": "inesperado",
+  "t": 31.03,
+  "plano": "L27",
+  "plano_no_instante": "L27",
+  "acao": "os olhos vermelhos acendem na fenda"
+ },
+ {
+  "palavra": "saiu",
+  "t": 34.65,
+  "plano": "C28",
+  "plano_no_instante": "C28",
+  "acao": "a criatura sobe pela fenda e ruge"
+ },
+ {
+  "palavra": "agarrou",
+  "t": 36.19,
+  "plano": "G28",
+  "plano_no_instante": "G28",
+  "acao": "a mão gigante agarra o vilão"
+ },
+ {
+  "palavra": "absorvendo",
+  "t": 38.16,
+  "plano": "G29",
+  "plano_no_instante": "G29",
+  "acao": "a energia sai da armadura, que racha e apaga"
+ },
+ {
+  "palavra": "armadura",
+  "t": 39.88,
+  "plano": "C29c",
+  "plano_no_instante": "C29c",
+  "acao": "a energia acende no peito da criatura"
+ },
+ {
+  "palavra": "livre",
+  "t": 43.41,
+  "plano": "C30b",
+  "plano_no_instante": "C30b",
+  "acao": "a criatura ruge; os três olham do chão"
+ },
+ {
+  "palavra": "percebeu",
+  "t": 44.85,
+  "plano": "H31",
+  "plano_no_instante": "H31",
+  "acao": "close do Heitor: medo → pensativo → decidido"
+ },
+ {
+  "palavra": "unir",
+  "t": 47.51,
+  "plano": "H31b",
+  "plano_no_instante": "H31b",
+  "acao": "os poderes voltam e se ligam entre os três"
+ },
+ {
+  "palavra": "descarga",
+  "t": 50.29,
+  "plano": "B32",
+  "plano_no_instante": "B32",
+  "acao": "o raio do Heitor acerta a criatura"
+ },
+ {
+  "palavra": "pilares",
+  "t": 53.96,
+  "plano": "B33b",
+  "plano_no_instante": "B33b",
+  "acao": "os pilares de pedra sobem"
+ },
+ {
+  "palavra": "tornado",
+  "t": 56.26,
+  "plano": "B34",
+  "plano_no_instante": "B34",
+  "acao": "o Davi voa em volta e o tornado se forma"
+ },
+ {
+  "palavra": "redor",
+  "t": 56.84,
+  "plano": "B34b",
+  "plano_no_instante": "B34b",
+  "acao": "o tornado prende a criatura"
+ },
+ {
+  "palavra": "esfera",
+  "t": 60.81,
+  "plano": "E35b",
+  "plano_no_instante": "E35b",
+  "acao": "os três feixes viram a esfera"
+ },
+ {
+  "palavra": "derrotar",
+  "t": 63.79,
+  "plano": "E36",
+  "plano_no_instante": "E36",
+  "acao": "a esfera acerta e a criatura se desfaz em luz"
+ },
+ {
+  "palavra": "fechar",
+  "t": 65.03,
+  "plano": "E36b",
+  "plano_no_instante": "E36b",
+  "acao": "a fenda se fecha"
+ },
+ {
+  "palavra": "salva",
+  "t": 67.13,
+  "plano": "E37",
+  "plano_no_instante": "E37",
+  "acao": "amanhece; os três pulam"
+ },
+ {
+  "palavra": "destroços",
+  "t": 68.98,
+  "plano": "D38",
+  "plano_no_instante": "D38",
+  "acao": "o Heitor anda entre os destroços"
+ },
+ {
+  "palavra": "dispositivo",
+  "t": 70.96,
+  "plano": "D38b",
+  "plano_no_instante": "D38b",
+  "acao": "o dispositivo, de perto"
+ },
+ {
+  "palavra": "ativá-lo",
+  "t": 73.79,
+  "plano": "D39",
+  "plano_no_instante": "D39",
+  "acao": "o holograma abre"
+ },
+ {
+  "palavra": "jovens",
+  "t": 77.12,
+  "plano": "D40",
+  "plano_no_instante": "D40",
+  "acao": "o globo com os pontos acendendo"
+ },
+ {
+  "palavra": "mundo",
+  "t": 79.52,
+  "plano": "D40b",
+  "plano_no_instante": "D40b",
+  "acao": "PELO MUNDO"
+ },
+ {
+  "palavra": "procurando",
+  "t": 82.07,
+  "plano": "D41b",
+  "plano_no_instante": "D41b",
+  "acao": "a silhueta e as miras travando"
+ },
+ {
+  "palavra": "Heitor",
+  "t": 84.34,
+  "plano": "F42h",
+  "plano_no_instante": "F42h",
+  "acao": "close do Heitor aliviado"
+ },
+ {
+  "palavra": "Jubileu",
+  "t": 85.35,
+  "plano": "F42j",
+  "plano_no_instante": "F42j",
+  "acao": "close do Jubileu"
+ },
+ {
+  "palavra": "Davi",
+  "t": 86.13,
+  "plano": "F42d",
+  "plano_no_instante": "F42d",
+  "acao": "close do Davi"
+ },
+ {
+  "palavra": "batalha",
+  "t": 88.55,
+  "plano": "F42",
+  "plano_no_instante": "F42",
+  "acao": "os três aliviados"
+ },
+ {
+  "palavra": "missão",
+  "t": 90.96,
+  "plano": "F43",
+  "plano_no_instante": "F43",
+  "acao": "o aparelho pisca vermelho; 1ª MISSÃO"
+ },
+ {
+  "palavra": "Segue",
+  "t": 92.04,
+  "plano": "F44",
+  "plano_no_instante": "F44",
+  "acao": "cartela A PRIMEIRA MISSÃO / CONTINUA... / SEGUE O MODO CURIOSO"
+ }
+]
