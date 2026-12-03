@@ -2,12 +2,12 @@
  {
   "id": "A01",
   "ini": 0.0,
-  "fim": 2.19,
+  "fim": 1.77,
   "entrada": null
  },
  {
   "id": "A01b",
-  "ini": 2.19,
+  "ini": 1.77,
   "fim": 3.55,
   "entrada": "corte"
  },
