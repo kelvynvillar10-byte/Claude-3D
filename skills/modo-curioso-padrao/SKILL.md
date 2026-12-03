@@ -56,8 +56,11 @@ Base: 21 vídeos de referência medidos quadro a quadro (≈36 min, ≈105 mil q
     - cabeça balançando sem parar; a cabeça só acompanha a respiração e o peso, ±0,6°;
     - braço cruzando o corpo: mão passando do meio do corpo, antebraços ou braços (ombro→cotovelo) em X, cotovelo atravessando o peito;
     - mão de gesto tapando o rosto: a mão fica a ≥ 0,75 cabeça do centro do rosto;
-    - joelhos para dentro e pernas cruzadas.
-  - O QA (`braco_cruzando`, `tremor`) roda no vídeo inteiro antes da entrega.
+    - joelhos para dentro e pernas cruzadas;
+    - de costas, mão ou antebraço por cima das costas (parece a mão dobrada para trás): de costas a reação é ombros subindo e braços soltos um pouco abertos, nunca mão à frente do peito.
+  - Olhar a mão ou segurar um objeto de frente/3/4: antebraço vindo para a câmera (escorço), cotovelo baixo junto do corpo, mão do próprio lado.
+  - Caminhada que precisa se ler como passo: de PERFIL (pé plantado, braço oposto à perna), depois parar e virar. De frente, o ciclo quase não mexe as pernas: use só para poucos passos.
+  - O QA (`braco_cruzando`, com a mão nas costas, e `tremor`) roda no vídeo inteiro antes da entrega.
 - Nível acima (referência v21, a mais animada: movimento local 3× a mediana, 19 % da tela em movimento): bonecos 2D recortados com membros girando nas juntas e interpolação suave com easing, animados NO 1 (todo quadro muda, nada de quadro repetido).
   - Sempre vivo: mesmo parado, respira (sem balançar a cabeça e sem tremor; ver "Atuação natural").
   - Expressão troca DENTRO do plano nas batidas da fala (surpreso → olhos apertados "><" → bravo), 2–3 trocas por close.

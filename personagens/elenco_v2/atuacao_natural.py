@@ -82,6 +82,8 @@ def braco_cruzando(P, pose, vista, mao_no_rosto=False):
         if (E.x() - cx) * lado < MARGEM_COTOVELO and my > cab.y() - 0.3:
             prob.append(f"cotovelo {l} atravessa o corpo")
         seg[l] = ((E.x(), E.y()), (mx, my)); sup[l] = ((S.x(), S.y()), (E.x(), E.y()))
+    if vista == "costas":
+        prob += mao_nas_costas(P, pose)
     if _seg_cruza(*seg["d"], *seg["e"]):
         prob.append("antebraços cruzados")
     if _seg_cruza(*sup["d"], *sup["e"]) or _seg_cruza(*sup["d"], *seg["e"]) or _seg_cruza(*sup["e"], *seg["d"]):
@@ -96,6 +98,68 @@ def _dang(a, b):
 MARGEM_LADO = 0.16    # H: a mão fica pelo menos isso do meio do corpo, do próprio lado
 MARGEM_COTOVELO = 0.10    # H: o cotovelo fica pelo menos isso do meio do corpo, do próprio lado
 DIST_ROSTO = 0.75    # H: mão de gesto (alvo da atuação) pelo menos isso do centro do rosto (o QA reprova abaixo de 0,42)
+
+
+def _faixa_tronco(P, pose, vista="costas"):
+    """Centro, meia largura (ombro até o meio, + folga) e faixa vertical do tronco, em H do desenho."""
+    M = P.H.esqueleto(pose, vista); cx = M["tronco"].mapXY(0, 0).x()
+    om = [M[f"braco_{l}"].mapXY(0, 0) for l in "de"]
+    meia = max(abs(o.x() - cx) for o in om) + FOLGA_COSTAS
+    y0 = min(o.y() for o in om); y1 = y0 + 1.25 * P.H.OSS["braco"]
+    return cx, meia, y0, y1
+
+
+FOLGA_COSTAS = 0.06    # H: a mão de costas fica pelo menos isso para fora da linha do ombro
+
+
+def mao_nas_costas(P, pose):
+    """De COSTAS, a mão que deveria estar à frente do corpo (peito, barriga) é desenhada por cima das costas e parece dobrada
+    para trás (pedido do diretor, 03/12/2026). Problema: mão dentro da faixa do tronco, entre o ombro e o quadril."""
+    cx, meia, y0, y1 = _faixa_tronco(P, pose)
+    out = []
+    for l in "de":
+        mx, my = P.G.encaixe_mundo(pose, "costas", l)
+        if abs(mx - cx) < meia - 0.02 and y0 < my < y1:
+            out.append(f"mão {l} nas costas")
+            continue
+        M = P.H.esqueleto(pose, "costas"); S = M[f"braco_{l}"].mapXY(0, 0); E = M[f"antebraco_{l}"].mapXY(0, 0)
+        lado = 1 if S.x() >= cx else -1
+        if (E.x() - cx) * lado < (S.x() - cx) * lado - COTOVELO_DENTRO and E.y() > S.y():
+            out.append(f"cotovelo {l} para dentro nas costas")     # o antebraço desenhado por cima das costas
+    return out
+
+
+COTOVELO_DENTRO = 0.15   # H: de costas, cotovelo mais que isso para dentro da linha do ombro = braço dobrado nas costas
+
+
+def _fora_das_costas(P, pose, alvo, lado):
+    """Alvo de mão de costas levado para fora do tronco, do próprio lado (contínuo)."""
+    cx, meia, y0, y1 = _faixa_tronco(P, pose)
+    if y0 < alvo[1] < y1 and (alvo[0] - cx) * lado < meia:
+        return (cx + lado * meia, alvo[1])
+    return alvo
+
+
+def locomocao(P, orig, t, vista="perfil", tipo="caminhada"):
+    """Caminhada/corrida mais natural (pedido do diretor, 03/12/2026), sem mexer no rig aprovado:
+    - perfil: o ciclo do rig (IK real, pé plantado, braço oposto à perna);
+    - 3/4: o ciclo do rig (a versão com o perfil em escorço foi testada e reprovada: joelho dobrando de lado, braço
+      cruzando o corpo). Para caminhada que se lê como passo de verdade, as cenas usam o PERFIL;
+    - frente/costas: o ciclo do rig, mas o braço que vai à frente dobra o cotovelo para o meio do corpo e o que vai atrás
+      fica solto (antes os dois balançavam juntos para o mesmo lado, como um pêndulo)."""
+    if vista == "perfil":
+        return orig(t, vista=vista, tipo=tipo)
+    if vista == "tres_quartos":       # testado com o perfil em escorço (joelho dobrando de lado, braço cruzando): fica o do rig
+        return orig(t, vista=vista, tipo=tipo)
+    p, diag = orig(t, vista=vista, tipo=tipo)
+    Pc = P.A.CAMINHADA if tipo == "caminhada" else P.A.CORRIDA
+    c = math.cos(2 * math.pi * ((t / Pc["T"]) % 1.0))
+    for s, sinal in (("d", 1), ("e", -1)):
+        lado_tela = (1 if s == "d" else -1) * (1 if vista == "frente" else -1)
+        frente = max(0.0, -c * sinal)                     # 0 → 1: o braço vai à frente
+        p[f"braco_{s}"] = lado_tela * (3.0 + 3.0 * (c * sinal))      # balanço lateral pequeno, para FORA quando vai atrás
+        p[f"antebraco_{s}"] = -lado_tela * 16.0 * frente               # cotovelo dobra para o meio do corpo quando vai à frente
+    return p, diag
 
 
 def corrigir_cruzamento(P, pose, vista):
@@ -115,6 +179,13 @@ def corrigir_cruzamento(P, pose, vista):
                 q = _ik_continuo(P, pose if p is None else p, vista, l, (rx, ry), pose)
                 if q is not None:
                     p = q; mx, my = G.encaixe_mundo(p, vista, l)
+        if vista == "costas":       # de costas a mão à frente do corpo aparece por cima das costas: leva para fora do tronco
+            alvo = _fora_das_costas(P, pose, (mx, my), lado)
+            if alvo[0] != mx:
+                q = _ik_continuo(P, pose if p is None else p, vista, l, alvo, pose)
+                if q is not None:
+                    p = q
+            continue
         if (mx - cx) * lado < MARGEM_LADO and my > cab.y() - 0.3:
             p = copy.deepcopy(pose) if p is None else p
             melhor = None
@@ -244,6 +315,21 @@ def alvo(P, base, vista, tipo, n, frente=1):
 
     def fora(l, k):      # x a k·braço para fora do ombro (de perfil: para a frente)
         return om[l][0] + (frente * k * Lb if perfil else om[l][2] * k * Lb)
+    if vista == "costas" and tipo in ("medo", "guarda", "fala"):
+        # de costas não se vê a mão à frente do peito (ela seria desenhada por cima das costas): a tensão fica nos ombros
+        # que sobem, nos braços um pouco abertos e nos punhos/mãos fora do tronco
+        if n == 1:
+            # ângulos diretos (sem IK: de costas a IK escolhia o cotovelo para dentro e a mão parecia dobrada nas costas).
+            # Convenção do desenho de costas: braço d aberto = ângulo negativo, braço e aberto = positivo; o antebraço
+            # continua abrindo (mão longe do corpo, cotovelo junto do corpo, sem "mão na cintura")
+            for l, sg in (("d", -1), ("e", 1)):
+                p[f"braco_{l}"] = sg * 16.0; p[f"antebraco_{l}"] = sg * 10.0
+                p[f"dedos_{l}"] = P.G.mao("punho" if tipo == "guarda" else "aberta")
+            r[1] += 0.04; p["cabeca"] = p.get("cabeca", 0.0) - 3.0
+        else:
+            r[0] += 0.04; p["tronco"] = p.get("tronco", 0.0) + 2.0
+        p["raiz"] = r
+        return p
     if tipo == "medo":
         if n == 1:      # recua: mãos à frente do peito, palmas para fora, tronco para trás
             ys = om["d"][1] + 0.55 * Lb

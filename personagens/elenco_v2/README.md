@@ -173,6 +173,12 @@ Como fica no código:
   - Causa: o gesto "poder" pedia a mão perto demais do ombro. A IK só tinha duas saídas: cotovelo para cima (invertido) ou cotovelo atravessando o peito. Agora o gesto é braços abertos para baixo, palmas para fora, cotovelo do próprio lado.
   - Nos alvos de gesto, a IK descarta a solução com o cotovelo passando do meio do corpo (margem 0,10 cabeça).
   - **Mão de gesto longe do rosto:** pelo menos 0,75 cabeça do centro do rosto, sem trocar de solução de cotovelo, para não dar salto. Com o ombro mais alto da v2.1, o vilão tapava o rosto no K16 e no L21. Agora a mão fica no peito, em guarda.
+- **Mão dobrada nas costas e caminhada (03/12/2026, pedido do diretor depois do EP07 v1):**
+  - De costas, a mão "à frente do peito" (medo, guarda, fala) é desenhada por cima das costas e parece dobrada para trás. A IK também escolhia o cotovelo para dentro, com o antebraço cruzando as costas.
+  - Agora, de costas, a reação usa ângulos diretos: ombros sobem, braços um pouco abertos, antebraço solto para fora, sem IK. A correção contínua leva para fora do tronco qualquer mão que caia nas costas.
+  - O QA (`braco_cruzando`, na vista de costas) reprova mão dentro da faixa do tronco entre o ombro e o quadril e cotovelo mais de 0,15 cabeça para dentro da linha do ombro (`mao_nas_costas`).
+  - "Olhar a mão" e "segurar um objeto" de frente/3/4: o antebraço vem para a câmera, com escorço (`esc_antebraco_d`) e cotovelo baixo junto do corpo. A IK 2D deixava o braço aberto na horizontal com o antebraço dobrado para dentro.
+  - Caminhada (`locomocao`): de frente e de costas, o braço que vai à frente dobra um pouco o cotovelo e o que vai atrás fica solto (antes os dois balançavam juntos para o mesmo lado). O ciclo de frente do rig quase não mexe as pernas, então **toda caminhada que precisa se ler como passo vai de PERFIL**, depois `parar` e `virar`. Testei o 3/4 com as pernas do perfil em escorço e reprovei: o joelho dobrava de lado e o braço cruzava o corpo. O 3/4 fica com o ciclo do rig.
   - O QA (`braco_cruzando`) passou a reprovar também cotovelo atravessando o corpo e braços (ombro→cotovelo) se cruzando.
 
 ### Medido no EP06 inteiro, mesmas cenas, só trocando o modo (4.494 quadros)

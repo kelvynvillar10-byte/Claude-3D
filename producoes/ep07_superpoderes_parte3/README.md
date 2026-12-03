@@ -1,7 +1,7 @@
 # EP07 — Parte 3: "A primeira missão"
 
 **Status:** produzido a pedido do diretor (03/12/2026: narração e texto da Parte 3, "utiliza os novos gráficos").
-**Aguardando avaliação do diretor.**
+**v2 entregue (mãos e caminhada, pedido do diretor de 03/12/2026), aguardando avaliação do diretor.**
 
 É o primeiro episódio no **padrão novo aprovado em 03/12/2026**, com as três variáveis ligadas por padrão em `codigo/cenas_ep07.py`:
 - `ELENCO=v2`: elenco v2.1;
@@ -12,6 +12,31 @@
 - QA: **20/20** (`saida/qa_relatorio.json`)
 - Folha de contato: `saida/folha_contato_1qps.jpg`
 - Mapa fala → imagem: `saida/mapa_fala_imagem.json` (44 palavras-chave)
+
+## v2 (03/12/2026): mãos e caminhada
+Pedido do diretor: "em algumas partes eles ficam dobrando a mão para as costas" e "na hora que forem caminhar tem que ser mais natural".
+
+**Vídeo: `export/MC_ep07_superpoderes_parte3_v2.mp4`**. Mesma narração, mesma mixagem, mesmos planos e mesma duração da v1. O resultado medido está em "QA da v2", abaixo.
+
+O que estava errado (visto nos quadros da v1):
+- **De costas** (V07, os três diante do vilão; C30, os três olhando a criatura): na reação de medo, as mãos iam "à frente do peito". De costas, isso é desenhado por cima das costas, e a IK ainda escolhia o cotovelo para dentro. Resultado: antebraços cruzando as costas, a mão parecendo dobrada para trás.
+- **N06** (os três olham as mãos): a mão ia para a altura do quadril com o cotovelo para fora, como mão na cintura.
+- **D39, F42, F43** (o aparelho na mão): o braço abria na horizontal, com o antebraço dobrado para dentro.
+- **Caminhada:**
+  - o vilão (V07) andava de frente, e o ciclo de frente do rig quase não mexe as pernas: parecia deslizar;
+  - o Heitor (D38) andava em 3/4 com a mesma projeção;
+  - de frente, os dois braços balançavam juntos para o mesmo lado.
+
+O que mudou:
+- De costas, a reação é ombros subindo e braços soltos, um pouco abertos (ângulos diretos, sem IK).
+- Olhar a mão e segurar o aparelho: o antebraço vem para a câmera (escorço), com o cotovelo baixo junto do corpo e a palma para cima.
+- O vilão entra **de perfil** pela direita, com passo de verdade e pé plantado, para no vão entre o Davi e o Jubileu e se vira de frente. Ele sai de trás do Jubileu no começo do passo.
+- O Heitor anda entre os destroços **de perfil**, assenta o passo e se vira para o brilho.
+- Na caminhada de frente/costas, o braço que vai à frente dobra o cotovelo e o outro fica solto.
+- O QA de braços ganhou a checagem de costas: mão dentro da faixa do tronco, ou cotovelo mais de 0,15 cabeça para dentro da linha do ombro, reprova.
+- Testei também um 3/4 com as pernas do perfil em escorço e reprovei: o joelho dobrava de lado e o braço cruzava o corpo. Ficou de fora.
+
+Detalhes no `personagens/elenco_v2/README.md` (seção 3) e na skill `modo-curioso-padrao`.
 
 ## Decupagem (55 planos, mediana 1,74 s, 34 cortes/min)
 1. **Os poderes somem** (0–13,8 s):

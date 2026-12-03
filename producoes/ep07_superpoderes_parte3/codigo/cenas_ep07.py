@@ -39,6 +39,11 @@ if ELENCO_V2:
 AE.ALTURA.update({"Heitor": 1.40, "Jubileu": 1.32, "Davi": 1.46, "Vilão": 1.95})
 if ELENCO_V2:
     AE.ALTURA.update({P.nome: P.altura_m for P in (HE, JU, DA, VI)})
+if NATURAL:     # caminhada natural (03/12/2026): 3/4 com o passo de perfil; de frente, braço oposto com cotovelo (atuacao_natural.locomocao)
+    for _P in (HE, JU, DA, VI):
+        if not getattr(_P.A, "_loc_natural", False):
+            _P.A._loc_orig = _P.A.pose_locomocao; _P.A._loc_natural = True
+            _P.A.pose_locomocao = (lambda P_: (lambda t, vista="perfil", tipo="caminhada": AN.locomocao(P_, P_.A._loc_orig, t, vista, tipo)))(_P)
 if NATURAL:     # referências: cabeça quase parada (só respiração e peso), nunca tremendo
     _parado = AE.parado
 
@@ -268,9 +273,36 @@ def lancar_frente(P, v, t, k, **extra):
     return p
 
 
-def olhar_mao(P, v, t, **extra):
-    """Traz a mão para perto do peito, do próprio lado, para olhar a palma (o poder falhou)."""
+_ABRE_MAO = {}
+
+
+def mao_a_frente(P, p, v, k, ante=-100.0, esc=0.5):
+    """Mão d diante da barriga/peito, palma para cima, com o antebraço vindo PARA A CÂMERA (escorço esc_antebraco_d):
+    cotovelo baixo, junto do corpo, do próprio lado. De frente/3/4 a IK 2D deixava o braço aberto na horizontal com o
+    antebraço dobrado para dentro (parecia mão dobrada). A abertura do braço é a menor (calculada uma vez por
+    personagem/vista) em que a mão não chega ao meio do corpo (QA: nenhum braço cruzando)."""
+    if k <= 0:
+        return p
+    ch = (P.nome, v, ante)
+    if ch not in _ABRE_MAO:
+        _ABRE_MAO[ch] = 40.0
+        for b in range(12, 42, 2):
+            q = P.H.pose_base(v); q.update(braco_d=float(b), antebraco_d=ante, esc_antebraco_d=esc)
+            r = AN.corrigir_cruzamento(P, q, v)
+            if abs(r["antebraco_d"] - q["antebraco_d"]) < 0.1 and not AN.braco_cruzando(P, q, v):
+                _ABRE_MAO[ch] = float(b); break
+    b0, a0 = p.get("braco_d", 0.0), p.get("antebraco_d", 0.0)
+    p.update(braco_d=lerp(b0, _ABRE_MAO[ch], k), antebraco_d=lerp(a0, ante, k), esc_antebraco_d=lerp(1.0, esc, k))
+    if k > 0.5:
+        p["mao_vista_d"] = "palma"
+    return p
+
+
+def olhar_mao(P, v, t, k=1.0, **extra):
+    """Ergue a mão diante do peito, palma para cima, e olha a palma (o poder falhou)."""
     p = pose(P, v, t, **extra)
+    if NATURAL and v != "perfil":
+        return mao_a_frente(P, p, v, k, ante=-112.0)
     M = P.H.esqueleto(p, v); o = M["braco_d"].mapXY(0, 0)
     P.G.ik_braco(p, v, "d", (o.x() - 0.35 * P.H.OSS["braco"], o.y() + 0.9 * P.H.OSS["braco"]), cotovelo=None); p["mao_vista_d"] = "palma"
     return p
@@ -287,6 +319,15 @@ def agachar_maos_chao(P, v, t, k):
             alvo_m = (sx * (0.3 + 0.25 * k), -(hH * 0.55) * (1 - k) - 0.25 * k)
             P.G.ik_braco(p, v, l, alvo_m, cotovelo=None); p[f"dedos_{l}"] = P.G.mao("aberta")
     return p
+
+
+def segurar_aparelho(P, v, t, k=1.0, **extra):
+    """De 3/4: o braço à frente, cotovelo dobrado, palma para cima, segurando o aparelho diante do corpo (antes, de
+    frente, a mão ficava na cintura com o cotovelo para fora e parecia dobrada para trás)."""
+    if not NATURAL or v == "perfil":
+        p = lancar_frente(P, v, t, 0.1 + 0.3 * k, **extra); p["dedos_d"] = P.G.mao("aberta"); return p
+    p = pose(P, v, t, **extra); p["dedos_d"] = P.G.mao("aberta")
+    return mao_a_frente(P, p, v, k, ante=-96.0)
 
 
 def segurar_frente(P, v, t, k=1.0, **extra):
@@ -382,7 +423,7 @@ def P05(tl, d):   # "e Davi tentou voar...": pula, tenta decolar e cai sentado
 def N06(tl, d):   # "mas nada funcionava!": os três olham as próprias mãos, sem poder nenhum
     Pc = placa("CEN_a")
     kids = _kids(Pc, tl, posd=CHAO_K, rostos=("triste", "triste", "triste"), vista="frente", fns={
-        k: (lambda v, t, tl_, P=P: olhar_mao(P, v, t, cabeca=10 * suave(tl_ / 0.4))) for k, P in (("H", HE), ("J", JU), ("D", DA))})
+        k: (lambda v, t, tl_, P=P: olhar_mao(P, v, t, k=suave(tl_ / 0.5), cabeca=10 * suave(tl_ / 0.4))) for k, P in (("H", HE), ("J", JU), ("D", DA))})
     for x in kids:
         x.rosto(0.0, "surpresa", (0.4, 0.8)).rosto(0.5, "triste", (0.4, 0.8))
     return dict(placa="CEN_a", cam=cam(Pc, (0.1, 6.9, 1.0), tl, d, 1.25, 1.6, curva=saida), atores=[ator(x, tl) for x in kids], hora="escuro", luz_roxa=0.4)
@@ -390,9 +431,15 @@ def N06(tl, d):   # "mas nada funcionava!": os três olham as próprias mãos, s
 
 # ======================================================================= 2. o plano do vilão
 def V07(tl, d):   # "O vilão revelou que precisava": anda até eles, imponente; os três recuam um passo
-    Pc = placa("CEN_a"); ini = V([0.3, 12.5, 0.0]); fim = V([0.3, 10.2, 0.0])
-    trj = tr(VI, Pc, ini, "frente", 1, "sorriso_mau")
-    trj.faz(tipo="andar", t0=0.0, dur=min(d, 2.3 / AE.vel(VI, "caminhada")), vista="frente", eixo_vet=(fim - ini) / 2.3, sentido=1)
+    # entra andando de PERFIL (passo de verdade, pé plantado; de frente o ciclo do rig quase não mexe as pernas), para
+    # diante deles e se vira de frente
+    # (entra pela direita e para no vão entre o Davi e o Jubileu, sem passar atrás de ninguém)
+    Pc = placa("CEN_a"); fim = V([0.75, 10.2, 0.0]); dur_a = min(0.95, d - 0.45); L = dur_a * AE.vel(VI, "caminhada")
+    ini = fim + V([L, 0.0, 0.0])
+    trj = tr(VI, Pc, ini, "perfil", -1, "sorriso_mau")
+    trj.faz(tipo="andar", t0=0.0, dur=dur_a, vista="perfil", eixo_vet=V([-1.0, 0.0, 0.0]), sentido=1)
+    trj.faz(tipo="parar", t0=dur_a, dur=0.15, vista="perfil")
+    trj.faz(tipo="virar", t0=dur_a + 0.15, vistas=["perfil", "tres_quartos", "frente"], passo=0.1, direcao=1)
     kids = _kids(Pc, tl, posd=CHAO_K, rostos=("medo", "medo", "medo"), vista="costas")
     return dict(placa="CEN_a", cam=cam(Pc, lambda s: trj.estado(s)["pos"] + [0, 0, 1.5], tl, d, 1.2, 1.45, atraso=0.4), atores=[ator(trj, tl)] + [ator(x, tl) for x in kids],
                 hora="escuro", brilho_armadura=1.5)
@@ -618,8 +665,11 @@ DESTROCOS = [(-1.8, 12.6, 0.5), (1.6, 13.6, 0.7), (-0.4, 14.4, 0.6), (2.0, 12.3,
 def D38(tl, d):   # "Mas, entre os destroços, Heitor encontrou um dispositivo misterioso.": anda entre as pedras e para diante do brilho
     Pc = placa("CEN_b"); ini = V([-1.7, 12.3, 0.0]); fim = V([ACHADO[0] - 0.55, ACHADO[1] - 0.2, 0.0]); L = float(np.linalg.norm(fim - ini))
     te = wl("D38", "encontrou")
-    trj = tr(HE, Pc, ini, "tres_quartos", -1, "curioso" if "curioso" in getattr(HE, "ROSTOS", {}) else "pensativo")
-    trj.faz(tipo="andar", t0=0.0, dur=min(te, L / AE.vel(HE, "caminhada")), vista="tres_quartos", eixo_vet=(fim - ini) / L, sentido=1)
+    trj = tr(HE, Pc, ini, "perfil", 1, "pensativo")
+    dur_a = min(te, L / AE.vel(HE, "caminhada"))
+    trj.faz(tipo="andar", t0=0.0, dur=dur_a, vista="perfil", eixo_vet=(fim - ini) / L, sentido=1)      # de perfil: passo de verdade
+    trj.faz(tipo="parar", t0=dur_a, dur=0.25, vista="perfil")                                           # assenta o passo
+    trj.faz(tipo="virar", t0=dur_a + 0.25, vistas=["perfil", "tres_quartos"], passo=0.12, direcao=-1)    # e se vira para o brilho
     trj.rosto(0.0, "pensativo", (0.5, 0.6)).rosto(te, "surpresa", (0.6, 0.9))
     est = dict(placa="CEN_b", cam=cam(Pc, lambda s: trj.estado(s)["pos"] + [0.6, 0, 0.9], tl, d, 1.15, 1.35, atraso=0.3), atores=[ator(trj, tl)])
     chao(est, lambda cv, X: X.destrocos(DESTROCOS))
@@ -633,8 +683,8 @@ def D38b(tl, d):  # "dispositivo misterioso.": o dispositivo, de perto
 def D39(tl, d):   # "Ao ativá-lo, apareceu uma mensagem": ele segura o aparelho; o holograma se abre; os amigos se aproximam
     Pc = placa("CEN_b"); ta = wl("D39", "ativá-lo")
     pos = {"H": (0.35, 12.5, 0.0), "J": (-0.3, 13.6, 0.0), "D": (-0.85, 12.8, 0.0)}
-    he = tr(HE, Pc, pos["H"], "frente", 1, "pensativo")
-    he.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: segurar_frente(HE, v, t, suave(tl_ / 0.4)), ease=0.2)
+    he = tr(HE, Pc, pos["H"], "tres_quartos", 1, "pensativo")
+    he.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: segurar_aparelho(HE, v, t, suave(tl_ / 0.4)), ease=0.2)
     he.rosto(0.0, "pensativo", (0.3, 0.9)).rosto(ta + 0.2, "surpresa", (0.0, -0.6))
     ju = tr(JU, Pc, pos["J"], "tres_quartos", -1, "surpresa"); da = tr(DA, Pc, pos["D"], "tres_quartos", -1, "surpresa")
     ju.rosto(0.0, "surpresa", (0.7, -0.5)); da.rosto(0.0, "surpresa", (0.7, -0.5))
@@ -675,7 +725,8 @@ def F42(tl, d):   # "achavam que tinham vencido a batalha...": os três, aliviad
     Pc = placa("CEN_a")
     posd = {kk: tuple(V(CHAO_K[kk]) + [0, 0.5, 0]) for kk in "HJD"}
     kids = _kids(Pc, tl, posd=posd, rostos=("alegria", "alegria", "alegria"), vista="frente", fns={
-        "H": lambda v, t, tl_: segurar_frente(HE, v, t, 1.0)})
+        "H": lambda v, t, tl_: segurar_aparelho(HE, v, t, 1.0)})
+    kids[0].vista0 = "tres_quartos"; kids[0].dir0 = -1        # o Heitor de 3/4, virado para os amigos, com o aparelho à frente
     kids[1].rosto(0.0, "alegria", (-0.5, 0.0)); kids[2].rosto(0.0, "alegria", (-0.5, 0.0))
     est = dict(placa="CEN_a", cam=cam(Pc, (0.0, 7.4, 1.1), tl, d, 1.5, 1.2, curva=suave), atores=[ator(x, tl) for x in kids])
     return fx(est, lambda cv, X: X.dispositivo_mao(0, tl, 0.3, 0.0))
@@ -685,7 +736,8 @@ def F43(tl, d):   # "Mas aquela era apenas a primeira missão!": o aparelho pisc
     Pc = placa("CEN_a"); tp = wl("F43", "primeira")
     posd = {kk: tuple(V(CHAO_K[kk]) + [0, 0.5, 0]) for kk in "HJD"}
     kids = _kids(Pc, tl, posd=posd, rostos=("surpresa", "surpresa", "surpresa"), vista="frente", fns={
-        "H": lambda v, t, tl_: segurar_frente(HE, v, t, 1.0)})
+        "H": lambda v, t, tl_: segurar_aparelho(HE, v, t, 1.0)})
+    kids[0].vista0 = "tres_quartos"; kids[0].dir0 = -1        # o Heitor de 3/4, virado para os amigos, com o aparelho à frente
     for x in kids:
         x.rosto(0.0, "surpresa", (0.0, 0.6)).rosto(tp - 0.3, "bravo", (0.0, 0.0))
     est = dict(placa="CEN_a", cam=cam(Pc, (0.0, 7.4, 1.1), tl, d, 1.25, 1.75, curva=saida), atores=[ator(x, tl) for x in kids],
