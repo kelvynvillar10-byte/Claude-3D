@@ -402,23 +402,23 @@ def _par(Pc, tl, posj, posc, vista="perfil", rj="neutro", rc="neutro", fnj=None,
 
 
 def D08(tl, d):   # "Os dois eram idênticos": frente a frente, de perfil; inclinam a cabeça juntos, como num espelho
-    Pc = placa("C7_tv")
+    Pc = placa("C1_geral")
     inc = lambda P: (lambda v, t, tl_: pose(P, v, t, cabeca=10 * math.sin(math.pi * min(1.0, max(0.0, (tl_ - 0.6) / 1.0))), tronco=-2))
-    jo, cl = _par(Pc, tl, (-0.42, 1.75, 0.0), (0.42, 1.75, 0.0), rj="curioso", rc="curioso", fnj=inc(JC), fnc=inc(CC))
+    jo, cl = _par(Pc, tl, par_c1(-0.4), par_c1(0.4), rj="curioso", rc="curioso", fnj=inc(JC), fnc=inc(CC))
     jo.rosto(1.2, "sorriso"); cl.rosto(1.2, "sorriso")
-    return dict(placa="C7_tv", cam=cam(Pc, (0.0, 1.75, 1.05), tl, d, 0.62, 0.72, yf=0.5), atores=[ator(jo, tl), ator(cl, tl)])
+    return dict(placa="C1_geral", cam=cam(Pc, par_c1(0.0, 1.0), tl, d, 1.1, 1.25), atores=[ator(jo, tl), ator(cl, tl)])
 
 
 def D09(tl, d):   # "Mesma aparência": os dois rostos lado a lado, um "=" entre eles
-    est = D08(tl + 2.0, d + 2.0); est["cam"] = cam(placa("C7_tv"), (0.0, 1.75, 1.55), tl, d, 1.25, 1.4, yf=0.42)
+    est = D08(tl + 2.0, d + 2.0); est["cam"] = cam(placa("C1_geral"), par_c1(0.0, 1.55), tl, d, 1.9, 2.1, yf=0.45)
     return fx(est, lambda cv, X: G8.igual(cv, OW / 2, OH * 0.38, 150, tl / 0.3))
 
 
 def D10(tl, d):   # "mesma voz": falam juntos (a mesma onda de voz saindo dos dois)
-    Pc = placa("C7_tv")
-    jo, cl = _par(Pc, tl, (-0.42, 1.75, 0.0), (0.42, 1.75, 0.0), rj="falando", rc="falando",
+    Pc = placa("C1_geral")
+    jo, cl = _par(Pc, tl, par_c1(-0.4), par_c1(0.4), rj="falando", rc="falando",
                   fnj=lambda v, t, tl_: gesto_fala(JC, v, t, tl_), fnc=lambda v, t, tl_: gesto_fala(CC, v, t, tl_))
-    est = dict(placa="C7_tv", cam=cam(Pc, (0.0, 1.75, 1.5), tl, d, 1.15, 1.25, yf=0.42), atores=[ator(jo, tl), ator(cl, tl)])
+    est = dict(placa="C1_geral", cam=cam(Pc, par_c1(0.0, 1.4), tl, d, 1.55, 1.7, yf=0.45), atores=[ator(jo, tl), ator(cl, tl)])
 
     def ondas(cv, X):
         for i, lado in ((0, 1), (1, -1)):
@@ -460,15 +460,15 @@ def E13(tl, d):   # "entregou seu uniforme": o uniforme dobrado passa da mão do
 
 def E14(tl, d):   # "e mandou o clone trabalhar": aponta a porta; o clone (de uniforme) sai por ela
     Pc = placa("C5_porta"); porta = V((-2.45, 0.75, 0.0)); ini = V((-1.1, 0.1, 0.0))
-    jo = tr(JC, Pc, (-0.6, -0.55, 0.0), "tres_quartos", -1, "convencido")
-    jo.faz(tipo="funcao", t0=0.1, fn=lambda v, t, tl_: apontar(JC, v, t, 0.8 * suave(tl_ / 0.3), alto=0.1), ease=0.2)
+    jo = tr(JC, Pc, (-0.95, 1.12, 0.0), "tres_quartos", 1, "convencido")
+    jo.faz(tipo="funcao", t0=0.1, fn=lambda v, t, tl_: apontar(JC, v, t, 0.75 * suave(tl_ / 0.3), alto=0.5), ease=0.2)
     dv = porta - ini; L = float(np.linalg.norm(dv)); dv /= L; da = L / AE.vel(CU, "caminhada")
     cl = tr(CU, Pc, ini, "costas", 1, "sorriso")
     cl.faz(tipo="andar", t0=0.4, dur=da, vista="costas", eixo_vet=dv, sentido=1)
     st = ator(cl, tl); dist = float(np.linalg.norm(V(st["pos"]) - porta))
     st["alfa"] = min(1.0, dist / 0.45)
     sts = ([st] if st["alfa"] > 0.02 else []) + [ator(jo, tl)]
-    return dict(placa="C5_porta", cam=cam(Pc, (-1.4, 0.3, 1.1), tl, d, 0.95, 1.05), atores=sts)
+    return dict(placa="C5_porta", cam=cam(Pc, (-1.5, 0.55, 1.1), tl, d, 0.95, 1.05), atores=sts)
 
 
 # 5. a vida boa
@@ -791,14 +791,14 @@ def O39(tl, d):   # "Mas, quando acordou,": de manhã, deitado no sofá, abre os
     return dict(placa="C2_sofa", cam=cam(Pc, (-0.1, -1.45, 0.9), tl, d, 1.2, 1.3), atores=[st], hora="manha")
 
 
-BILHETE_W = [(-0.38, -0.66, 0.405), (-0.12, -0.66, 0.405), (-0.12, -0.46, 0.405), (-0.38, -0.46, 0.405)]   # ao lado do prato
+BILHETE_W = [(0.44, -0.64, 0.405), (0.22, -0.64, 0.405), (0.22, -0.45, 0.405), (0.44, -0.45, 0.405)]   # ao lado do prato
 
 
 def O40(tl, d):   # "encontrou um bilhete na mesa": o bilhete na mesinha, de perto; um brilho chama o olho
     Pc = placa("C6_mesa")
-    est = dict(placa="C6_mesa", cam=cam(Pc, (-0.2, -0.56, 0.42), tl, d, 1.0, 1.25, curva=suave), hora="manha")
+    est = dict(placa="C6_mesa", cam=cam(Pc, (0.42, -0.55, 0.42), tl, d, 1.05, 1.3, curva=suave), hora="manha")
     obj(est, lambda cv, X: G8.bilhete(cv, [X.tela(p) for p in BILHETE_W]))
-    return fx(est, lambda cv, X: GF.brilhos(cv, *X.tela((-0.25, -0.56, 0.42)), 120, tl, n=6))
+    return fx(est, lambda cv, X: GF.brilhos(cv, *X.tela((0.38, -0.55, 0.42)), 120, tl, n=6))
 
 
 def O41(tl, d):   # "José, obrigado por tudo. A partir de hoje, vou ficar com seu emprego, sua casa e sua esposa.": o bilhete, lido linha a linha
