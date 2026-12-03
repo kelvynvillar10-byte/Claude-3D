@@ -1,0 +1,769 @@
+{
+ "versao": 1,
+ "revisado": true,
+ "frases": [
+  {
+   "n": 1,
+   "texto": "E se amanhã, ao acordar, você descobrisse exatamente quantos dias ainda tem de vida?",
+   "c0": 0,
+   "c1": 84,
+   "palavras": [
+    0,
+    13
+   ],
+   "intencao": "descoberta",
+   "justificativa": "rascunho por regra (\\bdescobri)",
+   "pausa_antes_s": 0.6,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 2,
+   "texto": "Parece uma vantagem, né?",
+   "c0": 86,
+   "c1": 110,
+   "palavras": [
+    14,
+    17
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "rascunho por regra (\\?\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 3,
+   "texto": "Mas talvez fosse a pior coisa que poderia acontecer com você.",
+   "c0": 112,
+   "c1": 173,
+   "palavras": [
+    18,
+    28
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 4,
+   "texto": "Era uma manhã normal quando o Lucas acordou, foi até o banheiro e percebeu algo estranho.",
+   "c0": 175,
+   "c1": 264,
+   "palavras": [
+    29,
+    44
+   ],
+   "intencao": "descoberta",
+   "justificativa": "rascunho por regra (\\bpercebe[ur])",
+   "pausa_antes_s": 0.6,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 5,
+   "texto": "Um número vermelho flutuava sobre sua cabeça: 27394.",
+   "c0": 266,
+   "c1": 318,
+   "palavras": [
+    45,
+    52
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 6,
+   "texto": "No começo, achou que estava ficando maluco.",
+   "c0": 320,
+   "c1": 363,
+   "palavras": [
+    53,
+    59
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 7,
+   "texto": "Mas então percebeu que o número diminuía toda vez que um segundo passava.",
+   "c0": 364,
+   "c1": 437,
+   "palavras": [
+    60,
+    72
+   ],
+   "intencao": "descoberta",
+   "justificativa": "rascunho por regra (\\bpercebe[ur])",
+   "pausa_antes_s": 0.6,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 8,
+   "texto": "Ele pesquisou na internet e descobriu que não era o único.",
+   "c0": 439,
+   "c1": 497,
+   "palavras": [
+    73,
+    83
+   ],
+   "intencao": "descoberta",
+   "justificativa": "rascunho por regra (\\bdescobri)",
+   "pausa_antes_s": 0.6,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 9,
+   "texto": "Todas as pessoas do mundo estavam vendo a mesma coisa.",
+   "c0": 499,
+   "c1": 553,
+   "palavras": [
+    84,
+    93
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 10,
+   "texto": "O número mostrava exatamente quantos dias cada pessoa ainda tinha de vida.",
+   "c0": 554,
+   "c1": 628,
+   "palavras": [
+    94,
+    105
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 11,
+   "texto": "Lucas ficou desesperado.",
+   "c0": 630,
+   "c1": 654,
+   "palavras": [
+    106,
+    108
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 12,
+   "texto": "Começou a evitar trânsito, parou de comer besteiras, fez exercícios e até abandonou o emprego para aproveitar cada segundo.",
+   "c0": 655,
+   "c1": 778,
+   "palavras": [
+    109,
+    127
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 13,
+   "texto": "Mas havia um problema: ele começou a contar os dias em vez de viver.",
+   "c0": 780,
+   "c1": 848,
+   "palavras": [
+    128,
+    141
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 14,
+   "texto": "Não conseguia mais dormir tranquilo.",
+   "c0": 850,
+   "c1": 886,
+   "palavras": [
+    142,
+    146
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 15,
+   "texto": "Não conseguia assistir a um filme sem olhar para o número.",
+   "c0": 887,
+   "c1": 945,
+   "palavras": [
+    147,
+    157
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 16,
+   "texto": "Até que um dia encontrou um senhor com apenas 3 dias restantes.",
+   "c0": 947,
+   "c1": 1010,
+   "palavras": [
+    158,
+    169
+   ],
+   "intencao": "suspense",
+   "justificativa": "rascunho por regra (\\baté que\\b)",
+   "pausa_antes_s": 0.45,
+   "pausa_depois_s": 0.6,
+   "virgula_s": [
+    0.16,
+    0.32
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 17,
+   "texto": "Mas, ao contrário de Lucas, ele estava sorrindo.",
+   "c0": 1011,
+   "c1": 1059,
+   "palavras": [
+    170,
+    177
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 18,
+   "texto": "Lucas perguntou: \"Como você consegue ficar tão tranquilo sabendo que vai morrer?!",
+   "c0": 1061,
+   "c1": 1142,
+   "palavras": [
+    178,
+    189
+   ],
+   "intencao": "surpresa",
+   "justificativa": "rascunho por regra (\\?!)",
+   "pausa_antes_s": 0.5,
+   "pausa_depois_s": 0.35,
+   "virgula_s": [
+    0.1,
+    0.2
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 19,
+   "texto": "\"\n\nO senhor respondeu: \"Porque eu passei a vida inteira esperando o momento certo para ser feliz.",
+   "c0": 1142,
+   "c1": 1239,
+   "palavras": [
+    190,
+    205
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 20,
+   "texto": "E só agora percebi que estava desperdiçando tudo.",
+   "c0": 1240,
+   "c1": 1289,
+   "palavras": [
+    206,
+    213
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 21,
+   "texto": "\"\n\nAquelas palavras fizeram Lucas pensar.",
+   "c0": 1289,
+   "c1": 1330,
+   "palavras": [
+    214,
+    218
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 22,
+   "texto": "Naquela noite, ele desligou o celular, abraçou sua família, pediu desculpas por erros antigos e finalmente aproveitou um jantar sem olhar para o relógio.",
+   "c0": 1332,
+   "c1": 1485,
+   "palavras": [
+    219,
+    242
+   ],
+   "intencao": "emocao",
+   "justificativa": "rascunho por regra (\\bfam[ií]lia)",
+   "pausa_antes_s": 0.4,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.14,
+    0.28
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 23,
+   "texto": "Na manhã seguinte, acordou o diferente, dei sé e olhou para o número sobre sua cabeça e percebeu que ele havia desaparecido.",
+   "c0": 1487,
+   "c1": 1611,
+   "palavras": [
+    243,
+    264
+   ],
+   "intencao": "descoberta",
+   "justificativa": "rascunho por regra (\\bpercebe[ur])",
+   "pausa_antes_s": 0.6,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 24,
+   "texto": "Mas havia uma mensagem escrita no espelho: \"Você nunca soube quantos dias tinha.",
+   "c0": 1613,
+   "c1": 1693,
+   "palavras": [
+    265,
+    277
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 25,
+   "texto": "Só precisava aprender a viver cada um deles.",
+   "c0": 1694,
+   "c1": 1738,
+   "palavras": [
+    278,
+    285
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 26,
+   "texto": "\"\n\nE você?",
+   "c0": 1738,
+   "c1": 1748,
+   "palavras": [
+    286,
+    287
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "rascunho por regra (\\?\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 27,
+   "texto": "Se pudesse descobrir quantos dias ainda tem de vida, gostaria de saber?",
+   "c0": 1749,
+   "c1": 1820,
+   "palavras": [
+    288,
+    299
+   ],
+   "intencao": "descoberta",
+   "justificativa": "rascunho por regra (\\bdescobri)",
+   "pausa_antes_s": 0.6,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 28,
+   "texto": "Comenta aqui e segue o Modo Curioso para mais histórias.",
+   "c0": 1822,
+   "c1": 1878,
+   "palavras": [
+    300,
+    309
+   ],
+   "intencao": "conclusao",
+   "justificativa": "rascunho por regra (última frase)",
+   "pausa_antes_s": 0.5,
+   "pausa_depois_s": 0.0,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  }
+ ],
+ "ajustes_pausa": {
+  "13": {
+   "alvo_s": 0.56,
+   "motivo": "ritmo (vida → Parece): a pergunta do gancho assenta antes do 'Parece uma vantagem'"
+  },
+  "28": {
+   "alvo_s": 0.62,
+   "motivo": "ritmo (você → Era): virada do gancho para a história"
+  },
+  "51": {
+   "alvo_s": 0.62,
+   "motivo": "ritmo (cabeça → 27394): suspense antes do número (silêncio gravado de 0,44 s; o Whisper alinhou o número como uma palavra só, que começa depois do começo falado)"
+  },
+  "47": {
+   "alvo_s": 0.12,
+   "motivo": "ritmo (vermelho → flutuava): pausa sem pontuação no meio da frase"
+  },
+  "68": {
+   "alvo_s": 0.12,
+   "motivo": "ritmo (vez → que): pausa sem pontuação no meio da frase"
+  },
+  "105": {
+   "alvo_s": 0.38,
+   "motivo": "ritmo (vida → Lucas): virada: do mundo inteiro para a reação do Lucas"
+  },
+  "108": {
+   "alvo_s": 0.35,
+   "motivo": "ritmo (desesperado → Começou): desespero: a lista de ações entra rápida"
+  },
+  "116": {
+   "alvo_s": 0.2,
+   "motivo": "ritmo (besteiras → fez): lista de ações em ritmo de desespero"
+  },
+  "127": {
+   "alvo_s": 0.52,
+   "motivo": "ritmo (segundo → Mas): virada: 'Mas havia um problema'"
+  },
+  "131": {
+   "alvo_s": 0.45,
+   "motivo": "ritmo (problema → ele): dois-pontos: o problema"
+  },
+  "141": {
+   "alvo_s": 0.4,
+   "motivo": "ritmo (viver → Não): anáfora 'Não conseguia…' em sequência"
+  },
+  "146": {
+   "alvo_s": 0.3,
+   "motivo": "ritmo (tranquilo → Não): anáfora 'Não conseguia…' em sequência"
+  },
+  "157": {
+   "alvo_s": 0.56,
+   "motivo": "ritmo (número → Até): entrada do senhor ('Até que um dia')"
+  },
+  "169": {
+   "alvo_s": 0.5,
+   "motivo": "ritmo (restantes → Mas): contraste: 'Mas, ao contrário de Lucas'"
+  },
+  "177": {
+   "alvo_s": 0.56,
+   "motivo": "ritmo (sorrindo → Lucas): o sorriso do senhor assenta antes da pergunta"
+  },
+  "189": {
+   "alvo_s": 0.62,
+   "motivo": "ritmo (morrer → O): peso depois da pergunta desesperada, antes da resposta calma"
+  },
+  "213": {
+   "alvo_s": 0.62,
+   "motivo": "ritmo (tudo → Aquelas): a resposta do senhor assenta"
+  },
+  "218": {
+   "alvo_s": 0.56,
+   "motivo": "ritmo (pensar → Naquela): mudança de tempo: 'Naquela noite'"
+  },
+  "224": {
+   "alvo_s": 0.4,
+   "motivo": "ritmo (celular → abraçou): lista calorosa, ritmo regular"
+  },
+  "227": {
+   "alvo_s": 0.4,
+   "motivo": "ritmo (família → pediu): lista calorosa, ritmo regular"
+  },
+  "242": {
+   "alvo_s": 0.62,
+   "motivo": "ritmo (relógio → Na): salto de tempo: 'Na manhã seguinte'"
+  },
+  "248": {
+   "alvo_s": 0.4,
+   "motivo": "ritmo (diferente → dei): vírgula (0,84 s gravados)"
+  },
+  "250": {
+   "alvo_s": 0.15,
+   "motivo": "ritmo (sé → e): pausa sem pontuação no trecho incerto"
+  },
+  "251": {
+   "alvo_s": 0.15,
+   "motivo": "ritmo (e → olhou): pausa sem pontuação no trecho incerto"
+  },
+  "258": {
+   "alvo_s": 0.2,
+   "motivo": "ritmo (cabeça → e): pausa sem pontuação no meio da frase"
+  },
+  "264": {
+   "alvo_s": 0.56,
+   "motivo": "ritmo (desaparecido → Mas): revelação: a mensagem no espelho"
+  },
+  "271": {
+   "alvo_s": 0.56,
+   "motivo": "ritmo (espelho → Você): suspense antes de ler a mensagem"
+  },
+  "285": {
+   "alvo_s": 0.62,
+   "motivo": "ritmo (deles → E): da moral para a pergunta ao público"
+  },
+  "287": {
+   "alvo_s": 0.35,
+   "motivo": "ritmo (você → Se): 'E você?' emenda na pergunta"
+  },
+  "299": {
+   "alvo_s": 0.55,
+   "motivo": "ritmo (saber → Comenta): pergunta ao público assenta antes do convite"
+  }
+ },
+ "regras": {
+  "teto_geral_s": 0.7,
+  "tetos_por_intencao_s": {
+   "suspense": 0.7,
+   "descoberta": 0.7,
+   "surpresa": 0.5,
+   "acao": 0.15
+  },
+  "pausa_inicio_s": 0.15,
+  "pausa_final_s": 0.5,
+  "pausa_sem_pontuacao_inadequada_s": 0.25,
+  "pausa_sem_pontuacao_alvo_s": 0.1
+ },
+ "modo": "expressivo",
+ "emocao": [
+  {
+   "tipo": "fala_exclamada",
+   "i0": 180,
+   "i1": 189,
+   "texto": "Como você consegue ficar tão tranquilo sabendo que vai morrer",
+   "nivel_rel_db": 0.5,
+   "alvo_db": 1.5,
+   "db": 1.6
+  }
+ ]
+}

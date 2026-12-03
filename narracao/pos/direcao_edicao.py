@@ -179,7 +179,7 @@ def _maiusc(w):
 
 
 def trechos_emocao(texto, palavras):
-    """Gritos (2+ palavras seguidas em MAIÚSCULAS) e falas citadas terminadas em "!" (entre aspas, sem maiúsculas)."""
+    """Gritos (2+ palavras seguidas em MAIÚSCULAS) e falas citadas terminadas em "!" ou "?!" (entre aspas, sem maiúsculas)."""
     out, cur = [], []
     def fecha():
         while cur and len(re.sub(r"\W", "", cur[-1]["w"])) <= 1:     # "E" solto no fim não é grito
@@ -195,7 +195,7 @@ def trechos_emocao(texto, palavras):
     gritados = {i for t in out for i in range(t["i0"], t["i1"] + 1)}
     for m in re.finditer(r"[\"“]([^\"”]+)[\"”]", texto):
         dentro = m.group(1)
-        for sm in re.finditer(r"[^.!?…]+!+", dentro):
+        for sm in re.finditer(r"[^.!?…]+\?*!+", dentro):          # "!" ou "?!" (pergunta exclamada) no fim da fala citada
             a = m.start(1) + sm.start(); b = m.start(1) + sm.end()
             idx = [p["i"] for p in palavras if p["c0"] >= a and p["c1"] <= b]
             if len(idx) >= 2 and not gritados.intersection(idx):
