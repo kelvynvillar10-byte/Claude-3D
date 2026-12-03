@@ -27,7 +27,8 @@ def _num(p):
 def movimento():
     N = int(round(CE.DUR * CE.FPS)); ant = None; res = []
     for n in range(N):
-        st = CE.estado(n); r = {"plano": st["id"], "acao": False, "camera": False, "pose_parada_s": 0.0}
+        st = CE.estado(n); r = {"plano": st["id"], "acao": False, "pose": False, "camera": False, "pose_parada_s": 0.0}
+        rostos = {i: repr(a.get("rosto")) for i, a in enumerate(st.get("atores", []))}
         atores = {i: (np.asarray(a["pos"], float), _num(a["pose"]), a["vista"], a["P"].nome) for i, a in enumerate(st.get("atores", []))}
         if st.get("insert") or st.get("divisao"):
             r["acao"] = True; r["camera"] = True                                # inserts: tudo anima (zoom, giro, partículas, contadores)
@@ -39,7 +40,11 @@ def movimento():
                 dpos = float(np.linalg.norm(pos - p0))
                 grande = [abs(pz[k] - z0.get(k, pz[k])) for k in pz if k not in ("respira",)]
                 if dpos > 1e-4 or vs != v0 or max(grande + [0]) > 0.6:
+                    r["acao"] = True; r["pose"] = True
+                elif rostos.get(i) != ant["rostos"].get(i):      # troca de expressão/olhar: reação visível
                     r["acao"] = True
+            if st.get("fx"):                                       # efeito animando na tela (raio, esfera, holograma, aura)
+                r["acao"] = True
             if not atores:
                 r["acao"] = bool(st.get("cena_anima") or st.get("passaros") is not None or st.get("fx"))   # luzes apagando, pássaros, fumaça
             c0, c1 = ant["cam"], st.get("cam") or {}
@@ -47,7 +52,7 @@ def movimento():
                 r["camera"] = True
         else:
             r.update(acao=True, camera=True)
-        res.append(r); ant = {"id": st["id"], "atores": atores, "cam": dict(st.get("cam") or {})}
+        res.append(r); ant = {"id": st["id"], "atores": atores, "rostos": rostos, "cam": dict(st.get("cam") or {})}
     return res
 
 
@@ -85,7 +90,9 @@ def main(video):
     for r in mv:
         d = por_plano.setdefault(r["plano"], [0, 0, 0]); d[0] += r["acao"]; d[1] += 1; d[2] += r["camera"]
     minimo = min(x / y for x, y, _ in por_plano.values()); sem_cam = [k for k, (_, y, c) in por_plano.items() if c < y * 0.5]
-    ok("movimento_personagens", acao >= 0.85, f"quadros com AÇÃO visível (deslocamento, gesto, troca de pose/vista, tela animando): {100 * acao:.0f} % · plano com menos ação: {100 * minimo:.0f} %")
+    so_pose = sum(r["pose"] for r in mv) / N
+    ok("movimento_personagens", acao >= 0.85, f"quadros com AÇÃO visível (deslocamento, gesto, troca de pose/vista/expressão, efeito ou tela animando): {100 * acao:.0f} % · plano com menos ação: {100 * minimo:.0f} % · "
+       f"só troca de pose do corpo: {100 * so_pose:.0f} % (atuação natural aprovada em 03/12: pose a pose, pose segurada entre as trocas)")
     ok("camera_em_movimento", cam >= 0.95 and not sem_cam, f"câmera se move em {100 * cam:.0f} % dos quadros; planos com câmera parada: {sem_cam or 'nenhum'}")
     mapa = json.loads((P / "saida" / "mapa_fala_imagem.json").read_text()); erros = []
     for m in mapa:

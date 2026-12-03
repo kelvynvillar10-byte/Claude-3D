@@ -1,0 +1,219 @@
+{
+ "video": "MC_ep07_superpoderes_parte3_v1.mp4",
+ "verificacoes": [
+  {
+   "verificacao": "formato",
+   "ok": true,
+   "detalhe": "1080×1920 · 30 qps · h264 + aac"
+  },
+  {
+   "verificacao": "duracao",
+   "ok": true,
+   "detalhe": "95.63 s (narração 93.33 s + cartela final); diretriz 60–120 s"
+  },
+  {
+   "verificacao": "ritmo",
+   "ok": true,
+   "detalhe": "55 planos · mediana 1.74 s · 34 cortes/min · 16 planos entre 1,5 e 2 s · 2 acima de 3 s (referências: mediana 1,7 s, 31 cortes/min)"
+  },
+  {
+   "verificacao": "movimento_personagens",
+   "ok": true,
+   "detalhe": "quadros com AÇÃO visível (deslocamento, gesto, troca de pose/vista/expressão, efeito ou tela animando): 92 % · plano com menos ação: 16 % · só troca de pose do corpo: 21 % (atuação natural aprovada em 03/12: pose a pose, pose segurada entre as trocas)"
+  },
+  {
+   "verificacao": "camera_em_movimento",
+   "ok": true,
+   "detalhe": "câmera se move em 100 % dos quadros; planos com câmera parada: nenhum"
+  },
+  {
+   "verificacao": "mapa_fala_imagem",
+   "ok": true,
+   "detalhe": "44 palavras-chave, cada uma com a ação no plano certo no instante em que é dita"
+  },
+  {
+   "verificacao": "cotovelos",
+   "ok": true,
+   "detalhe": "7274 braços verificados (todas as poses de todos os quadros, elenco inteiro), 0 invertido(s)"
+  },
+  {
+   "verificacao": "rig_heitor_intacto",
+   "ok": true,
+   "detalhe": "nenhuma alteração em personagens/heitor/rig_v2 (o Heitor forte, Jubileu, Davi e o vilão carregam cópias próprias)"
+  },
+  {
+   "verificacao": "pes_sem_deslizar",
+   "ok": true,
+   "detalhe": "pé de apoio no ciclo: variação máxima 0.00 mm (personagem avança à velocidade do ciclo: Heitor 1.11 m/s correndo; vilão 0.53 m/s andando)"
+  },
+  {
+   "verificacao": "loudness",
+   "ok": true,
+   "detalhe": "-14.1 LUFS · pico -1.5 dBTP"
+  },
+  {
+   "verificacao": "numeros_na_tela",
+   "ok": true,
+   "detalhe": "2 números com rótulo grande: PARTE 3 (etiqueta da série); 1ª MISSÃO (gancho)"
+  },
+  {
+   "verificacao": "legendas",
+   "ok": true,
+   "detalhe": "83 blocos · média 2.6 palavras · máx 3 · destaque amarelo em 49 % dos blocos"
+  },
+  {
+   "verificacao": "marca_dagua",
+   "ok": true,
+   "detalhe": "\"MODO CURIOSO\" (MODO branco 60 %, CURIOSO #ffc21f) no canto superior direito, em todos os quadros"
+  },
+  {
+   "verificacao": "estampas",
+   "ok": true,
+   "detalhe": "todo o elenco com a estampa/patch exatamente \"Modo Curioso\""
+  },
+  {
+   "verificacao": "gancho",
+   "ok": true,
+   "detalhe": "a fala começa em 0.15 s com os três presos na espiral roxa e a etiqueta PARTE 3; 1º corte em 1.92 s"
+  },
+  {
+   "verificacao": "cabeca_sem_aceno_continuo",
+   "ok": true,
+   "detalhe": "sem a 'vida' de aceno do EP04 (pedido do diretor): ângulo médio da cabeça 1.3° (EP04 somava ±7,5° contínuos); a cabeça só mexe nas ações e na respiração"
+  },
+  {
+   "verificacao": "final",
+   "ok": true,
+   "detalhe": "cartela A PRIMEIRA MISSÃO / CONTINUA... / SEGUE O MODO CURIOSO + gancho de série na fala"
+  },
+  {
+   "verificacao": "padrao_elenco_v21",
+   "ok": true,
+   "detalhe": "ELENCO=v2 (elenco v2.1) · ATUACAO=natural · LUZ=ref — padrão aprovado pelo diretor em 03/12/2026"
+  },
+  {
+   "verificacao": "atuacao_sem_tremor",
+   "ok": true,
+   "detalhe": "71 planos × personagem medidos; com tremor (≥ 5 trocas de sentido/s): nenhum"
+  },
+  {
+   "verificacao": "bracos_sem_cruzar",
+   "ok": true,
+   "detalhe": "3539 poses de pé verificadas; 0 com braço/cotovelo cruzando ou mão no rosto"
+  }
+ ],
+ "acao_por_plano": {
+  "A01": 1.0,
+  "A01b": 1.0,
+  "A02h": 1.0,
+  "A02j": 1.0,
+  "A03": 1.0,
+  "P03": 1.0,
+  "P04": 0.65,
+  "P05": 1.0,
+  "N06": 0.296,
+  "V07": 1.0,
+  "L21": 1.0,
+  "L21b": 1.0,
+  "L22": 1.0,
+  "L22b": 1.0,
+  "L23": 1.0,
+  "L23b": 1.0,
+  "L24": 1.0,
+  "L24b": 1.0,
+  "L26": 1.0,
+  "L26b": 1.0,
+  "L27": 1.0,
+  "C28": 1.0,
+  "C28b": 1.0,
+  "G28": 1.0,
+  "G29": 1.0,
+  "C29c": 1.0,
+  "C30": 1.0,
+  "C30b": 1.0,
+  "H31": 0.179,
+  "H31b": 1.0,
+  "B32": 1.0,
+  "B32b": 1.0,
+  "B33": 1.0,
+  "B33b": 1.0,
+  "B34": 1.0,
+  "B34b": 1.0,
+  "E35": 1.0,
+  "E35b": 1.0,
+  "E36": 1.0,
+  "E36b": 1.0,
+  "E37": 0.364,
+  "D38": 0.865,
+  "D38b": 1.0,
+  "D39": 1.0,
+  "D39b": 1.0,
+  "D40": 1.0,
+  "D40b": 1.0,
+  "D41": 1.0,
+  "D41b": 1.0,
+  "F42h": 0.161,
+  "F42j": 0.421,
+  "F42d": 0.429,
+  "F42": 1.0,
+  "F43": 1.0,
+  "F44": 1.0
+ },
+ "camera_por_plano": {
+  "A01": 1.0,
+  "A01b": 1.0,
+  "A02h": 1.0,
+  "A02j": 1.0,
+  "A03": 1.0,
+  "P03": 1.0,
+  "P04": 1.0,
+  "P05": 1.0,
+  "N06": 1.0,
+  "V07": 1.0,
+  "L21": 1.0,
+  "L21b": 1.0,
+  "L22": 1.0,
+  "L22b": 1.0,
+  "L23": 1.0,
+  "L23b": 1.0,
+  "L24": 1.0,
+  "L24b": 1.0,
+  "L26": 1.0,
+  "L26b": 1.0,
+  "L27": 1.0,
+  "C28": 1.0,
+  "C28b": 1.0,
+  "G28": 1.0,
+  "G29": 1.0,
+  "C29c": 1.0,
+  "C30": 1.0,
+  "C30b": 1.0,
+  "H31": 1.0,
+  "H31b": 1.0,
+  "B32": 1.0,
+  "B32b": 1.0,
+  "B33": 1.0,
+  "B33b": 1.0,
+  "B34": 1.0,
+  "B34b": 1.0,
+  "E35": 1.0,
+  "E35b": 1.0,
+  "E36": 1.0,
+  "E36b": 1.0,
+  "E37": 1.0,
+  "D38": 1.0,
+  "D38b": 1.0,
+  "D39": 1.0,
+  "D39b": 1.0,
+  "D40": 1.0,
+  "D40b": 1.0,
+  "D41": 1.0,
+  "D41b": 1.0,
+  "F42h": 1.0,
+  "F42j": 1.0,
+  "F42d": 1.0,
+  "F42": 0.976,
+  "F43": 1.0,
+  "F44": 1.0
+ }
+}
