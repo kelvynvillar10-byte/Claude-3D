@@ -168,6 +168,12 @@ Como fica no código:
   - Toda pose-alvo passa pela regra do cotovelo e por um teste de braço cruzando antes de entrar.
   - Uma correção contínua mantém cada mão a pelo menos 0,16 cabeça do meio do corpo, do próprio lado e na mesma altura. A mão no peito continua no peito, sem atravessar.
   - A IK escolhe sempre a solução de cotovelo mais próxima da pose anterior, então não pula entre soluções.
+- **Cotovelo e braço inteiro (03/12/2026, achado no teste em vídeo da v2.1):**
+  - No K11/K11b ("desistir… começou a liberar") o Heitor cruzava os braços em X na frente do peito por cerca de 1,5 s. O QA antigo não pegava: ele só olhava a mão e o antebraço, e as mãos estavam do próprio lado. Quem cruzava era o braço (ombro→cotovelo).
+  - Causa: o gesto "poder" pedia a mão perto demais do ombro. A IK só tinha duas saídas: cotovelo para cima (invertido) ou cotovelo atravessando o peito. Agora o gesto é braços abertos para baixo, palmas para fora, cotovelo do próprio lado.
+  - Nos alvos de gesto, a IK descarta a solução com o cotovelo passando do meio do corpo (margem 0,10 cabeça).
+  - **Mão de gesto longe do rosto:** pelo menos 0,75 cabeça do centro do rosto, sem trocar de solução de cotovelo, para não dar salto. Com o ombro mais alto da v2.1, o vilão tapava o rosto no K16 e no L21. Agora a mão fica no peito, em guarda.
+  - O QA (`braco_cruzando`) passou a reprovar também cotovelo atravessando o corpo e braços (ombro→cotovelo) se cruzando.
 
 ### Medido no EP06 inteiro, mesmas cenas, só trocando o modo (4.494 quadros)
 
@@ -176,6 +182,18 @@ Como fica no código:
 | Combinações de plano e personagem com tremor (5 ou mais trocas de sentido por segundo, cada uma acima de 0,8°) | **64 de 130** (até 17 por segundo) | **1 de 130**: o vilão tropeçando no K13b, que se debate de propósito |
 | Quadros com braço cruzando (mão passando do meio do corpo, antebraços cruzados) | **725 de 6.649** (medido já com P03, K12 e K13 corrigidos; abaixo) | **0** |
 | Quadros com a mão no rosto | 110 | 33 (o vilão tapando a boca de susto no K16, gesto intencional) |
+
+**Com o QA novo (03/12/2026, EP06 inteiro, ELENCO=v2 ATUACAO=natural LUZ=ref):**
+
+| | Antes da correção | Depois |
+|---|---|---|
+| Quadros com braço, cotovelo ou mão cruzando, ou mão no rosto | 130 (K11 deixou de aparecer aqui só porque o tempo da pose mudou; o X do K11 tinha cerca de 45 quadros, e o QA antigo não o via) | **95**: 90 são figurantes de braços erguidos no V07, fora do quadro; 4 são do P03 e 1 do L21, todos com o cotovelo no meio do corpo durante uma transição (no P03, em vista 3/4) |
+| Planos com tremor (≥ 5 trocas/s) | 3 | 3: P03, K13b e K11, com 5 a 6 trocas/s. São transições de pose rápidas, não tremor contínuo. |
+
+- **Saltos de 1 quadro já existentes, fora do trecho do teste e ainda sem correção:**
+  - P03, quadro 330: o braço troca de solução de cotovelo em 1 quadro.
+  - K16, quadro 1825: salto de 38°; com o código anterior eram 78°.
+  - Os dois saem da pose escrita na cena, não da correção. Ficam para quando o EP06 for refeito.
 
 ### Erros de pose achados e corrigidos (também estavam no EP06 entregue)
 - **P03:** o Heitor lançava o raio com o braço atravessando o corpo. Agora o braço se estende para onde ele olha.

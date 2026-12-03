@@ -64,13 +64,13 @@ def _seg_cruza(a, b, c, d):
 
 
 def braco_cruzando(P, pose, vista, mao_no_rosto=False):
-    """Lista de problemas: mão passando do meio do corpo para o outro lado (> 0,12 H), antebraços se cruzando,
-    mão tapando o rosto. De perfil os braços se sobrepõem naturalmente: não se mede."""
+    """Lista de problemas: mão passando do meio do corpo para o outro lado (> 0,12 H), cotovelo atravessando o corpo,
+    antebraços ou braços (ombro→cotovelo) se cruzando, mão tapando o rosto. De perfil os braços se sobrepõem naturalmente: não se mede."""
     if vista == "perfil":
         return []
     H, G = P.H, P.G
     M = H.esqueleto(pose, vista); cx = M["tronco"].mapXY(0, 0).x()
-    cab = M["cabeca"].mapXY(0, -0.58); prob = []; seg = {}
+    cab = M["cabeca"].mapXY(0, -0.58); prob = []; seg = {}; sup = {}
     for l in "de":
         S = M[f"braco_{l}"].mapXY(0, 0); E = M[f"antebraco_{l}"].mapXY(0, 0)
         mx, my = G.encaixe_mundo(pose, vista, l)
@@ -79,9 +79,13 @@ def braco_cruzando(P, pose, vista, mao_no_rosto=False):
             prob.append(f"mão {l} cruza o corpo")
         if not mao_no_rosto and math.hypot(mx - cab.x(), my - (cab.y() + 0.1)) < 0.42:
             prob.append(f"mão {l} no rosto")
-        seg[l] = ((E.x(), E.y()), (mx, my))
+        if (E.x() - cx) * lado < MARGEM_COTOVELO and my > cab.y() - 0.3:
+            prob.append(f"cotovelo {l} atravessa o corpo")
+        seg[l] = ((E.x(), E.y()), (mx, my)); sup[l] = ((S.x(), S.y()), (E.x(), E.y()))
     if _seg_cruza(*seg["d"], *seg["e"]):
         prob.append("antebraços cruzados")
+    if _seg_cruza(*sup["d"], *sup["e"]) or _seg_cruza(*sup["d"], *seg["e"]) or _seg_cruza(*sup["e"], *seg["d"]):
+        prob.append("braços cruzados")
     return prob
 
 
@@ -90,6 +94,8 @@ def _dang(a, b):
 
 
 MARGEM_LADO = 0.16    # H: a mão fica pelo menos isso do meio do corpo, do próprio lado
+MARGEM_COTOVELO = 0.10    # H: o cotovelo fica pelo menos isso do meio do corpo, do próprio lado
+DIST_ROSTO = 0.75    # H: mão de gesto (alvo da atuação) pelo menos isso do centro do rosto (o QA reprova abaixo de 0,42)
 
 
 def corrigir_cruzamento(P, pose, vista):
@@ -103,11 +109,17 @@ def corrigir_cruzamento(P, pose, vista):
     for l in "de":
         S = M[f"braco_{l}"].mapXY(0, 0); lado = 1 if S.x() >= cx else -1
         mx, my = G.encaixe_mundo(pose if p is None else p, vista, l)
+        if vista != "perfil":
+            rx, ry = _longe_do_rosto(P, pose, vista, (mx, my))
+            if ry > my + 1e-3:     # mão no rosto: desce do próprio lado, com o cotovelo mais próximo do original (sem salto)
+                q = _ik_continuo(P, pose if p is None else p, vista, l, (rx, ry), pose)
+                if q is not None:
+                    p = q; mx, my = G.encaixe_mundo(p, vista, l)
         if (mx - cx) * lado < MARGEM_LADO and my > cab.y() - 0.3:
             p = copy.deepcopy(pose) if p is None else p
             melhor = None
             for cv in (1, -1):     # a solução de cotovelo mais próxima da pose original (continuidade: sem pular de uma para outra)
-                q = copy.deepcopy(p); G.ik_braco(q, vista, l, (cx + lado * MARGEM_LADO, my), cotovelo=cv)
+                q = copy.deepcopy(p); G.ik_braco(q, vista, l, _longe_do_rosto(P, pose, vista, (cx + lado * MARGEM_LADO, my)), cotovelo=cv)
                 if G.cotovelo_invertido(q, vista, l)[0]:
                     continue
                 dist = abs(_dang(q[f"braco_{l}"], pose[f"braco_{l}"])) + abs(_dang(q[f"antebraco_{l}"], pose[f"antebraco_{l}"]))
@@ -160,10 +172,64 @@ def _ombros(P, pose, vista):
     return out, cx
 
 
-def _ik2(P, p, vista, alvos, mao="aberta", palma=False):
+def _cotovelo_cruza(P, pose, vista, l, margem=MARGEM_COTOVELO):
+    """O cotovelo passou do meio do corpo (ou ficou a menos de 'margem' dele), do lado errado: o braço atravessa o peito."""
+    if vista == "perfil":
+        return False
+    M = P.H.esqueleto(pose, vista); cx = M["tronco"].mapXY(0, 0).x()
+    S = M[f"braco_{l}"].mapXY(0, 0); E = M[f"antebraco_{l}"].mapXY(0, 0)
+    lado = 1 if S.x() >= cx else -1
+    return (E.x() - cx) * lado < margem
+
+
+def _longe_do_rosto(P, pose, vista, alvo):
+    """A mão do gesto não tapa o rosto: se o alvo fica a menos de DIST_ROSTO do centro do rosto, desce na mesma vertical
+    até essa distância (contínuo: não liga e desliga num limiar). Mão erguida acima da cabeça não muda."""
+    M = P.H.esqueleto(pose, vista); cab = M["cabeca"].mapXY(0, -0.58); fx, fy = cab.x(), cab.y() + 0.1
+    dx, dy = alvo[0] - fx, alvo[1] - fy
+    if math.hypot(dx, dy) < DIST_ROSTO and alvo[1] > fy - 0.3:
+        return (alvo[0], max(alvo[1], fy + math.sqrt(max(DIST_ROSTO ** 2 - dx * dx, 0.0))))
+    return alvo
+
+
+def _ik_continuo(P, p, vista, l, alvo, ref):
+    """IK do braço 'l' de uma cópia de p, com a solução de cotovelo (válida) mais próxima da pose 'ref' — continuidade
+    quadro a quadro, sem trocar de solução num limiar. None se nenhuma for válida."""
+    G = P.G; melhor = None
+    for cv in (1, -1):
+        q = copy.deepcopy(p); G.ik_braco(q, vista, l, alvo, cotovelo=cv)
+        if G.cotovelo_invertido(q, vista, l)[0] or _cotovelo_cruza(P, q, vista, l):
+            continue
+        dist = abs(_dang(q[f"braco_{l}"], ref[f"braco_{l}"])) + abs(_dang(q[f"antebraco_{l}"], ref[f"antebraco_{l}"]))
+        if melhor is None or dist < melhor[0]:
+            melhor = (dist, q)
+    return None if melhor is None else melhor[1]
+
+
+def _ik_lado(P, p, vista, l, alvo, cotovelo="auto"):
+    """IK do braço sem cotovelo invertido e sem cotovelo atravessando o corpo. cotovelo="baixo": entre as soluções
+    válidas, a do cotovelo mais baixo (braço solto, junto do corpo). Sem solução válida: a escolha do rig."""
+    G = P.G; boas = []; alvo = _longe_do_rosto(P, p, vista, alvo)
+    for cv in (1, -1):
+        q = copy.deepcopy(p); G.ik_braco(q, vista, l, alvo, cotovelo=cv)
+        if G.cotovelo_invertido(q, vista, l)[0] or _cotovelo_cruza(P, q, vista, l):
+            continue
+        E = P.H.esqueleto(q, vista)[f"antebraco_{l}"].mapXY(0, 0)
+        boas.append((E.y(), cv))
+    if not boas:
+        G.ik_braco(p, vista, l, alvo, cotovelo=None); return
+    if cotovelo == "baixo" or len(boas) == 1:
+        cv = max(boas)[1]
+    else:
+        q = copy.deepcopy(p); G.ik_braco(q, vista, l, alvo, cotovelo=None)
+        cv = None if not _cotovelo_cruza(P, q, vista, l) else boas[0][1]
+    G.ik_braco(p, vista, l, alvo, cotovelo=cv)
+
+
+def _ik2(P, p, vista, alvos, mao="aberta", palma=False, cotovelo="auto"):
     G = P.G
     for l, (x, y) in alvos.items():
-        G.ik_braco(p, vista, l, (x, y), cotovelo=None)
+        _ik_lado(P, p, vista, l, (x, y), cotovelo)
         p[f"dedos_{l}"] = G.mao(mao)
         if palma:
             p[f"mao_vista_{l}"] = "palma"
@@ -210,11 +276,12 @@ def alvo(P, base, vista, tipo, n, frente=1):
             p["tronco"] = p.get("tronco", 0.0) - 2.0; p["cabeca"] = p.get("cabeca", 0.0) + 3.0
     elif tipo == "poder":
         if n == 1:      # concentra: braços à frente, palmas abertas, base firme
-            ys = om["d"][1] + 0.6 * Lb
             if perfil:
+                ys = om["d"][1] + 0.6 * Lb
                 _ik2(P, p, vista, {"d": (om["d"][0] + frente * 0.95 * Lb, ys), "e": (om["e"][0] + frente * 0.8 * Lb, ys + 0.08)}, palma=True)
-            else:
-                _ik2(P, p, vista, {l: (fora(l, 0.55), ys) for l in "de"}, palma=True)
+            else:       # braços abertos para baixo, palmas para fora (com a mão perto do ombro o cotovelo cruzava o peito)
+                ys = om["d"][1] + 1.75 * Lb
+                _ik2(P, p, vista, {l: (fora(l, 0.9), ys) for l in "de"}, palma=True, cotovelo="baixo")
             r[1] += 0.05
         else:
             r[1] += 0.02; p["cabeca"] = p.get("cabeca", 0.0) - 3.0
