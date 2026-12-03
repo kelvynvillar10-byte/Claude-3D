@@ -1,5 +1,5 @@
 {
- "_nota": "ELENCO v2 — PROPOSTA (02/12/2026). Pedido do diretor: personagens mais altos e bem parecidos com as referências (proporção medida: 5,5–6 cabeças em pé, de frente), músculos discretos, movimento natural. Nenhum rig aprovado é alterado: tudo carrega cópias (rig adulto v1.1, derivado do Heitor v2.2). Atualização (02/12/2026): braços e pernas ~55 % (braços) e ~45 % (pernas) mais grossos, a pedido do diretor (\"como se fossem mais fortes\"). v2.1 (02/12/2026): pescoço curto (ombros 0,2 H mais altos) e manga que cobre o ombro. 03/12/2026: braços afinados 16 % (\"muito grossos, afinar um pouco, não muito fino\"); pele pêssego-alaranjada e cabelo mais acinzentado, medidos nos closes das referências. 03/12/2026: pernas um pouco mais abertas (leve vão entre elas, pedido do diretor).",
+ "_nota": "ELENCO v2 — PROPOSTA (02/12/2026). Pedido do diretor: personagens mais altos e bem parecidos com as referências (proporção medida: 5,5–6 cabeças em pé, de frente), músculos discretos, movimento natural. Nenhum rig aprovado é alterado: tudo carrega cópias (rig adulto v1.1, derivado do Heitor v2.2). Atualização (02/12/2026): braços e pernas ~55 % (braços) e ~45 % (pernas) mais grossos, a pedido do diretor (\"como se fossem mais fortes\"). v2.1 (02/12/2026): pescoço curto (ombros 0,2 H mais altos) e manga que cobre o ombro. 03/12/2026: braços afinados 16 % (\"muito grossos, afinar um pouco, não muito fino\"); pele pêssego-alaranjada e cabelo mais acinzentado, medidos nos closes das referências. 03/12/2026: pernas um pouco mais abertas (leve vão entre elas, pedido do diretor). 03/12/2026 (2): postura masculina: pernas em leve A (2,5° para fora, pés retos no chão) e coxas mais afastadas.",
  "heitor_v2e": {
   "nome": "Heitor",
   "cabelo": "heitor",
@@ -63,8 +63,8 @@
    "cintura": 0.44,
    "barra": 0.44,
    "braco_x": 0.48,
-   "coxa_x": 0.255,
-   "quadril": 0.478,
+   "coxa_x": 0.285,
+   "quadril": 0.502,
    "braco": [
     0.292,
     0.253
@@ -84,7 +84,8 @@
    "escala_mao": 1.4,
    "pescoco_baixo": 0.06,
    "braco_ang": 3.0,
-   "escala_pe": 1.3
+   "escala_pe": 1.3,
+   "perna_ang": 2.5
   },
   "crianca": true,
   "manga_barra": {
@@ -170,8 +171,8 @@
    "cintura": 0.48,
    "barra": 0.48,
    "braco_x": 0.52,
-   "coxa_x": 0.255,
-   "quadril": 0.518,
+   "coxa_x": 0.285,
+   "quadril": 0.542,
    "braco": [
     0.333,
     0.278
@@ -191,7 +192,8 @@
    "escala_mao": 1.4,
    "pescoco_baixo": 0.06,
    "braco_ang": 3.0,
-   "escala_pe": 1.3
+   "escala_pe": 1.3,
+   "perna_ang": 2.5
   },
   "manga_barra": {
    "manga_r": 0.2,
@@ -276,8 +278,8 @@
    "cintura": 0.42,
    "barra": 0.42,
    "braco_x": 0.46,
-   "coxa_x": 0.255,
-   "quadril": 0.458,
+   "coxa_x": 0.285,
+   "quadril": 0.482,
    "braco": [
     0.271,
     0.232
@@ -297,7 +299,8 @@
    "escala_mao": 1.4,
    "pescoco_baixo": 0.06,
    "braco_ang": 3.0,
-   "escala_pe": 1.3
+   "escala_pe": 1.3,
+   "perna_ang": 2.5
   },
   "manga_barra": {
    "manga_r": 0.163,
@@ -372,8 +375,8 @@
    "cintura": 0.64,
    "barra": 0.64,
    "braco_x": 0.84,
-   "coxa_x": 0.33,
-   "quadril": 0.642,
+   "coxa_x": 0.365,
+   "quadril": 0.67,
    "braco": [
     0.4,
     0.336
@@ -405,7 +408,8 @@
    "pescoco_largura": 0.17,
    "pescoco_baixo": 0.2,
    "braco_ang": 3.0,
-   "escala_pe": 1.2
+   "escala_pe": 1.2,
+   "perna_ang": 2.5
   },
   "altura_m": 1.95
  }

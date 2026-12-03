@@ -52,6 +52,12 @@ Folhas de modelo:
 
   Em 03/12/2026 as pernas ficaram um pouco mais abertas, a pedido do diretor ("um leve vão para não dar a sensação de ficar colada"). O afastamento das coxas passou de 0,22 para 0,255 H, e de 0,29 para 0,33 H no vilão. O quadril alargou junto, e há um vão leve do joelho para baixo.
 
+  Na segunda rodada ("abrir um pouco mais natural na parte do joelho, para dar mais sensação de homem"):
+  - a postura ficou em leve "A": a coxa sai do quadril 2,5° para fora (1,75° no 3/4, 0° no perfil);
+  - o pé é desvirado do mesmo ângulo e continua reto no chão em qualquer pose ou ciclo (`_postura` em `elenco.py`);
+  - o afastamento das coxas subiu para 0,285 H (0,365 H no vilão);
+  - o ângulo se ajusta em `perna_ang`, no `modelos.json`.
+
   Em 03/12/2026 os braços foram afinados 16 % ("ficaram muito grossos, pode afinar um pouco, não muito fino"). As pernas ficaram iguais.
 
   Valores anteriores: Heitor com braço 0,22 e coxa 0,36.

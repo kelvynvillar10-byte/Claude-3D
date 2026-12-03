@@ -122,6 +122,30 @@ def _cabeca_heitor(P):
     H.EXPRESSOES = oficial.EXPRESSOES
 
 
+def _postura(P):
+    """Postura em leve "A" (pedido do diretor, 03/12/2026: "abrir um pouco mais natural na parte do joelho, para dar mais
+    sensação de homem"): a coxa sai do quadril inclinada `perna_ang` graus para fora; o pé é desvirado do mesmo ângulo,
+    então continua reto no chão em qualquer pose ou ciclo."""
+    H = P.H; a = P.esp["larguras_H"].get("perna_ang", 0.0)
+    if not a:
+        return
+    fator = {"frente": 1.0, "costas": 1.0, "tres_quartos": 0.7, "perfil": 0.0}
+    sinal = {"frente": {"d": 1, "e": -1}, "costas": {"d": -1, "e": 1}, "tres_quartos": {"d": 1, "e": -1}, "perfil": {"d": 0, "e": 0}}
+    ang = {v: {s: a * fator[v] * sinal[v][s] for s in "de"} for v in fator}
+    for v in H.LAYOUT:
+        for s in "de":
+            x, ca = H.LAYOUT[v][f"coxa_{s}"]; H.LAYOUT[v][f"coxa_{s}"] = (x, ca + ang[v][s])
+    _esq = H.esqueleto
+
+    def esqueleto(pose, vista):
+        M = _esq(pose, vista)
+        for s in "de":
+            if ang[vista][s]:
+                M[f"pe_{s}"] = skia.Matrix.Concat(M[f"pe_{s}"], skia.Matrix.RotateDeg(-ang[vista][s]))
+        return M
+    H.esqueleto = esqueleto
+
+
 def _escalas(P):
     """Pés maiores (como nas referências) e estampa a 56 % da largura do peito (ID-002: 50–60 %)."""
     H = P.H; ep = P.esp["larguras_H"].get("escala_pe", 1.0); _pe = H.desenhar_pe
@@ -152,6 +176,7 @@ def carregar(nome):
         P = RC.carregar(chave)
     _musculos(P)
     _escalas(P)
+    _postura(P)
     if ROSTO_REF:
         import estilo_ref
         estilo_ref.aplicar(P, esp.get("cabelo"))
