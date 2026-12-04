@@ -446,15 +446,21 @@ def H16(tl, d):   # "afiou as pontas": as cenouras sendo apontadas na tábua
 
 def _escalada_cena(est, E, st, x0, z0, tl, desde, pelo_menos=-99):
     """Furos (os que ficaram para trás e os novos), lascas e tremida a cada cravada; st = estado do ator na parede."""
-    P = E.P; u = E.u; yw = MY - 0.004; v = E.v
+    P = E.P; u = E.u; v = E.v; dr = st["direcao"]; y_at = float(st["pos"][1])
+    c = S[est["placa"]]["receita"]["camera"]; f_ = V(c["alvo"], float) - V(c["pos"], float)
+    dir_ = V((f_[1], -f_[0], 0.0)); dir_ = dir_ / np.linalg.norm(dir_)      # direita da câmera no chão (o boneco é desenhado de frente para ela)
 
     def ponto(j, lado):
-        tj = E.t0 + j * E.h; zf = z0 + E.dz_bruto(tj)
+        """Onde a ponta da cenoura entrou (no plano do personagem: coincide com a ponta desenhada; a câmera da placa é fixa)."""
+        tj = E.t0 + j * E.h; zf = z0 + E.dz_bruto(tj); p = E.pose(tj)
+        hx, hy = P.G.encaixe_mundo(p, v, lado); hx *= dr
         if v == "perfil":
-            return V((x0, yw, zf + (E.R + 0.18) * u))
-        lx = -P.G.lado_tela(v, lado) * E.lat
-        return V((x0 + lx * u, yw, zf + (E.R + 0.34) * u))
-    evs = [(j, E.t0 + j * E.h, E.lado(j)) for j in range(max(desde, pelo_menos), E._kf(tl)[0] + 1)]
+            ang, comp = 62 * dr, 0.56
+        else:
+            ang, comp = 8 * (1 if hx > 0 else -1), 0.5
+        tx = hx + math.sin(math.radians(ang)) * 0.68 * comp; ty = hy - math.cos(math.radians(ang)) * 0.68 * comp
+        return V((x0, y_at, zf)) + dir_ * (tx * u) + V((0.0, 0.0, -ty * u))
+    evs = [(j, E.t0 + j * E.h, E.lado(j)) for j in range(min(desde, pelo_menos), E._kf(tl)[0] + 1)]
     evs = [e for e in evs if z0 + E.dz_bruto(e[1]) >= z0 - 6.0 and (z0 + E.dz_bruto(e[1]) + E.R * u) > 0.6]
 
     def furos(cv, X):
@@ -489,14 +495,14 @@ def H17(tl, d):   # "e começou a escalar o muro.": de perto, de costas: crava u
 
 
 def H18(tl, d):   # "Depois de muito esforço, finalmente": de lado, lá no alto (a rua embaixo); suado, crava e puxa sem parar
-    Pc = placa("MUR_esc_lado"); x0, z0 = -3.2, 6.3
-    E = Escalada(DU, "perfil", t0=0.12, h=0.46)
+    Pc = placa("MUR_esc_lado"); x0, z0 = -3.2, 5.2      # a subida inteira cabe no pan da placa (overscan)
+    E = Escalada(DU, "perfil", t0=0.12, h=0.46, passo=0.2)
     trj = tr(DU, Pc, (x0, MY - 0.33, z0), "perfil", 1, "exausto")
     trj.rosto(0.0, "exausto", (0.3, -0.6)).rosto(wl("H18", "esforço"), "determinado", (0.4, -0.8))
     st = ator(trj, tl, item=("cenouras", 1.0)); st["pose"] = E.pose(tl); st["sem_sombra"] = True
     st["pos"] = V((x0, MY - 0.33, z0 + E.dz(tl)))
-    est = dict(placa="MUR_esc_lado", cam=cam(Pc, lambda s_: V((x0, MY - 0.3, z0 + 1.1 + E.dz(s_))), tl, d, 1.15, 1.28, atraso=0.15),
-               atores=[st], hora="manha", apoios=[("muro", MY, 0.0, False)])
+    est = dict(placa="MUR_esc_lado", cam=cam(Pc, lambda s_: V((x0, MY - 0.3, z0 + 1.55 + E.dz(s_))), tl, d, 1.12, 1.2, atraso=0.12),
+               atores=[st], hora="manha", apoios=[("muro", MY, 0.0, False)], prof_fator=0.8)   # câmera de cima: a parede atrás da cabeça fica mais perto que os pés
     _escalada_cena(est, E, st, x0, z0, tl, desde=0, pelo_menos=-14)
     return fx(est, lambda cv, X: G10.suor(cv, *X.cabeca(0), tl))
 
@@ -783,7 +789,7 @@ def _planos():
     SUB = [("A01", "estranha", 1.68, 1.3, (0.0, 0.0)), ("A02", "gigantesco", 3.60, 0.9, (0.0, 0.0)),
            ("C07", "acreditavam", 12.36, 1.15, (0.0, 0.0)), ("D09", "ninguém", 19.61, 1.18, (0.0, 0.0)),
            ("F12", "e", 28.64, 1.15, (0.0, 0.0)), ("G13", "situação", 33.00, 1.3, (0.0, 0.0)), ("G13", "decidiu", 34.00, 1.4, (0.0, 0.0)),
-           ("G13", "outro", 35.74, 1.15, (0.0, 0.0)), ("H18", "finalmente", 42.66, 1.25, (0.0, 0.0)), ("I20", "ficou", 46.0, 1.0, (0.0, 0.0)),
+           ("G13", "outro", 35.74, 1.15, (0.0, 0.0)), ("H18", "finalmente", 42.66, 1.12, (0.0, 0.0)), ("I20", "ficou", 46.0, 1.0, (0.0, 0.0)),
            ("I21", "absolutamente", 48.00, 1.3, (0.0, 0.0)), ("J24", "ruas", 58.18, 1.35, (0.0, 0.06)), ("J24", "pessoas", 59.52, 0.92, (0.0, 0.0)),
            ("K25", "percebeu", 64.50, 1.35, (0.0, 0.0)), ("K26", "ouro", 70.36, 1.12, (0.0, 0.0)), ("L30", "gigantesca", 79.10, 0.86, (0.0, 0.0)),
            ("M33", "todos", 84.89, 1.25, (0.0, 0.0)), ("N36", "perplexo", 90.98, 1.25, (0.0, 0.0)), ("O37", "sofá", 93.98, 1.2, (0.0, 0.0)),
@@ -1052,7 +1058,7 @@ def render_cena(est, n, t, tl):
     kw = dict(pesos=pesos, grade=grade, semente_grao=n)
     rosto_y = None
     if perto is not None or est.get("objs"):
-        kw.update(personagem=des, profundidade_personagem=(perto if perto is not None else est.get("prof_objs", 0.05)))
+        kw.update(personagem=des, profundidade_personagem=(perto * est.get("prof_fator", 1.0) if perto is not None else est.get("prof_objs", 0.05)))
     if perto is not None:
         st0 = min(atores, key=lambda r: r[1][2])[0]
         kw["tom_personagem"] = X1.fazer_tom({"pe_mundo": list(map(float, st0["pos"])), "altura_m": AE.altura(st0["P"])})

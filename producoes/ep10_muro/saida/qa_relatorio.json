@@ -1,5 +1,5 @@
 {
- "video": "MC_ep10_muro_v1.mp4",
+ "video": "MC_ep10_muro_v2.mp4",
  "verificacoes": [
   {
    "verificacao": "formato",
@@ -104,7 +104,7 @@
   {
    "verificacao": "olho_branco_so_susto",
    "ok": true,
-   "detalhe": "olho branco arregalado em 73 de 1708 rostos visíveis (4 %), só nos sustos: N36 (42), N36s1 (31)"
+   "detalhe": "olho branco arregalado em 73 de 1779 rostos visíveis (4 %), só nos sustos: N36 (42), N36s1 (31)"
   },
   {
    "verificacao": "bracos_sem_cruzar",

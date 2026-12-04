@@ -1,8 +1,35 @@
 # EP10 — "A cidade dividida por um muro"
 
-**Status:** produzido a pedido do diretor, com o roteiro e a narração dele (ElevenLabs). **v1 entregue em 04/12/2026, aguardando avaliação do diretor.**
+**Status:** produzido a pedido do diretor, com o roteiro e a narração dele (ElevenLabs). v1 entregue em 04/12/2026. **v2 (escalada refeita a pedido do diretor) entregue em 04/12/2026, aguardando avaliação.**
 - Pedido para a música: "Fazer com um toque de fundo sem atrapalhar a narração, um toque que combine com o vídeo".
 - Final em aberto, como no roteiro: quem estava no sofá da mansão não é mostrado. Aparece só uma silhueta 2D vista por trás.
+
+## v2 (04/12/2026): escalada refeita, pedido do diretor
+Pedido: "Dá pra melhorar ele subindo e cavando as cenouras na parede, dando impressão de escalada mesmo, a câmera próxima mostrando ele escalando".
+**Vídeo: `export/MC_ep10_muro_v2.mp4`** (mesma duração e mesmos tempos da v1). Só o trecho de 39,3 s a 43,3 s (H17, H18, H18s1) foi renderizado de novo e encaixado no lugar; a contagem de quadros foi conferida: 3.125.
+
+**Escalada pose a pose (`Escalada` em `codigo/cenas_ep10.py`):**
+- uma cenoura crava no alto e a mão fica presa onde ela entrou;
+- o corpo sobe puxando, e o joelho do lado que cravou sobe e empurra;
+- a outra mão arranca a sua cenoura, sobe e crava mais alto.
+- As mãos vão por IK até a posição de cada cravada.
+
+**Câmeras novas, de perto (`codigo/placas_ep10.py`):**
+- **MUR_esc_baixo** (H17, "e começou a escalar o muro"): 3/4 de trás, baixa, a uns 3,6 m. Mostra a calçada e a base do muro; ele sai do chão com a 1ª cravada.
+- **MUR_esc_lado** (H18 e H18s1, "depois de muito esforço, finalmente"): de lado, lá no alto, olhando para baixo, com a calçada e o portão lá embaixo. Suado, ele crava e puxa sem parar.
+
+**Na parede (`codigo/graficos_ep10.py`):**
+- cada cravada abre um **furo** com rachaduras e solta **lascas de concreto e poeira**, com um tremor curto de câmera;
+- os furos ficam: no plano do alto aparece a **trilha de furos** descendo o muro, o caminho que ele já subiu.
+
+**Som:** uma "cravada" (estalo seco, baque grave e lascas caindo) em cada golpe, nos mesmos tempos da imagem (8 golpes: 3 no H17, 5 no H18). Substitui o "toc" ritmado da v1.
+
+**Pré-QA do trecho:**
+- tremor até 4 trocas de sentido por segundo (o limite é 5);
+- 0 braços cruzando;
+- 0 cotovelos invertidos.
+
+**Correção técnica:** com a câmera olhando de cima, a parede atrás da cabeça ficava "mais perto" que os pés e cortava o corpo na diagonal. Criei o fator `prof_fator` de profundidade por plano (0,8 no H18).
 
 Padrão aprovado em 03/12/2026, ligado por padrão em `codigo/cenas_ep10.py`:
 - `ELENCO=v2`;

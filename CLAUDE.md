@@ -36,6 +36,12 @@ Responda em português do Brasil. O usuário é o diretor do estúdio. Ele aprov
 - **EP10 PRODUZIDO (04/12/2026): "a cidade dividida por um muro"**: roteiro e narração do diretor (ElevenLabs, `narracao/edicoes/ep10_narracao/`, 102,5 s, QA 14/14).
   - Vídeo: `producoes/ep10_muro/export/MC_ep10_muro_v1.mp4` (104,2 s, 59 planos, **QA 23/23**, incluindo `mao_no_apoio`).
   - README com limitações. **Aguardando avaliação do diretor.**
+  - **v2 (04/12/2026)**, pedido do diretor: "cavando as cenouras na parede, impressão de escalada mesmo, câmera próxima". Vídeo `export/MC_ep10_muro_v2.mp4`, aguardando avaliação.
+    - Ciclo `Escalada` (IK): crava, a mão fica presa, o corpo puxa, a outra mão crava mais alto.
+    - Câmeras de perto: MUR_esc_baixo (3/4 de trás) e MUR_esc_lado (de lado, no alto, a rua embaixo).
+    - Furos com rachaduras, lascas e uma trilha de furos no muro; som de cravada em cada golpe.
+    - Só o trecho H17–H18s1 foi renderizado de novo e encaixado no vídeo.
+    - Lição: câmera de cima faz a parede cortar o corpo no teste de profundidade; use `prof_fator`.
   - Pedido do diretor: "um toque de fundo sem atrapalhar a narração". Trilha procedural de fábula: caixinha de música em Lá menor; ouro em Dó/Fá maior; suspense na janela; para na pausa dramática; ducking de −12 dB; voz no mínimo 8,8 dB acima da trilha. Master −15,7 LUFS sem limitador. **Áudio não ouvido.**
   - Elenco PROPOSTA: Dudu e Sebastião em `personagens/elenco_v2/elenco_ep10.py`. Quem está no sofá fica só como silhueta (final em aberto).
   - Cenários novos (`cenografia/componentes/muro_ep10.py`): muro de 16 m na rua da E6, escada de ouro, mansão de mármore sobre nuvens, carro "esportivo" sem marca, sala.
