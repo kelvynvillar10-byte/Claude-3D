@@ -214,7 +214,14 @@ ESPELHO = [(-0.32, 1.386, 2.0), (0.32, 1.386, 2.0), (0.32, 1.386, 1.2), (-0.32, 
 PIA = (-0.1, 0.6, 0.0)                 # Lucas diante da pia (BAN_a, de costas para a câmera)
 CAMA = (1.0, 0.85, 0.43)               # Lucas deitado (pelve), cabeça para a cabeceira (y 1,85)
 BEIRA = (0.5, 0.65, 0.0)              # Lucas sentado na beira da cama (pés no chão)
-BANCO_SE = (-5.12, 13.0, 0.15); BANCO_LU = (-5.12, 13.75, 0.15)     # sentados no banco (pés na calçada)
+# Banco virado para +x: na BANCO_a ele fica DE FRENTE para a câmera; na BANCO_b, de frente para a diagonal direita da tela.
+# Sentar só se lê de PERFIL no rig (de frente a coxa não aparece): na BANCO_b os dois sentam de perfil OLHANDO PARA A FRENTE DO
+# BANCO (direita da tela), o senhor à direita e o Lucas à esquerda (olhando para ele); na BANCO_a só closes do senhor de frente,
+# da cintura para cima (o encosto atrás das costas).
+SE_BANCO = (-5.34, 13.72, 0.15); LU_BANCO = (-5.5, 13.07, 0.15)     # lado a lado (0,65 m), quase à mesma distância da câmera       # sentados de perfil sobre o assento (BANCO_b)
+BANCO_SE = (-5.36, 13.85, 0.15)                                        # o senhor de frente no assento (closes na BANCO_a)
+# banco_praca (ambientacao.py) girado 180° em (-5.5, 13.3, 0.15): assento x -5.26…-5.62, y 12.35…14.25, tampo a 0,47 m da calçada
+ASSENTO_BANCO = 0.47
 MESA = {"mae": (-0.55, 0.80, 0.0), "lucas": (0.0, 0.80, 0.0), "pai": (0.55, 0.80, 0.0)}
 R_JC = V((0.605, 0.796, 0.0)); F_JC = V((-0.796, 0.605, 0.0)); C_JC = V((-0.3, -0.42, 0.0))   # JAN_c: direita da tela e frente
 N0 = 27394
@@ -677,52 +684,57 @@ def G24b(tl, d):  # "sem olhar para o número.": de frente, a pipoca na mão, os
 
 
 # 6. o senhor
-def H25(tl, d):   # "Até que um dia encontrou": anda na calçada, de perfil, cabisbaixo, olhando o número; o senhor já está no banco
-    Pc = placa("BANCO_a"); r = V((0.0, -1.0, 0.0)); ini = V((-4.75, 14.35, 0.15)); dur = d + 0.1   # anda o plano inteiro (o "parar" desvira o perfil)
+def _senhor_perfil(Pc, rosto="sereno"):
+    se = tr(SE, Pc, SE_BANCO, "perfil", 1, rosto, base=lambda v, t: beira(SE, v, ASSENTO_BANCO))
+    se.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(SE, v, t, base=beira(SE, v, ASSENTO_BANCO), cabeca=-2), ease=0.3)
+    return se
+
+
+def H25(tl, d):   # "Até que um dia encontrou": vem andando pela calçada, de perfil, cabisbaixo; o senhor sentado no banco
+    Pc = placa("BANCO_b"); r = V((0.0, 1.0, 0.0)); ini = V((-4.85, 11.75, 0.15))
     trj = tr(LU, Pc, ini, "perfil", 1, "preocupado")
-    trj.faz(tipo="andar", t0=0.0, dur=dur, vista="perfil", eixo_vet=r, sentido=1)
-    trj.rosto(0.0, "preocupado", (0.0, -0.6)).rosto(d - 0.5, "curioso", (0.0, 0.0))
-    se = tr(SE, Pc, BANCO_SE, "frente", 1, "sereno", base=sentado(SE))
-    se.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(SE, v, t, base=PO.sentado(SE, v), braco_d=10, antebraco_d=30, braco_e=-10, antebraco_e=-30, cabeca=-3), ease=0.3)
-    est = dict(placa="BANCO_a", cam=cam(Pc, (-5.0, 13.6, 1.1), tl, d, 1.0, 1.06), atores=[ator(trj, tl), ator(se, tl)])
+    trj.faz(tipo="andar", t0=0.0, dur=d + 0.1, vista="perfil", eixo_vet=r, sentido=1)
+    trj.rosto(0.0, "preocupado", (0.0, -0.6)).rosto(d - 0.5, "curioso", (0.5, 0.0))
+    se = _senhor_perfil(Pc)
+    est = dict(placa="BANCO_b", cam=cam(Pc, (-5.15, 12.9, 1.05), tl, d, 1.0, 1.06), atores=[ator(trj, tl), ator(se, tl)])
     return NUM(est, 0, N0 - 50, tl)
 
-def H26(tl, d):   # "um senhor com apenas 3 dias restantes.": o senhor no banco; o número 3 sobre a cabeça
+
+def H26(tl, d):   # "um senhor com apenas 3 dias restantes.": close do senhor sentado no banco, de frente; o número 3
     Pc = placa("BANCO_a"); t3 = wl("H26", "3")
     trj = tr(SE, Pc, BANCO_SE, "frente", 1, "sereno", base=sentado(SE))
-    trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(SE, v, t, base=PO.sentado(SE, v), braco_d=10, antebraco_d=30, braco_e=-10, antebraco_e=-30, cabeca=-3), ease=0.3)
-    est = dict(placa="BANCO_a", cam=cam(Pc, (BANCO_SE[0], BANCO_SE[1], 1.15), tl, d, 1.5, 1.95, curva=suave), atores=[ator(trj, tl)])
+    trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(SE, v, t, base=PO.sentado(SE, v), braco_d=8, antebraco_d=20, braco_e=-8, antebraco_e=-20, cabeca=-3), ease=0.3)
+    est = dict(placa="BANCO_a", cam=cam(Pc, (BANCO_SE[0], BANCO_SE[1], 1.3), tl, d, 2.2, 2.5, curva=suave), atores=[ator(trj, tl)])
     return NUM(est, 0, 3, tl, k=min(1.0, max(0.0, (tl - t3 + 0.1) / 0.3)), rotulo=tl > t3 + 0.4)
 
 
-def H27(tl, d):   # "Mas, ao contrário de Lucas, ele estava sorrindo.": os dois; o Lucas de pé olhando; o senhor sorri; o sol
+def H27(tl, d):   # "Mas, ao contrário de Lucas, ele estava sorrindo.": o Lucas de pé ao lado do banco olhando; o senhor sorri; o sol
     Pc = placa("BANCO_b")
-    se = tr(SE, Pc, BANCO_SE, "frente", 1, "sereno", base=sentado(SE))
-    lu = tr(LU, Pc, (-4.85, 13.95, 0.15), "tres_quartos", -1, "preocupado")
-    lu.rosto(0.0, "preocupado", (-0.6, 0.2)).rosto(1.0, "curioso", (-0.6, 0.2))
+    se = _senhor_perfil(Pc)
+    lu = tr(LU, Pc, (-4.95, 12.95, 0.15), "perfil", 1, "preocupado")
+    lu.rosto(0.0, "preocupado", (0.3, 0.2)).rosto(1.0, "curioso", (0.3, 0.2))
     se.rosto(0.0, "sereno").rosto(wl("H27", "sorrindo"), "sorriso")
-    est = dict(placa="BANCO_b", cam=cam(Pc, (-5.0, 13.45, 1.15), tl, d, 1.05, 1.18), atores=[ator(se, tl), ator(lu, tl)])
+    est = dict(placa="BANCO_b", cam=cam(Pc, (-5.2, 13.4, 1.1), tl, d, 1.08, 1.2), atores=[ator(se, tl), ator(lu, tl)])
     fx(est, lambda cv, X: G9.raios_sol(cv, *X.cabeca(0)[:2], X.cabeca(0)[2], tl, 0.8))
     NUM(est, 0, 3, tl); return NUM(est, 1, N0 - 50, tl)
 
 
-def H28(tl, d):   # "Lucas perguntou: Como você consegue ficar tão tranquilo sabendo que vai morrer?!": senta ao lado e pergunta, aflito
+def H28(tl, d):   # "Lucas perguntou: Como você consegue ficar tão tranquilo sabendo que vai morrer?!": sentado ao lado dele, pergunta, aflito
     Pc = placa("BANCO_b"); tm = wl("H28", "morrer")
-    # sentados no banco DE PERFIL, um virado para o outro (de frente o rig não desenha a coxa de quem está sentado)
-    se = tr(SE, Pc, (BANCO_SE[0], 12.75, 0.15), "perfil", 1, "sereno", base=lambda v, t: beira(SE, v, 0.45))
-    lu = tr(LU, Pc, (BANCO_LU[0], 14.0, 0.15), "perfil", -1, "aflito", base=lambda v, t: beira(LU, v, 0.45))
-    lu.faz(tipo="funcao", t0=0.4, fn=lambda v, t, tl_: gesto_fala(LU, v, t, tl_, forca=0.8 + 0.4 * (tl_ > tm - 0.4), lado="e", base=beira(LU, v, 0.45)), ease=0.25)
+    se = _senhor_perfil(Pc)
+    lu = tr(LU, Pc, LU_BANCO, "perfil", 1, "aflito", base=lambda v, t: beira(LU, v, ASSENTO_BANCO))
+    lu.faz(tipo="funcao", t0=0.4, fn=lambda v, t, tl_: gesto_fala(LU, v, t, tl_, forca=0.8 + 0.4 * (tl_ > tm - 0.4), base=beira(LU, v, ASSENTO_BANCO)), ease=0.25)
     lu.rosto(0.0, "preocupado").rosto(1.0, "falando").rosto(tm - 0.3, "aflito")
-    est = dict(placa="BANCO_b", cam=cam(Pc, (-5.12, 13.38, 0.95), tl, d, 1.2, 1.4, curva=suave), atores=[ator(se, tl), ator(lu, tl)])
+    est = dict(placa="BANCO_b", cam=cam(Pc, (-5.42, 13.4, 1.0), tl, d, 1.15, 1.32, curva=suave), atores=[ator(se, tl), ator(lu, tl)])
     NUM(est, 0, 3, tl); return NUM(est, 1, N0 - 50, tl)
 
 
-def I29(tl, d):   # "O senhor respondeu: Porque eu passei a vida inteira esperando o momento certo para ser feliz.": fala sereno; as palavras "DEPOIS", "AMANHÃ" voam
+def I29(tl, d):   # "O senhor respondeu: Porque eu passei a vida inteira esperando o momento certo para ser feliz.": close, fala sereno; "DEPOIS", "AMANHÃ" voam
     Pc = placa("BANCO_a"); te = wl("I29", "esperando")
     trj = tr(SE, Pc, BANCO_SE, "frente", 1, "sereno", base=sentado(SE))
     trj.faz(tipo="funcao", t0=0.5, fn=lambda v, t, tl_: gesto_fala(SE, v, t, tl_, forca=0.6, base=PO.sentado(SE, v)), ease=0.3)
     trj.rosto(0.0, "sereno").rosto(1.4, "falando").rosto(te + 1.3, "emocionado")
-    est = dict(placa="BANCO_a", cam=cam(Pc, (BANCO_SE[0], BANCO_SE[1], 1.15), tl, d, 1.9, 2.2), atores=[ator(trj, tl)], hora="fim_tarde")
+    est = dict(placa="BANCO_a", cam=cam(Pc, (BANCO_SE[0], BANCO_SE[1], 1.3), tl, d, 2.2, 2.45), atores=[ator(trj, tl)], hora="fim_tarde")
 
     def palavras(cv, X):
         x, y, u = X.cabeca(0)
@@ -736,22 +748,22 @@ def I29(tl, d):   # "O senhor respondeu: Porque eu passei a vida inteira esperan
     return NUM(est, 0, 3, tl)
 
 
-def I30(tl, d):   # "E só agora percebi que estava desperdiçando tudo.": olha as próprias mãos; a ampulheta escorrendo
+def I30(tl, d):   # "E só agora percebi que estava desperdiçando tudo.": close, olha as próprias mãos; a ampulheta escorrendo
     Pc = placa("BANCO_a")
     trj = tr(SE, Pc, BANCO_SE, "frente", 1, "emocionado", base=sentado(SE))
     trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: mao_a_frente(SE, mao_a_frente(SE, pose(SE, v, t, base=PO.sentado(SE, v), cabeca=10), v, suave(min(1.0, tl_ / 0.5)), ante=-90.0, lado="d"),
                                                                      v, suave(min(1.0, tl_ / 0.5)), ante=-90.0, lado="e"), ease=0.2)
     trj.rosto(0.0, "emocionado", (0.0, 0.7))
-    est = dict(placa="BANCO_a", cam=cam(Pc, (BANCO_SE[0], BANCO_SE[1], 1.2), tl, d, 2.1, 2.4), atores=[ator(trj, tl)], hora="fim_tarde")
+    est = dict(placa="BANCO_a", cam=cam(Pc, (BANCO_SE[0], BANCO_SE[1], 1.25), tl, d, 2.2, 2.45), atores=[ator(trj, tl)], hora="fim_tarde")
     fx(est, lambda cv, X: G9.ampulheta(cv, OW * 0.8, OH * 0.24, 230, 0.6 + 0.3 * tl / d, tl, min(1.0, tl / 0.3)))
     return NUM(est, 0, 3, tl)
 
 
-def I31(tl, d):   # "Aquelas palavras fizeram Lucas pensar.": o Lucas sentado, pensativo, no fim da tarde; a câmera entra
+def I31(tl, d):   # "Aquelas palavras fizeram Lucas pensar.": o Lucas sentado no banco, pensativo, no fim da tarde; a câmera entra
     Pc = placa("BANCO_b")
-    lu = tr(LU, Pc, BANCO_LU, "perfil", -1, "pensativo2", base=lambda v, t: beira(LU, v, 0.45))
-    lu.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(LU, v, t, base=beira(LU, v, 0.45), cabeca=6), ease=0.3)
-    est = dict(placa="BANCO_b", cam=cam(Pc, (BANCO_LU[0], BANCO_LU[1], 1.05), tl, d, 1.6, 1.95, curva=suave), atores=[ator(lu, tl)], hora="fim_tarde")
+    lu = tr(LU, Pc, LU_BANCO, "perfil", 1, "pensativo2", base=lambda v, t: beira(LU, v, ASSENTO_BANCO))
+    lu.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(LU, v, t, base=beira(LU, v, ASSENTO_BANCO), cabeca=6), ease=0.3)
+    est = dict(placa="BANCO_b", cam=cam(Pc, (LU_BANCO[0], LU_BANCO[1], 1.12), tl, d, 1.45, 1.75, curva=suave), atores=[ator(lu, tl)], hora="fim_tarde")
     return NUM(est, 0, N0 - 50, tl)
 
 
