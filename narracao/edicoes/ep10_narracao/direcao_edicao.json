@@ -1,0 +1,515 @@
+{
+ "versao": 1,
+ "revisado": true,
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Existia uma cidade muito estranha, dividida por um muro gigantesco.",
+   "c0": 0,
+   "c1": 67,
+   "palavras": [
+    0,
+    9
+   ],
+   "intencao": "misterio",
+   "justificativa": "rascunho por regra (\\bestranh)",
+   "pausa_antes_s": 0.4,
+   "pausa_depois_s": 0.4,
+   "virgula_s": [
+    0.14,
+    0.28
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 2,
+   "texto": "De um lado viviam os pobres, em casas simples, ruas esburacadas e sem nenhuma oportunidade.",
+   "c0": 68,
+   "c1": 159,
+   "palavras": [
+    10,
+    24
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 3,
+   "texto": "Do outro lado, todos acreditavam que existia uma cidade cheia de milionários, mansões e carros de luxo.",
+   "c0": 160,
+   "c1": 263,
+   "palavras": [
+    25,
+    41
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 4,
+   "texto": "Mas havia uma regra: ninguém podia atravessar o muro.",
+   "c0": 264,
+   "c1": 317,
+   "palavras": [
+    42,
+    50
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 5,
+   "texto": "A única pessoa que tinha autorização era um senhor chamado Sebastião.",
+   "c0": 318,
+   "c1": 387,
+   "palavras": [
+    51,
+    61
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 6,
+   "texto": "Todos os dias ele atravessava uma pequena porta e desaparecia por horas.",
+   "c0": 388,
+   "c1": 460,
+   "palavras": [
+    62,
+    73
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 7,
+   "texto": "Até que Dudu, cansado de viver naquela situação, decidiu descobrir o que existia do outro lado.",
+   "c0": 461,
+   "c1": 556,
+   "palavras": [
+    74,
+    89
+   ],
+   "intencao": "descoberta",
+   "justificativa": "rascunho por regra (\\bdescobri)",
+   "pausa_antes_s": 0.6,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 8,
+   "texto": "Ele pegou duas cenouras, afiou as pontas e começou a escalar o muro.",
+   "c0": 557,
+   "c1": 625,
+   "palavras": [
+    90,
+    102
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 9,
+   "texto": "Depois de muito esforço, finalmente chegou ao topo.",
+   "c0": 626,
+   "c1": 677,
+   "palavras": [
+    103,
+    110
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 10,
+   "texto": "Mas, quando olhou para o outro lado, ficou sem entender absolutamente nada.",
+   "c0": 678,
+   "c1": 753,
+   "palavras": [
+    111,
+    122
+   ],
+   "intencao": "surpresa",
+   "justificativa": "revisado: \"ficou sem entender absolutamente nada\" é a virada de espanto",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 11,
+   "texto": "Não havia cidade rica, nem mansões, nem carros de luxo.",
+   "c0": 754,
+   "c1": 809,
+   "palavras": [
+    123,
+    132
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 12,
+   "texto": "Era tudo exatamente igual ao lado pobre!",
+   "c0": 810,
+   "c1": 850,
+   "palavras": [
+    133,
+    139
+   ],
+   "intencao": "entusiasmo",
+   "justificativa": "rascunho por regra (!\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "revisado: exclamação narrada (não é fala citada), sem emoção dirigida",
+   "pausa_original": true
+  },
+  {
+   "n": 13,
+   "texto": "Casas simples, ruas esburacadas e pessoas trabalhando o dia inteiro.",
+   "c0": 851,
+   "c1": 919,
+   "palavras": [
+    140,
+    149
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 14,
+   "texto": "Mas, quando Dudu estava prestes a descer, percebeu algo muito estranho.",
+   "c0": 920,
+   "c1": 991,
+   "palavras": [
+    150,
+    160
+   ],
+   "intencao": "descoberta",
+   "justificativa": "rascunho por regra (\\bpercebe[ur])",
+   "pausa_antes_s": 0.6,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 15,
+   "texto": "Atrás de algumas nuvens, existia uma escada gigantesca feita de ouro que subia até o céu.",
+   "c0": 992,
+   "c1": 1081,
+   "palavras": [
+    161,
+    176
+   ],
+   "intencao": "entusiasmo",
+   "justificativa": "rascunho por regra (\\bgigante)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 16,
+   "texto": "Curioso, ele começou a subir.",
+   "c0": 1082,
+   "c1": 1111,
+   "palavras": [
+    177,
+    181
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 17,
+   "texto": "Depois de caminhar por muito tempo, chegou ao topo e encontrou uma mansão gigantesca.",
+   "c0": 1112,
+   "c1": 1197,
+   "palavras": [
+    182,
+    195
+   ],
+   "intencao": "entusiasmo",
+   "justificativa": "rascunho por regra (\\bgigante)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 18,
+   "texto": "As paredes eram de mármore, os portões de ouro e havia carros de luxo por todos os lados.",
+   "c0": 1198,
+   "c1": 1287,
+   "palavras": [
+    196,
+    213
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 19,
+   "texto": "Dudu se aproximou de uma janela, olhou para dentro e ficou completamente perplexo.",
+   "c0": 1288,
+   "c1": 1370,
+   "palavras": [
+    214,
+    226
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 20,
+   "texto": "Porque a pessoa que estava sentada no sofá era justamente...",
+   "c0": 1371,
+   "c1": 1431,
+   "palavras": [
+    227,
+    236
+   ],
+   "intencao": "suspense",
+   "justificativa": "rascunho por regra (\\.\\.\\.|…)",
+   "pausa_antes_s": 0.45,
+   "pausa_depois_s": 0.6,
+   "virgula_s": [
+    0.16,
+    0.32
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "revisado: [PAUSA DRAMÁTICA] do roteiro: a gravação alonga \"justamente…\" e pausa ~0,6 s; mantida (dentro do teto de 0,7 s)",
+   "pausa_original": true
+  },
+  {
+   "n": 21,
+   "texto": "Mas essa parte eu quero deixar contigo!",
+   "c0": 1432,
+   "c1": 1471,
+   "palavras": [
+    237,
+    243
+   ],
+   "intencao": "entusiasmo",
+   "justificativa": "rascunho por regra (!\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 22,
+   "texto": "Comenta aí: quem tu acha que estava dentro daquela mansão?",
+   "c0": 1472,
+   "c1": 1530,
+   "palavras": [
+    244,
+    253
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "rascunho por regra (\\?\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  }
+ ],
+ "ajustes_pausa": {
+  "49": {
+   "alvo_s": 0.2,
+   "motivo": "pausa sem pontuação em 'atravessar o muro' (0,54 s, soa como tropeço); fica um respiro curto de suspense"
+  },
+  "101": {
+   "alvo_s": 0.12,
+   "motivo": "pausa sem pontuação no meio de 'escalar o muro' (0,36 s): a frase segue corrida"
+  }
+ },
+ "regras": {
+  "teto_geral_s": 0.7,
+  "tetos_por_intencao_s": {
+   "suspense": 0.7,
+   "descoberta": 0.7,
+   "surpresa": 0.5,
+   "acao": 0.15
+  },
+  "pausa_inicio_s": 0.15,
+  "pausa_final_s": 0.5,
+  "pausa_sem_pontuacao_inadequada_s": 0.25,
+  "pausa_sem_pontuacao_alvo_s": 0.1
+ },
+ "modo": "expressivo",
+ "emocao": []
+}
