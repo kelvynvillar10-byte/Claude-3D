@@ -698,21 +698,22 @@ def H26(tl, d):   # "um senhor com apenas 3 dias restantes.": o senhor no banco;
 def H27(tl, d):   # "Mas, ao contrário de Lucas, ele estava sorrindo.": os dois; o Lucas de pé olhando; o senhor sorri; o sol
     Pc = placa("BANCO_b")
     se = tr(SE, Pc, BANCO_SE, "frente", 1, "sereno", base=sentado(SE))
-    lu = tr(LU, Pc, (-4.75, 14.35, 0.15), "tres_quartos", -1, "preocupado")
+    lu = tr(LU, Pc, (-4.85, 13.95, 0.15), "tres_quartos", -1, "preocupado")
     lu.rosto(0.0, "preocupado", (-0.6, 0.2)).rosto(1.0, "curioso", (-0.6, 0.2))
     se.rosto(0.0, "sereno").rosto(wl("H27", "sorrindo"), "sorriso")
-    est = dict(placa="BANCO_b", cam=cam(Pc, (-5.0, 13.6, 1.15), tl, d, 1.15, 1.3), atores=[ator(se, tl), ator(lu, tl)])
+    est = dict(placa="BANCO_b", cam=cam(Pc, (-5.0, 13.45, 1.15), tl, d, 1.05, 1.18), atores=[ator(se, tl), ator(lu, tl)])
     fx(est, lambda cv, X: G9.raios_sol(cv, *X.cabeca(0)[:2], X.cabeca(0)[2], tl, 0.8))
     NUM(est, 0, 3, tl); return NUM(est, 1, N0 - 50, tl)
 
 
 def H28(tl, d):   # "Lucas perguntou: Como você consegue ficar tão tranquilo sabendo que vai morrer?!": senta ao lado e pergunta, aflito
     Pc = placa("BANCO_b"); tm = wl("H28", "morrer")
-    se = tr(SE, Pc, BANCO_SE, "frente", 1, "sereno", base=sentado(SE))
-    lu = tr(LU, Pc, BANCO_LU, "tres_quartos", -1, "aflito", base=sentado(LU))
-    lu.faz(tipo="funcao", t0=0.4, fn=lambda v, t, tl_: gesto_fala(LU, v, t, tl_, forca=0.8 + 0.4 * (tl_ > tm - 0.4), lado="e", base=PO.sentado(LU, v)), ease=0.25)
+    # sentados no banco DE PERFIL, um virado para o outro (de frente o rig não desenha a coxa de quem está sentado)
+    se = tr(SE, Pc, (BANCO_SE[0], 12.75, 0.15), "perfil", 1, "sereno", base=lambda v, t: beira(SE, v, 0.45))
+    lu = tr(LU, Pc, (BANCO_LU[0], 14.0, 0.15), "perfil", -1, "aflito", base=lambda v, t: beira(LU, v, 0.45))
+    lu.faz(tipo="funcao", t0=0.4, fn=lambda v, t, tl_: gesto_fala(LU, v, t, tl_, forca=0.8 + 0.4 * (tl_ > tm - 0.4), lado="e", base=beira(LU, v, 0.45)), ease=0.25)
     lu.rosto(0.0, "preocupado").rosto(1.0, "falando").rosto(tm - 0.3, "aflito")
-    est = dict(placa="BANCO_b", cam=cam(Pc, (-5.12, 13.4, 1.0), tl, d, 1.35, 1.6, curva=suave), atores=[ator(se, tl), ator(lu, tl)])
+    est = dict(placa="BANCO_b", cam=cam(Pc, (-5.12, 13.38, 0.95), tl, d, 1.2, 1.4, curva=suave), atores=[ator(se, tl), ator(lu, tl)])
     NUM(est, 0, 3, tl); return NUM(est, 1, N0 - 50, tl)
 
 
@@ -748,9 +749,9 @@ def I30(tl, d):   # "E só agora percebi que estava desperdiçando tudo.": olha 
 
 def I31(tl, d):   # "Aquelas palavras fizeram Lucas pensar.": o Lucas sentado, pensativo, no fim da tarde; a câmera entra
     Pc = placa("BANCO_b")
-    lu = tr(LU, Pc, BANCO_LU, "tres_quartos", -1, "pensativo2", base=sentado(LU))
-    lu.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(LU, v, t, base=PO.sentado(LU, v), cabeca=4), ease=0.3)
-    est = dict(placa="BANCO_b", cam=cam(Pc, (BANCO_LU[0], BANCO_LU[1], 1.25), tl, d, 1.9, 2.4, curva=suave), atores=[ator(lu, tl)], hora="fim_tarde")
+    lu = tr(LU, Pc, BANCO_LU, "perfil", -1, "pensativo2", base=lambda v, t: beira(LU, v, 0.45))
+    lu.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(LU, v, t, base=beira(LU, v, 0.45), cabeca=6), ease=0.3)
+    est = dict(placa="BANCO_b", cam=cam(Pc, (BANCO_LU[0], BANCO_LU[1], 1.05), tl, d, 1.6, 1.95, curva=suave), atores=[ator(lu, tl)], hora="fim_tarde")
     return NUM(est, 0, N0 - 50, tl)
 
 
@@ -934,7 +935,7 @@ def _planos():
            ("C08", "flutuava", 18.22, 1.18, (0.0, 0.02)), ("C09", "27", 22.08, 1.2, (0.0, 0.0)),
            ("D10", "estava", 24.82, 1.2, (0.0, 0.0)), ("D11", "número", 27.38, 1.18, (0.0, 0.0)),
            ("E14", "exatamente", 38.66, 1.2, (0.0, 0.0)), ("H26", "3", 64.59, 1.25, (0.0, 0.03)),
-           ("H27", "ele", 67.87, 1.2, (0.0, 0.0)), ("H28", "como", 70.71, 1.2, (0.0, 0.0)), ("H28", "sabendo", 72.72, 1.35, (0.0, 0.0)),
+           ("H27", "ele", 67.87, 1.2, (0.0, 0.0)), ("H28", "como", 70.71, 0.86, (0.0, 0.0)), ("H28", "sabendo", 72.72, 0.95, (0.0, 0.0)),
            ("I29", "porque", 75.72, 1.18, (0.0, 0.0)), ("I29", "esperando", 77.30, 0.88, (0.0, 0.0)), ("I29", "para", 78.60, 1.25, (0.0, 0.0)),
            ("I30", "desperdiçando", 81.82, 1.2, (0.0, 0.0)), ("I31", "lucas", 84.72, 1.18, (0.0, 0.0)), ("J32", "desligou", 87.08, 1.2, (0.0, 0.0)),
            ("J35", "jantar", 93.36, 1.25, (0.0, 0.0)), ("K36", "acordou", 96.90, 1.2, (0.0, 0.0)), ("K37", "sobre", 99.14, 1.15, (0.0, 0.0)),
