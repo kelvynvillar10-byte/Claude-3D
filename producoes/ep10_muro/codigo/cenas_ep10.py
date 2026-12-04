@@ -446,7 +446,7 @@ def J22(tl, d):   # "Não havia cidade rica, nem mansões, nem carros de luxo.":
 
 def _ladob(tl, d, Pc):
     """O outro lado: gente trabalhando (varre a calçada, carrega caixa, passa com a sacola)."""
-    trj = tr(PA, Pc, (-4.75, 37.5, 0.15), "perfil", 1, "neutro")
+    trj = tr(PA, Pc, (-2.9, 43.0, 0.0), "perfil", 1, "neutro")
 
     def varre(v, t, tl_):
         s = math.sin(tl_ * 6.0); p = pose(PA, v, t, tronco=10)
@@ -457,17 +457,17 @@ def _ladob(tl, d, Pc):
     trj.faz(tipo="funcao", t0=0.0, fn=varre, ease=0.15)
     t2 = tr(ES, Pc, (-1.6, 41.0, 0.0), "perfil", 1, "neutro")
     t2.faz(tipo="andar", t0=0.0, dur=d + 0.5, vista="perfil", eixo_vet=V((1.0, 0.0, 0.0)), sentido=1)
-    t3 = tr(JC, Pc, (4.9, 45.5, 0.15), "perfil", -1, "exausto")
-    t3.faz(tipo="andar", t0=0.0, dur=d + 0.5, vista="perfil", eixo_vet=V((0.0, 1.0, 0.0)), sentido=-1)
+    t3 = tr(JC, Pc, (2.7, 46.5, 0.0), "perfil", -1, "exausto")
+    t3.faz(tipo="andar", t0=0.0, dur=d + 0.5, vista="perfil", eixo_vet=V((1.0, 0.0, 0.0)), sentido=-1)
     return [ator(trj, tl, item=("vassoura", "d")), ator(t2, tl, item=("caixa", "d")), ator(t3, tl)]
 
 
 def J23(tl, d):   # "Era tudo exatamente igual ao lado pobre!": tela dividida: o lado de cá em cima, o lado de lá embaixo; o "="
     ti = wl("J23", "igual")
     Pa = placa("MUR_rua"); Pb = placa("MUR_ladob")
-    ea = dict(placa="MUR_rua", cam=cam(Pa, (-0.5, 14.0, 2.0), tl, d, 1.0, 1.06), hora="manha")
+    ea = dict(placa="MUR_rua", cam=cam(Pa, (-0.5, 11.0, 0.9), tl, d, 1.0, 1.06), hora="manha")
     eb = dict(placa="MUR_ladob", cam=cam(Pb, (-0.5, 42.0, 1.8), tl, d, 1.0, 1.06), atores=_ladob(tl, d, Pb), hora="manha")
-    return dict(split=[ea, eb], split_k=k_(tl, ti - 0.15, 0.3))
+    return dict(split=[ea, eb], split_k=k_(tl, ti - 0.15, 0.3), leg_fixo=0.9)
 
 
 def J24(tl, d):   # "Casas simples, ruas esburacadas e pessoas trabalhando o dia inteiro.": a rua do outro lado, gente trabalhando
