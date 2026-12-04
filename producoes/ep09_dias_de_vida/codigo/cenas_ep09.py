@@ -767,19 +767,20 @@ def J32(tl, d):   # "Naquela noite, ele desligou o celular,": na beira da cama, 
 
 
 def _abraco(tl, d, rostos=("emocionado", "emocionado", "emocionado"), fala=None):
+    """Abraço lateral: o Lucas no meio, um pouco à frente (−F_JC é para a câmera), com os braços por cima dos ombros dos pais
+    (antebraço caindo sobre o ombro, abaixo do rosto). Os pais encostam a cabeça nele, braços soltos (nenhuma mão no rosto)."""
     Pc = placa("JAN_c")
-    ma = tr(MA, Pc, C_JC - R_JC * 0.42, "frente", 1, rostos[0])
-    pa = tr(PA, Pc, C_JC + R_JC * 0.44, "frente", 1, rostos[2])
-    lu = tr(LU, Pc, C_JC - F_JC * 0.18, "frente", 1, rostos[1])
+    ma = tr(MA, Pc, C_JC - R_JC * 0.3 + F_JC * 0.1, "frente", 1, rostos[0])
+    pa = tr(PA, Pc, C_JC + R_JC * 0.31 + F_JC * 0.1, "frente", 1, rostos[2])
+    lu = tr(LU, Pc, C_JC - F_JC * 0.1, "frente", 1, rostos[1])
     k = lambda tl_: suave(min(1.0, tl_ / 0.45))
-    ma.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(MA, v, t, braco_e=-75 * k(tl_), antebraco_e=-35 * k(tl_), cabeca=-4), ease=0.15)
-    pa.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(PA, v, t, braco_d=72 * k(tl_), antebraco_d=30 * k(tl_), cabeca=4), ease=0.15)
+    ma.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(MA, v, t, cabeca=7 * k(tl_), tronco=3 * k(tl_)), ease=0.15)
+    pa.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(PA, v, t, cabeca=-6 * k(tl_), tronco=-3 * k(tl_)), ease=0.15)
     if fala is None:
-        lu.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(LU, v, t, braco_d=82 * k(tl_), antebraco_d=38 * k(tl_), braco_e=-82 * k(tl_), antebraco_e=-38 * k(tl_)), ease=0.15)
+        lu.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(LU, v, t, braco_d=50 * k(tl_), antebraco_d=-28 * k(tl_), braco_e=-40 * k(tl_), antebraco_e=28 * k(tl_)), ease=0.15)
     else:
         lu.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: mao_peito(LU, v, t, suave(min(1.0, tl_ / 0.35))), ease=0.15)
     return Pc, [ator(ma, tl), ator(pa, tl), ator(lu, tl)]
-
 
 def J33(tl, d):   # "abraçou sua família,": abraça a mãe e o pai; corações
     Pc, sts = _abraco(tl, d)
