@@ -240,7 +240,7 @@ if __name__ == "__main__":
     mus = musica * g; dif = []
     for p in PAL:
         a, b = int(p["ini"] * SR), int(p["fim"] * SR)
-        if b > a:
+        if b - a >= int(0.1 * SR):   # trechos < 0,1 s do alinhamento caem no silêncio entre palavras (−40 dBFS): não medem a fala
             dif.append(10 * np.log10((np.mean(pista[a:b] ** 2) + 1e-12) / (np.mean(mus[a:b] ** 2) + 1e-12)))
     rel = dict(master_lufs=I, pico_dbtp=pico, lra_lu=lra, ganho_db=round(ganho, 2), limitador=False, expressividade_preservada=ex,
                voz_acima_da_trilha_db=dict(mediana=round(float(np.median(dif)), 1), minimo=round(float(np.min(dif)), 1)))
