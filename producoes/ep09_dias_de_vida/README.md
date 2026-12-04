@@ -1,6 +1,6 @@
 # EP09 — "E se você acordasse sabendo quantos dias ainda tem de vida?"
 
-**Status:** produzido a pedido do diretor, com a narração do ElevenLabs ("Esse áudio do Modo Curioso fica muito melhor as expressões do que o do MiniMax… criar esse vídeo com o áudio do ElevenLabs"). **v1 entregue, aguardando avaliação do diretor**, inclusive o elenco novo, que é uma proposta.
+**Status:** produzido a pedido do diretor, com a narração do ElevenLabs ("Esse áudio do Modo Curioso fica muito melhor as expressões do que o do MiniMax… criar esse vídeo com o áudio do ElevenLabs"). **v1 entregue. O diretor vai postar assim, sem refazer (04/12/2026).** Erros apontados por ele, para corrigir só nos próximos episódios: deitado, o braço atravessa a cama; sentado, a mão atravessa o banco.
 
 Padrão aprovado em 03/12/2026, ligado por padrão em `codigo/cenas_ep09.py`:
 - `ELENCO=v2`: elenco v2.1;

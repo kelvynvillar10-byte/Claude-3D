@@ -19,13 +19,20 @@ Responda em português do Brasil. O usuário é o diretor do estúdio. Ele aprov
 - **EP09 PRODUZIDO (04/12/2026):** `producoes/ep09_dias_de_vida/export/MC_ep09_dias_de_vida_v1.mp4` (122,7 s, 75 planos).
   - QA 20/22. Falhas: a duração (narração de 120,6 s) e o 1º corte em 2,05 s.
   - Master −15,6 LUFS sem limitador, expressividade 0,9 dB.
-  - README com limitações; **aguardando avaliação do diretor**, inclusive o elenco PROPOSTA: Lucas, o senhor, mãe e pai em `personagens/elenco_v2/elenco_ep09.py`.
+  - README com limitações. **Diretor (04/12/2026): vai postar assim, sem refazer.** O elenco (Lucas, o senhor, mãe e pai em `personagens/elenco_v2/elenco_ep09.py`) segue como PROPOSTA.
+  - Erros que ele viu, para acertar nos PRÓXIMOS (não neste):
+    - deitado, o braço atravessa a cama;
+    - sentado, a mão atravessa o banco.
   - Cenários novos: banheiro, quarto, jantar (`cenografia/componentes/casa_ep09.py`) e banco de praça na rua da E6.
 - Lições do EP09:
   - **Sentado de corpo inteiro só de PERFIL**, virado para a frente do banco/sofá. De frente ou 3/4 o rig não desenha a coxa em escorço e a pessoa parece baixa e em pé; sentado de frente só em close da cintura para cima.
   - Duas pessoas no mesmo banco: lado a lado quase à mesma distância da câmera; senão uma parece bem menor (o diretor reprovou).
   - Confira o tempo de números falados no Whisper pela energia da voz: ele marcou "27.394" 1,8 s atrasado.
   - Na camada do personagem não use `AT.tela` dentro do `compor` (o pan é aplicado duas vezes).
+  - **Mão e braço nunca atravessam o apoio** (cama, banco, sofá, mesa), regra do diretor de 04/12/2026:
+    - deitado: braço por cima do colchão, ao longo do corpo ou sobre o peito, nunca pendurado para baixo da linha do colchão;
+    - sentado: mão na coxa, no colo ou apoiada EM CIMA do assento, nunca o braço solto descendo abaixo do assento.
+    - Antes do render, conferir nos quadros de teste e criar no pré-QA a verificação `mao_no_apoio`: a altura da mão no mundo ≥ a superfície do apoio, quando a mão estiver sobre ele.
 - **EP03 (Brasil em 5 países): CANCELADO pelo diretor em 02/12/2026** (narração tratada, dados do IBGE, kit `cenografia/componentes/regioes_ep03.py`, 5 placas e o mapa 2.5D ficam no repositório para reaproveitar).
 - **EP04 (02/12/2026): "E se o Julius fosse presidente do Brasil?"** — narração do diretor recebida (`producoes/ep04_presidente_economico/`). Personagem **Julius** (decisão do diretor: esse nome, careca, negro, alto e forte, sem barba e sem óculos) em `personagens/adultos/` (chave `presidente`, terno com patch "Modo Curioso"). O nome vem de personagem de terceiros por decisão do diretor; o desenho é do canal, sem copiar a arte da série nem o rosto de ator. **EP04 PRODUZIDO** (02/12/2026): `producoes/ep04_presidente_economico/export/MC_ep04_presidente_economico_v1.mp4` (139,9 s, QA 15/16; única falha: duração acima de 120 s porque a narração tem 136,6 s), README com limitações, **aguardando avaliação do diretor**. Novidades reutilizáveis: `corte()` (corte de câmera dentro da cena), vida de atuação em `ator()` com trava de cotovelo, ministros sentados em camada por cima, kit `cenografia/componentes/governo_ep04.py`.
 - **EP05 (02/12/2026): "E se Heitor, Jubileu e Davi acordassem com superpoderes?" (Parte 1)** — roteiro e narração do diretor (`narracao/edicoes/ep05_narracao/`, 13/13). Pedidos do diretor: cabeça sem balanço contínuo (dinâmico com ações com intenção, tabela `MOV`), nenhum erro de camada, boas expressões, **braços e pernas mais fortes** (elenco novo, PROPOSTA, em `personagens/criancas/`: Heitor forte (cópia do v2.2, só membros), Jubileu (terra), Davi (voo), vilão de armadura com patch "Modo Curioso"). Efeitos 2D próprios dos poderes em `producoes/ep05_superpoderes/codigo/graficos_ep05.py`. **EP05 PRODUZIDO**: `producoes/ep05_superpoderes/export/MC_ep05_superpoderes_v1.mp4` (131,5 s; única falha do QA: duração acima de 120 s, narração de 129,2 s), README com limitações, **aguardando avaliação do diretor** (inclusive a aparência do Jubileu, do Davi e do vilão).
