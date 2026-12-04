@@ -1,0 +1,714 @@
+[
+ {
+  "ini": 0.15,
+  "fim": 1.18,
+  "txt": "EXISTIA UMA CIDADE",
+  "dest": []
+ },
+ {
+  "ini": 1.18,
+  "fim": 2.42,
+  "txt": "MUITO ESTRANHA",
+  "dest": []
+ },
+ {
+  "ini": 2.42,
+  "fim": 3.34,
+  "txt": "DIVIDIDA POR UM",
+  "dest": []
+ },
+ {
+  "ini": 3.34,
+  "fim": 4.88,
+  "txt": "MURO GIGANTESCO",
+  "dest": [
+   "MURO",
+   "GIGANTESCO"
+  ]
+ },
+ {
+  "ini": 4.88,
+  "fim": 5.48,
+  "txt": "DE UM LADO",
+  "dest": []
+ },
+ {
+  "ini": 5.48,
+  "fim": 6.7,
+  "txt": "VIVIAM OS POBRES",
+  "dest": [
+   "POBRES"
+  ]
+ },
+ {
+  "ini": 6.7,
+  "fim": 7.7,
+  "txt": "EM CASAS SIMPLES",
+  "dest": []
+ },
+ {
+  "ini": 7.7,
+  "fim": 9.02,
+  "txt": "RUAS ESBURACADAS E",
+  "dest": [
+   "ESBURACADAS"
+  ]
+ },
+ {
+  "ini": 9.02,
+  "fim": 10.86,
+  "txt": "SEM NENHUMA OPORTUNIDADE",
+  "dest": [
+   "OPORTUNIDADE"
+  ]
+ },
+ {
+  "ini": 10.86,
+  "fim": 12.2,
+  "txt": "DO OUTRO LADO",
+  "dest": []
+ },
+ {
+  "ini": 12.2,
+  "fim": 13.0,
+  "txt": "TODOS ACREDITAVAM",
+  "dest": []
+ },
+ {
+  "ini": 13.0,
+  "fim": 13.64,
+  "txt": "QUE EXISTIA UMA",
+  "dest": []
+ },
+ {
+  "ini": 13.64,
+  "fim": 14.68,
+  "txt": "CIDADE CHEIA DE",
+  "dest": []
+ },
+ {
+  "ini": 14.68,
+  "fim": 15.48,
+  "txt": "MILIONÁRIOS",
+  "dest": [
+   "MILIONÁRIOS"
+  ]
+ },
+ {
+  "ini": 15.48,
+  "fim": 16.65,
+  "txt": "MANSÕES E CARROS",
+  "dest": [
+   "MANSÕES"
+  ]
+ },
+ {
+  "ini": 16.65,
+  "fim": 17.45,
+  "txt": "DE LUXO",
+  "dest": [
+   "LUXO"
+  ]
+ },
+ {
+  "ini": 17.45,
+  "fim": 18.53,
+  "txt": "MAS HAVIA UMA",
+  "dest": []
+ },
+ {
+  "ini": 18.53,
+  "fim": 19.49,
+  "txt": "REGRA",
+  "dest": [
+   "REGRA"
+  ]
+ },
+ {
+  "ini": 19.61,
+  "fim": 20.87,
+  "txt": "NINGUÉM PODIA ATRAVESSAR",
+  "dest": [
+   "NINGUÉM",
+   "ATRAVESSAR"
+  ]
+ },
+ {
+  "ini": 20.87,
+  "fim": 21.58,
+  "txt": "O MURO",
+  "dest": [
+   "MURO"
+  ]
+ },
+ {
+  "ini": 21.58,
+  "fim": 22.4,
+  "txt": "A ÚNICA PESSOA",
+  "dest": []
+ },
+ {
+  "ini": 22.4,
+  "fim": 23.65,
+  "txt": "QUE TINHA AUTORIZAÇÃO",
+  "dest": [
+   "AUTORIZAÇÃO"
+  ]
+ },
+ {
+  "ini": 23.65,
+  "fim": 24.44,
+  "txt": "ERA UM SENHOR",
+  "dest": []
+ },
+ {
+  "ini": 24.44,
+  "fim": 26.15,
+  "txt": "CHAMADO SEBASTIÃO",
+  "dest": [
+   "SEBASTIÃO"
+  ]
+ },
+ {
+  "ini": 26.15,
+  "fim": 27.02,
+  "txt": "TODOS OS DIAS",
+  "dest": []
+ },
+ {
+  "ini": 27.02,
+  "fim": 27.86,
+  "txt": "ELE ATRAVESSAVA UMA",
+  "dest": []
+ },
+ {
+  "ini": 27.86,
+  "fim": 28.94,
+  "txt": "PEQUENA PORTA E",
+  "dest": [
+   "PORTA"
+  ]
+ },
+ {
+  "ini": 28.94,
+  "fim": 30.62,
+  "txt": "DESAPARECIA POR HORAS",
+  "dest": [
+   "DESAPARECIA",
+   "HORAS"
+  ]
+ },
+ {
+  "ini": 30.62,
+  "fim": 31.86,
+  "txt": "ATÉ QUE DUDU",
+  "dest": [
+   "DUDU"
+  ]
+ },
+ {
+  "ini": 31.86,
+  "fim": 32.6,
+  "txt": "CANSADO DE VIVER",
+  "dest": []
+ },
+ {
+  "ini": 32.6,
+  "fim": 34.0,
+  "txt": "NAQUELA SITUAÇÃO",
+  "dest": []
+ },
+ {
+  "ini": 34.0,
+  "fim": 34.85,
+  "txt": "DECIDIU DESCOBRIR",
+  "dest": []
+ },
+ {
+  "ini": 34.85,
+  "fim": 35.56,
+  "txt": "O QUE EXISTIA",
+  "dest": []
+ },
+ {
+  "ini": 35.56,
+  "fim": 36.65,
+  "txt": "DO OUTRO LADO",
+  "dest": []
+ },
+ {
+  "ini": 36.65,
+  "fim": 37.5,
+  "txt": "ELE PEGOU DUAS",
+  "dest": []
+ },
+ {
+  "ini": 37.5,
+  "fim": 38.36,
+  "txt": "CENOURAS",
+  "dest": [
+   "CENOURAS"
+  ]
+ },
+ {
+  "ini": 38.36,
+  "fim": 39.36,
+  "txt": "AFIOU AS PONTAS",
+  "dest": [
+   "AFIOU"
+  ]
+ },
+ {
+  "ini": 39.36,
+  "fim": 40.16,
+  "txt": "E COMEÇOU A",
+  "dest": []
+ },
+ {
+  "ini": 40.16,
+  "fim": 41.05,
+  "txt": "ESCALAR O MURO",
+  "dest": [
+   "ESCALAR",
+   "MURO"
+  ]
+ },
+ {
+  "ini": 41.05,
+  "fim": 41.92,
+  "txt": "DEPOIS DE MUITO",
+  "dest": []
+ },
+ {
+  "ini": 41.92,
+  "fim": 42.66,
+  "txt": "ESFORÇO",
+  "dest": [
+   "ESFORÇO"
+  ]
+ },
+ {
+  "ini": 42.66,
+  "fim": 43.76,
+  "txt": "FINALMENTE CHEGOU",
+  "dest": []
+ },
+ {
+  "ini": 43.76,
+  "fim": 44.65,
+  "txt": "AO TOPO",
+  "dest": [
+   "TOPO"
+  ]
+ },
+ {
+  "ini": 44.65,
+  "fim": 45.27,
+  "txt": "MAS",
+  "dest": []
+ },
+ {
+  "ini": 45.27,
+  "fim": 45.98,
+  "txt": "QUANDO OLHOU PARA",
+  "dest": []
+ },
+ {
+  "ini": 45.98,
+  "fim": 47.04,
+  "txt": "O OUTRO LADO",
+  "dest": []
+ },
+ {
+  "ini": 47.04,
+  "fim": 48.0,
+  "txt": "FICOU SEM ENTENDER",
+  "dest": []
+ },
+ {
+  "ini": 48.0,
+  "fim": 50.13,
+  "txt": "ABSOLUTAMENTE NADA",
+  "dest": [
+   "NADA"
+  ]
+ },
+ {
+  "ini": 50.13,
+  "fim": 50.98,
+  "txt": "NÃO HAVIA CIDADE",
+  "dest": []
+ },
+ {
+  "ini": 50.98,
+  "fim": 51.58,
+  "txt": "RICA",
+  "dest": [
+   "RICA"
+  ]
+ },
+ {
+  "ini": 51.58,
+  "fim": 52.54,
+  "txt": "NEM MANSÕES",
+  "dest": [
+   "MANSÕES"
+  ]
+ },
+ {
+  "ini": 52.54,
+  "fim": 53.2,
+  "txt": "NEM CARROS DE",
+  "dest": []
+ },
+ {
+  "ini": 53.2,
+  "fim": 53.65,
+  "txt": "LUXO",
+  "dest": [
+   "LUXO"
+  ]
+ },
+ {
+  "ini": 53.65,
+  "fim": 55.44,
+  "txt": "ERA TUDO EXATAMENTE",
+  "dest": []
+ },
+ {
+  "ini": 55.44,
+  "fim": 56.2,
+  "txt": "IGUAL AO LADO",
+  "dest": [
+   "IGUAL"
+  ]
+ },
+ {
+  "ini": 56.2,
+  "fim": 57.02,
+  "txt": "POBRE!",
+  "dest": []
+ },
+ {
+  "ini": 57.02,
+  "fim": 58.18,
+  "txt": "CASAS SIMPLES",
+  "dest": []
+ },
+ {
+  "ini": 58.18,
+  "fim": 59.52,
+  "txt": "RUAS ESBURACADAS E",
+  "dest": [
+   "ESBURACADAS"
+  ]
+ },
+ {
+  "ini": 59.52,
+  "fim": 60.46,
+  "txt": "PESSOAS TRABALHANDO",
+  "dest": [
+   "TRABALHANDO"
+  ]
+ },
+ {
+  "ini": 60.46,
+  "fim": 61.63,
+  "txt": "O DIA INTEIRO",
+  "dest": []
+ },
+ {
+  "ini": 61.63,
+  "fim": 62.22,
+  "txt": "MAS",
+  "dest": []
+ },
+ {
+  "ini": 62.22,
+  "fim": 63.13,
+  "txt": "QUANDO DUDU ESTAVA",
+  "dest": [
+   "DUDU"
+  ]
+ },
+ {
+  "ini": 63.13,
+  "fim": 64.5,
+  "txt": "PRESTES A DESCER",
+  "dest": []
+ },
+ {
+  "ini": 64.5,
+  "fim": 65.52,
+  "txt": "PERCEBEU ALGO MUITO",
+  "dest": []
+ },
+ {
+  "ini": 65.52,
+  "fim": 66.29,
+  "txt": "ESTRANHO",
+  "dest": [
+   "ESTRANHO"
+  ]
+ },
+ {
+  "ini": 66.29,
+  "fim": 67.32,
+  "txt": "ATRÁS DE ALGUMAS",
+  "dest": []
+ },
+ {
+  "ini": 67.32,
+  "fim": 68.22,
+  "txt": "NUVENS",
+  "dest": [
+   "NUVENS"
+  ]
+ },
+ {
+  "ini": 68.22,
+  "fim": 68.96,
+  "txt": "EXISTIA UMA ESCADA",
+  "dest": [
+   "ESCADA"
+  ]
+ },
+ {
+  "ini": 68.96,
+  "fim": 70.36,
+  "txt": "GIGANTESCA FEITA DE",
+  "dest": []
+ },
+ {
+  "ini": 70.36,
+  "fim": 71.34,
+  "txt": "OURO QUE SUBIA",
+  "dest": [
+   "OURO"
+  ]
+ },
+ {
+  "ini": 71.34,
+  "fim": 72.46,
+  "txt": "ATÉ O CÉU",
+  "dest": [
+   "CÉU"
+  ]
+ },
+ {
+  "ini": 72.46,
+  "fim": 73.21,
+  "txt": "CURIOSO",
+  "dest": [
+   "CURIOSO"
+  ]
+ },
+ {
+  "ini": 73.21,
+  "fim": 73.98,
+  "txt": "ELE COMEÇOU A",
+  "dest": []
+ },
+ {
+  "ini": 73.98,
+  "fim": 74.79,
+  "txt": "SUBIR",
+  "dest": []
+ },
+ {
+  "ini": 74.8,
+  "fim": 75.6,
+  "txt": "DEPOIS DE CAMINHAR",
+  "dest": []
+ },
+ {
+  "ini": 75.6,
+  "fim": 76.98,
+  "txt": "POR MUITO TEMPO",
+  "dest": []
+ },
+ {
+  "ini": 76.98,
+  "fim": 77.8,
+  "txt": "CHEGOU AO TOPO",
+  "dest": [
+   "TOPO"
+  ]
+ },
+ {
+  "ini": 77.8,
+  "fim": 78.54,
+  "txt": "E ENCONTROU UMA",
+  "dest": []
+ },
+ {
+  "ini": 78.54,
+  "fim": 80.48,
+  "txt": "MANSÃO GIGANTESCA",
+  "dest": [
+   "MANSÃO"
+  ]
+ },
+ {
+  "ini": 80.48,
+  "fim": 81.2,
+  "txt": "AS PAREDES ERAM",
+  "dest": []
+ },
+ {
+  "ini": 81.2,
+  "fim": 82.14,
+  "txt": "DE MÁRMORE",
+  "dest": [
+   "MÁRMORE"
+  ]
+ },
+ {
+  "ini": 82.14,
+  "fim": 82.92,
+  "txt": "OS PORTÕES DE",
+  "dest": [
+   "PORTÕES"
+  ]
+ },
+ {
+  "ini": 82.92,
+  "fim": 83.78,
+  "txt": "OURO E HAVIA",
+  "dest": [
+   "OURO"
+  ]
+ },
+ {
+  "ini": 83.78,
+  "fim": 84.58,
+  "txt": "CARROS DE LUXO",
+  "dest": [
+   "LUXO"
+  ]
+ },
+ {
+  "ini": 84.58,
+  "fim": 85.52,
+  "txt": "POR TODOS OS",
+  "dest": []
+ },
+ {
+  "ini": 85.52,
+  "fim": 86.38,
+  "txt": "LADOS",
+  "dest": []
+ },
+ {
+  "ini": 86.38,
+  "fim": 87.26,
+  "txt": "DUDU SE APROXIMOU",
+  "dest": [
+   "DUDU"
+  ]
+ },
+ {
+  "ini": 87.26,
+  "fim": 88.34,
+  "txt": "DE UMA JANELA",
+  "dest": [
+   "JANELA"
+  ]
+ },
+ {
+  "ini": 88.34,
+  "fim": 89.37,
+  "txt": "OLHOU PARA DENTRO",
+  "dest": []
+ },
+ {
+  "ini": 89.37,
+  "fim": 90.98,
+  "txt": "E FICOU COMPLETAMENTE",
+  "dest": []
+ },
+ {
+  "ini": 90.98,
+  "fim": 92.0,
+  "txt": "PERPLEXO",
+  "dest": [
+   "PERPLEXO"
+  ]
+ },
+ {
+  "ini": 92.0,
+  "fim": 92.92,
+  "txt": "PORQUE A PESSOA",
+  "dest": []
+ },
+ {
+  "ini": 92.92,
+  "fim": 93.8,
+  "txt": "QUE ESTAVA SENTADA",
+  "dest": []
+ },
+ {
+  "ini": 93.8,
+  "fim": 94.94,
+  "txt": "NO SOFÁ ERA",
+  "dest": [
+   "SOFÁ"
+  ]
+ },
+ {
+  "ini": 94.94,
+  "fim": 96.47,
+  "txt": "JUSTAMENTE",
+  "dest": [
+   "JUSTAMENTE"
+  ]
+ },
+ {
+  "ini": 96.48,
+  "fim": 97.3,
+  "txt": "MAS ESSA PARTE",
+  "dest": []
+ },
+ {
+  "ini": 97.3,
+  "fim": 97.94,
+  "txt": "EU QUERO DEIXAR",
+  "dest": []
+ },
+ {
+  "ini": 97.94,
+  "fim": 98.74,
+  "txt": "CONTIGO!",
+  "dest": [
+   "CONTIGO"
+  ]
+ },
+ {
+  "ini": 98.74,
+  "fim": 99.61,
+  "txt": "COMENTA AÍ",
+  "dest": [
+   "COMENTA"
+  ]
+ },
+ {
+  "ini": 99.61,
+  "fim": 100.28,
+  "txt": "QUEM TU ACHA",
+  "dest": []
+ },
+ {
+  "ini": 100.28,
+  "fim": 101.2,
+  "txt": "QUE ESTAVA DENTRO",
+  "dest": []
+ },
+ {
+  "ini": 101.2,
+  "fim": 102.38,
+  "txt": "DAQUELA MANSÃO?",
+  "dest": [
+   "MANSÃO"
+  ]
+ }
+]

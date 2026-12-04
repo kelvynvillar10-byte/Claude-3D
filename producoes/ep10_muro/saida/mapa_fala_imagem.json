@@ -1,0 +1,345 @@
+[
+ {
+  "palavra": "cidade",
+  "t": 0.76,
+  "plano": "A01",
+  "plano_no_instante": "A01",
+  "acao": "o bairro visto do alto"
+ },
+ {
+  "palavra": "muro",
+  "t": 3.34,
+  "plano": "A02",
+  "plano_no_instante": "A02",
+  "acao": "a câmera sobe pelo muro"
+ },
+ {
+  "palavra": "pobres",
+  "t": 6.06,
+  "plano": "B03",
+  "plano_no_instante": "B03",
+  "acao": "moradores na calçada"
+ },
+ {
+  "palavra": "casas",
+  "t": 6.8,
+  "plano": "B04",
+  "plano_no_instante": "B04",
+  "acao": "as casas simples"
+ },
+ {
+  "palavra": "esburacadas",
+  "t": 8.0,
+  "plano": "B05",
+  "plano_no_instante": "B05",
+  "acao": "os buracos e as poças"
+ },
+ {
+  "palavra": "oportunidade",
+  "t": 9.6,
+  "plano": "B06",
+  "plano_no_instante": "B06",
+  "acao": "morador desanimado; nuvem de chuva"
+ },
+ {
+  "palavra": "acreditavam",
+  "t": 12.36,
+  "plano": "C07",
+  "plano_no_instante": "C07s1",
+  "acao": "moradores olham o alto do muro"
+ },
+ {
+  "palavra": "milionários",
+  "t": 14.68,
+  "plano": "C08",
+  "plano_no_instante": "C08",
+  "acao": "chuva de dinheiro no balão de sonho"
+ },
+ {
+  "palavra": "mansões",
+  "t": 15.48,
+  "plano": "C08",
+  "plano_no_instante": "C08",
+  "acao": "a mansão sobe no sonho"
+ },
+ {
+  "palavra": "carros",
+  "t": 16.27,
+  "plano": "C08",
+  "plano_no_instante": "C08",
+  "acao": "o carro esportivo entra no sonho"
+ },
+ {
+  "palavra": "regra",
+  "t": 18.53,
+  "plano": "D09",
+  "plano_no_instante": "D09",
+  "acao": "o paredão visto de baixo"
+ },
+ {
+  "palavra": "ninguém",
+  "t": 19.61,
+  "plano": "D09",
+  "plano_no_instante": "D09s1",
+  "acao": "a placa de proibido carimba o muro"
+ },
+ {
+  "palavra": "autorização",
+  "t": 22.8,
+  "plano": "E10",
+  "plano_no_instante": "E10",
+  "acao": "o crachá AUTORIZADO sobre o Sebastião"
+ },
+ {
+  "palavra": "sebastião",
+  "t": 24.82,
+  "plano": "E11",
+  "plano_no_instante": "E11",
+  "acao": "o Sebastião acena; o nome"
+ },
+ {
+  "palavra": "porta",
+  "t": 28.29,
+  "plano": "F12",
+  "plano_no_instante": "F12",
+  "acao": "a porta do muro abre"
+ },
+ {
+  "palavra": "desaparecia",
+  "t": 28.94,
+  "plano": "F12",
+  "plano_no_instante": "F12s1",
+  "acao": "ele some no vão"
+ },
+ {
+  "palavra": "horas",
+  "t": 29.8,
+  "plano": "F12",
+  "plano_no_instante": "F12s1",
+  "acao": "o relógio gira depressa"
+ },
+ {
+  "palavra": "dudu",
+  "t": 31.12,
+  "plano": "G13",
+  "plano_no_instante": "G13",
+  "acao": "o Dudu cansado; o nome"
+ },
+ {
+  "palavra": "decidiu",
+  "t": 34.0,
+  "plano": "G13",
+  "plano_no_instante": "G13s2",
+  "acao": "punho fechado, decidido"
+ },
+ {
+  "palavra": "cenouras",
+  "t": 37.5,
+  "plano": "H15",
+  "plano_no_instante": "H15",
+  "acao": "mostra as duas cenouras"
+ },
+ {
+  "palavra": "afiou",
+  "t": 38.36,
+  "plano": "H16",
+  "plano_no_instante": "H16",
+  "acao": "as cenouras sendo apontadas"
+ },
+ {
+  "palavra": "escalar",
+  "t": 40.16,
+  "plano": "H17",
+  "plano_no_instante": "H17",
+  "acao": "escala o muro de costas"
+ },
+ {
+  "palavra": "esforço",
+  "t": 41.92,
+  "plano": "H18",
+  "plano_no_instante": "H18",
+  "acao": "mais alto, suado"
+ },
+ {
+  "palavra": "topo",
+  "t": 43.9,
+  "plano": "H19",
+  "plano_no_instante": "H19",
+  "acao": "sobe no alto do muro e comemora"
+ },
+ {
+  "palavra": "olhou",
+  "t": 45.54,
+  "plano": "I20",
+  "plano_no_instante": "I20",
+  "acao": "de costas, olha o outro lado"
+ },
+ {
+  "palavra": "entender",
+  "t": 47.44,
+  "plano": "I21",
+  "plano_no_instante": "I21",
+  "acao": "coça a cabeça; interrogações"
+ },
+ {
+  "palavra": "rica",
+  "t": 50.98,
+  "plano": "J22",
+  "plano_no_instante": "J22",
+  "acao": "ícone da cidade riscado"
+ },
+ {
+  "palavra": "mansões",
+  "t": 51.72,
+  "plano": "J22",
+  "plano_no_instante": "J22",
+  "acao": "ícone da mansão riscado"
+ },
+ {
+  "palavra": "carros",
+  "t": 52.68,
+  "plano": "J22",
+  "plano_no_instante": "J22",
+  "acao": "ícone do carro riscado"
+ },
+ {
+  "palavra": "igual",
+  "t": 55.44,
+  "plano": "J23",
+  "plano_no_instante": "J23",
+  "acao": "tela dividida com o sinal de igual"
+ },
+ {
+  "palavra": "trabalhando",
+  "t": 59.84,
+  "plano": "J24",
+  "plano_no_instante": "J24s2",
+  "acao": "gente varrendo e carregando caixa"
+ },
+ {
+  "palavra": "descer",
+  "t": 63.66,
+  "plano": "K25",
+  "plano_no_instante": "K25",
+  "acao": "ele se inclina para descer"
+ },
+ {
+  "palavra": "estranho",
+  "t": 65.52,
+  "plano": "K25",
+  "plano_no_instante": "K25s1",
+  "acao": "olha para cima, curioso"
+ },
+ {
+  "palavra": "escada",
+  "t": 68.58,
+  "plano": "K26",
+  "plano_no_instante": "K26",
+  "acao": "a escada de ouro e os raios de luz"
+ },
+ {
+  "palavra": "céu",
+  "t": 71.74,
+  "plano": "K26",
+  "plano_no_instante": "K26s1",
+  "acao": "a câmera sobe pela escada"
+ },
+ {
+  "palavra": "curioso",
+  "t": 72.46,
+  "plano": "K27",
+  "plano_no_instante": "K27",
+  "acao": "na base da escada, olhando para cima"
+ },
+ {
+  "palavra": "subir",
+  "t": 73.98,
+  "plano": "K28",
+  "plano_no_instante": "K28",
+  "acao": "sobe os degraus de perfil"
+ },
+ {
+  "palavra": "tempo",
+  "t": 76.22,
+  "plano": "L29",
+  "plano_no_instante": "L29",
+  "acao": "de longe, subindo; o relógio"
+ },
+ {
+  "palavra": "mansão",
+  "t": 78.54,
+  "plano": "L30",
+  "plano_no_instante": "L30",
+  "acao": "pequeno diante da mansão"
+ },
+ {
+  "palavra": "mármore",
+  "t": 81.48,
+  "plano": "M31",
+  "plano_no_instante": "M31",
+  "acao": "a fachada de mármore brilhando"
+ },
+ {
+  "palavra": "portões",
+  "t": 82.34,
+  "plano": "M32",
+  "plano_no_instante": "M32",
+  "acao": "o portão de ouro reluzindo"
+ },
+ {
+  "palavra": "luxo",
+  "t": 84.32,
+  "plano": "M33",
+  "plano_no_instante": "M33",
+  "acao": "passa entre os carros de luxo"
+ },
+ {
+  "palavra": "janela",
+  "t": 87.54,
+  "plano": "N34",
+  "plano_no_instante": "N34",
+  "acao": "anda até a janela"
+ },
+ {
+  "palavra": "dentro",
+  "t": 88.82,
+  "plano": "N35",
+  "plano_no_instante": "N35",
+  "acao": "a sala vista pela janela"
+ },
+ {
+  "palavra": "perplexo",
+  "t": 90.98,
+  "plano": "N36",
+  "plano_no_instante": "N36s1",
+  "acao": "vira para nós, perplexo"
+ },
+ {
+  "palavra": "sofá",
+  "t": 93.98,
+  "plano": "O37",
+  "plano_no_instante": "O37s1",
+  "acao": "a silhueta no sofá"
+ },
+ {
+  "palavra": "justamente",
+  "t": 94.94,
+  "plano": "O38",
+  "plano_no_instante": "O38",
+  "acao": "a nuca começa a virar"
+ },
+ {
+  "palavra": "contigo",
+  "t": 97.94,
+  "plano": "P39",
+  "plano_no_instante": "P39",
+  "acao": "a interrogação gigante"
+ },
+ {
+  "palavra": "comenta",
+  "t": 98.74,
+  "plano": "P40",
+  "plano_no_instante": "P40",
+  "acao": "o Dudu acena; balão e SEGUIR"
+ }
+]
