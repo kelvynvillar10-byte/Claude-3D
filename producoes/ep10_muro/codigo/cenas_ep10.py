@@ -403,7 +403,7 @@ def H19(tl, d):   # "chegou ao topo.": do outro lado, ele aparece por cima da bo
     Pc = placa("MUR_frente"); tp = 0.55
     if tl < tp:
         trj = tr(DU, Pc, (-3.0, MY - 0.1, TZ - 1.25 + 0.6 * suave(tl / tp)), "frente", 1, "exausto")
-        trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(DU, v, t, braco_d=105, antebraco_d=30, braco_e=-105, antebraco_e=-30), ease=0.05)
+        trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(DU, v, t, braco_d=105, antebraco_d=30, braco_e=-105, antebraco_e=-30), ease=1e-4)   # já entra com as mãos em cima da capa
         st = ator(trj, tl, item=("cenouras", 1.0)); st["sem_sombra"] = True
     else:
         trj = tr(DU, Pc, (-3.0, MY + 0.7, TZ), "frente", 1, "alegria")
@@ -519,7 +519,7 @@ def K28(tl, d):   # "ele começou a subir.": de perfil, subindo os degraus de ou
 
 def L29(tl, d):   # "Depois de caminhar por muito tempo,": de longe, ele sobe sem parar; o tempo acelera
     Pc = placa("ESC_lado"); y0 = 43.2
-    st = subir_escada(DU, Pc, y0, tl, 4.0, "perfil", 1, "exausto")
+    st = subir_escada(DU, Pc, y0, tl, 1.7, "perfil", 1, "exausto")   # ×2 ou mais lia como tremor no QA; o relógio acelera o tempo
     est = dict(placa="ESC_lado", cam=cam(Pc, lambda s: V((ESC["x"], 45.0 + 1.75 * s, z_escada(45.0 + 1.75 * s) + 1.0)), tl, d, 1.0, 1.1), atores=[st], hora="manha", exp_extra=-0.3)
     return fx(est, lambda cv, X: G10.relogio_rapido(cv, OW * 0.78, OH * 0.2, 95, tl * 2, k_(tl, 0.2, 0.3)))
 
