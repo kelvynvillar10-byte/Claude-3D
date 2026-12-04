@@ -296,7 +296,13 @@ def NUM(est, i, valor, tl, k=1.0, sub=None, apaga=0.0, glitch=0.0, rotulo=False,
     def f(cv, X):
         if alfa < 1.0:
             cv.saveLayerAlpha(None, int(255 * alfa))
-        x, y, u = X.cabeca(i, 0.0, dy); G9.numero(cv, x, y, u, valor, k, tl, sub=sub, apaga=apaga, glitch=glitch, rotulo=rotulo)
+        x, y, u = X.cabeca(i, 0.0, dy)
+        # sempre inteiro na tela, abaixo da marca d'água: encolhe se for largo demais e desce se sair por cima
+        W, H = cv.imageInfo().width(), cv.imageInfo().height()
+        txt = valor if isinstance(valor, str) else G9.fmt(valor); larg = skia.Font(G9.ROBOTO, 62).measureText(txt) / 100.0   # largura por u
+        u = min(u, 0.78 * W / max(0.01, larg), 0.16 * H)
+        y = max(y, 0.085 * H + 0.4 * u); x = min(max(x, 0.06 * W + larg * u / 2), 0.94 * W - larg * u / 2)
+        G9.numero(cv, x, y, u, valor, k, tl, sub=sub, apaga=apaga, glitch=glitch, rotulo=rotulo)
         if alfa < 1.0:
             cv.restore()
     return fx(est, f)
