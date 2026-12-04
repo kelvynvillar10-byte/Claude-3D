@@ -241,7 +241,7 @@ def A02(tl, d):   # "dividida por um muro gigantesco.": da rua, a câmera sobe p
 
 def B03(tl, d):   # "De um lado viviam os pobres,": moradores andando na calçada
     Pc = placa("MUR_calcada"); sts = []
-    for P, y0, sen, ros in ((ES, 11.0, 1, "neutro"), (JC, 17.2, -1, "pensativo")):
+    for P, y0, sen, ros in ((ES, 12.9, 1, "neutro"), (JC, 15.7, -1, "pensativo")):
         trj = tr(P, Pc, (-5.0 if sen > 0 else -5.35, y0, 0.15), "perfil", sen, ros)
         trj.faz(tipo="andar", t0=0.0, dur=d + 0.5, vista="perfil", eixo_vet=V((0.0, 1.0, 0.0)), sentido=sen)
         sts.append(ator(trj, tl))
@@ -262,23 +262,24 @@ def B05(tl, d):   # "ruas esburacadas": rente ao asfalto, os buracos e as poças
     return dict(placa="POB_buraco", cam=cam(Pc, lambda s: V((0.9, 8.0 + 0.6 * s, 0.1)), tl, d, 1.0, 1.1), atores=[ator(trj, tl)], hora="manha")
 
 
-def B06(tl, d):   # "e sem nenhuma oportunidade.": um morador desanimado diante do muro; a nuvenzinha de chuva
-    Pc = placa("MUR_rua")
-    trj = tr(JC, Pc, (-0.7, 5.6, 0.0), "frente", 1, "triste")
+def B06(tl, d):   # "e sem nenhuma oportunidade.": um morador desanimado na calçada; a nuvenzinha de chuva
+    Pc = placa("MUR_calcada")
+    trj = tr(JC, Pc, (-5.05, 14.4, 0.15), "frente", 1, "triste")
     trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(JC, v, t, tronco=6, cabeca=-8 * suave(tl_ / 0.6), braco_d=4, braco_e=-4), ease=0.3)
     trj.rosto(0.0, "triste", (0.0, 0.5))
-    est = dict(placa="MUR_rua", cam=cam(Pc, (-0.7, 5.6, 1.35), tl, d, 1.35, 1.5), atores=[ator(trj, tl)], hora="manha")
+    est = dict(placa="MUR_calcada", cam=cam(Pc, (-5.05, 14.4, 1.3), tl, d, 1.3, 1.45), atores=[ator(trj, tl)], hora="manha")
     return fx(est, lambda cv, X: G8.nuvem_chuva(cv, *X.cabeca(0, 0.0, -1.3), tl, k_(tl, 0.15, 0.35)))
 
 
-def C07(tl, d):   # "Do outro lado, todos acreditavam": dois moradores olham o alto do muro, sonhando
-    Pc = placa("MUR_base"); ta = wl("C07", "acreditavam")
+def C07(tl, d):   # "Do outro lado, todos acreditavam": dois moradores, de costas, olham o alto do muro; a câmera sobe
+    Pc = placa("MUR_rua"); ta = wl("C07", "acreditavam")
     sts = []
-    for P, pos in ((MA, (-2.55, 20.1, 0.0)), (PA, (-1.15, 20.4, 0.0))):
+    for P, pos in ((MA, (-1.35, 6.9, 0.0)), (PA, (-0.15, 7.2, 0.0))):
         trj = tr(P, Pc, pos, "costas", 1, "neutro")
         trj.faz(tipo="funcao", t0=0.0, fn=(lambda P_: lambda v, t, tl_: pose(P_, v, t, cabeca=-14 * suave(tl_ / 0.8)))(P), ease=0.3)
         sts.append(ator(trj, tl))
-    est = dict(placa="MUR_base", cam=cam(Pc, lambda s: V((-2.4, MY, 3.0 + 2.5 * suave((s - ta) / 1.0))), tl, d, 1.0, 1.06), atores=sts, hora="manha")
+    est = dict(placa="MUR_rua", cam=cam(Pc, lambda s: V((-0.8, 9.0 + 15.0 * suave((s - ta + 0.3) / 1.2), 1.4 + 6.0 * suave((s - ta + 0.3) / 1.2))), tl, d, 1.15, 1.05),
+               atores=sts, hora="manha")
     return fx(est, lambda cv, X: G9.interrogacoes(cv, OW * 0.5, OH * 0.3, 160, tl, k_(tl, ta, 0.4)))
 
 
@@ -296,11 +297,11 @@ def D09(tl, d):   # "Mas havia uma regra: ninguém podia atravessar o muro.": o 
 # 2. o Sebastião
 def E10(tl, d):   # "A única pessoa que tinha autorização": o Sebastião caminha pela calçada até o muro; o crachá
     Pc = placa("MUR_calcada"); ta = wl("E10", "autorização")
-    trj = tr(SB, Pc, (-5.0, 11.4, 0.15), "perfil", 1, "sereno")
+    trj = tr(SB, Pc, (-5.0, 12.7, 0.15), "perfil", 1, "sereno")
     trj.faz(tipo="andar", t0=0.0, dur=d + 0.5, vista="perfil", eixo_vet=V((0.0, 1.0, 0.0)), sentido=1)
-    est = dict(placa="MUR_calcada", cam=cam(Pc, lambda s: V((-5.0, 11.4 + AE.vel(SB, "caminhada") * s, 1.25)), tl, d, 1.25, 1.35, atraso=0.2),
+    est = dict(placa="MUR_calcada", cam=cam(Pc, lambda s: V((-5.0, 12.7 + AE.vel(SB, "caminhada") * s, 1.25)), tl, d, 1.25, 1.35, atraso=0.2),
                atores=[ator(trj, tl)], hora="manha")
-    return fx(est, lambda cv, X: G10.cracha(cv, *X.cabeca(0, 0.0, -1.5), X.cabeca(0)[2], k_(tl, ta, 0.3), tl))
+    return fx(est, lambda cv, X: G10.cracha(cv, *X.cabeca(0, 0.0, -1.5), k_(tl, ta, 0.3), tl))
 
 
 def E11(tl, d):   # "era um senhor chamado Sebastião.": diante da porta, ele vira para nós e sorri; o nome
@@ -351,7 +352,7 @@ def F12(tl, d):   # "Todos os dias ele atravessava uma pequena porta e desaparec
     porta_aberta(est, ab)
     if not est["atores"]:
         est["prof_objs"] = 4.6
-    return fx(est, lambda cv, X: G10.relogio_rapido(cv, *X.tela((PX, MY - 0.05, 3.3)), 120, tl, k_(tl, th - 0.1, 0.3)))
+    return fx(est, lambda cv, X: G10.relogio_rapido(cv, OW * 0.5, OH * 0.27, 130, tl, k_(tl, th - 0.1, 0.3)))
 
 
 # 3. o Dudu e as cenouras
@@ -372,7 +373,7 @@ def H15(tl, d):   # "Ele pegou duas cenouras,": na calçada de casa, mostra as d
     trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: segurar_cenouras(DU, v, t, 0.35), ease=0.2)
     trj.faz(tipo="funcao", t0=tc - 0.25, fn=lambda v, t, tl_: segurar_cenouras(DU, v, t, 0.35 + 0.65 * suave(tl_ / 0.3)), ease=0.1)
     trj.rosto(0.0, "determinado", (0.4, 0.4)).rosto(tc, "convencido", (0.3, 0.5))
-    return dict(placa="POB_casas", cam=cam(Pc, (-4.95, 7.2, 1.25), tl, d, 1.45, 1.6), atores=[ator(trj, tl, item=("cenouras", 0.0))], hora="manha")
+    return dict(placa="POB_casas", cam=cam(Pc, (-4.95, 7.2, 1.2), tl, d, 1.75, 1.9), atores=[ator(trj, tl, item=("cenouras", 0.0))], hora="manha")
 
 
 def H16(tl, d):   # "afiou as pontas": as cenouras sendo apontadas na tábua
@@ -381,7 +382,7 @@ def H16(tl, d):   # "afiou as pontas": as cenouras sendo apontadas na tábua
 
 def H17(tl, d):   # "e começou a escalar o muro.": de costas, cravando as cenouras na parede, sobe
     Pc = placa("MUR_base")
-    trj = tr(DU, Pc, (-3.2, MY - 0.28, 0.0), "costas", 1, "determinado")
+    trj = tr(DU, Pc, (-3.2, MY - 0.28, 0.45), "costas", 1, "determinado")
     trj.faz(tipo="funcao", t0=0.0, fn=escalar(DU, 1.2), ease=0.2)
     st = ator(trj, tl, item=("cenouras", 1.0)); st["sem_sombra"] = True
     st["pos"] = V(st["pos"], float) + [0, 0, 0.75 * max(0.0, tl - 0.25) + 0.05 * math.sin(2 * math.pi * 1.2 * tl)]
@@ -407,7 +408,7 @@ def H19(tl, d):   # "chegou ao topo.": do outro lado, ele aparece por cima da bo
     else:
         trj = tr(DU, Pc, (-3.0, MY + 0.7, TZ), "frente", 1, "alegria")
         trj.faz(tipo="pulo", t0=0.0, dur=0.3, altura=0.2)
-        trj.faz(tipo="funcao", t0=0.32, fn=lambda v, t, tl_: bracos_abertos(DU, v, t, suave(tl_ / 0.25), ab=120, ante=20), ease=0.1)
+        trj.faz(tipo="funcao", t0=0.32, fn=lambda v, t, tl_: pose(DU, v, t, braco_d=125 * suave(tl_ / 0.25), antebraco_d=35, braco_e=-125 * suave(tl_ / 0.25), antebraco_e=-35), ease=0.1)
         trj.rosto(0.0, "exausto").rosto(0.3, "grito_feliz")
         st = ator(trj, tl - tp, item=("cenouras", 1.0))
     est = dict(placa="MUR_frente", cam=cam(Pc, (-3.0, MY + 0.7, TZ + 1.1), tl, d, 1.25, 1.35), atores=[st], hora="manha")
