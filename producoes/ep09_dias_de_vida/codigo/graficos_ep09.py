@@ -163,7 +163,7 @@ def celular(cv, x, y, u, luz=1.0, tela=None, giro=0.0, apagado=False):
             cv.drawRRect(_rr(-w / 2 + 0.05 * u, -h / 2 + (0.12 + i * 0.12) * u, w - 0.1 * u, 0.07 * u, 0.02 * u), pt(BRANCO, 0.8))
     cv.restore()
     if luz > 0 and not apagado:
-        cv.drawCircle(x, y, 0.8 * u, pt(0xFF9FD8FF, 0.16 * luz, MaskFilter=_blur(0.35 * u)))
+        cv.drawCircle(x, y, 0.26 * u, pt(0xFF9FD8FF, 0.10 * luz, MaskFilter=_blur(0.12 * u)))   # brilho da tela, discreto
 
 
 def caixa_pertences(cv, x, y, u):

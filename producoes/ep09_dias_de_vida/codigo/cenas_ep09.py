@@ -166,6 +166,14 @@ def sentado(P, extra=None):
     return f
 
 
+def beira(P, v="perfil", assento_m=0.52):
+    """Sentado na beira da cama (como no EP05): de PERFIL, a pelve na altura do colchão e os pés no chão."""
+    p = PO.sentado(P, v); u = AE.altura(P) / P.altura_H
+    if v == "perfil":
+        p["raiz"] = [0.0, P.H.PROP["barra_camisa"] - assento_m / u]
+    return p
+
+
 def rz(P, v, dy=0.0):
     """raiz de quem está sentado (a do PO.sentado daquela vista) + dy."""
     return [0.0, PO.sentado(P, v)["raiz"][1] + dy]
@@ -202,7 +210,7 @@ C_C1 = V((0.55, 0.2, 0.0))
 ESPELHO = [(-0.32, 1.386, 2.0), (0.32, 1.386, 2.0), (0.32, 1.386, 1.2), (-0.32, 1.386, 1.2)]; Y_ESP = 1.386
 PIA = (-0.1, 0.6, 0.0)                 # Lucas diante da pia (BAN_a, de costas para a câmera)
 CAMA = (1.0, 0.85, 0.43)               # Lucas deitado (pelve), cabeça para a cabeceira (y 1,85)
-BEIRA = (0.38, 0.65, 0.0)              # Lucas sentado na beira da cama (pés no chão)
+BEIRA = (0.5, 0.65, 0.0)              # Lucas sentado na beira da cama (pés no chão)
 BANCO_SE = (-5.12, 13.0, 0.15); BANCO_LU = (-5.12, 13.75, 0.15)     # sentados no banco (pés na calçada)
 MESA = {"mae": (-0.55, 0.80, 0.0), "lucas": (0.0, 0.80, 0.0), "pai": (0.55, 0.80, 0.0)}
 R_JC = V((0.605, 0.796, 0.0)); F_JC = V((-0.796, 0.605, 0.0)); C_JC = V((-0.3, -0.42, 0.0))   # JAN_c: direita da tela e frente
@@ -513,10 +521,10 @@ def D11b(tl, d):  # "segundo passava": o número de perto e o relógio dos segun
 # 3. não era o único
 def E12(tl, d):   # "Ele pesquisou na internet": sentado na beira da cama, o celular na mão
     Pc = placa("QUA_b")
-    trj = tr(LP, Pc, BEIRA, "tres_quartos", -1, "curioso", base=sentado(LP))
-    trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: mao_a_frente(LP, pose(LP, v, t, base=PO.sentado(LP, v), cabeca=10), v, 1.0, ante=-95.0), ease=0.25)
+    trj = tr(LP, Pc, BEIRA, "perfil", -1, "curioso", base=lambda v, t: beira(LP, v))
+    trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: mao_a_frente(LP, pose(LP, v, t, base=beira(LP, v), cabeca=10), v, 1.0, ante=-95.0), ease=0.25)
     trj.rosto(0.0, "curioso", (0.2, 0.6))
-    est = dict(placa="QUA_b", cam=cam(Pc, (0.38, 0.65, 1.0), tl, d, 1.55, 1.75), atores=[ator(trj, tl, item=("celular", "d"))], hora="manha")
+    est = dict(placa="QUA_b", cam=cam(Pc, (0.45, 0.65, 1.12), tl, d, 1.5, 1.62), atores=[ator(trj, tl, item=("celular", "d"))], hora="manha", leg_fixo=0.87)   # a legenda abaixo do celular
     return NUM(est, 0, N0 - 1, tl)
 
 
@@ -569,13 +577,12 @@ def E14b(tl, d):  # "cada pessoa ainda tinha de vida.": a ampulheta, DIAS DE VID
 
 
 # 4. o desespero e a lista
-def F15(tl, d):   # "Lucas ficou desesperado.": na beira da cama, as mãos na cabeça; o número pulsa
+def F15(tl, d):   # "Lucas ficou desesperado.": levanta da cama de frente, as mãos na cabeça; o número pulsa
     Pc = placa("QUA_b")
-    trj = tr(LP, Pc, BEIRA, "tres_quartos", -1, "desespero", base=sentado(LP))
-    trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: maos_cabeca(LP, v, t, suave(tl_ / 0.3), base=PO.sentado(LP, v)), ease=0.1)
-    est = dict(placa="QUA_b", cam=cam(Pc, (0.38, 0.65, 1.15), tl, d, 1.6, 2.0, curva=saida), atores=[ator(trj, tl)], hora="manha", tremida=(0.0, 0.25), tremida_forca=0.4)
+    trj = tr(LP, Pc, (0.3, 0.55, 0.0), "frente", 1, "desespero")
+    trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: dict(maos_cabeca(LP, v, t, suave(tl_ / 0.3)), cabeca=7 * math.sin(tl_ * 5.0) * suave(min(1.0, tl_ / 0.5))), ease=0.1)
+    est = dict(placa="QUA_b", cam=cam(Pc, (0.3, 0.55, 1.5), tl, d, 1.5, 1.8, curva=saida), atores=[ator(trj, tl)], hora="manha", tremida=(0.0, 0.25), tremida_forca=0.4)
     return NUM(est, 0, N0 - 1, tl, k=1.0 + 0.12 * math.sin(tl * 9))
-
 
 def F16(tl, d):   # "Começou a evitar trânsito,": na beira da calçada, o ônibus passa; ele recua com as mãos para trás e o alerta
     Pc = placa("RUA"); tt = wl("F16", "trânsito")
@@ -747,12 +754,12 @@ def I31(tl, d):   # "Aquelas palavras fizeram Lucas pensar.": o Lucas sentado, p
 # 7. aquela noite
 def J32(tl, d):   # "Naquela noite, ele desligou o celular,": na beira da cama, à noite; a tela apaga e ele larga o celular
     Pc = placa("QUA_b"); tdl = wl("J32", "desligou") + 0.25
-    trj = tr(LP, Pc, BEIRA, "tres_quartos", -1, "pensativo", base=sentado(LP))
-    trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: mao_a_frente(LP, pose(LP, v, t, base=PO.sentado(LP, v), cabeca=8), v, 1.0, ante=-95.0), ease=0.25)
-    trj.faz(tipo="funcao", t0=tdl + 0.4, fn=lambda v, t, tl_: pose(LP, v, t, base=PO.sentado(LP, v), cabeca=-2), ease=0.35)
+    trj = tr(LP, Pc, BEIRA, "perfil", -1, "pensativo", base=lambda v, t: beira(LP, v))
+    trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: mao_a_frente(LP, pose(LP, v, t, base=beira(LP, v), cabeca=8), v, 1.0, ante=-95.0), ease=0.25)
+    trj.faz(tipo="funcao", t0=tdl + 0.4, fn=lambda v, t, tl_: pose(LP, v, t, base=beira(LP, v), cabeca=-2), ease=0.35)
     trj.rosto(0.0, "pensativo", (0.2, 0.6)).rosto(tdl + 0.4, "sereno")
     item = ("celular", "d") if tl < tdl else (("celular_off", "d") if tl < tdl + 0.4 else None)
-    est = dict(placa="QUA_b", cam=cam(Pc, (0.38, 0.65, 1.0), tl, d, 1.5, 1.65), atores=[ator(trj, tl, item=item)], hora="noite")
+    est = dict(placa="QUA_b", cam=cam(Pc, (0.45, 0.65, 1.12), tl, d, 1.45, 1.58), atores=[ator(trj, tl, item=item)], hora="noite", leg_fixo=0.87)
     return NUM(est, 0, N0 - 50, tl)
 
 
