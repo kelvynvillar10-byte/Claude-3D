@@ -291,17 +291,26 @@ def acena(P, alto=1.0, base=None):
     return lambda v, t, tl_: pose(P, v, t, base=base, braco_d=135 * alto + 15 * math.sin(tl_ * 9), antebraco_d=25, dedos_d=P.G.mao("aberta"))
 
 
+def num_na_tela(cv, x, y, u, valor, caixa=None):
+    """O número sempre inteiro na tela (ou na caixa x0, y0, x1, y1), abaixo da marca d'água: encolhe se for largo demais e
+    desce/desliza se sair pela borda."""
+    W, H = OW, OH      # coordenadas de TELA (no espelho, reflexo() converte a camada para a tela antes)
+    x0, y0, x1, y1 = 0.06 * W, 0.085 * H, 0.94 * W, H
+    if caixa is not None:
+        x0, y0, x1, y1 = max(x0, caixa[0] + 0.03 * W), max(y0, caixa[1] + 0.02 * H), min(x1, caixa[2] - 0.03 * W), min(y1, caixa[3])
+    txt = valor if isinstance(valor, str) else G9.fmt(valor); larg = skia.Font(G9.ROBOTO, 62).measureText(txt) / 100.0   # largura por u
+    u = min(u, 0.95 * (x1 - x0) / max(0.01, larg), 0.16 * H)
+    y = max(y, y0 + 0.4 * u); x = min(max(x, x0 + larg * u / 2), x1 - larg * u / 2)
+    return x, y, u
+
+
 def NUM(est, i, valor, tl, k=1.0, sub=None, apaga=0.0, glitch=0.0, rotulo=False, dy=-1.15, alfa=1.0):
     """O número vermelho sobre a cabeça do ator i."""
     def f(cv, X):
         if alfa < 1.0:
             cv.saveLayerAlpha(None, int(255 * alfa))
         x, y, u = X.cabeca(i, 0.0, dy)
-        # sempre inteiro na tela, abaixo da marca d'água: encolhe se for largo demais e desce se sair por cima
-        W, H = cv.imageInfo().width(), cv.imageInfo().height()
-        txt = valor if isinstance(valor, str) else G9.fmt(valor); larg = skia.Font(G9.ROBOTO, 62).measureText(txt) / 100.0   # largura por u
-        u = min(u, 0.78 * W / max(0.01, larg), 0.16 * H)
-        y = max(y, 0.085 * H + 0.4 * u); x = min(max(x, 0.06 * W + larg * u / 2), 0.94 * W - larg * u / 2)
+        x, y, u = num_na_tela(cv, x, y, u, valor)
         G9.numero(cv, x, y, u, valor, k, tl, sub=sub, apaga=apaga, glitch=glitch, rotulo=rotulo)
         if alfa < 1.0:
             cv.restore()
@@ -322,6 +331,13 @@ def reflexo(est, st=None, rosto=None, num=None, tl=0.0, sub=None, apaga=0.0, gli
             clip.lineTo(*c)
         clip.close()
         cv.save(); cv.clipPath(clip, doAntiAlias=True)
+        # a camada dos personagens está em pixels da PLACA (a projeção já inclui zoom e pan); a tela é o recorte central
+        # OW×OH dela. Número e mensagem são compostos em pixels da TELA (inteiros no quadro, longe da marca d'água).
+        ox, oy = (X.Pc.W - OW) / 2, (X.Pc.H - OH) / 2; ex = ey = 1.0
+        M = skia.Matrix.Translate(ox, oy)                                             # tela → camada
+        a_tela = lambda px, py: (px - ox, py - oy)
+        ct = [a_tela(*c) for c in cantos]
+        xs = [c[0] for c in ct]; ys = [c[1] for c in ct]; caixa = (min(xs), min(ys), max(xs), max(ys))
         if st is not None:
             P = st["P"]; pos = V(st["pos"], float); p2 = (pos[0], 2 * Y_ESP - pos[1], pos[2])
             s2 = dict(st); s2["pos"] = p2
@@ -337,12 +353,16 @@ def reflexo(est, st=None, rosto=None, num=None, tl=0.0, sub=None, apaga=0.0, gli
                             s2["pose"][f"{j}_{l}"] = -s2["pose"][f"{j}_{l}"]
             alt = AE.altura(P); x, y = X.tela(p2); _, yt = X.tela((p2[0], p2[1], p2[2] + alt)); tam = y - yt
             desenhar_ator(cv, s2, x, y, tam, 0.0)
+            u = tam / P.altura_H; hy = y - (P.altura_H - 0.5 - s2["pose"].get("raiz", [0, 0])[1]) * u
+            topo_cabeca = hy - 0.62 * u
             if num is not None:
-                u = tam / P.altura_H; hy = y - (P.altura_H - 0.5 - s2["pose"].get("raiz", [0, 0])[1]) * u
-                G9.numero(cv, x, hy - 1.15 * u, u, num, num_k, tl, sub=sub, apaga=apaga, glitch=glitch)
+                xt, yt_ = a_tela(x, hy - 1.15 * u); nx, ny, nu = num_na_tela(cv, xt, yt_, u / ey, num, caixa=caixa)
+                cv.save(); cv.concat(M); G9.numero(cv, nx, ny, nu, num, num_k, tl, sub=sub, apaga=apaga, glitch=glitch); cv.restore()
         cv.drawPath(clip, G9.pt(0xFFDDEEF2, 0.10))
-        if msg is not None:
-            G9.mensagem_espelho(cv, cantos, msg, tl)
+        if msg is not None:   # a mensagem no vapor, na parte visível do vidro acima da cabeça do reflexo
+            cv.save(); cv.concat(M)
+            G9.mensagem_espelho(cv, caixa, msg, tl, base=a_tela(0, topo_cabeca)[1] if st is not None else None)
+            cv.restore()
         cv.restore()
     return obj(est, f)
 
@@ -1250,8 +1270,15 @@ def quadro(n):
     s = skia.Surface(OW, OH); cv = s.getCanvas(); cv.drawImage(GF.skimg(img), 0, 0)
     if t < FIM_VOZ + 0.1 and not est.get("sem_legenda"):
         LEG.desenhar(cv, t, rosto_y, fixo=est.get("leg_fixo"))
-    GF.marca_dagua(cv)
+    sombra_marca(cv); GF.marca_dagua(cv)
     return GF.snap(s)
+
+
+def sombra_marca(cv):
+    """Sombra escura e difusa sob a marca d'água: legível também sobre o espelho embaçado (fundo quase branco)."""
+    alt = 30; tam = alt / 0.711; f = skia.Font(GF.ROBOTO, tam)
+    w = f.measureText("MODO CURIOSO"); x = OW - 46 - w; base = 64 + alt
+    cv.drawString("MODO CURIOSO", x + 2, base + 2, f, GF.pt(0xFF101418, 0.85, MaskFilter=skia.MaskFilter.MakeBlur(skia.kNormal_BlurStyle, 3.5)))
 
 
 def segmento(n0, n1, saida_):

@@ -178,27 +178,30 @@ def pipoca(cv, x, y, u, t=0.0):
 MENSAGEM = ["Você nunca soube", "quantos dias tinha.", "Só precisava aprender", "a viver cada um deles."]
 
 
-def mensagem_espelho(cv, cantos, ks, t, W=640, H=800):
-    """A mensagem escrita no espelho (como dedo no vapor), desenhada direto na perspectiva do espelho (cantos SE, SD, ID, IE).
-    ks = k de cada linha (0→1 escreve a linha)."""
-    m = skia.Matrix()
-    if not m.setPolyToPoly([skia.Point(0, 0), skia.Point(W, 0), skia.Point(W, H), skia.Point(0, H)], [skia.Point(*c) for c in cantos]):
-        return
-    cv.save(); cv.concat(m)
+def mensagem_espelho(cv, caixa, ks, t, base=None):
+    """A mensagem escrita no vapor do espelho, em letra de dedo, na parte VISÍVEL do vidro (caixa x0, y0, x1, y1 já recortada
+    pelo espelho) e acima da cabeça do reflexo (base = y do topo da cabeça), para não cobrir o rosto. ks = k de cada linha."""
+    W, H = OW, OH      # coordenadas de tela
+    x0, y0 = max(caixa[0], 0.04 * W), max(caixa[1], 0.095 * H); x1 = min(caixa[2], 0.96 * W)
+    y1 = min(caixa[3], H * 0.7) if base is None else min(caixa[3], base - 0.012 * H)
+    if y1 - y0 < 0.14 * H:      # pouco vidro acima da cabeça: usa uma faixa mínima (as últimas linhas encostam no cabelo)
+        y1 = y0 + 0.14 * H
     nev = max(ks) if ks else 0.0
     if nev > 0:
-        cv.drawRect(skia.Rect.MakeWH(W, H), pt(0xFFF4F7F8, 0.28 * min(1.0, nev * 2)))
-    f = skia.Font(NUNITO, 60)
+        cv.drawRect(skia.Rect.MakeLTRB(caixa[0], caixa[1], caixa[2], caixa[3]), pt(0xFFEEF3F5, 0.42 * min(1.0, nev * 2)))   # vapor
+    passo = (y1 - y0) / len(MENSAGEM); f0 = skia.Font(NUNITO, 100); larg = max(f0.measureText(l) for l in MENSAGEM) / 100.0
+    tam = min(passo * 0.78, 0.92 * (x1 - x0) / larg); f = skia.Font(NUNITO, tam); cx = (x0 + x1) / 2
     for i, (ln, k) in enumerate(zip(MENSAGEM, ks)):
         if k <= 0:
             continue
         n = max(1, int(len(ln) * min(1.0, k))); w = f.measureText(ln)
-        y = 170 + i * 135 + (50 if i >= 2 else 0)
-        cv.save(); cv.translate(W / 2, y); cv.rotate(-3 + i * 1.5)
-        cv.drawString(ln[:n], -w / 2, 0, f, pt(0xFF203040, 0.3, MaskFilter=_blur(4)))
-        cv.drawString(ln[:n], -w / 2, 0, f, pt(0xFFFDFEFF))
+        y = y0 + passo * (i + 0.8)
+        cv.save(); cv.translate(cx, y); cv.rotate(-2 + i * 1.2)
+        # dedo no vapor: a letra é o vidro limpo (mais escuro e frio), com a borda do vapor acumulado em volta
+        cv.drawString(ln[:n], -w / 2, 0, f, borda(0xFFFFFFFF, tam * 0.09, 0.8))
+        cv.drawString(ln[:n], -w / 2, 0, f, pt(0xFF3E5866, 0.92))
+        cv.drawString(ln[:n], -w / 2, -tam * 0.04, f, pt(0xFF6F8C9A, 0.35, MaskFilter=_blur(2)))
         cv.restore()
-    cv.restore()
 
 
 def tv_filme(t, W=960, H=540):
