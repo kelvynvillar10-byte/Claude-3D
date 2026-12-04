@@ -549,7 +549,7 @@ def M32(tl, d):   # "os portões de ouro": o portão de ouro reluzindo; o Dudu d
 
 
 def M33(tl, d):   # "e havia carros de luxo por todos os lados.": de perfil, passa encantado entre os carros
-    Pc = placa("MAN_carros"); ini = V((2.2, -6.8, 0.0))
+    Pc = placa("MAN_carros"); ini = V((5.4, -7.4, 0.0))   # na linha da câmera, à esquerda do esportivo dourado
     trj = tr(DU, Pc, ini, "perfil", 1, "alegria")
     trj.faz(tipo="andar", t0=0.0, dur=d + 0.5, vista="perfil", eixo_vet=V((0.0, -1.0, 0.0)), sentido=1)
     trj.rosto(0.0, "alegria", (0.0, 0.0))
