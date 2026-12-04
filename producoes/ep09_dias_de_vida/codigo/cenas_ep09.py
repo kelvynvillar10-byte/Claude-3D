@@ -677,16 +677,15 @@ def G24b(tl, d):  # "sem olhar para o número.": de frente, a pipoca na mão, os
 
 
 # 6. o senhor
-def H25(tl, d):   # "Até que um dia encontrou": anda na calçada, de perfil, cabisbaixo, olhando o número
-    Pc = placa("BANCO_a"); r = V((0.0, -1.0, 0.0)); ini = V((-4.85, 15.4, 0.15))
-    trj = tr(LU, Pc, ini, "perfil", -1, "preocupado")
-    trj.faz(tipo="andar", t0=0.0, dur=d - 0.35, vista="perfil", eixo_vet=r, sentido=1)
-    trj.faz(tipo="parar", t0=d - 0.35, dur=0.25, vista="perfil")
-    trj.rosto(0.0, "preocupado", (0.0, -0.6))
-    est = dict(placa="BANCO_a", cam=cam(Pc, lambda s: ini + r * AE.vel(LU, "caminhada") * min(s, d - 0.35) + [0, 0, 1.2], tl, d, 1.15, 1.25, atraso=0.3),
-               atores=[ator(trj, tl)])
+def H25(tl, d):   # "Até que um dia encontrou": anda na calçada, de perfil, cabisbaixo, olhando o número; o senhor já está no banco
+    Pc = placa("BANCO_a"); r = V((0.0, -1.0, 0.0)); ini = V((-4.75, 14.35, 0.15)); dur = d + 0.1   # anda o plano inteiro (o "parar" desvira o perfil)
+    trj = tr(LU, Pc, ini, "perfil", 1, "preocupado")
+    trj.faz(tipo="andar", t0=0.0, dur=dur, vista="perfil", eixo_vet=r, sentido=1)
+    trj.rosto(0.0, "preocupado", (0.0, -0.6)).rosto(d - 0.5, "curioso", (0.0, 0.0))
+    se = tr(SE, Pc, BANCO_SE, "frente", 1, "sereno", base=sentado(SE))
+    se.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(SE, v, t, base=PO.sentado(SE, v), braco_d=10, antebraco_d=30, braco_e=-10, antebraco_e=-30, cabeca=-3), ease=0.3)
+    est = dict(placa="BANCO_a", cam=cam(Pc, (-5.0, 13.6, 1.1), tl, d, 1.0, 1.06), atores=[ator(trj, tl), ator(se, tl)])
     return NUM(est, 0, N0 - 50, tl)
-
 
 def H26(tl, d):   # "um senhor com apenas 3 dias restantes.": o senhor no banco; o número 3 sobre a cabeça
     Pc = placa("BANCO_a"); t3 = wl("H26", "3")
@@ -730,7 +729,8 @@ def I29(tl, d):   # "O senhor respondeu: Porque eu passei a vida inteira esperan
             f = min(1.0, max(0.0, (tl - te - i * 0.45) / 1.6))
             if 0 < f < 1:
                 ft = skia.Font(GF.ROBOTO, 0.32 * u); xx = x + (0.9 + 1.2 * f) * u * (1 if i % 2 == 0 else -1); yy = y - (0.6 + 1.6 * f) * u
-                GF.texto_contorno(cv, w, xx - ft.measureText(w) / 2, yy, ft, GF.BRANCO, w=0.03 * u)
+                lw = ft.measureText(w); xx = min(max(xx, 0.05 * OW + lw / 2), 0.95 * OW - lw / 2)   # a palavra inteira no quadro
+                GF.texto_contorno(cv, w, xx - lw / 2, max(yy, 0.1 * OH), ft, GF.BRANCO, w=0.03 * u)
     fx(est, palavras)
     return NUM(est, 0, 3, tl)
 
