@@ -28,7 +28,7 @@ def _cl(x):
 
 
 # ====================================================================== objetos
-def cenoura(cv, x, y, u, ang=0.0, ponta=1.0, comp=0.55):
+def cenoura(cv, x, y, u, ang=0.0, ponta=1.0, comp=0.8):
     """Cenoura com a ponta para cima (ang em graus, 0 = ponta para cima); x, y = onde a mão segura (terço de baixo).
     ponta: 0 = rombuda, 1 = afiada (lascas claras na ponta)."""
     cv.save(); cv.translate(x, y); cv.rotate(ang)
@@ -277,7 +277,7 @@ def insert_afiar(t, k):
     u = 1500
     for j, (x0, k0) in enumerate(((OW * 0.37, 0.0), (OW * 0.66, 0.5))):
         kk = _cl((k - k0) * 2.2)
-        cenoura(cv, x0, OH * 0.66, u, ang=-8 + 16 * j, ponta=kk)
+        cenoura(cv, x0, OH * 0.66, u, ang=-8 + 16 * j, ponta=kk, comp=0.55)
         if 0 < kk < 1:                                     # a faca raspando a ponta
             a = math.sin(t * 22) * 0.5 + 0.5; tx, ty = x0 + 20 + 10 * j, OH * 0.66 - 0.5 * u * 0.55 + 40
             cv.save(); cv.translate(tx + 60 * a, ty - 30 * a); cv.rotate(-35)

@@ -174,7 +174,7 @@ def mao_cabeca(P, v, t, k=1.0, lado="d", base=None):
     if k <= 0:
         return p
     f = pose(P, v, t, base=base); hH = P.altura_H; sx = -P.G.lado_tela(v, lado)
-    P.G.ik_braco(f, v, lado, (sx * 0.62, -(hH - 0.35) + (base["raiz"][1] if base else 0.0)), cotovelo=None)
+    P.G.ik_braco(f, v, lado, (sx * 0.72, -(hH - 0.12) + (base["raiz"][1] if base else 0.0)), cotovelo=None)
     for j in (f"braco_{lado}", f"antebraco_{lado}"):
         p[j] = p.get(j, 0.0) + (f[j] - p.get(j, 0.0)) * k
     p[f"dedos_{lado}"] = P.G.mao("aberta")
@@ -198,8 +198,8 @@ def escalar(P, freq=1.1, forca=1.0):
     def f(v, t, tl_):
         s = math.sin(2 * math.pi * freq * tl_)
         p = pose(P, v, t, braco_d=(150 + 22 * s) * forca, antebraco_d=18, braco_e=-(150 - 22 * s) * forca, antebraco_e=-18)
-        p["coxa_d"] = 18 * max(0.0, s) * forca; p["canela_d"] = -32 * max(0.0, s) * forca
-        p["coxa_e"] = -18 * max(0.0, -s) * forca; p["canela_e"] = 32 * max(0.0, -s) * forca
+        p["coxa_d"] = -14 * max(0.0, s) * forca; p["canela_d"] = 24 * max(0.0, s) * forca      # o joelho abre para FORA (nunca cruza)
+        p["coxa_e"] = 14 * max(0.0, -s) * forca; p["canela_e"] = -24 * max(0.0, -s) * forca
         p["dedos_d"] = P.G.mao("punho"); p["dedos_e"] = P.G.mao("punho"); return p
     return f
 
@@ -566,11 +566,11 @@ def N34(tl, d):   # "Dudu se aproximou de uma janela,": anda até a janela e esp
     trj = tr(DU, Pc, ini, "perfil", 1, "curioso")
     trj.faz(tipo="andar", t0=0.0, dur=tvira, vista="perfil", eixo_vet=V((1.0, 0.0, 0.0)), sentido=1)
     trj.faz(tipo="virar", t0=tvira, vistas=["tres_quartos", "costas"], passo=0.1)
-    trj.faz(tipo="funcao", t0=tvira + 0.2, fn=lambda v, t, tl_: pose(DU, v, t, braco_d=48 * suave(tl_ / 0.3), antebraco_d=60 * suave(tl_ / 0.3),
-                                                                       braco_e=-48 * suave(tl_ / 0.3), antebraco_e=-60 * suave(tl_ / 0.3)), ease=0.2)
+    # espia sem apoiar as mãos (de costas, mão no peitoril ficaria escondida ou abriria os braços para os lados): só inclina a cabeça
+    trj.faz(tipo="funcao", t0=tvira + 0.2, fn=lambda v, t, tl_: pose(DU, v, t, tronco=6 * suave(tl_ / 0.4), cabeca=6 * suave(tl_ / 0.4), braco_d=8, braco_e=-8), ease=0.2)
     st = ator(trj, tl)
     return dict(placa="MAN_janela", cam=cam(Pc, (JANELA_X - 0.4, -0.42, 1.55), tl, d, 1.2, 1.3), atores=[st], hora="ceu",
-                apoios=[PEITORIL + (tl > tvira + 0.45,)])
+                apoios=[PEITORIL + (False,)])
 
 
 SOFA_NUCA = (0.0, 0.52, 1.14)
