@@ -81,6 +81,17 @@ def menos_um(cv, x, y, u, f):
 
 
 # ====================================================================== sinais
+def interrogacoes_lados(cv, x, y, u, t, k=1.0):
+    """Interrogações dos dois lados da cabeça (x, y = centro da cabeça), balançando: não passam na frente do rosto nem do número."""
+    if k <= 0:
+        return
+    for i, (dx, dy, s) in enumerate(((-0.95, -0.25, 1.0), (0.95, -0.4, 0.9), (-1.1, 0.25, 0.7), (1.05, 0.2, 0.75))):
+        ue = min(u, 0.2 * OW)       # cabeça muito grande no quadro: tamanho limitado e posição presa dentro da tela
+        f = skia.Font(ROBOTO, 0.8 * ue * s * pop(min(1.0, k * 1.3 - i * 0.08)))
+        xx = min(max(x + dx * u, 0.08 * OW), 0.92 * OW - 0.3 * ue)
+        texto_contorno(cv, "?", xx - 0.1 * ue, y + dy * u + 0.06 * ue * math.sin(t * 5 + i * 1.7), f, AMARELO, w=0.03 * ue)
+
+
 def interrogacoes(cv, x, y, u, t, k=1.0, n=4):
     if k <= 0:
         return

@@ -387,7 +387,7 @@ def A02(tl, d):   # "você descobrisse exatamente quantos dias ainda tem de vida
     trj = tr(LP, Pc, (0.0, 0.55, 0.0), "frente", 1, "curioso")
     trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(LP, v, t, cabeca=-6 * suave(min(1.0, max(0.0, (tl_ - te) / 0.4)))), ease=0.2)
     trj.rosto(0.0, "sonolento").rosto(te - 0.2, "curioso", (0.0, -0.8))
-    est = dict(placa="BAN_b", cam=cam(Pc, (0.0, 0.55, 1.7), tl, d, 2.2, 2.6, curva=suave), atores=[ator(trj, tl)], hora="manha")
+    est = dict(placa="BAN_b", cam=cam(Pc, (0.0, 0.55, 1.72), tl, d, 1.0, 1.15, curva=suave), atores=[ator(trj, tl)], hora="manha")
     return NUM(est, 0, N0, tl, k=min(1.0, max(0.0, (tl - te) / 0.3)), glitch=max(0.0, 1 - (tl - te) / 0.8), rotulo=tl > td)
 
 
@@ -470,7 +470,7 @@ def C09(tl, d):   # (pausa) "27. 394.": de frente, olhando para cima, sem acredi
     trj = tr(LP, Pc, (0.0, 0.55, 0.0), "frente", 1, "surpresa")
     trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(LP, v, t, cabeca=-8, raiz=[0.0, 0.03]), ease=0.2)
     trj.rosto(0.0, "surpresa", (0.0, -0.9))
-    est = dict(placa="BAN_b", cam=cam(Pc, (0.0, 0.55, 1.95), tl, d, 1.9, 2.4, yf=0.42, curva=suave), atores=[ator(trj, tl)], hora="manha")
+    est = dict(placa="BAN_b", cam=cam(Pc, (0.0, 0.55, 1.8), tl, d, 1.0, 1.2, curva=suave), atores=[ator(trj, tl)], hora="manha")
     txt = "" if tl < t27 else ("27." if tl < t394 else "27.394")
     if txt:
         NUM(est, 0, txt, tl, k=min(1.0, (tl - t27) / 0.25), rotulo=tl > t394 + 0.3)
@@ -481,8 +481,8 @@ def D10(tl, d):   # "No começo, achou que estava ficando maluco.": as mãos na 
     Pc = placa("BAN_b"); tm = wl("D10", "maluco")
     trj = tr(LP, Pc, (0.0, 0.55, 0.0), "frente", 1, "aflito")
     trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: dict(maos_cabeca(LP, v, t, suave(tl_ / 0.3)), cabeca=8 * math.sin(tl_ * 5.5) * suave(min(1.0, tl_ / 0.5))), ease=0.1)
-    est = dict(placa="BAN_b", cam=cam(Pc, (0.0, 0.55, 1.5), tl, d, 1.55, 1.75), atores=[ator(trj, tl)], hora="manha")
-    fx(est, lambda cv, X: G9.interrogacoes(cv, *X.cabeca(0, 0.0, -0.1)[:2], X.cabeca(0)[2], tl, min(1.0, max(0.0, (tl - tm + 0.3) / 0.3))))
+    est = dict(placa="BAN_b", cam=cam(Pc, (0.0, 0.55, 1.62), tl, d, 0.95, 1.05), atores=[ator(trj, tl)], hora="manha")
+    fx(est, lambda cv, X: G9.interrogacoes_lados(cv, *X.cabeca(0, 0.0, 0.0)[:2], X.cabeca(0)[2], tl, min(1.0, max(0.0, (tl - tm + 0.3) / 0.3))))
     return NUM(est, 0, N0, tl)
 
 
@@ -505,9 +505,9 @@ def D11b(tl, d):  # "segundo passava": o número de perto e o relógio dos segun
     trj = tr(LP, Pc, (0.0, 0.55, 0.0), "frente", 1, "curioso")
     trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t_, tl_: pose(LP, v, t_, cabeca=-8), ease=0.2)
     trj.rosto(0.0, "curioso", (0.0, -0.9))
-    est = dict(placa="BAN_b", cam=cam(Pc, (0.0, 0.55, 2.15), tl, d, 2.5, 2.8, yf=0.4), atores=[ator(trj, tl)], hora="manha")
+    est = dict(placa="BAN_b", cam=cam(Pc, (0.0, 0.55, 1.82), tl, d, 1.2, 1.35), atores=[ator(trj, tl)], hora="manha")
     NUM(est, 0, N0, tl, sub=contagem_lucas(t))
-    return fx(est, lambda cv, X: G9.relogio_seg(cv, OW * 0.8, OH * 0.2, 95, t, min(1.0, tl / 0.25)))
+    return fx(est, lambda cv, X: G9.relogio_seg(cv, OW * 0.83, OH * 0.37, 95, t, min(1.0, tl / 0.25)))
 
 
 # 3. não era o único
@@ -827,7 +827,7 @@ def K38(tl, d):   # "E percebeu que ele havia desaparecido.": de frente, o núme
     trj = tr(LP, Pc, (0.0, 0.55, 0.0), "frente", 1, "curioso")
     trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(LP, v, t, cabeca=-8), ease=0.2)
     trj.rosto(0.0, "curioso", (0.0, -0.9)).rosto(td - 0.2, "surpresa", (0.0, -0.9)).rosto(td + 0.9, "emocionado", (0.0, -0.6))
-    est = dict(placa="BAN_b", cam=cam(Pc, (0.0, 0.55, 1.85), tl, d, 1.9, 2.3, yf=0.42, curva=suave), atores=[ator(trj, tl)], hora="manha")
+    est = dict(placa="BAN_b", cam=cam(Pc, (0.0, 0.55, 1.8), tl, d, 1.0, 1.2, curva=suave), atores=[ator(trj, tl)], hora="manha")
     return NUM(est, 0, N0 - 51, tl, apaga=min(1.0, max(0.0, (tl - 0.25) / (td + 0.3))))
 
 
@@ -858,7 +858,7 @@ def L41(tl, d):   # "E você?": de frente, olha para a câmera e estende a mão 
     Pc = placa("BAN_b")
     trj = tr(LP, Pc, (0.0, 0.55, 0.0), "frente", 1, "sereno")
     trj.faz(tipo="funcao", t0=0.05, fn=lambda v, t, tl_: (lambda p: dict(p, dedos_d=LP.G.mao("aberta"), mao_vista_d="palma"))(mao_a_frente(LP, pose(LP, v, t), v, suave(tl_ / 0.25), ante=-80.0)), ease=0.1)
-    est = dict(placa="BAN_b", cam=cam(Pc, (0.0, 0.55, 1.55), tl, d, 1.9, 2.1), atores=[ator(trj, tl)], hora="manha")
+    est = dict(placa="BAN_b", cam=cam(Pc, (0.0, 0.55, 1.58), tl, d, 0.95, 1.05), atores=[ator(trj, tl)], hora="manha")
     return est
 
 
@@ -995,6 +995,22 @@ def legendas():
 
 
 LEG = GF.Legendas(legendas())
+_LEG_POS = {}
+_leg_orig = LEG.desenhar
+
+
+def _leg_ep09(cv, t, rosto_y=None, fixo=None):
+    """EP09: o alto do quadro é do NÚMERO sobre a cabeça. Com o rosto baixo, a legenda desce para baixo do queixo (0,875)
+    em vez de subir para o topo; a posição é decidida uma vez por bloco (não pula no meio da frase)."""
+    for i, lg in enumerate(LEG.b):
+        if lg["ini"] <= t < lg["fim"]:
+            if i not in _LEG_POS:
+                _LEG_POS[i] = 0.875 if (rosto_y is not None and 0.6 * OH < rosto_y < 0.86 * OH) else None
+            return _leg_orig(cv, t, None, fixo or _LEG_POS[i])
+    return None
+
+
+LEG.desenhar = _leg_ep09
 
 
 # ======================================================================= composição
