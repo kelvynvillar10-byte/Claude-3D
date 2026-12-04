@@ -1,0 +1,242 @@
+{
+ "video": "MC_ep10_muro_v1.mp4",
+ "verificacoes": [
+  {
+   "verificacao": "formato",
+   "ok": true,
+   "detalhe": "1080×1920 · 30 qps · h264 + aac"
+  },
+  {
+   "verificacao": "duracao",
+   "ok": true,
+   "detalhe": "104.17 s (narração 102.03 s + cartela final); diretriz 60–120 s"
+  },
+  {
+   "verificacao": "ritmo",
+   "ok": true,
+   "detalhe": "59 planos · mediana 1.69 s · 33 cortes/min · 18 planos entre 1,5 e 2 s · 4 acima de 3 s (referências: mediana 1,7 s, 31 cortes/min)"
+  },
+  {
+   "verificacao": "movimento_personagens",
+   "ok": true,
+   "detalhe": "quadros com AÇÃO visível (deslocamento, gesto, troca de pose/vista/expressão, efeito ou tela animando): 88 % · plano com menos ação: 2 % · só troca de pose do corpo: 34 % (atuação natural aprovada em 03/12: pose a pose, pose segurada entre as trocas)"
+  },
+  {
+   "verificacao": "camera_em_movimento",
+   "ok": true,
+   "detalhe": "câmera se move em 100 % dos quadros; planos com câmera parada: nenhum"
+  },
+  {
+   "verificacao": "mapa_fala_imagem",
+   "ok": true,
+   "detalhe": "49 palavras-chave, cada uma com a ação no plano certo (ou no sub-corte de câmera dele) no instante em que é dita"
+  },
+  {
+   "verificacao": "cotovelos",
+   "ok": true,
+   "detalhe": "4672 braços verificados (todas as poses de todos os quadros, elenco inteiro), 0 invertido(s)"
+  },
+  {
+   "verificacao": "rigs_intactos",
+   "ok": true,
+   "detalhe": "nenhuma alteração nos rigs aprovados (Heitor v2, adultos, elenco v2.1): o Dudu e o Sebastião são especificações novas em elenco_ep10.py"
+  },
+  {
+   "verificacao": "pes_sem_deslizar",
+   "ok": true,
+   "detalhe": "pé de apoio no ciclo: variação máxima 0.00 mm (personagem avança à velocidade do ciclo: Dudu 0.50 m/s andando, Sebastião 0.51 m/s)"
+  },
+  {
+   "verificacao": "loudness",
+   "ok": true,
+   "detalhe": "-15.7 LUFS · pico -1.1 dBTP · sem limitador no master (padrão da narração expressiva: o limitador achatava o grito; ganho limitado pelo pico verdadeiro, por isso abaixo de −14 LUFS)"
+  },
+  {
+   "verificacao": "expressividade_no_master",
+   "ok": true,
+   "detalhe": "nível de cada frase relativo à mediana, voz × master: pior mudança +0.2 dB (frase 3; tolerância ±1 dB); falas com emoção no master: frase 12 +1.8 dB, frase 21 +1.7 dB, frase 22 +1.0 dB"
+  },
+  {
+   "verificacao": "rotulos_na_tela",
+   "ok": true,
+   "detalhe": "nomes com rótulo grande: DUDU (G13) e SEBASTIÃO (E11, \"o único autorizado\"); crachá AUTORIZADO (E10); ícones riscados (J22); sem número na tela neste episódio"
+  },
+  {
+   "verificacao": "legendas",
+   "ok": true,
+   "detalhe": "102 blocos · média 2.5 palavras · máx 3 · destaque amarelo em 47 % dos blocos"
+  },
+  {
+   "verificacao": "marca_dagua",
+   "ok": true,
+   "detalhe": "\"MODO CURIOSO\" (MODO branco 60 %, CURIOSO #ffc21f) no canto superior direito, em todos os quadros"
+  },
+  {
+   "verificacao": "estampas",
+   "ok": true,
+   "detalhe": "todo o elenco (Dudu, Sebastião e os moradores) com a estampa/patch exatamente \"Modo Curioso\""
+  },
+  {
+   "verificacao": "gancho",
+   "ok": true,
+   "detalhe": "a fala começa em 0.15 s com o bairro e o muro; a câmera sobe pelo muro em 2.3 s; 1º corte em 1.60 s"
+  },
+  {
+   "verificacao": "cabeca_sem_aceno_continuo",
+   "ok": true,
+   "detalhe": "sem a 'vida' de aceno do EP04 (pedido do diretor): ângulo médio da cabeça 3.5° (EP04 somava ±7,5° contínuos); a cabeça só mexe nas ações e na respiração"
+  },
+  {
+   "verificacao": "final",
+   "ok": true,
+   "detalhe": "a silhueta no sofá + a pausa no escuro + a interrogação gigante + CTA na fala (balão e SEGUIR) + cartela COMENTA AÍ: QUEM ESTAVA NA MANSÃO? / SEGUE AÍ! / MODO CURIOSO"
+  },
+  {
+   "verificacao": "padrao_elenco_v21",
+   "ok": true,
+   "detalhe": "ELENCO=v2 (elenco v2.1) · ATUACAO=natural · LUZ=ref — padrão aprovado pelo diretor em 03/12/2026"
+  },
+  {
+   "verificacao": "atuacao_sem_tremor",
+   "ok": true,
+   "detalhe": "49 planos × personagem medidos; com tremor (≥ 5 trocas de sentido/s): nenhum"
+  },
+  {
+   "verificacao": "olho_branco_so_susto",
+   "ok": true,
+   "detalhe": "olho branco arregalado em 73 de 1708 rostos visíveis (4 %), só nos sustos: N36 (42), N36s1 (31)"
+  },
+  {
+   "verificacao": "bracos_sem_cruzar",
+   "ok": true,
+   "detalhe": "2336 poses de pé verificadas; 0 com braço/cotovelo cruzando ou mão no rosto"
+  },
+  {
+   "verificacao": "mao_no_apoio",
+   "ok": true,
+   "detalhe": "382 verificações em 9 planos com apoio (H17, H18, H18s1, H19, N34, N36, N36s1, P40, P40s1); ninguém senta nem deita neste episódio; mão e braço nunca atravessam o apoio"
+  }
+ ],
+ "acao_por_plano": {
+  "A01": 0.021,
+  "A01s1": 0.043,
+  "A02": 0.029,
+  "A02s1": 0.026,
+  "B03": 1.0,
+  "B04": 1.0,
+  "B05": 1.0,
+  "B06": 1.0,
+  "C07": 1.0,
+  "C07s1": 1.0,
+  "C08": 1.0,
+  "D09": 1.0,
+  "D09s1": 1.0,
+  "E10": 1.0,
+  "E11": 1.0,
+  "F12": 1.0,
+  "F12s1": 1.0,
+  "G13": 1.0,
+  "G13s1": 1.0,
+  "G13s2": 1.0,
+  "G13s3": 1.0,
+  "H15": 0.353,
+  "H16": 1.0,
+  "H17": 1.0,
+  "H18": 1.0,
+  "H18s1": 1.0,
+  "H19": 0.919,
+  "I20": 0.113,
+  "I21": 1.0,
+  "I21s1": 1.0,
+  "J22": 1.0,
+  "J23": 1.0,
+  "J24": 1.0,
+  "J24s1": 1.0,
+  "J24s2": 1.0,
+  "K25": 1.0,
+  "K25s1": 1.0,
+  "K26": 1.0,
+  "K26s1": 1.0,
+  "K27": 1.0,
+  "K28": 1.0,
+  "L29": 1.0,
+  "L30": 1.0,
+  "L30s1": 1.0,
+  "M31": 1.0,
+  "M32": 1.0,
+  "M33": 1.0,
+  "M33s1": 1.0,
+  "N34": 0.763,
+  "N35": 0.032,
+  "N36": 1.0,
+  "N36s1": 1.0,
+  "O37": 0.017,
+  "O37s1": 0.045,
+  "O38": 1.0,
+  "P39": 1.0,
+  "P40": 1.0,
+  "P40s1": 1.0,
+  "FIM": 1.0
+ },
+ "camera_por_plano": {
+  "A01": 1.0,
+  "A01s1": 1.0,
+  "A02": 1.0,
+  "A02s1": 1.0,
+  "B03": 1.0,
+  "B04": 1.0,
+  "B05": 1.0,
+  "B06": 1.0,
+  "C07": 1.0,
+  "C07s1": 1.0,
+  "C08": 1.0,
+  "D09": 1.0,
+  "D09s1": 1.0,
+  "E10": 1.0,
+  "E11": 1.0,
+  "F12": 1.0,
+  "F12s1": 1.0,
+  "G13": 1.0,
+  "G13s1": 1.0,
+  "G13s2": 1.0,
+  "G13s3": 1.0,
+  "H15": 1.0,
+  "H16": 1.0,
+  "H17": 1.0,
+  "H18": 1.0,
+  "H18s1": 1.0,
+  "H19": 1.0,
+  "I20": 1.0,
+  "I21": 1.0,
+  "I21s1": 1.0,
+  "J22": 1.0,
+  "J23": 1.0,
+  "J24": 1.0,
+  "J24s1": 1.0,
+  "J24s2": 1.0,
+  "K25": 1.0,
+  "K25s1": 1.0,
+  "K26": 0.934,
+  "K26s1": 1.0,
+  "K27": 1.0,
+  "K28": 1.0,
+  "L29": 1.0,
+  "L30": 1.0,
+  "L30s1": 1.0,
+  "M31": 1.0,
+  "M32": 1.0,
+  "M33": 1.0,
+  "M33s1": 1.0,
+  "N34": 1.0,
+  "N35": 1.0,
+  "N36": 1.0,
+  "N36s1": 1.0,
+  "O37": 1.0,
+  "O37s1": 1.0,
+  "O38": 1.0,
+  "P39": 1.0,
+  "P40": 1.0,
+  "P40s1": 1.0,
+  "FIM": 1.0
+ }
+}
