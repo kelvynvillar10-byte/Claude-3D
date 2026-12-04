@@ -1,0 +1,452 @@
+[
+ {
+  "id": "A01",
+  "ini": 0.0,
+  "fim": 2.05,
+  "entrada": null
+ },
+ {
+  "id": "A02",
+  "ini": 2.05,
+  "fim": 3.75,
+  "entrada": "chicote"
+ },
+ {
+  "id": "A02s1",
+  "ini": 3.75,
+  "fim": 6.01,
+  "entrada": "corte"
+ },
+ {
+  "id": "B03",
+  "ini": 6.01,
+  "fim": 7.67,
+  "entrada": "chicote"
+ },
+ {
+  "id": "B04",
+  "ini": 7.67,
+  "fim": 9.17,
+  "entrada": "corte"
+ },
+ {
+  "id": "B04s1",
+  "ini": 9.17,
+  "fim": 11.68,
+  "entrada": "corte"
+ },
+ {
+  "id": "C05",
+  "ini": 11.68,
+  "fim": 14.0,
+  "entrada": "flash"
+ },
+ {
+  "id": "C06",
+  "ini": 14.0,
+  "fim": 14.99,
+  "entrada": "corte"
+ },
+ {
+  "id": "C07",
+  "ini": 14.99,
+  "fim": 17.05,
+  "entrada": "corte"
+ },
+ {
+  "id": "C08",
+  "ini": 17.05,
+  "fim": 18.14,
+  "entrada": "corte"
+ },
+ {
+  "id": "C08s1",
+  "ini": 18.14,
+  "fim": 19.9,
+  "entrada": "corte"
+ },
+ {
+  "id": "C09",
+  "ini": 19.9,
+  "fim": 22.0,
+  "entrada": "corte"
+ },
+ {
+  "id": "C09s1",
+  "ini": 22.0,
+  "fim": 23.58,
+  "entrada": "corte"
+ },
+ {
+  "id": "D10",
+  "ini": 23.58,
+  "fim": 24.74,
+  "entrada": "corte"
+ },
+ {
+  "id": "D10s1",
+  "ini": 24.74,
+  "fim": 26.11,
+  "entrada": "corte"
+ },
+ {
+  "id": "D11",
+  "ini": 26.11,
+  "fim": 27.3,
+  "entrada": "chicote"
+ },
+ {
+  "id": "D11s1",
+  "ini": 27.3,
+  "fim": 29.12,
+  "entrada": "corte"
+ },
+ {
+  "id": "D11b",
+  "ini": 29.12,
+  "fim": 30.53,
+  "entrada": "corte"
+ },
+ {
+  "id": "E12",
+  "ini": 30.53,
+  "fim": 32.16,
+  "entrada": "chicote"
+ },
+ {
+  "id": "E12b",
+  "ini": 32.16,
+  "fim": 34.07,
+  "entrada": "corte"
+ },
+ {
+  "id": "E13",
+  "ini": 34.07,
+  "fim": 35.2,
+  "entrada": "chicote"
+ },
+ {
+  "id": "E13b",
+  "ini": 35.2,
+  "fim": 37.54,
+  "entrada": "corte"
+ },
+ {
+  "id": "E14",
+  "ini": 37.54,
+  "fim": 38.58,
+  "entrada": "corte"
+ },
+ {
+  "id": "E14s1",
+  "ini": 38.58,
+  "fim": 40.34,
+  "entrada": "corte"
+ },
+ {
+  "id": "E14b",
+  "ini": 40.34,
+  "fim": 42.67,
+  "entrada": "corte"
+ },
+ {
+  "id": "F15",
+  "ini": 42.67,
+  "fim": 44.32,
+  "entrada": "flash"
+ },
+ {
+  "id": "F16",
+  "ini": 44.32,
+  "fim": 46.12,
+  "entrada": "chicote"
+ },
+ {
+  "id": "F17",
+  "ini": 46.12,
+  "fim": 47.51,
+  "entrada": "corte"
+ },
+ {
+  "id": "F18",
+  "ini": 47.51,
+  "fim": 48.62,
+  "entrada": "corte"
+ },
+ {
+  "id": "F19",
+  "ini": 48.62,
+  "fim": 50.08,
+  "entrada": "corte"
+ },
+ {
+  "id": "F20",
+  "ini": 50.08,
+  "fim": 52.22,
+  "entrada": "corte"
+ },
+ {
+  "id": "G21",
+  "ini": 52.22,
+  "fim": 53.69,
+  "entrada": "chicote"
+ },
+ {
+  "id": "G22",
+  "ini": 53.69,
+  "fim": 56.89,
+  "entrada": "corte"
+ },
+ {
+  "id": "G23",
+  "ini": 56.89,
+  "fim": 58.92,
+  "entrada": "corte"
+ },
+ {
+  "id": "G24",
+  "ini": 58.92,
+  "fim": 60.48,
+  "entrada": "corte"
+ },
+ {
+  "id": "G24b",
+  "ini": 60.48,
+  "fim": 61.94,
+  "entrada": "corte"
+ },
+ {
+  "id": "H25",
+  "ini": 61.94,
+  "fim": 63.44,
+  "entrada": "chicote"
+ },
+ {
+  "id": "H26",
+  "ini": 63.44,
+  "fim": 64.51,
+  "entrada": "corte"
+ },
+ {
+  "id": "H26s1",
+  "ini": 64.51,
+  "fim": 66.29,
+  "entrada": "corte"
+ },
+ {
+  "id": "H27",
+  "ini": 66.29,
+  "fim": 67.79,
+  "entrada": "corte"
+ },
+ {
+  "id": "H27s1",
+  "ini": 67.79,
+  "fim": 69.34,
+  "entrada": "corte"
+ },
+ {
+  "id": "H28",
+  "ini": 69.34,
+  "fim": 70.63,
+  "entrada": "corte"
+ },
+ {
+  "id": "H28s1",
+  "ini": 70.63,
+  "fim": 72.64,
+  "entrada": "corte"
+ },
+ {
+  "id": "H28s2",
+  "ini": 72.64,
+  "fim": 74.16,
+  "entrada": "corte"
+ },
+ {
+  "id": "I29",
+  "ini": 74.16,
+  "fim": 75.64,
+  "entrada": "corte"
+ },
+ {
+  "id": "I29s1",
+  "ini": 75.64,
+  "fim": 77.22,
+  "entrada": "corte"
+ },
+ {
+  "id": "I29s2",
+  "ini": 77.22,
+  "fim": 78.52,
+  "entrada": "corte"
+ },
+ {
+  "id": "I29s3",
+  "ini": 78.52,
+  "fim": 79.86,
+  "entrada": "corte"
+ },
+ {
+  "id": "I30",
+  "ini": 79.86,
+  "fim": 81.74,
+  "entrada": "corte"
+ },
+ {
+  "id": "I30s1",
+  "ini": 81.74,
+  "fim": 83.39,
+  "entrada": "corte"
+ },
+ {
+  "id": "I31",
+  "ini": 83.39,
+  "fim": 84.64,
+  "entrada": "corte"
+ },
+ {
+  "id": "I31s1",
+  "ini": 84.64,
+  "fim": 85.85,
+  "entrada": "corte"
+ },
+ {
+  "id": "J32",
+  "ini": 85.85,
+  "fim": 87.0,
+  "entrada": "chicote"
+ },
+ {
+  "id": "J32s1",
+  "ini": 87.0,
+  "fim": 88.34,
+  "entrada": "corte"
+ },
+ {
+  "id": "J33",
+  "ini": 88.34,
+  "fim": 89.78,
+  "entrada": "corte"
+ },
+ {
+  "id": "J34",
+  "ini": 89.78,
+  "fim": 91.6,
+  "entrada": "corte"
+ },
+ {
+  "id": "J35",
+  "ini": 91.6,
+  "fim": 93.28,
+  "entrada": "corte"
+ },
+ {
+  "id": "J35s1",
+  "ini": 93.28,
+  "fim": 95.59,
+  "entrada": "corte"
+ },
+ {
+  "id": "K36",
+  "ini": 95.59,
+  "fim": 96.82,
+  "entrada": "flash"
+ },
+ {
+  "id": "K36s1",
+  "ini": 96.82,
+  "fim": 98.17,
+  "entrada": "corte"
+ },
+ {
+  "id": "K37",
+  "ini": 98.17,
+  "fim": 99.06,
+  "entrada": "corte"
+ },
+ {
+  "id": "K37s1",
+  "ini": 99.06,
+  "fim": 100.69,
+  "entrada": "corte"
+ },
+ {
+  "id": "K38",
+  "ini": 100.69,
+  "fim": 101.99,
+  "entrada": "corte"
+ },
+ {
+  "id": "K38s1",
+  "ini": 101.99,
+  "fim": 103.65,
+  "entrada": "corte"
+ },
+ {
+  "id": "K39",
+  "ini": 103.65,
+  "fim": 104.85,
+  "entrada": "corte"
+ },
+ {
+  "id": "K39s1",
+  "ini": 104.85,
+  "fim": 106.31,
+  "entrada": "corte"
+ },
+ {
+  "id": "K39s2",
+  "ini": 106.31,
+  "fim": 107.62,
+  "entrada": "corte"
+ },
+ {
+  "id": "K39s3",
+  "ini": 107.62,
+  "fim": 109.13,
+  "entrada": "corte"
+ },
+ {
+  "id": "K40",
+  "ini": 109.13,
+  "fim": 110.41,
+  "entrada": "corte"
+ },
+ {
+  "id": "K40s1",
+  "ini": 110.41,
+  "fim": 112.5,
+  "entrada": "corte"
+ },
+ {
+  "id": "L41",
+  "ini": 112.5,
+  "fim": 113.4,
+  "entrada": "chicote"
+ },
+ {
+  "id": "L42",
+  "ini": 113.4,
+  "fim": 117.52,
+  "entrada": "corte"
+ },
+ {
+  "id": "L43",
+  "ini": 117.52,
+  "fim": 118.82,
+  "entrada": "chicote"
+ },
+ {
+  "id": "L43s1",
+  "ini": 118.82,
+  "fim": 120.71,
+  "entrada": "corte"
+ },
+ {
+  "id": "FIM",
+  "ini": 120.71,
+  "fim": 122.71,
+  "entrada": "flash"
+ }
+]

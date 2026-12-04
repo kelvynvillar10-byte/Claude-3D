@@ -861,7 +861,7 @@ def corte(pai_id, pai_fn, filho_id, fator, desloc=(0.0, 0.0)):
     SUBS[filho_id] = pai_id
 
     def f(tl, d):
-        off = INI[filho_id] - INI[pai_id]; est = pai_fn(tl + off, d + off)
+        off = INI[filho_id] - INI[pai_id]; gi, gf = grupo(filho_id); est = pai_fn(tl + off, gf - gi)
         if est.get("cam"):
             c = dict(est["cam"]); c["zoom"] = c["zoom"] * fator; px, py = c.get("pan", (0.0, 0.0)); c["pan"] = (px + desloc[0], py + desloc[1]); est["cam"] = c
         return est
@@ -891,6 +891,27 @@ def _planos():
          ("K37", _c("olhou", 98.25), K37, "corte"), ("K38", _c("e", 100.77), K38, "corte"), ("K39", _c("mas", 103.73), K39, "corte"),
          ("K40", _c("só", 109.21), K40, "corte"), ("L41", _c("e", 112.58), L41, "chicote"), ("L42", _c("se", 113.48), L42, "corte"),
          ("L43", _c("comenta", 117.60), L43, "chicote"), ("FIM", round(FIM_VOZ + 0.15, 3), FIM, "flash")]
+    # Subcortes de câmera (mesma ação, outro enquadramento) na palavra: o ritmo das referências (mediana ~1,7 s).
+    # (pai, palavra, tempo aprox., zoom relativo, deslocamento do quadro)
+    SUB = [("A02", "quantos", 3.83, 1.25, (0.0, 0.0)), ("B04", "coisa", 9.25, 1.1, (0.0, 0.0)),
+           ("C08", "flutuava", 18.22, 1.18, (0.0, 0.02)), ("C09", "27", 22.08, 1.2, (0.0, 0.0)),
+           ("D10", "estava", 24.82, 1.2, (0.0, 0.0)), ("D11", "número", 27.38, 1.18, (0.0, 0.0)),
+           ("E14", "exatamente", 38.66, 1.2, (0.0, 0.0)), ("H26", "3", 64.59, 1.25, (0.0, 0.03)),
+           ("H27", "ele", 67.87, 1.2, (0.0, 0.0)), ("H28", "como", 70.71, 1.2, (0.0, 0.0)), ("H28", "sabendo", 72.72, 1.35, (0.0, 0.0)),
+           ("I29", "porque", 75.72, 1.18, (0.0, 0.0)), ("I29", "esperando", 77.30, 0.88, (0.0, 0.0)), ("I29", "para", 78.60, 1.25, (0.0, 0.0)),
+           ("I30", "desperdiçando", 81.82, 1.2, (0.0, 0.0)), ("I31", "lucas", 84.72, 1.18, (0.0, 0.0)), ("J32", "desligou", 87.08, 1.2, (0.0, 0.0)),
+           ("J35", "jantar", 93.36, 1.25, (0.0, 0.0)), ("K36", "acordou", 96.90, 1.2, (0.0, 0.0)), ("K37", "sobre", 99.14, 1.15, (0.0, 0.0)),
+           ("K38", "desaparecido", 102.07, 1.15, (0.0, 0.0)), ("K39", "escrita", 104.93, 1.12, (0.0, 0.0)),
+           ("K39", "você", 106.39, 1.0, (0.0, 0.0)), ("K39", "quantos", 107.70, 1.12, (0.0, 0.0)),
+           ("K40", "viver", 110.49, 1.12, (0.0, 0.0)), ("L43", "modo", 118.90, 0.88, (0.0, 0.0))]
+    fns = {pid: fn for pid, _, fn, _ in L}; L = list(L); conta = {}
+    for pai, w, ta, fat, dl in SUB:
+        conta[pai] = conta.get(pai, 0) + 1; fid = pai + "s" + str(conta[pai])   # cada subcorte parte do enquadramento do pai
+        L.append((fid, _c(w, ta), corte(pai, fns[pai], fid, fat, dl), "corte"))
+    L.sort(key=lambda e: e[1])
+    for pai in conta:   # o plano-pai também enxerga a duração do grupo inteiro (as batidas foram escritas para ela)
+        i = next(k for k, e in enumerate(L) if e[0] == pai); pid, ini, fn, ent = L[i]
+        L[i] = (pid, ini, (lambda fn, pid: lambda tl, d: fn(tl, grupo(pid)[1] - grupo(pid)[0]))(fn, pid), ent)
     out = []
     for i, (pid, ini, fn, ent) in enumerate(L):
         fim = L[i + 1][1] if i + 1 < len(L) else FIM_VOZ + 0.15 + FIM_CARTELA
@@ -1143,6 +1164,7 @@ def extras(cv, Pc, camr, est, tl, t):
 # Olho branco arregalado ("surpresa", "medo") SÓ em susto ou espanto (diretor, 03/12/2026); o QA reprova fora destes planos
 SUSTO = {"C08": "vê o número vermelho sobre a própria cabeça no espelho", "C09": "olha o número sem acreditar (27.394)",
          "K38": "espanto: o número desapareceu"}
+SUSTO.update({k + "s1": v for k, v in list(SUSTO.items())})   # os subcortes de câmera do mesmo susto
 # Atuação por plano (ATUACAO=natural: pose a pose, nas batidas da fala). Tupla = um tipo por ator; None = o gesto do plano já é a atuação
 MOV = {"E14": ("inquieto", None, None), "H27": (None, "inquieto")}
 _GRUPO = {}

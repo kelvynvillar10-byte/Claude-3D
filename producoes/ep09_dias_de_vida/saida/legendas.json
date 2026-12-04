@@ -1,0 +1,850 @@
+[
+ {
+  "ini": 0.15,
+  "fim": 1.11,
+  "txt": "E SE AMANHÃ",
+  "dest": []
+ },
+ {
+  "ini": 1.11,
+  "fim": 2.13,
+  "txt": "AO ACORDAR",
+  "dest": []
+ },
+ {
+  "ini": 2.13,
+  "fim": 3.83,
+  "txt": "VOCÊ DESCOBRISSE EXATAMENTE",
+  "dest": []
+ },
+ {
+  "ini": 3.83,
+  "fim": 4.91,
+  "txt": "QUANTOS DIAS AINDA",
+  "dest": [
+   "DIAS"
+  ]
+ },
+ {
+  "ini": 4.91,
+  "fim": 6.09,
+  "txt": "TEM DE VIDA?",
+  "dest": [
+   "VIDA"
+  ]
+ },
+ {
+  "ini": 6.09,
+  "fim": 7.41,
+  "txt": "PARECE UMA VANTAGEM",
+  "dest": [
+   "VANTAGEM"
+  ]
+ },
+ {
+  "ini": 7.41,
+  "fim": 7.75,
+  "txt": "NÉ?",
+  "dest": []
+ },
+ {
+  "ini": 7.75,
+  "fim": 8.77,
+  "txt": "MAS TALVEZ FOSSE",
+  "dest": []
+ },
+ {
+  "ini": 8.77,
+  "fim": 9.61,
+  "txt": "A PIOR COISA",
+  "dest": [
+   "PIOR"
+  ]
+ },
+ {
+  "ini": 9.61,
+  "fim": 10.53,
+  "txt": "QUE PODERIA ACONTECER",
+  "dest": []
+ },
+ {
+  "ini": 10.53,
+  "fim": 11.66,
+  "txt": "COM VOCÊ",
+  "dest": []
+ },
+ {
+  "ini": 11.76,
+  "fim": 12.3,
+  "txt": "ERA UMA MANHÃ",
+  "dest": []
+ },
+ {
+  "ini": 12.3,
+  "fim": 13.3,
+  "txt": "NORMAL QUANDO LUCAS",
+  "dest": []
+ },
+ {
+  "ini": 13.3,
+  "fim": 14.08,
+  "txt": "ACORDOU",
+  "dest": []
+ },
+ {
+  "ini": 14.08,
+  "fim": 14.64,
+  "txt": "FOI ATÉ O",
+  "dest": []
+ },
+ {
+  "ini": 14.64,
+  "fim": 15.84,
+  "txt": "BANHEIRO E PERCEBEU",
+  "dest": [
+   "BANHEIRO"
+  ]
+ },
+ {
+  "ini": 15.84,
+  "fim": 17.13,
+  "txt": "ALGO ESTRANHO",
+  "dest": [
+   "ESTRANHO"
+  ]
+ },
+ {
+  "ini": 17.13,
+  "fim": 18.22,
+  "txt": "UM NÚMERO VERMELHO",
+  "dest": [
+   "NÚMERO",
+   "VERMELHO"
+  ]
+ },
+ {
+  "ini": 18.22,
+  "fim": 19.34,
+  "txt": "FLUTUAVA SOBRE SUA",
+  "dest": []
+ },
+ {
+  "ini": 19.34,
+  "fim": 20.37,
+  "txt": "CABEÇA",
+  "dest": []
+ },
+ {
+  "ini": 22.08,
+  "fim": 22.6,
+  "txt": "27",
+  "dest": [
+   "27"
+  ]
+ },
+ {
+  "ini": 22.6,
+  "fim": 23.61,
+  "txt": "394",
+  "dest": [
+   "394"
+  ]
+ },
+ {
+  "ini": 23.66,
+  "fim": 24.56,
+  "txt": "NO COMEÇO",
+  "dest": []
+ },
+ {
+  "ini": 24.56,
+  "fim": 24.96,
+  "txt": "ACHOU QUE ESTAVA",
+  "dest": []
+ },
+ {
+  "ini": 24.96,
+  "fim": 26.19,
+  "txt": "FICANDO MALUCO",
+  "dest": [
+   "MALUCO"
+  ]
+ },
+ {
+  "ini": 26.19,
+  "fim": 27.18,
+  "txt": "MAS ENTÃO PERCEBEU",
+  "dest": []
+ },
+ {
+  "ini": 27.18,
+  "fim": 27.64,
+  "txt": "QUE O NÚMERO",
+  "dest": [
+   "NÚMERO"
+  ]
+ },
+ {
+  "ini": 27.64,
+  "fim": 28.88,
+  "txt": "DIMINUÍA TODA VEZ",
+  "dest": [
+   "DIMINUÍA"
+  ]
+ },
+ {
+  "ini": 28.88,
+  "fim": 29.46,
+  "txt": "QUE UM SEGUNDO",
+  "dest": [
+   "SEGUNDO"
+  ]
+ },
+ {
+  "ini": 29.46,
+  "fim": 30.61,
+  "txt": "PASSAVA",
+  "dest": []
+ },
+ {
+  "ini": 30.61,
+  "fim": 31.4,
+  "txt": "ELE PESQUISOU NA",
+  "dest": []
+ },
+ {
+  "ini": 31.4,
+  "fim": 32.58,
+  "txt": "INTERNET E DESCOBRIU",
+  "dest": [
+   "INTERNET"
+  ]
+ },
+ {
+  "ini": 32.58,
+  "fim": 33.16,
+  "txt": "QUE NÃO ERA",
+  "dest": []
+ },
+ {
+  "ini": 33.16,
+  "fim": 34.15,
+  "txt": "O ÚNICO",
+  "dest": [
+   "ÚNICO"
+  ]
+ },
+ {
+  "ini": 34.15,
+  "fim": 35.08,
+  "txt": "TODAS AS PESSOAS",
+  "dest": []
+ },
+ {
+  "ini": 35.08,
+  "fim": 35.98,
+  "txt": "DO MUNDO ESTAVAM",
+  "dest": [
+   "MUNDO"
+  ]
+ },
+ {
+  "ini": 35.98,
+  "fim": 36.76,
+  "txt": "VENDO A MESMA",
+  "dest": []
+ },
+ {
+  "ini": 36.76,
+  "fim": 37.62,
+  "txt": "COISA",
+  "dest": []
+ },
+ {
+  "ini": 37.62,
+  "fim": 38.66,
+  "txt": "O NÚMERO MOSTRAVA",
+  "dest": [
+   "NÚMERO"
+  ]
+ },
+ {
+  "ini": 38.66,
+  "fim": 40.0,
+  "txt": "EXATAMENTE QUANTOS",
+  "dest": []
+ },
+ {
+  "ini": 40.0,
+  "fim": 41.18,
+  "txt": "DIAS CADA PESSOA",
+  "dest": [
+   "DIAS"
+  ]
+ },
+ {
+  "ini": 41.18,
+  "fim": 41.96,
+  "txt": "AINDA TINHA DE",
+  "dest": []
+ },
+ {
+  "ini": 41.96,
+  "fim": 42.72,
+  "txt": "VIDA",
+  "dest": [
+   "VIDA"
+  ]
+ },
+ {
+  "ini": 42.75,
+  "fim": 44.4,
+  "txt": "LUCAS FICOU DESESPERADO",
+  "dest": [
+   "DESESPERADO"
+  ]
+ },
+ {
+  "ini": 44.4,
+  "fim": 45.44,
+  "txt": "COMEÇOU A EVITAR",
+  "dest": []
+ },
+ {
+  "ini": 45.44,
+  "fim": 46.2,
+  "txt": "TRÂNSITO",
+  "dest": [
+   "TRÂNSITO"
+  ]
+ },
+ {
+  "ini": 46.2,
+  "fim": 46.68,
+  "txt": "PAROU DE COMER",
+  "dest": []
+ },
+ {
+  "ini": 46.68,
+  "fim": 47.59,
+  "txt": "BESTEIRAS",
+  "dest": [
+   "BESTEIRAS"
+  ]
+ },
+ {
+  "ini": 47.59,
+  "fim": 48.99,
+  "txt": "FEZ EXERCÍCIOS E",
+  "dest": [
+   "EXERCÍCIOS"
+  ]
+ },
+ {
+  "ini": 48.99,
+  "fim": 49.92,
+  "txt": "ATÉ ABANDONOU O",
+  "dest": []
+ },
+ {
+  "ini": 49.92,
+  "fim": 50.96,
+  "txt": "EMPREGO PARA APROVEITAR",
+  "dest": [
+   "EMPREGO"
+  ]
+ },
+ {
+  "ini": 50.96,
+  "fim": 52.3,
+  "txt": "CADA SEGUNDO",
+  "dest": [
+   "SEGUNDO"
+  ]
+ },
+ {
+  "ini": 52.3,
+  "fim": 52.96,
+  "txt": "MAS HAVIA UM",
+  "dest": []
+ },
+ {
+  "ini": 52.96,
+  "fim": 53.77,
+  "txt": "PROBLEMA",
+  "dest": [
+   "PROBLEMA"
+  ]
+ },
+ {
+  "ini": 53.77,
+  "fim": 54.75,
+  "txt": "ELE COMEÇOU A",
+  "dest": []
+ },
+ {
+  "ini": 54.75,
+  "fim": 55.58,
+  "txt": "CONTAR OS DIAS",
+  "dest": [
+   "DIAS"
+  ]
+ },
+ {
+  "ini": 55.58,
+  "fim": 56.26,
+  "txt": "EM VEZ DE",
+  "dest": []
+ },
+ {
+  "ini": 56.26,
+  "fim": 56.97,
+  "txt": "VIVER",
+  "dest": [
+   "VIVER"
+  ]
+ },
+ {
+  "ini": 56.97,
+  "fim": 57.88,
+  "txt": "NÃO CONSEGUIA MAIS",
+  "dest": []
+ },
+ {
+  "ini": 57.88,
+  "fim": 59.0,
+  "txt": "DORMIR TRANQUILO",
+  "dest": [
+   "DORMIR"
+  ]
+ },
+ {
+  "ini": 59.0,
+  "fim": 59.84,
+  "txt": "NÃO CONSEGUIA ASSISTIR",
+  "dest": []
+ },
+ {
+  "ini": 59.84,
+  "fim": 60.34,
+  "txt": "A UM FILME",
+  "dest": [
+   "FILME"
+  ]
+ },
+ {
+  "ini": 60.34,
+  "fim": 61.08,
+  "txt": "SEM OLHAR PARA",
+  "dest": []
+ },
+ {
+  "ini": 61.08,
+  "fim": 62.02,
+  "txt": "O NÚMERO",
+  "dest": [
+   "NÚMERO"
+  ]
+ },
+ {
+  "ini": 62.02,
+  "fim": 62.6,
+  "txt": "ATÉ QUE UM",
+  "dest": []
+ },
+ {
+  "ini": 62.6,
+  "fim": 63.52,
+  "txt": "DIA ENCONTROU UM",
+  "dest": []
+ },
+ {
+  "ini": 63.52,
+  "fim": 64.59,
+  "txt": "SENHOR COM APENAS",
+  "dest": [
+   "SENHOR"
+  ]
+ },
+ {
+  "ini": 64.59,
+  "fim": 66.37,
+  "txt": "3 DIAS RESTANTES",
+  "dest": [
+   "3",
+   "DIAS"
+  ]
+ },
+ {
+  "ini": 66.37,
+  "fim": 66.54,
+  "txt": "MAS",
+  "dest": []
+ },
+ {
+  "ini": 66.54,
+  "fim": 67.32,
+  "txt": "AO CONTRÁRIO DE",
+  "dest": []
+ },
+ {
+  "ini": 67.32,
+  "fim": 67.87,
+  "txt": "LUCAS",
+  "dest": []
+ },
+ {
+  "ini": 67.87,
+  "fim": 69.41,
+  "txt": "ELE ESTAVA SORRINDO",
+  "dest": [
+   "SORRINDO"
+  ]
+ },
+ {
+  "ini": 69.42,
+  "fim": 70.71,
+  "txt": "LUCAS PERGUNTOU",
+  "dest": []
+ },
+ {
+  "ini": 70.71,
+  "fim": 71.52,
+  "txt": "COMO VOCÊ CONSEGUE",
+  "dest": []
+ },
+ {
+  "ini": 71.52,
+  "fim": 72.72,
+  "txt": "FICAR TÃO TRANQUILO",
+  "dest": []
+ },
+ {
+  "ini": 72.72,
+  "fim": 73.32,
+  "txt": "SABENDO QUE VAI",
+  "dest": []
+ },
+ {
+  "ini": 73.32,
+  "fim": 74.24,
+  "txt": "MORRER?",
+  "dest": [
+   "MORRER"
+  ]
+ },
+ {
+  "ini": 74.24,
+  "fim": 75.72,
+  "txt": "O SENHOR RESPONDEU",
+  "dest": [
+   "SENHOR"
+  ]
+ },
+ {
+  "ini": 75.72,
+  "fim": 76.48,
+  "txt": "PORQUE EU PASSEI",
+  "dest": []
+ },
+ {
+  "ini": 76.48,
+  "fim": 77.3,
+  "txt": "A VIDA INTEIRA",
+  "dest": [
+   "VIDA"
+  ]
+ },
+ {
+  "ini": 77.3,
+  "fim": 78.28,
+  "txt": "ESPERANDO O MOMENTO",
+  "dest": []
+ },
+ {
+  "ini": 78.28,
+  "fim": 79.04,
+  "txt": "CERTO PARA SER",
+  "dest": []
+ },
+ {
+  "ini": 79.04,
+  "fim": 79.94,
+  "txt": "FELIZ",
+  "dest": [
+   "FELIZ"
+  ]
+ },
+ {
+  "ini": 79.94,
+  "fim": 80.76,
+  "txt": "E SÓ AGORA",
+  "dest": []
+ },
+ {
+  "ini": 80.76,
+  "fim": 81.82,
+  "txt": "PERCEBI QUE ESTAVA",
+  "dest": []
+ },
+ {
+  "ini": 81.82,
+  "fim": 83.37,
+  "txt": "DESPERDIÇANDO TUDO",
+  "dest": [
+   "DESPERDIÇANDO"
+  ]
+ },
+ {
+  "ini": 83.47,
+  "fim": 84.72,
+  "txt": "AQUELAS PALAVRAS FIZERAM",
+  "dest": []
+ },
+ {
+  "ini": 84.72,
+  "fim": 85.93,
+  "txt": "LUCAS PENSAR",
+  "dest": [
+   "PENSAR"
+  ]
+ },
+ {
+  "ini": 85.93,
+  "fim": 86.8,
+  "txt": "NAQUELA NOITE",
+  "dest": []
+ },
+ {
+  "ini": 86.8,
+  "fim": 87.58,
+  "txt": "ELE DESLIGOU O",
+  "dest": []
+ },
+ {
+  "ini": 87.58,
+  "fim": 88.42,
+  "txt": "CELULAR",
+  "dest": [
+   "CELULAR"
+  ]
+ },
+ {
+  "ini": 88.42,
+  "fim": 89.86,
+  "txt": "ABRAÇOU SUA FAMÍLIA",
+  "dest": [
+   "FAMÍLIA"
+  ]
+ },
+ {
+  "ini": 89.86,
+  "fim": 90.8,
+  "txt": "PEDIU DESCULPAS POR",
+  "dest": [
+   "DESCULPAS"
+  ]
+ },
+ {
+  "ini": 90.8,
+  "fim": 92.06,
+  "txt": "ERROS ANTIGOS E",
+  "dest": []
+ },
+ {
+  "ini": 92.06,
+  "fim": 93.18,
+  "txt": "FINALMENTE APROVEITOU",
+  "dest": []
+ },
+ {
+  "ini": 93.18,
+  "fim": 94.04,
+  "txt": "UM JANTAR SEM",
+  "dest": [
+   "JANTAR"
+  ]
+ },
+ {
+  "ini": 94.04,
+  "fim": 94.74,
+  "txt": "OLHAR PARA O",
+  "dest": []
+ },
+ {
+  "ini": 94.74,
+  "fim": 95.63,
+  "txt": "RELÓGIO",
+  "dest": [
+   "RELÓGIO"
+  ]
+ },
+ {
+  "ini": 95.67,
+  "fim": 96.9,
+  "txt": "NA MANHÃ SEGUINTE",
+  "dest": []
+ },
+ {
+  "ini": 96.9,
+  "fim": 98.25,
+  "txt": "ACORDOU DIFERENTE",
+  "dest": [
+   "DIFERENTE"
+  ]
+ },
+ {
+  "ini": 98.25,
+  "fim": 98.92,
+  "txt": "OLHOU PARA O",
+  "dest": []
+ },
+ {
+  "ini": 98.92,
+  "fim": 99.58,
+  "txt": "NÚMERO SOBRE SUA",
+  "dest": [
+   "NÚMERO"
+  ]
+ },
+ {
+  "ini": 99.58,
+  "fim": 100.67,
+  "txt": "CABEÇA",
+  "dest": []
+ },
+ {
+  "ini": 100.77,
+  "fim": 101.61,
+  "txt": "E PERCEBEU QUE",
+  "dest": []
+ },
+ {
+  "ini": 101.61,
+  "fim": 103.64,
+  "txt": "ELE HAVIA DESAPARECIDO",
+  "dest": [
+   "DESAPARECIDO"
+  ]
+ },
+ {
+  "ini": 103.73,
+  "fim": 104.39,
+  "txt": "MAS HAVIA UMA",
+  "dest": []
+ },
+ {
+  "ini": 104.39,
+  "fim": 105.53,
+  "txt": "MENSAGEM ESCRITA NO",
+  "dest": [
+   "MENSAGEM"
+  ]
+ },
+ {
+  "ini": 105.53,
+  "fim": 106.39,
+  "txt": "ESPELHO",
+  "dest": [
+   "ESPELHO"
+  ]
+ },
+ {
+  "ini": 106.39,
+  "fim": 107.7,
+  "txt": "VOCÊ NUNCA SOUBE",
+  "dest": [
+   "SOUBE"
+  ]
+ },
+ {
+  "ini": 107.7,
+  "fim": 109.21,
+  "txt": "QUANTOS DIAS TINHA",
+  "dest": [
+   "DIAS"
+  ]
+ },
+ {
+  "ini": 109.21,
+  "fim": 110.29,
+  "txt": "SÓ PRECISAVA APRENDER",
+  "dest": []
+ },
+ {
+  "ini": 110.29,
+  "fim": 111.27,
+  "txt": "A VIVER CADA",
+  "dest": [
+   "VIVER"
+  ]
+ },
+ {
+  "ini": 111.27,
+  "fim": 112.48,
+  "txt": "UM DELES",
+  "dest": []
+ },
+ {
+  "ini": 112.58,
+  "fim": 113.48,
+  "txt": "E VOCÊ?",
+  "dest": []
+ },
+ {
+  "ini": 113.48,
+  "fim": 114.5,
+  "txt": "SE PUDESSE DESCOBRIR",
+  "dest": []
+ },
+ {
+  "ini": 114.5,
+  "fim": 115.5,
+  "txt": "QUANTOS DIAS AINDA",
+  "dest": [
+   "DIAS"
+  ]
+ },
+ {
+  "ini": 115.5,
+  "fim": 116.46,
+  "txt": "TEM DE VIDA",
+  "dest": [
+   "VIDA"
+  ]
+ },
+ {
+  "ini": 116.46,
+  "fim": 117.6,
+  "txt": "GOSTARIA DE SABER?",
+  "dest": [
+   "SABER"
+  ]
+ },
+ {
+  "ini": 117.6,
+  "fim": 118.48,
+  "txt": "COMENTA AQUI E",
+  "dest": []
+ },
+ {
+  "ini": 118.48,
+  "fim": 119.14,
+  "txt": "SEGUE O MODO",
+  "dest": []
+ },
+ {
+  "ini": 119.14,
+  "fim": 120.04,
+  "txt": "CURIOSO PARA MAIS",
+  "dest": [
+   "CURIOSO"
+  ]
+ },
+ {
+  "ini": 120.04,
+  "fim": 120.91,
+  "txt": "HISTÓRIAS!",
+  "dest": []
+ }
+]

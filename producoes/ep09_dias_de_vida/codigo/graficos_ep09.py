@@ -233,14 +233,17 @@ def insert_busca(t, k):
         ki = min(1.0, max(0.0, (k - 0.3 - i * 0.14) * 4))
         if ki <= 0:
             continue
-        yy = y + 300 + i * 390; e = pop(ki)
-        cv.drawRRect(_rr(x + 40, yy, w - 80, 340 * e, 30), pt(BRANCO)); cv.drawRRect(_rr(x + 40, yy, w - 80, 340 * e, 30), borda(0xFFDCE1EA, 4))
-        cv.drawRRect(_rr(x + 70, yy + 40, 230, 260 * e, 20), pt(0xFF2A3550))
-        silhueta_pessoa(cv, x + 185, yy + 290 * e, 200 * e, 0xFF8FA3B8); centro(cv, ["27.394", "15.110", "8.902"][i], x + 185, yy + 95 * e, 46 * e, VERMELHO)
-        f1 = skia.Font(ROBOTO, 50 * e); f2 = skia.Font(NUNITO, 38 * e)
-        cv.drawString(a, x + 330, yy + 120 * e, f1, pt(ESCURO)); cv.drawString(b, x + 330, yy + 180 * e, f2, pt(0xFF5A6478))
+        yy = y + 230 + i * 250; e = pop(ki)
+        cv.drawRRect(_rr(x + 40, yy, w - 80, 220 * e, 30), pt(BRANCO)); cv.drawRRect(_rr(x + 40, yy, w - 80, 220 * e, 30), borda(0xFFDCE1EA, 4))
+        cv.drawRRect(_rr(x + 65, yy + 25, 200, 170 * e, 20), pt(0xFF2A3550))
+        silhueta_pessoa(cv, x + 165, yy + 190 * e, 130 * e, 0xFF8FA3B8); centro(cv, ["27.394", "15.110", "8.902"][i], x + 165, yy + 70 * e, 40 * e, VERMELHO)
+        tx = x + 290; larg = (x + w - 60) - tx   # o texto cabe no cartão (encolhe se precisar)
+        f1 = skia.Font(ROBOTO, 46 * e); f2 = skia.Font(NUNITO, 34 * e)
+        s1 = min(1.0, larg / max(1.0, f1.measureText(a))); s2 = min(1.0, larg / max(1.0, f2.measureText(b)))
+        f1 = skia.Font(ROBOTO, 46 * e * s1); f2 = skia.Font(NUNITO, 34 * e * s2)
+        cv.drawString(a, tx, yy + 95 * e, f1, pt(ESCURO)); cv.drawString(b, tx, yy + 150 * e, f2, pt(0xFF5A6478))
     if k > 0.75:
-        e = pop((k - 0.75) * 4); cv.drawRRect(_rr(OW / 2 - 300 * e, y + h - 150, 600 * e, 100, 50), pt(VERMELHO)); centro(cv, "VOCÊ NÃO É O ÚNICO", OW / 2, y + h - 82, 50 * e, BRANCO)
+        e = pop((k - 0.75) * 4); cv.drawRRect(_rr(OW / 2 - 300 * e, y + 980, 600 * e, 100, 50), pt(VERMELHO)); centro(cv, "VOCÊ NÃO É O ÚNICO", OW / 2, y + 1048, 50 * e, BRANCO)
     return GF.snap(s)
 
 
@@ -276,9 +279,9 @@ def insert_mundo(t, k):
 def insert_dias(t, k):
     """'quantos dias cada pessoa ainda tinha de vida': a ampulheta e o rótulo DIAS DE VIDA."""
     s = skia.Surface(OW, OH); cv = s.getCanvas(); GF.fundo_insert(cv, t, 0xFF1A0A14, 0xFF3A1020)
-    ampulheta(cv, OW / 2, OH * 0.43, 760, 0.25 + 0.5 * k, t, min(1.0, k * 3))
+    ampulheta(cv, OW / 2, OH * 0.46, 720, 0.25 + 0.5 * k, t, min(1.0, k * 3))
     e = pop(min(1.0, max(0.0, (k - 0.2) * 3)))
-    centro(cv, "DIAS", OW / 2, OH * 0.78, 150 * e, VERMELHO); centro(cv, "DE VIDA", OW / 2, OH * 0.86, 130 * e, BRANCO)
+    centro(cv, "DIAS DE VIDA", OW / 2, OH * 0.15, 120 * e, VERMELHO)   # no alto: a legenda fica embaixo
     return GF.snap(s)
 
 
@@ -362,11 +365,11 @@ def cta(cv, k, t):
     if k <= 0:
         return
     e = pop(min(1.0, k))
-    x, y = OW * 0.5, OH * 0.2
-    cv.drawRRect(_rr(x - 330 * e, y - 90 * e, 660 * e, 180 * e, 50 * e), pt(BRANCO))
-    p = skia.Path(); p.moveTo(x - 160 * e, y + 85 * e); p.lineTo(x - 210 * e, y + 150 * e); p.lineTo(x - 90 * e, y + 85 * e); p.close(); cv.drawPath(p, pt(BRANCO))
+    x, y = OW * 0.72, OH * 0.135   # acima e à direita da cabeça (a mão que acena fica à esquerda)
+    cv.drawRRect(_rr(x - 230 * e, y - 75 * e, 460 * e, 150 * e, 45 * e), pt(BRANCO))
+    p = skia.Path(); p.moveTo(x - 140 * e, y + 70 * e); p.lineTo(x - 200 * e, y + 130 * e); p.lineTo(x - 70 * e, y + 70 * e); p.close(); cv.drawPath(p, pt(BRANCO))
     for i in range(3):
-        cv.drawCircle(x - 80 * e + i * 80 * e, y, 24 * e, pt(0xFF8A93A5, 0.5 + 0.5 * math.sin(t * 6 - i)))
+        cv.drawCircle(x - 70 * e + i * 70 * e, y, 22 * e, pt(0xFF8A93A5, 0.5 + 0.5 * math.sin(t * 6 - i)))
     if k > 0.4:
-        e2 = pop(min(1.0, (k - 0.4) * 2.5)); by = OH * 0.31
-        cv.drawRRect(_rr(x - 230 * e2, by, 460 * e2, 120 * e2, 60 * e2), pt(VERMELHO)); centro(cv, "SEGUIR", x, by + 85 * e2, 70 * e2, BRANCO)
+        e2 = pop(min(1.0, (k - 0.4) * 2.5)); bx, by = OW * 0.78, OH * 0.5
+        cv.drawRRect(_rr(bx - 170 * e2, by, 340 * e2, 110 * e2, 55 * e2), pt(VERMELHO)); centro(cv, "SEGUIR", bx, by + 78 * e2, 62 * e2, BRANCO)

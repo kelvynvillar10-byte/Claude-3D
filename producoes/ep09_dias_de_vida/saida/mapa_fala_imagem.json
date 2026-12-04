@@ -1,0 +1,366 @@
+[
+ {
+  "palavra": "acordar",
+  "t": 1.27,
+  "plano": "A01",
+  "plano_no_instante": "A01",
+  "acao": "o Lucas dormindo abre os olhos"
+ },
+ {
+  "palavra": "dias",
+  "t": 4.35,
+  "plano": "A02",
+  "plano_no_instante": "A02s1",
+  "acao": "o número vermelho aparece sobre a cabeça"
+ },
+ {
+  "palavra": "vantagem",
+  "t": 6.57,
+  "plano": "B03",
+  "plano_no_instante": "B03",
+  "acao": "joinha convencido, o número brilhando"
+ },
+ {
+  "palavra": "pior",
+  "t": 8.81,
+  "plano": "B04",
+  "plano_no_instante": "B04",
+  "acao": "o sorriso some, a cor vai embora"
+ },
+ {
+  "palavra": "acordou",
+  "t": 13.3,
+  "plano": "C05",
+  "plano_no_instante": "C05",
+  "acao": "acorda e se espreguiça; 07:00"
+ },
+ {
+  "palavra": "banheiro",
+  "t": 14.64,
+  "plano": "C06",
+  "plano_no_instante": "C06",
+  "acao": "entra no banheiro"
+ },
+ {
+  "palavra": "estranho",
+  "t": 16.04,
+  "plano": "C07",
+  "plano_no_instante": "C07",
+  "acao": "levanta a cabeça e estranha o espelho"
+ },
+ {
+  "palavra": "número",
+  "t": 17.3,
+  "plano": "C08",
+  "plano_no_instante": "C08",
+  "acao": "no espelho, o número sobre a cabeça; o susto"
+ },
+ {
+  "palavra": "vermelho",
+  "t": 17.58,
+  "plano": "C08",
+  "plano_no_instante": "C08",
+  "acao": "o número vermelho no reflexo"
+ },
+ {
+  "palavra": "27",
+  "t": 22.08,
+  "plano": "C09",
+  "plano_no_instante": "C09s1",
+  "acao": "27. entra"
+ },
+ {
+  "palavra": "394",
+  "t": 22.6,
+  "plano": "C09",
+  "plano_no_instante": "C09s1",
+  "acao": ".394 completa o número"
+ },
+ {
+  "palavra": "maluco",
+  "t": 25.32,
+  "plano": "D10",
+  "plano_no_instante": "D10s1",
+  "acao": "mãos na cabeça, interrogações"
+ },
+ {
+  "palavra": "diminuía",
+  "t": 27.64,
+  "plano": "D11",
+  "plano_no_instante": "D11s1",
+  "acao": "a contagem de segundos descendo, −1"
+ },
+ {
+  "palavra": "segundo",
+  "t": 29.2,
+  "plano": "D11b",
+  "plano_no_instante": "D11b",
+  "acao": "o relógio dos segundos ao lado do número"
+ },
+ {
+  "palavra": "internet",
+  "t": 31.4,
+  "plano": "E12",
+  "plano_no_instante": "E12",
+  "acao": "o celular na mão"
+ },
+ {
+  "palavra": "único",
+  "t": 33.34,
+  "plano": "E12b",
+  "plano_no_instante": "E12b",
+  "acao": "as manchetes: VOCÊ NÃO É O ÚNICO"
+ },
+ {
+  "palavra": "pessoas",
+  "t": 34.82,
+  "plano": "E13",
+  "plano_no_instante": "E13",
+  "acao": "na rua, cada pessoa com seu número"
+ },
+ {
+  "palavra": "mundo",
+  "t": 35.28,
+  "plano": "E13b",
+  "plano_no_instante": "E13b",
+  "acao": "o globo com os números"
+ },
+ {
+  "palavra": "número",
+  "t": 37.82,
+  "plano": "E14",
+  "plano_no_instante": "E14",
+  "acao": "as pessoas olham os números; DIAS"
+ },
+ {
+  "palavra": "vida",
+  "t": 41.96,
+  "plano": "E14b",
+  "plano_no_instante": "E14b",
+  "acao": "a ampulheta: DIAS DE VIDA"
+ },
+ {
+  "palavra": "desesperado",
+  "t": 43.38,
+  "plano": "F15",
+  "plano_no_instante": "F15",
+  "acao": "mãos na cabeça, o número pulsando"
+ },
+ {
+  "palavra": "trânsito",
+  "t": 45.44,
+  "plano": "F16",
+  "plano_no_instante": "F16",
+  "acao": "recua da calçada; alerta"
+ },
+ {
+  "palavra": "besteiras",
+  "t": 46.68,
+  "plano": "F17",
+  "plano_no_instante": "F17",
+  "acao": "hambúrguer riscado, salada"
+ },
+ {
+  "palavra": "exercícios",
+  "t": 47.82,
+  "plano": "F18",
+  "plano_no_instante": "F18",
+  "acao": "correndo na calçada"
+ },
+ {
+  "palavra": "emprego",
+  "t": 49.92,
+  "plano": "F19",
+  "plano_no_instante": "F19",
+  "acao": "sai do escritório com a caixa"
+ },
+ {
+  "palavra": "segundo",
+  "t": 51.3,
+  "plano": "F20",
+  "plano_no_instante": "F20",
+  "acao": "braços abertos; o relógio dos segundos"
+ },
+ {
+  "palavra": "problema",
+  "t": 52.96,
+  "plano": "G21",
+  "plano_no_instante": "G21",
+  "acao": "olhando o número no sofá; sem cor"
+ },
+ {
+  "palavra": "dias",
+  "t": 55.26,
+  "plano": "G22",
+  "plano_no_instante": "G22",
+  "acao": "o calendário riscado"
+ },
+ {
+  "palavra": "dormir",
+  "t": 57.88,
+  "plano": "G23",
+  "plano_no_instante": "G23",
+  "acao": "acordado à noite; 03:17"
+ },
+ {
+  "palavra": "filme",
+  "t": 60.16,
+  "plano": "G24",
+  "plano_no_instante": "G24",
+  "acao": "a TV com o filme; a cabeça sobe para o número"
+ },
+ {
+  "palavra": "número",
+  "t": 61.2,
+  "plano": "G24b",
+  "plano_no_instante": "G24b",
+  "acao": "os olhos sobem para o número"
+ },
+ {
+  "palavra": "senhor",
+  "t": 63.52,
+  "plano": "H26",
+  "plano_no_instante": "H26",
+  "acao": "o senhor no banco"
+ },
+ {
+  "palavra": "3",
+  "t": 64.59,
+  "plano": "H26",
+  "plano_no_instante": "H26s1",
+  "acao": "o número 3"
+ },
+ {
+  "palavra": "sorrindo",
+  "t": 68.38,
+  "plano": "H27",
+  "plano_no_instante": "H27s1",
+  "acao": "o senhor sorri; o sol"
+ },
+ {
+  "palavra": "morrer",
+  "t": 73.32,
+  "plano": "H28",
+  "plano_no_instante": "H28s2",
+  "acao": "o Lucas pergunta, aflito"
+ },
+ {
+  "palavra": "esperando",
+  "t": 77.3,
+  "plano": "I29",
+  "plano_no_instante": "I29s2",
+  "acao": "DEPOIS, AMANHÃ, UM DIA voando"
+ },
+ {
+  "palavra": "desperdiçando",
+  "t": 81.82,
+  "plano": "I30",
+  "plano_no_instante": "I30s1",
+  "acao": "olha as mãos; a ampulheta"
+ },
+ {
+  "palavra": "pensar",
+  "t": 84.98,
+  "plano": "I31",
+  "plano_no_instante": "I31s1",
+  "acao": "o Lucas pensativo"
+ },
+ {
+  "palavra": "celular",
+  "t": 87.58,
+  "plano": "J32",
+  "plano_no_instante": "J32s1",
+  "acao": "a tela do celular apaga"
+ },
+ {
+  "palavra": "família",
+  "t": 88.96,
+  "plano": "J33",
+  "plano_no_instante": "J33",
+  "acao": "o abraço na mãe e no pai"
+ },
+ {
+  "palavra": "desculpas",
+  "t": 89.98,
+  "plano": "J34",
+  "plano_no_instante": "J34",
+  "acao": "a mão no peito, falando"
+ },
+ {
+  "palavra": "jantar",
+  "t": 93.36,
+  "plano": "J35",
+  "plano_no_instante": "J35s1",
+  "acao": "a família rindo à mesa"
+ },
+ {
+  "palavra": "relógio",
+  "t": 94.74,
+  "plano": "J35",
+  "plano_no_instante": "J35s1",
+  "acao": "o número quase sumindo"
+ },
+ {
+  "palavra": "diferente",
+  "t": 97.18,
+  "plano": "K36",
+  "plano_no_instante": "K36s1",
+  "acao": "acorda sorrindo, com sol"
+ },
+ {
+  "palavra": "cabeça",
+  "t": 99.58,
+  "plano": "K37",
+  "plano_no_instante": "K37s1",
+  "acao": "olha para cima no espelho"
+ },
+ {
+  "palavra": "desaparecido",
+  "t": 102.07,
+  "plano": "K38",
+  "plano_no_instante": "K38s1",
+  "acao": "o número se desfaz em partículas"
+ },
+ {
+  "palavra": "espelho",
+  "t": 105.53,
+  "plano": "K39",
+  "plano_no_instante": "K39s1",
+  "acao": "o espelho embaça"
+ },
+ {
+  "palavra": "soube",
+  "t": 107.33,
+  "plano": "K39",
+  "plano_no_instante": "K39s2",
+  "acao": "VOCÊ NUNCA SOUBE"
+ },
+ {
+  "palavra": "viver",
+  "t": 110.49,
+  "plano": "K40",
+  "plano_no_instante": "K40s1",
+  "acao": "A VIVER CADA UM DELES"
+ },
+ {
+  "palavra": "você",
+  "t": 112.68,
+  "plano": "L41",
+  "plano_no_instante": "L41",
+  "acao": "a mão aberta para quem assiste"
+ },
+ {
+  "palavra": "saber",
+  "t": 116.88,
+  "plano": "L42",
+  "plano_no_instante": "L42",
+  "acao": "o seu número ????? e SIM / NÃO"
+ },
+ {
+  "palavra": "comenta",
+  "t": 117.6,
+  "plano": "L43",
+  "plano_no_instante": "L43",
+  "acao": "acenando; balão e SEGUIR"
+ }
+]
