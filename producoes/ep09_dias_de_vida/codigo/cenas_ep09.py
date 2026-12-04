@@ -450,7 +450,7 @@ def _pia(tl, rosto_refl, molha=None):
     if molha is not None:      # lava o rosto: debruça na pia e volta
         trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(LP, v, t, tronco=-18 * (1 - suave(min(1.0, max(0.0, (tl_ - molha) / 0.4)))),
                                                                  cabeca=-10 * (1 - suave(min(1.0, max(0.0, (tl_ - molha) / 0.4)))),
-                                                                 braco_d=-10, antebraco_d=-30, braco_e=10, antebraco_e=30), ease=0.2)
+                                                                 braco_d=10, antebraco_d=22, braco_e=-10, antebraco_e=-22), ease=0.2)   # de costas o sinal dos braços inverte
     return trj
 
 
@@ -469,7 +469,7 @@ def C07(tl, d):   # "e percebeu algo estranho.": lava o rosto; levanta a cabeça
 def C08(tl, d):   # "Um número vermelho flutuava sobre sua cabeça.": no espelho, o número aparece sobre a cabeça do reflexo; o susto
     Pc = placa("BAN_a"); tn = wl("C08", "número"); tv = wl("C08", "vermelho")
     trj = tr(LP, Pc, PIA, "costas", 1, None)
-    trj.faz(tipo="funcao", t0=tv, fn=lambda v, t, tl_: pose(LP, v, t, braco_d=-25, antebraco_d=-30, braco_e=25, antebraco_e=30, raiz=[0.0, 0.04], tronco=4), ease=0.12)
+    trj.faz(tipo="funcao", t0=tv, fn=lambda v, t, tl_: pose(LP, v, t, braco_d=25, antebraco_d=25, braco_e=-25, antebraco_e=-25, raiz=[0.0, 0.04], tronco=4), ease=0.12)
     st = ator(trj, tl)
     est = dict(placa="BAN_a", cam=cam(Pc, (-0.05, 1.3, 1.75), tl, d, 1.6, 1.85, curva=saida), atores=[st], hora="manha", tremida=(tv, tv + 0.2), tremida_forca=0.4)
     return reflexo(est, st, rosto="curioso" if tl < tv else "surpresa", num=N0, tl=tl, num_k=min(1.0, max(0.0, (tl - tn) / 0.35)),
@@ -500,7 +500,7 @@ def D10(tl, d):   # "No começo, achou que estava ficando maluco.": as mãos na 
 def D11(tl, d):   # "Mas então percebeu que o número diminuía toda vez que um segundo passava.": no espelho, a contagem de segundos descendo
     Pc = placa("BAN_a"); td = wl("D11", "diminuía")
     trj = tr(LP, Pc, PIA, "costas", 1, None)
-    trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(LP, v, t, tronco=-8 * suave(min(1.0, tl_ / 0.6)), cabeca=-6, braco_d=-6, braco_e=6), ease=0.3)
+    trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(LP, v, t, tronco=-8 * suave(min(1.0, tl_ / 0.6)), cabeca=-6, braco_d=8, braco_e=-8), ease=0.3)
     st = ator(trj, tl); t = INI["D11"] + tl
     est = dict(placa="BAN_a", cam=cam(Pc, (-0.05, 1.3, 1.9), tl, d, 1.75, 2.1, curva=suave), atores=[st], hora="manha")
     reflexo(est, st, rosto="curioso", num=N0, tl=tl, sub=contagem_lucas(t) if tl > td - 0.3 else None)
