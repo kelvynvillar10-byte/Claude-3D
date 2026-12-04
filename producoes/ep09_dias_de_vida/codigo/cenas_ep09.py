@@ -122,6 +122,9 @@ def luz(est, Pc, t):
         grade["bloom"] = REF["bloom"]; grade["bloom_limiar"] = REF["bloom_limiar"]
         grade["saturacao"] = grade.get("saturacao", 1.0) * REF["saturacao_fator"]
         grade["exposicao"] = grade["exposicao"] + REF["exposicao_extra"] + (REF["abre_escuro"] if h == "noite" else 0.0)
+    if est.get("artificial") is not None:     # sala de jantar: a luminária pendente fica perto da mesa e estoura o amarelo
+        pesos["artificial"] = est["artificial"]
+    grade["exposicao"] = grade["exposicao"] + est.get("exp_extra", 0.0)
     return pesos, grade
 
 
@@ -780,14 +783,14 @@ def _abraco(tl, d, rostos=("emocionado", "emocionado", "emocionado"), fala=None)
 
 def J33(tl, d):   # "abraçou sua família,": abraça a mãe e o pai; corações
     Pc, sts = _abraco(tl, d)
-    est = dict(placa="JAN_c", cam=cam(Pc, C_JC + [0, 0, 1.35], tl, d, 1.25, 1.45), atores=sts, hora="noite")
+    est = dict(placa="JAN_c", cam=cam(Pc, C_JC + [0, 0, 1.35], tl, d, 1.25, 1.45), atores=sts, hora="noite", artificial=(0.32, "#fff0de"), exp_extra=-0.85, dessatura=0.35)
     fx(est, lambda cv, X: G9.coracoes(cv, *X.cabeca(2, 0.0, -0.5), tl, min(1.0, tl / 0.4)))
     return NUM(est, 2, N0 - 50, tl)
 
 
 def J34(tl, d):   # "pediu desculpas por erros antigos": a mão no peito, falando; a mãe se emociona, o pai concorda
     Pc, sts = _abraco(tl, d, rostos=("emocionado", "falando", "sereno"), fala=True)
-    est = dict(placa="JAN_c", cam=cam(Pc, C_JC + [0, 0, 1.5], tl, d, 1.7, 1.9), atores=sts, hora="noite")
+    est = dict(placa="JAN_c", cam=cam(Pc, C_JC + [0, 0, 1.5], tl, d, 1.7, 1.9), atores=sts, hora="noite", artificial=(0.32, "#fff0de"), exp_extra=-0.85, dessatura=0.35)
     return NUM(est, 2, N0 - 50, tl)
 
 
@@ -801,7 +804,7 @@ def J35(tl, d):   # "e finalmente aproveitou um jantar sem olhar para o relógio
                                                                                                       cabeca=-4 * max(0.0, math.sin(tl_ * 2.5 + f_))), v, 0.8, ante=-105.0)))(P, fase), ease=0.25)
         trj.rosto(0.0, ros).rosto(0.9 + fase * 0.3, "grito_feliz").rosto(1.6 + fase * 0.3, "sorriso")
         sts.append(ator(trj, tl))
-    est = dict(placa="JAN_a", cam=cam(Pc, (0.0, 0.8, 1.15), tl, d, 1.05, 1.2), atores=sts, hora="noite")
+    est = dict(placa="JAN_a", cam=cam(Pc, (0.0, 0.8, 1.15), tl, d, 1.05, 1.2), atores=sts, hora="noite", artificial=(0.32, "#fff0de"), exp_extra=-0.85, dessatura=0.35)
     fx(est, lambda cv, X: GF.brilhos(cv, OW / 2, OH * 0.4, 420, tl, n=14))
     return NUM(est, 1, N0 - 50, tl, alfa=max(0.25, 1 - 0.75 * suave(min(1.0, tl / d))))
 
