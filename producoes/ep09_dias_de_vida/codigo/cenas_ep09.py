@@ -201,7 +201,7 @@ R_C1 = V((-0.70, 0.72, 0.0)) / np.linalg.norm((-0.70, 0.72))
 C_C1 = V((0.55, 0.2, 0.0))
 ESPELHO = [(-0.32, 1.386, 2.0), (0.32, 1.386, 2.0), (0.32, 1.386, 1.2), (-0.32, 1.386, 1.2)]; Y_ESP = 1.386
 PIA = (-0.1, 0.6, 0.0)                 # Lucas diante da pia (BAN_a, de costas para a câmera)
-CAMA = (1.0, 0.85, 0.55)               # Lucas deitado (pelve), cabeça para a cabeceira (y 1,85)
+CAMA = (1.0, 0.85, 0.43)               # Lucas deitado (pelve), cabeça para a cabeceira (y 1,85)
 BEIRA = (0.38, 0.65, 0.0)              # Lucas sentado na beira da cama (pés no chão)
 BANCO_SE = (-5.12, 13.0, 0.15); BANCO_LU = (-5.12, 13.75, 0.15)     # sentados no banco (pés na calçada)
 MESA = {"mae": (-0.55, 0.80, 0.0), "lucas": (0.0, 0.80, 0.0), "pai": (0.55, 0.80, 0.0)}
@@ -376,7 +376,7 @@ def A01(tl, d):   # "E se amanhã, ao acordar,": o Lucas dormindo; amanhece; abr
                                                              tronco=1.5 * math.sin(tl_ * 2.2)), ease=0.05)
     trj.rosto(0.0, "dormindo").rosto(ta + 0.1, "sonolento").rosto(ta + 0.7, "curioso", (0.0, -0.6))
     st = deitar(ator(trj, tl), -90)
-    est = dict(placa="QUA_a", cam=cam(Pc, (1.0, 1.25, 0.75), tl, d, 1.25, 1.55, curva=suave), atores=[st], hora="manha")
+    est = dict(placa="QUA_a", cam=cam(Pc, (1.0, 1.32, 0.7), tl, d, 1.15, 1.4, curva=suave), atores=[st], hora="manha")
     if tl < ta:
         fx(est, lambda cv, X: G8.zzz(cv, *X.cabeca(0, 0.3, -0.4), tl))
     return est
@@ -419,7 +419,7 @@ def C05(tl, d):   # "Era uma manhã normal quando Lucas acordou": manhã, o sol 
                                                              coxa_d=-8, canela_d=12, tronco=1.5 * math.sin(tl_ * 2.2)), ease=0.05)
     trj.rosto(0.0, "dormindo").rosto(ta, "sonolento").rosto(ta + 0.5, "neutro")
     st = deitar(ator(trj, tl), -90)
-    est = dict(placa="QUA_a", cam=cam(Pc, (1.0, 0.9, 0.85), tl, d, 1.05, 1.15), atores=[st], hora="manha")
+    est = dict(placa="QUA_a", cam=cam(Pc, (1.0, 1.25, 0.72), tl, d, 1.0, 1.1), atores=[st], hora="manha")
     fx(est, lambda cv, X: GF.relogio_digital(cv, "07:00", OW * 0.74, OH * 0.2, k=tl / 0.3, tam=100))
     if tl < ta:
         fx(est, lambda cv, X: G8.zzz(cv, *X.cabeca(0, 0.3, -0.4), tl))
@@ -643,7 +643,7 @@ def G23(tl, d):   # "Não conseguia mais dormir tranquilo.": à noite, deitado d
                                                              cabeca=6 * math.sin(tl_ * 1.6)), ease=0.05)
     trj.rosto(0.0, "preocupado", (0.3, -0.5)).rosto(1.0, "aflito", (-0.3, -0.5))
     st = deitar(ator(trj, tl), -90)
-    est = dict(placa="QUA_a", cam=cam(Pc, (1.0, 1.25, 0.85), tl, d, 1.5, 1.7), atores=[st], hora="noite", luz_vermelha=0.8)
+    est = dict(placa="QUA_a", cam=cam(Pc, (1.0, 1.4, 0.75), tl, d, 1.35, 1.5), atores=[st], hora="noite", luz_vermelha=0.8)
     fx(est, lambda cv, X: GF.relogio_digital(cv, "03:17", OW * 0.74, OH * 0.2, k=tl / 0.3, tam=100))
     return NUM(est, 0, N0 - 30, tl, dy=-0.9)
 
@@ -808,7 +808,7 @@ def K36(tl, d):   # "Na manhã seguinte, acordou diferente.": manhã; acorda sor
                                                              coxa_d=-8, canela_d=12), ease=0.05)
     trj.rosto(0.0, "dormindo").rosto(ta, "sereno").rosto(ta + 0.6, "sorriso")
     st = deitar(ator(trj, tl), -90)
-    est = dict(placa="QUA_a", cam=cam(Pc, (1.0, 0.9, 0.85), tl, d, 1.1, 1.3, curva=suave), atores=[st], hora="manha")
+    est = dict(placa="QUA_a", cam=cam(Pc, (1.0, 1.25, 0.72), tl, d, 1.0, 1.2, curva=suave), atores=[st], hora="manha")
     fx(est, lambda cv, X: G9.raios_sol(cv, *X.cabeca(0)[:2], X.cabeca(0)[2], tl, 0.7))
     return est
 
