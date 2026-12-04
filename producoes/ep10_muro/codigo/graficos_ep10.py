@@ -336,3 +336,39 @@ if __name__ == "__main__":
     ims.append(GF.snap(s))
     for i, im in enumerate(ims):
         cv2.imwrite(str(out / f"g{i}.png"), cv2.cvtColor(im, cv2.COLOR_RGB2BGR))
+
+
+# ---------------------------------------------------------------- escalada (EP10 v2): furos e lascas da cenoura cravada
+def furo(cv, x, y, r, achata=1.0, semente=0, k=1.0):
+    """O buraco que a ponta da cenoura abre no concreto: miolo escuro, borda lascada clara e rachaduras curtas.
+    r = raio (px); achata < 1 = parede vista de lado (o furo fica estreito na horizontal)."""
+    if k <= 0 or r < 0.8:
+        return
+    rng = np.random.default_rng(semente)
+    cv.save(); cv.translate(x, y); cv.scale(achata, 1.0)
+    for i in range(4):                                     # rachaduras
+        a = rng.uniform(0, 2 * math.pi); L = r * rng.uniform(1.6, 2.8)
+        p = skia.Path(); p.moveTo(math.cos(a) * r * 0.6, math.sin(a) * r * 0.6)
+        mx = math.cos(a + rng.uniform(-0.4, 0.4)) * L * 0.55; my = math.sin(a + rng.uniform(-0.4, 0.4)) * L * 0.55
+        p.lineTo(mx, my); p.lineTo(math.cos(a) * L, math.sin(a) * L)
+        cv.drawPath(p, borda(0xFF5E5850, max(1.0, 0.16 * r), 0.75 * k))
+    cv.drawCircle(0, 0, r * 1.35, pt(0xFFD9D2C4, 0.55 * k))  # concreto esfarelado em volta
+    cv.drawOval(skia.Rect.MakeXYWH(-r, -r * 0.8, 2 * r, 1.6 * r), pt(0xFF2B2622, 0.95 * k))
+    cv.drawOval(skia.Rect.MakeXYWH(-r * 0.55, -r * 0.45, 1.1 * r, 0.9 * r), pt(0xFF120F0D, k))
+    cv.restore()
+
+
+def lascas(cv, x, y, s, idade, semente=0, dirx=0.0):
+    """Lascas de concreto e poeira saindo do furo na hora da cravada (idade em s; some em 0,5 s).
+    s = escala (px por metro aproximado do lugar); dirx = para onde as lascas tendem (−1 esquerda, +1 direita)."""
+    if idade < 0 or idade > 0.5:
+        return
+    rng = np.random.default_rng(semente); k = 1 - idade / 0.5
+    cv.drawCircle(x, y, s * (0.05 + 0.25 * idade), pt(0xFFE6DFD2, 0.45 * k, MaskFilter=_blur(max(1.0, s * 0.04))))
+    for i in range(9):
+        vx = (rng.uniform(-1, 1) + 0.6 * dirx) * s * 0.9; vy = -rng.uniform(0.3, 1.1) * s * 0.9
+        px = x + vx * idade; py = y + vy * idade + 0.5 * 4.0 * s * idade * idade
+        w = s * rng.uniform(0.012, 0.03)
+        cv.save(); cv.translate(px, py); cv.rotate(rng.uniform(0, 360) + 400 * idade)
+        q = skia.Path(); q.moveTo(-w, -w * 0.6); q.lineTo(w * 0.8, -w); q.lineTo(w, w * 0.7); q.lineTo(-w * 0.5, w); q.close()
+        cv.drawPath(q, pt(0xFFB9B1A3 if i % 2 else 0xFF8E867A, k)); cv.restore()

@@ -115,6 +115,8 @@ CAMS = {   # nome: (receita, opções, câmera)
     "POB_buraco": ("bairro", {}, {"pos": [-0.6, 2.0, 0.55], "alvo": [0.9, 9.0, 0.0], "lente_mm": 24}),
     "MUR_porta": ("bairro", {}, {"pos": [-2.6, 20.0, 1.45], "alvo": [PORTA_X, MURO_Y, 1.4], "lente_mm": 22}),
     "MUR_base": ("bairro", {}, {"pos": [-1.6, 17.5, 1.0], "alvo": [-3.2, MURO_Y, 7.5], "lente_mm": 18}),
+    "MUR_esc_baixo": ("bairro", {}, {"pos": [-1.2, MURO_Y - 3.6, 1.05], "alvo": [-3.2, MURO_Y, 1.9], "lente_mm": 24}),       # escalada de perto, 3/4 de trás
+    "MUR_esc_lado": ("bairro", {}, {"pos": [0.5, MURO_Y - 3.0, 9.7], "alvo": [-3.2, MURO_Y - 0.3, 6.4], "lente_mm": 24}),        # escalada de lado, no alto
     "MUR_topo": ("bairro", {}, {"pos": [-2.0, 22.4, TZ + 2.3], "alvo": [-3.0, 44.0, 6.0], "lente_mm": 20}),
     "MUR_alem": ("bairro", {}, {"pos": [-3.0, MURO_Y + 0.7, TZ + 1.65], "alvo": [-1.0, 58.0, 1.5], "lente_mm": 22}),
     "MUR_frente": ("bairro", {}, {"pos": [-1.2, MURO_Y + 6.0, TZ + 1.0], "alvo": [-3.0, MURO_Y + 0.7, TZ + 0.9], "lente_mm": 26}),

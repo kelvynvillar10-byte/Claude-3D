@@ -64,6 +64,15 @@ def sfx(tipo, d=0.0):
             if m > 0:
                 tt = np.arange(m) / SR; x[i:i + m] += (bp(ruido(m), 900, 4000) + 0.5 * np.sin(2 * np.pi * 320 * tt)) * np.exp(-tt / 0.015)
         return x * db(-28)
+    if tipo == "cravada":         # a ponta da cenoura entrando no concreto: estalo seco + baque grave + lascas caindo
+        n = int(0.45 * SR); t = np.arange(n) / SR; x = np.zeros(n)
+        x += bp(ruido(n), 700, 5000) * np.exp(-t / 0.018) * 1.0
+        x += 0.7 * np.sin(2 * np.pi * (140 - 60 * t) * t) * np.exp(-t / 0.05)
+        for k in range(5):
+            i = int((0.06 + 0.05 * k) * SR); m = min(n - i, int(0.02 * SR))
+            if m > 0:
+                x[i:i + m] += 0.25 * bp(ruido(m), 2500, 8000) * env(m, 0.001, 0.012)
+        return x * db(-24)
     if tipo == "degraus":         # passos na escada de metal dourado (leve ressonância)
         n = int(d * SR); x = np.zeros(n); f = 1.9
         for k in range(int(d * f)):
@@ -105,7 +114,7 @@ def eventos():
          (w("sebastião", 24.82)["ini"], "pop", 0.2), (I["F12"], "passos", 1.8), (w("porta", 28.29)["ini"] - 0.25, "rangido", 0),
          (w("desaparecia", 28.94)["ini"] + 0.9, "porta", 0), (w("horas", 29.8)["ini"] - 0.1, "tique_rapido", 1.2),
          (I["G13"] + 0.6, "suspiro", 0), (w("decidiu", 34.0)["ini"], "impacto_grave", 0), (w("cenouras", 37.5)["ini"], "pop", 0.2),
-         (I["H16"] + 0.05, "raspar", I["H17"] - I["H16"] - 0.1), (I["H16"] + 0.85, "brilho", 0), (I["H17"] + 0.25, "toc", I["H19"] - I["H17"] - 0.3),
+         (I["H16"] + 0.05, "raspar", I["H17"] - I["H16"] - 0.1), (I["H16"] + 0.85, "brilho", 0), 
          (I["H19"] + 0.55, "boing", 0), (I["H19"] + 0.9, "ding", 0), (I["I21"] + 0.3, "pop", 0.2),
          (w("rica", 50.98)["ini"], "erro", 0), (w("mansões", 51.72)["ini"], "erro", 0), (w("carros", 52.68)["ini"], "erro", 0),
          (w("igual", 55.44)["ini"] - 0.1, "ding", 0), (I["J24"], "vassoura", I["K25"] - I["J24"]), (w("percebeu", 64.5)["ini"] + 0.2, "brilho", 0),
@@ -114,6 +123,13 @@ def eventos():
          (w("ouro", 82.92)["ini"], "brilho", 0), (I["M33"], "passos", I["N34"] - I["M33"]), (I["N34"], "passos", 1.2),
          (I["N34"] + 1.0, "coracao", PAUSA - I["N34"] - 1.0), (w("perplexo", 90.98)["ini"], "impacto_grave", 0),
          (CONVITE + 0.3, "pop", 0.2), (w("quem", 99.61)["ini"] + 0.3, "ding", 0), (I["FIM"] + 0.1, "brilho", 0)]
+    # v2 (pedido do diretor): uma cravada a cada golpe da cenoura, nos mesmos tempos do cenas_ep10 (Escalada de H17 e H18)
+    t, f = w("começou", 39.56)["ini"] + 0.02, I["H18"]
+    while t < f - 0.05:
+        E.append((t, "cravada", 0)); t += 0.56
+    t, f = I["H18"] + 0.12, I["H19"]
+    while t < f - 0.05:
+        E.append((t, "cravada", 0)); t += 0.46
     return E
 
 

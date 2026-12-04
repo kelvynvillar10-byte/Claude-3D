@@ -204,6 +204,70 @@ def escalar(P, freq=1.1, forca=1.0):
     return f
 
 
+class Escalada:
+    """Escalada com as cenouras cravadas (EP10 v2, pedido do diretor: "cavando as cenouras na parede, dando impressão
+    de escalada mesmo"). Pose a pose: uma cenoura CRAVA no alto (a mão fica presa onde ela entrou), o corpo sobe
+    puxando (a mão presa desce em relação ao corpo), a outra mão arranca a sua cenoura, sobe e crava mais alto.
+    t0 = 1ª cravada (mão d); h = intervalo entre cravadas; passo = quanto o corpo sobe por cravada (m).
+    Mãos em H no referencial do corpo (y para baixo, origem nos pés); o corpo sobe dz(t) metros."""
+
+    def __init__(self, P, vista, t0, h, passo=0.27, alto=0.62, frente=0.8, lat=0.42):
+        self.P, self.v, self.t0, self.h, self.passo = P, vista, t0, h, passo
+        self.u = AE.altura(P) / P.altura_H
+        self.R = P.altura_H + alto; self.frente = frente; self.lat = lat
+
+    def _kf(self, t):
+        x = (t - self.t0) / self.h; k = math.floor(x); return k, x - k
+
+    def dz_bruto(self, t):
+        k, f = self._kf(t); return self.passo * (k + suave((f - 0.05) / 0.55))
+
+    def dz(self, t):
+        return max(0.0, self.dz_bruto(t))
+
+    @staticmethod
+    def lado(k):
+        return "d" if k % 2 == 0 else "e"
+
+    def mao(self, t, lado):
+        """(altura local da mão em H, cravada?, evento j, progresso da subida da mão 0..1)."""
+        k, f = self._kf(t); j = k if self.lado(k) == lado else k - 1
+        tj = self.t0 + j * self.h; rel = 0.1 * self.h; zj = self.dz_bruto(tj)
+        if t < tj + self.h + rel:
+            return self.R - (self.dz_bruto(t) - zj) / self.u, True, j, 1.0
+        t1, t2 = tj + self.h + rel, tj + 2 * self.h; p = cl((t - t1) / (t2 - t1))
+        y1 = self.R - (self.dz_bruto(t1) - zj) / self.u
+        return y1 + (self.R - y1) * suave(p), False, j, p
+
+    def cravadas(self, t, desde=0):
+        """Eventos já acontecidos: (j, tj, lado, dz do corpo no instante)."""
+        k, _ = self._kf(t)
+        return [(j, self.t0 + j * self.h, self.lado(j), self.dz(self.t0 + j * self.h)) for j in range(desde, k + 1)]
+
+    def pose(self, t, rosto_base=None):
+        P, v = self.P, self.v; p = pose(P, v, t); G = P.G
+        info = {}
+        for l in "de":
+            y, crav, j, pr = self.mao(t, l)
+            if v == "perfil":
+                x = self.frente - (0.0 if crav else 0.38 * math.sin(math.pi * pr))
+            else:
+                x = -G.lado_tela(v, l) * (self.lat + (0.0 if crav else 0.12 * math.sin(math.pi * pr)))
+            G.ik_braco(p, v, l, (x, -y), cotovelo=None)
+            p[f"dedos_{l}"] = G.mao("punho"); info[l] = (crav, pr)
+        k, f = self._kf(t); lk = self.lado(k) if t >= self.t0 - 0.05 else "e"
+        sob = math.sin(math.pi * cl(f / 0.75)) if t >= self.t0 else 0.0      # o joelho do lado que cravou sobe e empurra
+        for l in "de":
+            a = sob if l == lk else 0.0
+            if v == "perfil":
+                p[f"coxa_{l}"] = -58 * a - 4; p[f"canela_{l}"] = 78 * a + 6
+            else:
+                s_ = 1 if l == "d" else -1
+                p[f"coxa_{l}"] = -s_ * 16 * a; p[f"canela_{l}"] = s_ * 26 * a
+        p["_cenouras"] = info
+        return p
+
+
 def acena(P, alto=1.0, base=None):
     return lambda v, t, tl_: pose(P, v, t, base=base, braco_d=135 * alto + 15 * math.sin(tl_ * 9), antebraco_d=25, dedos_d=P.G.mao("aberta"))
 
@@ -380,22 +444,60 @@ def H16(tl, d):   # "afiou as pontas": as cenouras sendo apontadas na tábua
     return dict(insert=lambda t: G10.insert_afiar(t, cl(tl / max(0.5, d - 0.15))))
 
 
-def H17(tl, d):   # "e começou a escalar o muro.": de costas, cravando as cenouras na parede, sobe
-    Pc = placa("MUR_base")
-    trj = tr(DU, Pc, (-3.2, MY - 0.28, 0.45), "costas", 1, "determinado")
-    trj.faz(tipo="funcao", t0=0.0, fn=escalar(DU, 1.2), ease=0.2)
-    st = ator(trj, tl, item=("cenouras", 1.0)); st["sem_sombra"] = True
-    st["pos"] = V(st["pos"], float) + [0, 0, 0.75 * max(0.0, tl - 0.25) + 0.05 * math.sin(2 * math.pi * 1.2 * tl)]
-    return dict(placa="MUR_base", cam=cam(Pc, lambda s: V((-3.2, MY, 1.6 + 0.5 * s)), tl, d, 1.25, 1.32), atores=[st], hora="manha", apoios=[("muro", MY, 0.0, False)])
+def _escalada_cena(est, E, st, x0, z0, tl, desde, pelo_menos=-99):
+    """Furos (os que ficaram para trás e os novos), lascas e tremida a cada cravada; st = estado do ator na parede."""
+    P = E.P; u = E.u; yw = MY - 0.004; v = E.v
+
+    def ponto(j, lado):
+        tj = E.t0 + j * E.h; zf = z0 + E.dz_bruto(tj)
+        if v == "perfil":
+            return V((x0, yw, zf + (E.R + 0.18) * u))
+        lx = -P.G.lado_tela(v, lado) * E.lat
+        return V((x0 + lx * u, yw, zf + (E.R + 0.34) * u))
+    evs = [(j, E.t0 + j * E.h, E.lado(j)) for j in range(max(desde, pelo_menos), E._kf(tl)[0] + 1)]
+    evs = [e for e in evs if z0 + E.dz_bruto(e[1]) >= z0 - 6.0 and (z0 + E.dz_bruto(e[1]) + E.R * u) > 0.6]
+
+    def furos(cv, X):
+        for j, tj, l in evs:
+            x, y = X.tela(ponto(j, l)); _, y2 = X.tela(ponto(j, l) + V((0, 0, 0.1)))
+            r = max(1.5, abs(y - y2) * 0.45)
+            G10.furo(cv, x, y, r, achata=0.45 if v == "perfil" else 0.9, semente=j + 50, k=1.0)
+    obj(est, furos)
+
+    def poeira(cv, X):
+        for j, tj, l in evs:
+            if 0.0 <= tl - tj <= 0.5:
+                x, y = X.tela(ponto(j, l)); _, y2 = X.tela(ponto(j, l) + V((0, 0, 1.0)))
+                G10.lascas(cv, x, y, abs(y - y2), tl - tj, semente=j + 7, dirx=-0.8 if v == "perfil" else (-1 if l == "e" else 1) * 0.5)
+    fx(est, poeira)
+    ult = [tj for j, tj, l in evs if j >= desde and tj <= tl]
+    if ult and tl - ult[-1] <= 0.11:
+        est["tremida"] = (ult[-1], ult[-1] + 0.11); est["tremida_forca"] = 0.22
+    est["cravadas"] = [round(tj, 3) for j, tj, l in evs if j >= desde]
+    return est
 
 
-def H18(tl, d):   # "Depois de muito esforço, finalmente": mais alto, suado; o tempo acelera
-    Pc = placa("MUR_base"); z0 = 6.0
-    trj = tr(DU, Pc, (-3.2, MY - 0.28, z0), "costas", 1, "exausto")
-    trj.faz(tipo="funcao", t0=0.0, fn=escalar(DU, 1.8), ease=0.2)
-    st = ator(trj, tl, item=("cenouras", 1.0)); st["sem_sombra"] = True
-    zz = z0 + 2.4 * tl; st["pos"] = V(st["pos"], float) + [0, 0, 2.4 * tl]
-    est = dict(placa="MUR_base", cam=cam(Pc, lambda s: V((-3.2, MY, z0 + 2.4 * s + 0.9)), tl, d, 1.3, 1.45), atores=[st], hora="manha", apoios=[("muro", MY, 0.0, False)])
+def H17(tl, d):   # "e começou a escalar o muro.": de perto, de costas: crava uma cenoura, puxa o corpo, crava a outra
+    Pc = placa("MUR_esc_baixo"); x0, z0 = -3.2, 0.15
+    E = Escalada(DU, "costas", t0=wl("H17", "começou") + 0.02, h=0.56)
+    trj = tr(DU, Pc, (x0, MY - 0.30, z0), "costas", 1, "determinado")
+    st = ator(trj, tl, item=("cenouras", 1.0)); st["pose"] = E.pose(tl); st["sem_sombra"] = E.dz(tl) > 0.05
+    st["pos"] = V((x0, MY - 0.30, z0 + E.dz(tl)))
+    est = dict(placa="MUR_esc_baixo", cam=cam(Pc, lambda s_: V((x0, MY - 0.3, z0 + 1.45 + 0.8 * E.dz(s_))), tl, d, 1.12, 1.22, atraso=0.15),
+               atores=[st], hora="manha", apoios=[("muro", MY, 0.0, False)])
+    return _escalada_cena(est, E, st, x0, z0, tl, desde=0, pelo_menos=-1)
+
+
+def H18(tl, d):   # "Depois de muito esforço, finalmente": de lado, lá no alto (a rua embaixo); suado, crava e puxa sem parar
+    Pc = placa("MUR_esc_lado"); x0, z0 = -3.2, 6.3
+    E = Escalada(DU, "perfil", t0=0.12, h=0.46)
+    trj = tr(DU, Pc, (x0, MY - 0.33, z0), "perfil", 1, "exausto")
+    trj.rosto(0.0, "exausto", (0.3, -0.6)).rosto(wl("H18", "esforço"), "determinado", (0.4, -0.8))
+    st = ator(trj, tl, item=("cenouras", 1.0)); st["pose"] = E.pose(tl); st["sem_sombra"] = True
+    st["pos"] = V((x0, MY - 0.33, z0 + E.dz(tl)))
+    est = dict(placa="MUR_esc_lado", cam=cam(Pc, lambda s_: V((x0, MY - 0.3, z0 + 1.1 + E.dz(s_))), tl, d, 1.15, 1.28, atraso=0.15),
+               atores=[st], hora="manha", apoios=[("muro", MY, 0.0, False)])
+    _escalada_cena(est, E, st, x0, z0, tl, desde=0, pelo_menos=-14)
     return fx(est, lambda cv, X: G10.suor(cv, *X.cabeca(0), tl))
 
 
@@ -711,8 +813,8 @@ MAPA = [("cidade", "A01", "o bairro visto do alto"), ("muro", "A02", "a câmera 
         ("ninguém", "D09", "a placa de proibido carimba o muro"), ("autorização", "E10", "o crachá AUTORIZADO sobre o Sebastião"),
         ("sebastião", "E11", "o Sebastião acena; o nome"), ("porta", "F12", "a porta do muro abre"), ("desaparecia", "F12", "ele some no vão"),
         ("horas", "F12", "o relógio gira depressa"), ("dudu", "G13", "o Dudu cansado; o nome"), ("decidiu", "G13", "punho fechado, decidido"),
-        ("cenouras", "H15", "mostra as duas cenouras"), ("afiou", "H16", "as cenouras sendo apontadas"), ("escalar", "H17", "escala o muro de costas"),
-        ("esforço", "H18", "mais alto, suado"), ("topo", "H19", "sobe no alto do muro e comemora"), ("olhou", "I20", "de costas, olha o outro lado"),
+        ("cenouras", "H15", "mostra as duas cenouras"), ("afiou", "H16", "as cenouras sendo apontadas"), ("escalar", "H17", "de perto: crava as cenouras no muro e sobe"),
+        ("esforço", "H18", "de lado, lá no alto: crava e puxa, suado"), ("topo", "H19", "sobe no alto do muro e comemora"), ("olhou", "I20", "de costas, olha o outro lado"),
         ("entender", "I21", "coça a cabeça; interrogações"), ("rica", "J22", "ícone da cidade riscado"), ("mansões", "J22", "ícone da mansão riscado"),
         ("carros", "J22", "ícone do carro riscado"), ("igual", "J23", "tela dividida com o sinal de igual"), ("trabalhando", "J24", "gente varrendo e carregando caixa"),
         ("descer", "K25", "ele se inclina para descer"), ("estranho", "K25", "olha para cima, curioso"), ("escada", "K26", "a escada de ouro e os raios de luz"),
@@ -791,12 +893,21 @@ def _item(cv, st, x, y, u, t):
             for dx, a in ((-0.28, -12), (0.28, 12)) if st["vista"] != "perfil" else ((-0.1 * dr, -8 * dr),):
                 G10.cenoura(cv, px + dx * u, py + 0.15 * u, u, a, ponta, comp=0.42)
             return
+        info = st["pose"].get("_cenouras")
         for lado in "de":
             try:
                 hx, hy = P.G.encaixe_mundo(st["pose"], st["vista"], lado)
             except Exception:
                 continue
-            G10.cenoura(cv, x + hx * u * dr, y + hy * u, u, 0.0, ponta)
+            if info is None:
+                G10.cenoura(cv, x + hx * u * dr, y + hy * u, u, 0.0, ponta); continue
+            crav, pr = info[lado]
+            if st["vista"] == "perfil":       # cravada: a ponta entra na parede à frente (só aparece o pedaço de fora)
+                ang, comp = (62 * dr, 0.56) if crav else ((20 + 25 * (1 - pr)) * dr, 0.8)
+            else:                             # de costas: a ponta entra na parede (escorço: curta); solta, aponta para cima
+                sx_ = 1 if hx * dr > 0 else -1
+                ang, comp = (8 * sx_, 0.5) if crav else (-6 * sx_, 0.8)
+            G10.cenoura(cv, x + hx * u * dr, y + hy * u, u, ang, ponta, comp=comp)
         return
     try:
         hx, hy = P.G.encaixe_mundo(st["pose"], st["vista"], st["item"][1])
