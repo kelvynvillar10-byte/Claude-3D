@@ -106,8 +106,8 @@ def luz(est, Pc, t):
         grade["bloom"] = REF["bloom"]; grade["bloom_limiar"] = REF["bloom_limiar"]
         grade["saturacao"] = grade.get("saturacao", 1.0) * REF["saturacao_fator"]
         grade["exposicao"] = grade["exposicao"] + REF["exposicao_extra"]
-    if h == "ceu":
-        grade["saturacao"] = grade.get("saturacao", 1.0) * 1.12
+    if h == "ceu":   # mármore claro + sol de frente: o bloom do LUZ=ref vira névoa branca → bloom baixo, grade fixa (testada em 04/12)
+        grade.update(bloom=0.2, exposicao=-1.0, saturacao=1.25, luz_quente=ET.GRADE.get("luz_quente", 0.0))
     grade["exposicao"] = grade["exposicao"] + est.get("exp_extra", 0.0)
     return pesos, grade
 
@@ -490,7 +490,7 @@ def K25(tl, d):   # "Mas, quando Dudu estava prestes a descer, percebeu algo mui
 def K26(tl, d):   # "Atrás de algumas nuvens, existia uma escada gigantesca feita de ouro que subia até o céu.": a revelação
     Pc = placa("ESC_revela"); te, to, ts = wl("K26", "escada"), wl("K26", "ouro"), wl("K26", "subia")
     alvo = lambda s: V((-3.2, 44.0, TZ + 9.0 + 9.0 * suave((s - ts + 0.2) / 1.6)))
-    est = dict(placa="ESC_revela", cam=cam(Pc, alvo, tl, d, 1.15, 1.0, curva=suave), hora="manha")
+    est = dict(placa="ESC_revela", cam=cam(Pc, alvo, tl, d, 1.15, 1.0, curva=suave), hora="manha", exp_extra=-0.45)   # nuvens + raios estouravam
 
     def luzes(cv, X):
         x, y = X.tela((ESC["x"], ESC["y"] + 40.0, z_escada(ESC["y"] + 40.0) + 1.0))
@@ -500,11 +500,11 @@ def K26(tl, d):   # "Atrás de algumas nuvens, existia uma escada gigantesca fei
 
 
 def K27(tl, d):   # "Curioso,": na base da escada, ele olha para cima e dá os primeiros passos
-    Pc = placa("ESC_base"); y0 = ESC["y"] - 0.7
-    trj = tr(DU, Pc, (ESC["x"], y0, TZ), "costas", 1, "curioso")
+    Pc = placa("ESC_base"); y0 = ESC["y"] + 1.0   # nos primeiros degraus, na linha da câmera (em x -3 ele sai do quadro)
+    trj = tr(DU, Pc, (-2.15, y0, z_escada(y0)), "costas", 1, "curioso")
     trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(DU, v, t, cabeca=-16, braco_d=10, braco_e=-10), ease=0.3)
     st = ator(trj, tl, item=("cenouras", 1.0))
-    est = dict(placa="ESC_base", cam=cam(Pc, (ESC["x"], ESC["y"] + 2.0, TZ + 1.6), tl, d, 1.1, 1.22), atores=[st], hora="manha")
+    est = dict(placa="ESC_base", cam=cam(Pc, (-2.25, ESC["y"] + 1.5, TZ + 1.4), tl, d, 1.1, 1.22), atores=[st], hora="manha")
     return fx(est, lambda cv, X: G10.brilhos_ouro(cv, *X.tela((ESC["x"], ESC["y"] + 3.0, TZ + 1.8)), 220, tl, 1.0, n=8))
 
 
@@ -514,13 +514,13 @@ def K28(tl, d):   # "ele começou a subir.": de perfil, subindo os degraus de ou
     st["item"] = ("cenouras_cinto", 1.0)
     p = st["pos"]
     return dict(placa="ESC_subida", cam=cam(Pc, lambda s: V((ESC["x"], y0 + 0.5 * s, z_escada(y0 + 0.5 * s) + 1.1)), tl, d, 1.6, 1.7, atraso=0.2),
-                atores=[st], hora="manha")
+                atores=[st], hora="manha", exp_extra=-0.25)
 
 
 def L29(tl, d):   # "Depois de caminhar por muito tempo,": de longe, ele sobe sem parar; o tempo acelera
-    Pc = placa("ESC_lado"); y0 = 38.0
+    Pc = placa("ESC_lado"); y0 = 43.2
     st = subir_escada(DU, Pc, y0, tl, 4.0, "perfil", 1, "exausto")
-    est = dict(placa="ESC_lado", cam=cam(Pc, lambda s: V((ESC["x"], 44.0 + 3.0 * s, TZ + 9.0 + 1.7 * s)), tl, d, 1.0, 1.1), atores=[st], hora="manha")
+    est = dict(placa="ESC_lado", cam=cam(Pc, lambda s: V((ESC["x"], 45.0 + 1.75 * s, z_escada(45.0 + 1.75 * s) + 1.0)), tl, d, 1.0, 1.1), atores=[st], hora="manha", exp_extra=-0.3)
     return fx(est, lambda cv, X: G10.relogio_rapido(cv, OW * 0.78, OH * 0.2, 95, tl * 2, k_(tl, 0.2, 0.3)))
 
 

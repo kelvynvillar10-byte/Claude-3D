@@ -168,8 +168,8 @@ def raios_ouro(cv, cx, cy, t, k=1.0):
         w = 0.05 + 0.03 * ((i * 37) % 5) / 5; L = 1700
         p = skia.Path(); p.moveTo(cx, cy)
         p.lineTo(cx + math.cos(a - w) * L, cy + math.sin(a - w) * L); p.lineTo(cx + math.cos(a + w) * L, cy + math.sin(a + w) * L); p.close()
-        cv.drawPath(p, pt(0xFFFFE6A0, 0.16 * k * (0.7 + 0.3 * math.sin(t * 1.3 + i)), MaskFilter=_blur(18), BlendMode=skia.BlendMode.kScreen))
-    cv.drawCircle(cx, cy, 160 * k, pt(0xFFFFF1C2, 0.45 * k, MaskFilter=_blur(90), BlendMode=skia.BlendMode.kScreen))
+        cv.drawPath(p, pt(0xFFFFE6A0, 0.11 * k * (0.7 + 0.3 * math.sin(t * 1.3 + i)), MaskFilter=_blur(18), BlendMode=skia.BlendMode.kScreen))
+    cv.drawCircle(cx, cy, 160 * k, pt(0xFFFFF1C2, 0.3 * k, MaskFilter=_blur(90), BlendMode=skia.BlendMode.kScreen))
 
 
 def silhueta_sofa(cv, x, y, u, k=1.0, giro=0.0, aro=0.0):
