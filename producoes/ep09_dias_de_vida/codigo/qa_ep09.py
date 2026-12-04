@@ -106,9 +106,10 @@ def main(video):
     mapa = json.loads((P / "saida" / "mapa_fala_imagem.json").read_text()); erros = []
     for m in mapa:
         pal = next((w for w in CE.PAL if abs(w["ini"] - m["t"]) < 0.02 and w["w"].strip(",.?!").lower() == m["palavra"].lower()), None)
-        if pal is None or m["plano_no_instante"] != m["plano"]:
+        mesmo = m["plano_no_instante"] is not None and re.fullmatch(re.escape(m["plano"]) + r"(s\d+)?", m["plano_no_instante"])   # o sub-corte de câmera (ID+"s"+n) continua a mesma ação
+        if pal is None or not mesmo:
             erros.append(f"{m['palavra']}@{m['t']} (plano {m['plano_no_instante']} ≠ {m['plano']})")
-    ok("mapa_fala_imagem", not erros, f"{len(mapa)} palavras-chave, cada uma com a ação no plano certo no instante em que é dita" if not erros else "; ".join(erros))
+    ok("mapa_fala_imagem", not erros, f"{len(mapa)} palavras-chave, cada uma com a ação no plano certo (ou no sub-corte de câmera dele) no instante em que é dita" if not erros else "; ".join(erros))
     inv = n = 0
     for k in range(N):
         for st in CE.estado(k).get("atores", []):

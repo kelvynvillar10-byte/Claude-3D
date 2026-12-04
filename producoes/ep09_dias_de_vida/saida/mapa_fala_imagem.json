@@ -64,14 +64,14 @@
  },
  {
   "palavra": "27",
-  "t": 22.08,
+  "t": 20.3,
   "plano": "C09",
-  "plano_no_instante": "C09s1",
+  "plano_no_instante": "C09",
   "acao": "27. entra"
  },
  {
   "palavra": "394",
-  "t": 22.6,
+  "t": 21.45,
   "plano": "C09",
   "plano_no_instante": "C09s1",
   "acao": ".394 completa o número"

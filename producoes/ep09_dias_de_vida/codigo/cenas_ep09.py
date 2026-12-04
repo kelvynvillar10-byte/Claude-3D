@@ -944,7 +944,7 @@ def _planos():
     # Subcortes de câmera (mesma ação, outro enquadramento) na palavra: o ritmo das referências (mediana ~1,7 s).
     # (pai, palavra, tempo aprox., zoom relativo, deslocamento do quadro)
     SUB = [("A02", "quantos", 3.83, 1.25, (0.0, 0.0)), ("B04", "coisa", 9.25, 1.1, (0.0, 0.0)),
-           ("C08", "flutuava", 18.22, 1.18, (0.0, 0.02)), ("C09", "27", 22.08, 1.2, (0.0, 0.0)),
+           ("C08", "flutuava", 18.22, 1.18, (0.0, 0.02)), ("C09", "394", 21.45, 1.2, (0.0, 0.0)),
            ("D10", "estava", 24.82, 1.2, (0.0, 0.0)), ("D11", "número", 27.38, 1.18, (0.0, 0.0)),
            ("E14", "exatamente", 38.66, 1.2, (0.0, 0.0)), ("H26", "3", 64.59, 1.25, (0.0, 0.03)),
            ("H27", "ele", 67.87, 1.2, (0.0, 0.0)), ("H28", "como", 70.71, 0.86, (0.0, 0.0)), ("H28", "sabendo", 72.72, 0.95, (0.0, 0.0)),
