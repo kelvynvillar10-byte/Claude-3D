@@ -1,0 +1,198 @@
+{
+ "nome": "ep09_jantar",
+ "descricao": "EP09: sala de jantar da família à noite: mesa posta com toalha, 4 cadeiras, travessas, pendente quente sobre a mesa, relógio de parede (sem números), estante, quadro e luminária de pé.",
+ "semente": 95,
+ "saida": {
+  "largura": 1080,
+  "altura": 1920,
+  "overscan": 0.25,
+  "amostras": 64,
+  "amostras_por_camada": {
+   "ceu": 2,
+   "longe": 32,
+   "meio": 40,
+   "perto": 32
+  }
+ },
+ "camera": {
+  "pos": [
+   0.15,
+   -1.5,
+   1.45
+  ],
+  "alvo": [
+   0.0,
+   0.8,
+   0.95
+  ],
+  "lente_mm": 22
+ },
+ "luz": {
+  "preset": "tarde_sala"
+ },
+ "camadas": [
+  "ceu",
+  "longe",
+  "meio",
+  "perto"
+ ],
+ "ancoras": {
+  "relogio": [
+   1.3,
+   1.95,
+   1.9
+  ]
+ },
+ "textos_permitidos": [],
+ "componentes": [
+  {
+   "tipo": "camera_macro",
+   "camada": "meio",
+   "params": {
+    "clip_inicio_m": 0.02
+   }
+  },
+  {
+   "tipo": "quarto",
+   "camada": "longe",
+   "params": {
+    "x0": -2.2,
+    "x1": 2.2,
+    "y0": -2.0,
+    "y1": 2.0,
+    "pe_direito": 2.7,
+    "janela_x": [
+     -0.9,
+     0.9
+    ],
+    "janela_z": [
+     0.95,
+     2.3
+    ],
+    "cor_parede": "#ecd9bf",
+    "tons_piso": [
+     "#8d5f3c",
+     "#7d5233",
+     "#9b6a44"
+    ],
+    "cor_cortina": "#c9a27a",
+    "janela_w": 160
+   }
+  },
+  {
+   "tipo": "tapete",
+   "camada": "perto",
+   "params": {
+    "x0": -1.4,
+    "y0": -0.3,
+    "x1": 1.4,
+    "y1": 1.5,
+    "cor": "#b5654a",
+    "cor_listra": "#f1e7d0"
+   }
+  },
+  {
+   "tipo": "mesa_jantar",
+   "camada": "meio",
+   "params": {
+    "x": 0.0,
+    "y": 0.5,
+    "cadeiras": [
+     [
+      -0.55,
+      1.15,
+      270
+     ],
+     [
+      0.0,
+      1.15,
+      270
+     ],
+     [
+      0.55,
+      1.15,
+      270
+     ],
+     [
+      1.0,
+      0.5,
+      180
+     ]
+    ],
+    "pratos": [
+     [
+      -0.55,
+      0.75
+     ],
+     [
+      0.0,
+      0.75
+     ],
+     [
+      0.55,
+      0.75
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "luminaria_pendente",
+   "camada": "meio",
+   "params": {
+    "x": 0.0,
+    "y": 0.5,
+    "z_teto": 2.7,
+    "z_cupula": 1.8
+   }
+  },
+  {
+   "tipo": "relogio_parede",
+   "camada": "longe",
+   "params": {
+    "x": 1.3,
+    "y_parede": 2.0,
+    "z": 1.9
+   }
+  },
+  {
+   "tipo": "estante",
+   "camada": "longe",
+   "params": {
+    "x0": -2.0,
+    "x1": -1.0,
+    "y": 2.0,
+    "z0": 1.1,
+    "prateleiras": 3
+   }
+  },
+  {
+   "tipo": "quadro",
+   "camada": "longe",
+   "params": {
+    "x": 0.0,
+    "y": 2.0,
+    "z": 1.75,
+    "largura": 0.8,
+    "altura": 0.6
+   }
+  },
+  {
+   "tipo": "luminaria_pe",
+   "camada": "meio",
+   "params": {
+    "x": 1.85,
+    "y": 1.6
+   }
+  },
+  {
+   "tipo": "mobiliario",
+   "camada": "meio",
+   "params": {
+    "tipo": "vaso",
+    "x": -1.85,
+    "y": -1.6,
+    "z": 0.0
+   }
+  }
+ ]
+}
