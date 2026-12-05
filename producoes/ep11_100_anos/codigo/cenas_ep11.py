@@ -2001,7 +2001,7 @@ def O02a(tl, d):   # "Você finalmente encontra uma máquina do tempo": a máqui
     trj.rosto(0.0, "curioso", (0.7, -0.2)).rosto(tm, "surpresa", (0.7, -0.3))
     est = dict(placa="O_maquina", cam=cam(Pc, (0.4, 0.2, 1.5), tl, d, 1.15, 1.4), atores=[ator(trj, tl)], hora="oficina", efeito=2.5 * kb, artificial=0.9,
                tremida=(tm, tm + 0.3), tremida_forca=0.3)
-    return fx(est, lambda cv, X: G11.portal(cv, *X.tela((0.9, 0.62, 1.55)), 300 * kb + 1, tl, kb))
+    return obj(est, lambda cv, X: G11.portal(cv, *X.tela((0.9, 0.62, 1.55)), 300 * kb + 1, tl, kb))
 
 
 def O02b(tl, d):   # "e recebe a oportunidade de voltar para 2026.": o mostrador girando até 2026
@@ -2034,7 +2034,7 @@ def O05(tl, d):   # "Porque, depois de conhecer aquele Brasil, talvez você nunc
     trj = fica(DU, Pc, (-0.15, -0.55, 0.0), "costas", 1, None, [(0.0, lambda v, t, tl_: pose(DU, v, t, braco_d=-8, braco_e=8))])
     virar(trj, 1.6, ["costas", "tres_quartos"], -1); trj.rosto(0.0, "emocionado", (-0.7, -0.2)).rosto(3.5, "sereno", (-0.6, -0.2))
     est = dict(placa="O_maquina", cam=cam(Pc, (0.1, -0.3, 1.5), tl, d, 1.3, 1.65, curva=suave), atores=[ator(trj, tl)], hora="oficina", efeito=2.5, artificial=0.8)
-    return fx(est, lambda cv, X: G11.portal(cv, *X.tela((0.9, 0.62, 1.55)), 300, tl, 1.0))
+    return obj(est, lambda cv, X: G11.portal(cv, *X.tela((0.9, 0.62, 1.55)), 300, tl, 1.0))
 
 
 # B16 — chamada final
@@ -2043,7 +2043,7 @@ def P01(tl, d):   # "E agora eu quero saber de você:": o Dudu vira para a câme
     trj = fica(DU, Pc, (-0.15, -0.55, 0.0), "tres_quartos", -1, "sereno", [(0.0, g_neutro(DU)), (0.9, g_aponta(DU, 0.8, 0.0))])
     virar(trj, 0.3, ["tres_quartos", "frente"], 1); trj.rosto(0.0, "sereno").rosto(0.6, "sorriso", (0.0, 0.0))
     est = dict(placa="O_maquina", cam=cam(Pc, (-0.15, -0.55, 1.4), tl, d, 1.7, 1.95), atores=[ator(trj, tl)], hora="oficina", efeito=2.5, artificial=0.8)
-    return fx(est, lambda cv, X: G11.portal(cv, *X.tela((0.9, 0.62, 1.55)), 300, tl, 1.0))
+    return obj(est, lambda cv, X: G11.portal(cv, *X.tela((0.9, 0.62, 1.55)), 300, tl, 1.0))
 
 
 def P02(tl, d):   # "Se pudesse passar uma semana no Brasil de 1926, você teria coragem?": a cartela da pergunta
@@ -2059,7 +2059,7 @@ def P03(tl, d):   # "Comenta aqui embaixo e segue o Modo Curioso…": o Dudu ace
     if tl > tsg + 1.1:
         st["pos"] = V(st["pos"], float) + V((0.45, 0.55, 0.0)) * cl((tl - tsg - 1.1) / 2.0)
     est = dict(placa="O_maquina", cam=cam(Pc, (0.3, 0.0, 1.45), tl, d, 1.35, 1.5), atores=[st], hora="oficina", efeito=2.5 + 2.0 * k_(tl, tsg + 1.8, 1.0), artificial=0.8)
-    fx(est, lambda cv, X: G11.portal(cv, *X.tela((0.9, 0.62, 1.55)), 300 + 120 * k_(tl, tsg + 1.8, 1.0), tl, 1.0))
+    obj(est, lambda cv, X: G11.portal(cv, *X.tela((0.9, 0.62, 1.55)), 300 + 120 * k_(tl, tsg + 1.8, 1.0), tl, 1.0))
     return fx(est, lambda cv, X: G9.cta(cv, k_(tl, tc - 0.1, 0.4), tl))
 
 
