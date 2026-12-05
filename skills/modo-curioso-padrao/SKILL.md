@@ -1,11 +1,11 @@
 ---
 name: "modo-curioso-padrao"
-description: "Padrão de produção dos vídeos \"E se…?\" do Modo Curioso, medido em 20 referências. Use ao roteirizar, animar, editar ou revisar qualquer vídeo do canal."
+description: "Padrão de produção dos vídeos \"E se…?\" do Modo Curioso, medido em 22 referências. Use ao roteirizar, animar, editar ou revisar qualquer vídeo do canal."
 ---
 
 # Padrão Modo Curioso
 
-Base: 21 vídeos de referência medidos quadro a quadro (≈36 min, ≈105 mil quadros; o v21 é a referência de ANIMAÇÃO de personagem: câmera por fluxo óptico, cortes, cor em Lab, OCR das legendas, áudio EBU R128) + revisão visual de 1 quadro por segundo. Números = mediana (faixa típica p25–p75). Guia visual com gráficos: https://claude.ai/artifact/D6R7BkymKEDAH7QLAZFYgt
+Base: 22 vídeos de referência medidos quadro a quadro (o v22, enviado pelo diretor em 05/12/2026, é a referência de CENÁRIO, APROXIMAÇÃO DE CÂMERA e EFEITOS: ver a seção 12) (≈36 min, ≈105 mil quadros; o v21 é a referência de ANIMAÇÃO de personagem: câmera por fluxo óptico, cortes, cor em Lab, OCR das legendas, áudio EBU R128) + revisão visual de 1 quadro por segundo. Números = mediana (faixa típica p25–p75). Guia visual com gráficos: https://claude.ai/artifact/D6R7BkymKEDAH7QLAZFYgt
 
 ## 0. Regras fixas do canal (valem sempre, acima de tudo)
 - Nada de personagens, logos, marcas ou trechos com direito autoral. As referências citam anime, jogos e pessoas reais — nós NÃO. Não copiar personagem nem arte de terceiros: recriar no nosso estilo. Exceção decidida pelo diretor no EP02: a NARRAÇÃO pode citar o nome de um produto como fã ("PS5", "GTA 6"); na IMAGEM nunca há logotipo, arte, fonte, mapa ou design de terceiros (console, controle, jogo e cidade sempre genéricos, desenho próprio).
@@ -220,6 +220,29 @@ Base: 21 vídeos de referência medidos quadro a quadro (≈36 min, ≈105 mil q
 - ~1,6 eventos sonoros por segundo (whoosh, impacto, pop em cada corte e efeito), sempre baixos por baixo da voz.
 - Narração contínua com música de fundo e ducking.
 - Voz oficial (ID-001): voz sintética LICENCIADA, criada a partir de uma descrição de características gerais (masculina, 25–35 anos, médio-grave e quente, ~111 Hz, rápida ~5,5 sílabas/s, expressiva, português do Brasil com "tu" e vocabulário gaúcho). NUNCA clonar a voz das referências ou de qualquer pessoa sem autorização por escrito. Fornecedor recomendado: ElevenLabs Voice Design, sujeito ao teste de amostra. Candidata atual (26/11/2026, escolhida pelo diretor, ainda não aprovada como ID-001): MiniMax `Portuguese_CaptivatingStoryteller`, gerada pelo diretor no site MiniMax Audio e finalizada em `narracao/pos/` (−16 LUFS na narração; mix final −14 LUFS). EP02: narração com a voz do próprio diretor (autorizada por ele), tratada com o preset `narracao/pos/preset_ep02_voz_diretor.json` (`NARRACAO_PRESET=`), que contém os agudos da voz grave.
+
+## 12. Referência v22 (05/12/2026): cenário, aproximação e efeitos — o alvo dos próximos vídeos
+Pedido do diretor: "nos próximos vídeos seja exatamente parecido os detalhes do cenário, a aproximação da câmera nos personagens, os efeitos". Medição e notas em `docs/dados/referencias/v22/` (`notes.md`); nossa medição do EP10 v2 com a mesma ferramenta em `docs/dados/referencias/nossos/ep10_v2/`. Copiar o ESTILO, nunca o personagem, o @ do criador, a história ou interface de rede social.
+
+| Medida | v22 | EP10 v2 (nosso) | Alvo |
+|---|---|---|---|
+| Cortes por minuto | ~35 (filtrado; o pulso do brilho engana o detector) | 25 | 31–35 |
+| Plano mediano | 1,5 s | 2,2 s | 1,5–1,7 s |
+| Crash-zoom / chicote / pull-out forte | ~15 % / ~10 % / ~8 % dos planos | 0 / 0 / 0 | ≥ 1 de cada a cada 15–20 s |
+| Push-in | +8,8 %/s | +5,5 %/s | 6–9 %/s, ease-out |
+| Brilho (luma) | 0,53 | 0,70 | 0,50–0,56 |
+| Saturação | 0,41 | 0,29 | 0,38–0,44 |
+| Vinheta (canto ÷ centro) | 0,60 | 0,78 | 0,58–0,64 |
+| Sombra L / a / b | 20 / +6,7 / −11,7 | 35 / +3,4 / −4,3 | sombra mais escura e roxa |
+| Luz alta b (calor) | +27 | +18,5 | +20 a +27 |
+| Movimento local (personagem/efeito) | 1,29 | 0,69 | ≥ 1,0 |
+| Legenda: duração / largura do bloco | 0,79 s / 45 % | 1,36 s / 69 % | 0,8 s / ~46 % (blocos mais curtos) |
+| Áudio: LUFS / graves | −14,0 / 39 % | −15,7 / 16 % | −14 / trilha com mais grave, voz por cima |
+
+- **Aproximação (contagem visual dos 71 planos):** ~27 % close (cabeça e ombros, rosto com 40–60 % da largura, câmera na altura do peito olhando um pouco para cima, alto da cabeça a 5–15 % do topo, legenda sobre o peito), ~21 % médio, ~30 % aberto/plongée com multidão, ~23 % insert/detalhe (inclui super close do olho). Plano por cima do ombro (ombro/cabeça desfocados em primeiro plano) nos diálogos e confrontos.
+- **Cenário:** rua noturna azul-roxa com janelas quentes, asfalto molhado com poças refletindo, portas de aço com pichação genérica, toldos listrados, postes, fios, cartazes colados, carros e vans, prédio com estandartes coloridos, vitrines com interior. Multidões de 30–60 figurantes variados. Profundidade de campo forte (fundo bem desfocado nos closes). Textura de papel leve na pele e na roupa; contorno de luz colorida (rim) na silhueta. Flashback dentro de moldura oval escura.
+- **Efeitos:** aura que contorna a silhueta e PULSA; partículas/vagalumes subindo; linhas de energia no corpo; rachadura com luz no chão; campo de força; fogo 2D com faíscas; flash branco raro; tremida forte nos impactos (~35 trechos/min). Transições especiais em momentos-chave (no máximo 2–3 por vídeo): tela rasgando como vidro, cena virando desenho a lápis, quadro dentro de rolo de filme, fade para branco.
+- **Antes de usar como padrão:** fazer uma cena de prova com esses alvos (grade de cor nova, closes baixos com desfoque, cenário mais carregado, efeitos) e apresentar ao diretor lado a lado com o padrão atual. `LUZ=ref` continua o padrão aprovado até ele decidir.
 
 ## 11. Checklist antes de entregar
 1. Gancho dentro do 1º segundo, quebrado em 3–5 legendas.
