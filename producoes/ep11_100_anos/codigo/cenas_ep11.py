@@ -562,8 +562,9 @@ def _item(cv, st, x, y, u, t):
             cv.drawLine(-0.35 * u, -0.45 * u + i * 0.17 * u, 0.33 * u, -0.45 * u + i * 0.17 * u, GF.borda(0xFF3A3AA0, 0.025 * u))
         cv.restore()
     elif tipo == "compressa":
-        hxx, hyy = x, y - (P.altura_H - 0.75) * u
-        cv.drawRRect(G11._rr(hxx - 0.35 * u, hyy - 0.12 * u, 0.7 * u, 0.24 * u, 0.06 * u), GF.pt(0xFFF4F2EE))
+        hxx, hyy = x, y - (P.altura_H - 0.3) * u        # na testa (0,3 cabeça abaixo do topo), não nos olhos
+        cv.drawRRect(G11._rr(hxx - 0.3 * u, hyy - 0.09 * u, 0.6 * u, 0.18 * u, 0.06 * u), GF.pt(0xFFF4F2EE))
+        cv.drawLine(hxx - 0.24 * u, hyy, hxx + 0.24 * u, hyy, GF.borda(0xFFD8D4CC, 0.02 * u))
 
 
 def proj_ator(Pc, st):
