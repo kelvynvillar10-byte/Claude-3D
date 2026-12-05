@@ -913,7 +913,7 @@ def B03c(tl, d):   # "e a luz entra pela janela sem cortinas modernas.": a janel
 
 
 def _beira(Pc, tl, rosto="curioso", batidas_extra=None, lista=()):
-    trj = tr(DU, Pc, (0.8, 0.1, 0.0), "perfil", -1, rosto)   # pelve na beira do colchão (a cama começa em x = 0,75)
+    trj = tr(DU, Pc, (0.8, 0.9, 0.0), "perfil", -1, rosto)   # pelve na beira do colchão (a cama começa em x = 0,75), perto do travesseiro: mais longe da lente, cabe no quadro
     gestos(trj, DU, [(0.0, lambda v, t, tl_: sentado_banco(DU, v, t, 0.6))] + (batidas_extra or []), 0.25)
     rostos(trj, lista)
     st = ator(trj, tl); st["sem_sombra"] = True; return st
@@ -922,7 +922,7 @@ def _beira(Pc, tl, rosto="curioso", batidas_extra=None, lista=()):
 def B04(tl, d):   # "Você olha para a parede procurando seu celular.": sentado de perfil na beira da cama, olha a parede; o contorno do celular
     Pc = placa("Q_parede"); tp = wl("B04", "procurando")
     st = _beira(Pc, tl, lista=[(0.0, "curioso", (-0.8, -0.2)), (tp, "curioso", (-0.9, -0.4))])
-    est = dict(placa="Q_parede", cam=cam(Pc, (0.8, 0.6, 1.0), tl, d, 1.05, 1.25), atores=[st], hora="manha", apoios=[("cama", 9.0, 0.58, False)])
+    est = dict(placa="Q_parede", cam=cam(Pc, (0.9, 0.9, 1.0), tl, d, 1.05, 1.25), atores=[st], hora="manha", apoios=[("cama", 9.0, 0.58, False)])
     def contorno(cv, X):
         k = k_(tl, tp, 0.3)
         if k <= 0:
@@ -1840,12 +1840,12 @@ def M01(tl, d):   # "Agora imagine chegar em casa depois de tudo isso.": o Dudu 
 def M02(tl, d):   # "Você está cansado.": senta na beira da cama (de perfil), exausto
     Pc = placa("Q_parede_n")
     st = _beira(Pc, tl, "exausto", [(0.5, lambda v, t, tl_: sentado_banco(DU, v, t, 0.6) | {"tronco": 10.0, "cabeca": 12.0})], [(0.0, "exausto", (-0.4, 0.4))])
-    return dict(placa="Q_parede_n", cam=cam(Pc, (1.2, 0.2, 1.0), tl, d, 1.1, 1.25), atores=[st], hora="noite", apoios=[("cama", 9.0, 0.58, False)])
+    return dict(placa="Q_parede_n", cam=cam(Pc, (1.0, 0.9, 1.0), tl, d, 1.1, 1.25), atores=[st], hora="noite", apoios=[("cama", 9.0, 0.58, False)])
 
 
 def _m_cama(tl, d, z0=1.12, z1=1.28):
     Pc = placa("Q_parede_n")
-    return Pc, dict(placa="Q_parede_n", cam=cam(Pc, (1.2, 0.1, 1.1), tl, d, z0, z1), hora="noite", apoios=[("cama", 9.0, 0.58, False)])
+    return Pc, dict(placa="Q_parede_n", cam=cam(Pc, (1.0, 0.9, 1.1), tl, d, z0, z1), hora="noite", apoios=[("cama", 9.0, 0.58, False)])
 
 
 def M03(tl, d):   # "Quer tomar um banho quente, assistir a um vídeo, conversar com seus amigos e pedir alguma coisa para comer.": os balões
