@@ -231,8 +231,8 @@ ICONES = {
     "moedas": lambda cv, x, y, r: [cv.drawCircle(x + dx * r, y + dy * r, r * 0.3, pt(LATAO)) or cv.drawCircle(x + dx * r, y + dy * r, r * 0.3, borda(0xFF8A6A1A, r * 0.05))
                                    for dx, dy in ((-0.3, 0.15), (0.3, 0.15), (0.0, -0.2))],
     "geladeira": _geladeira, "lata": _lata, "microondas": _microondas, "liquidificador": _liquidificador, "torneira": _torneira,
-    "controle": _controle, "streaming": lambda cv, x, y, r: _play(cv, x, y, r, BRANCO, 0xFFB0202A),
-    "video": lambda cv, x, y, r: _play(cv, x, y, r, BRANCO, 0xFFE53B3B),
+    "controle": _controle, "streaming": lambda cv, x, y, r: _play(cv, x, y, r, BRANCO, 0xFF5B3FB0),
+    "video": lambda cv, x, y, r: _play(cv, x, y, r, BRANCO, 0xFF1F8A8C),
     "video_curto": lambda cv, x, y, r: (_celular(cv, x, y, r * 1.2, tela=0xFF101018), G8.ondas_voz(cv, x, y, r * 0.3, 0.3, 1.0) if False else None,
                                         [cv.drawCircle(x + (i - 1) * r * 0.16, y - r * 0.1, r * 0.06, pt([ROSA, CIANO, BRANCO][i])) for i in range(3)],
                                         _play(cv, x, y + r * 0.2, r * 0.5, BRANCO)),
@@ -859,11 +859,13 @@ def insert_objeto(t, tipo, k=1.0, k2=0.0, k3=0.0, f=0.0, titulo_=None, pre=(0.0,
             p = skia.Path(); p.moveTo(cx - 380 - 130, cy + 300); p.lineTo(cx - 380 + 130, cy + 300); p.lineTo(cx - 380, cy + 300 - 330); p.close(); cv.drawPath(p, pt(0xFF8A4A6A))
             cv.drawRect(skia.Rect.MakeXYWH(cx - 250, cy - 200, 26, 560), pt(0xFFC8231F, _cl(k2 * 2))); G8.risco(cv, cx - 380, cy + 20, 150, _cl(k2 * 1.5 - 0.3))
     elif tipo == "fila":   # fila de homens, a maioria em cinza (excluídos)
-        for i in range(9):
-            x_ = 90 + i * 112; vota = i in (2, 6)
+        for i in range(7):   # homens separados (cabeça, chapéu e ombros distintos), dois deles votam
+            x_ = cx + (i - 3) * 142; vota = i in (1, 5); h = 400 * e; yb = cy + 300 + (18 if i % 2 else 0)
             cor = 0xFFE9D3A8 if (vota or k2 <= 0) else 0xFF4A4A52
-            silhueta_pessoa(cv, x_, cy + 300, 480 * e, cor)
-            cv.drawRect(skia.Rect.MakeXYWH(x_ - 60, cy - 205 * e, 120, 22), pt(cor)) ; cv.drawRect(skia.Rect.MakeXYWH(x_ - 38, cy - 255 * e, 76, 54), pt(cor))
+            silhueta_pessoa(cv, x_, yb, h, cor); yh, r = yb - 0.86 * h, 0.13 * h
+            cv.drawRRect(_rr(x_ - r * 1.35, yh - r * 1.0, r * 2.7, r * 0.28, r * 0.14), pt(cor)); cv.drawRRect(_rr(x_ - r * 0.8, yh - r * 1.75, r * 1.6, r * 0.85, r * 0.2), pt(cor))
+            if vota and k2 > 0:
+                cv.drawCircle(x_, yb - 0.5 * h, r * 0.45 * pop(k2), pt(AMARELO))
     elif tipo == "corrente":   # corrente que se parte (f = 0 → 1)
         for i in range(8):
             sx = -1 if i < 4 else 1; off = sx * 130 * ease(f)

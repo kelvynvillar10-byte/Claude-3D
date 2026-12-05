@@ -125,7 +125,8 @@ def luz(est, Pc, t):
     elif h == "interior":
         exp = 0.3
     elif h == "oficina":
-        pesos["artificial"] = est.get("artificial", 1.2); pesos["efeito"] = est.get("efeito", 0.0); exp = 0.45
+        # −0,4 e saturação ×0,8 (scratchpad grade_o, 05/12): as paredes de relógios saíam laranja estourado
+        pesos["artificial"] = est.get("artificial", 1.2); pesos["efeito"] = est.get("efeito", 0.0); exp = 0.05; grade["saturacao"] = grade.get("saturacao", 1.0) * 0.8
     if est.get("efeito") is not None and h != "oficina":
         pesos["efeito"] = est["efeito"]
     grade["exposicao"] = grade.get("exposicao", 0.0) + exp
@@ -141,6 +142,10 @@ def luz(est, Pc, t):
             # cidade pequena à tarde (terra clara + cal + sol baixo): medido na prévia L mediana 73–84 e preto p5 31–63 contra 36–58 / 16–27
             # na capital; −0,7 de exposição e saturação ×0,82 tiram o véu sem perder o sol (scratchpad grade_p, 05/12)
             grade["exposicao"] -= 0.7; grade["saturacao"] *= 0.82
+    if h == "noite" and str(est.get("placa", "")).startswith("Q_"):
+        # quarto de 1926 à noite (parede clara e o lampião perto): a parede saía amarelo saturado e a cama brilhava em vermelho;
+        # −0,6 de exposição, saturação ×0,75 e bloom 0,25 (scratchpad grade_n, 05/12)
+        grade["exposicao"] -= 0.6; grade["saturacao"] = grade.get("saturacao", 1.0) * 0.75; grade["bloom"] = 0.25
     grade["exposicao"] = grade["exposicao"] + est.get("exp_extra", 0.0)
     if est.get("sepia"):              # lembrança / filme antigo
         grade["saturacao"] = grade.get("saturacao", 1.0) * (1 - 0.8 * est["sepia"])
@@ -901,7 +906,7 @@ def B03c(tl, d):   # "e a luz entra pela janela sem cortinas modernas.": a janel
 
 
 def _beira(Pc, tl, rosto="curioso", batidas_extra=None, lista=()):
-    trj = tr(DU, Pc, (0.95, 0.1, 0.0), "perfil", -1, rosto)
+    trj = tr(DU, Pc, (0.8, 0.1, 0.0), "perfil", -1, rosto)   # pelve na beira do colchão (a cama começa em x = 0,75)
     gestos(trj, DU, [(0.0, lambda v, t, tl_: sentado_banco(DU, v, t, 0.6))] + (batidas_extra or []), 0.25)
     rostos(trj, lista)
     st = ator(trj, tl); st["sem_sombra"] = True; return st
@@ -1755,7 +1760,7 @@ def L03(tl, d):   # "O governo enfrentava tensões… e o estado de sítio estav
         return dict(insert=lambda t: G11.insert_mapa(t, "racha", 1.0, f=cl(tl / max(0.5, te - 0.2)), titulo_="TENSÕES"))
     def f(t):
         s, cv = G11._sup(t, sepia=True); G11.jornal(cv, OW / 2, OH * 0.5, 880 * GF.pop(k_(tl, te - 0.2, 0.3)), "ESTADO\nDE SÍTIO", "EM BOA PARTE DO PERÍODO", 1.0)
-        G11.carimbo(cv, OW / 2, OH * 0.78, "EM VIGOR", 120, k_(tl, wl("L03", "vigor") - 0.1, 0.25)); return GF.snap(s)
+        G11.carimbo(cv, OW / 2 + 120, OH * 0.6, "EM VIGOR", 120, k_(tl, wl("L03", "vigor") - 0.1, 0.25)); return GF.snap(s)
     return dict(insert=f)
 
 
@@ -1819,12 +1824,12 @@ def M01(tl, d):   # "Agora imagine chegar em casa depois de tudo isso.": o Dudu 
 def M02(tl, d):   # "Você está cansado.": senta na beira da cama (de perfil), exausto
     Pc = placa("Q_parede_n")
     st = _beira(Pc, tl, "exausto", [(0.5, lambda v, t, tl_: sentado_banco(DU, v, t, 0.6) | {"tronco": 10.0, "cabeca": 12.0})], [(0.0, "exausto", (-0.4, 0.4))])
-    return dict(placa="Q_parede_n", cam=cam(Pc, (0.9, 0.2, 1.0), tl, d, 1.35, 1.55), atores=[st], hora="noite", apoios=[("cama", 9.0, 0.58, False)])
+    return dict(placa="Q_parede_n", cam=cam(Pc, (1.2, 0.2, 1.0), tl, d, 1.1, 1.25), atores=[st], hora="noite", apoios=[("cama", 9.0, 0.58, False)])
 
 
-def _m_cama(tl, d, z0=1.4, z1=1.6):
+def _m_cama(tl, d, z0=1.12, z1=1.28):
     Pc = placa("Q_parede_n")
-    return Pc, dict(placa="Q_parede_n", cam=cam(Pc, (0.9, 0.1, 1.1), tl, d, z0, z1), hora="noite", apoios=[("cama", 9.0, 0.58, False)])
+    return Pc, dict(placa="Q_parede_n", cam=cam(Pc, (1.2, 0.1, 1.1), tl, d, z0, z1), hora="noite", apoios=[("cama", 9.0, 0.58, False)])
 
 
 def M03(tl, d):   # "Quer tomar um banho quente, assistir a um vídeo, conversar com seus amigos e pedir alguma coisa para comer.": os balões
@@ -1836,7 +1841,7 @@ def M03(tl, d):   # "Quer tomar um banho quente, assistir a um vídeo, conversar
 
 
 def M04(tl, d):   # "Mas nada disso funciona como você conhece.": os balões estouram; o Dudu murcha
-    Pc, est = _m_cama(tl, d, 1.5, 1.65); tn = wl("M04", "nada")
+    Pc, est = _m_cama(tl, d, 1.2, 1.35); tn = wl("M04", "nada")
     est["atores"] = [_beira(Pc, tl, "sorriso", [(tn + 0.3, lambda v, t, tl_: sentado_banco(DU, v, t, 0.6) | {"tronco": 10.0, "cabeca": 14.0})],
                             [(0.0, "sorriso", (-0.4, -0.7)), (tn + 0.2, "triste", (-0.4, 0.4))])]
     for i, (tp, dx, dy) in enumerate((("chuveiro", -1.6, -1.9), ("video", 0.6, -2.6), ("amigos", -1.9, -0.6), ("comida", 1.3, -1.0))):
@@ -1860,7 +1865,7 @@ def M07(tl, d):   # "Em outras, a infraestrutura seria bastante limitada.": só 
 
 
 def M08(tl, d):   # "Não existiria ar-condicionado para enfrentar o calor.": o Dudu se abana; o ícone riscado
-    Pc, est = _m_cama(tl, d, 1.5, 1.7); ta = wl("M08", "ar-condicionado")
+    Pc, est = _m_cama(tl, d, 1.2, 1.38); ta = wl("M08", "ar-condicionado")
     def abana_sentado(v, t, tl_):   # sentado na beira da cama: a mão esquerda fica na coxa, a direita abana diante do peito
         p = sentado_banco(DU, v, t, 0.6); a = g_abana(DU)(v, t, tl_)
         for k_ in ("braco_d", "antebraco_d", "dedos_d"):
@@ -1888,7 +1893,7 @@ def M11(tl, d):   # "E se você se perdesse, teria que pedir informação para a
 
 
 def M12(tl, d):   # "Mas talvez a maior dificuldade fosse outra.": pensativo na beira da cama; a lamparina tremula
-    Pc, est = _m_cama(tl, d, 1.45, 1.65)
+    Pc, est = _m_cama(tl, d, 1.18, 1.32)
     est["atores"] = [_beira(Pc, tl, "pensativo", [(1.0, lambda v, t, tl_: sentado_banco(DU, v, t, 0.6) | {"cabeca": 11, "tronco": 4}),
                                                   (2.3, lambda v, t, tl_: sentado_banco(DU, v, t, 0.6) | {"cabeca": -5})],
                             [(0.0, "pensativo", (-0.6, -0.4)), (1.0, "pensativo2", (-0.2, 0.5)), (2.3, "curioso", (-0.7, -0.5))])]
@@ -2053,7 +2058,7 @@ INSERTS = set("A03 A04 A06a A06c A06d B07b C03a C03b E02 E07 E08c E09 F01 F02b G
               "L07b M05 M09 M10 M13 M14 N02 N06 N07 O02b O04b P02 FIM J06 L08".split())
 
 
-def manter_atores(est, c, margem=0.1):
+def manter_atores(est, c, margem=0.1, z_min=None):
     """Subcorte (zoom + deslocamento): corrige o pan para que os atores visíveis (peito e cabeça) fiquem dentro da margem da tela."""
     atores = [st for st in est.get("atores") or [] if st.get("alfa", 1.0) > 0.3]
     if any(st.get("incl") for st in atores):      # deitado: o corpo é mais largo que o quadro; o enquadramento do plano já privilegia o rosto
@@ -2069,6 +2074,9 @@ def manter_atores(est, c, margem=0.1):
         xs = [tl_(zf)[0] for zf in (0.55, 0.9)]
         los.append(min(xs) - meia); his.append(max(xs) + meia)
     lo, hi = min(los), max(his); m = margem * OWe
+    if hi - lo > OWe - 2 * m and z_min is not None and z > z_min + 1e-3:
+        # não cabem (dois atores num subcorte apertado): abre o zoom até caberem, no mínimo o zoom do plano-pai
+        c = dict(c); c["zoom"] = max(z_min, z * (OWe - 2 * m) / (hi - lo)); return manter_atores(est, c, margem)
     if hi - lo > OWe - 2 * m:
         dx = OWe / 2 - (lo + hi) / 2
     else:
@@ -2086,7 +2094,7 @@ def corte(pai_id, pai_fn, filho_id, fator, desloc=(0.0, 0.0), zins=None):
         off = INI[filho_id] - INI[pai_id]; gi, gf = grupo(filho_id); est = pai_fn(tl + off, gf - gi)
         if est.get("cam"):
             c = dict(est["cam"]); c["zoom"] = c["zoom"] * fator; px, py = c.get("pan", (0.0, 0.0)); c["pan"] = (px + desloc[0], py + desloc[1])
-            est["cam"] = manter_atores(est, c)
+            est["cam"] = manter_atores(est, c, z_min=est["cam"]["zoom"])
         if zins is not None and est.get("insert"):
             est["zoom_insert"] = zins
         return est
@@ -2394,7 +2402,7 @@ def quadro(n):
         img = est["insert"](t)
         z = est.get("zoom_insert")
         if z and abs(z - 1.0) > 1e-3:     # subcorte do inserto: aproximação centrada um pouco acima do meio (o título continua no quadro)
-            Mz = np.float32([[z, 0, OW / 2 * (1 - z)], [0, z, OH * 0.45 * (1 - z)]])
+            Mz = np.float32([[z, 0, OW / 2 * (1 - z)], [0, z, OH * 0.22 * (1 - z)]])
             img = cv2.warpAffine(np.ascontiguousarray(img), Mz, (OW, OH), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
     elif est.get("split"):
         img = render_split(est, n, t, tl)
