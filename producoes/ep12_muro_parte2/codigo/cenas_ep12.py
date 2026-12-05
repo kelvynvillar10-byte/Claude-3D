@@ -339,7 +339,7 @@ def subir_escada(P, Pc, y0, tl, mult=1.0, vista="perfil", direcao=1, rosto="curi
 PORTA = [(PX - 0.5, MY - 0.01, 0.15), (PX + 0.5, MY - 0.01, 0.15), (PX + 0.5, MY - 0.01, 2.2), (PX - 0.5, MY - 0.01, 2.2)]
 JANELA_X = -6.67
 DU_JANELA = (JANELA_X + 0.05, -0.42, 0.45)       # mansão: de pé na plataforma, diante da janela
-DU_SALA = (0.25, -3.15, -0.1)                    # sala: o Dudu do lado de fora da janela (peitoril 0,8 m acima dos pés)
+DU_SALA = (0.5, -3.15, -0.1)                    # sala: o Dudu do lado de fora da janela (peitoril 0,8 m acima dos pés)
 SEB_SOFA = (-0.3, 0.62, 0.0)                     # sala: o Seu Sebastião sentado no sofá (de frente para a lareira, +y)
 ASSENTO = 0.45
 ENCOSTO = (SEB_SOFA[0], 0.2, 0.98)                # topo do encosto do sofá (visto de trás, da janela, o corpo some abaixo dele)

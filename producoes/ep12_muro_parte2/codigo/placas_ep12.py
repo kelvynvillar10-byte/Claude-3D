@@ -68,7 +68,7 @@ CAMS = {   # nome: (receita, opções, câmera)
     "MAN_janela": ("mansao", {}, {"pos": [-9.6, -3.4, 1.65], "alvo": [-6.67, 0.0, 1.9], "lente_mm": 24}),
     "SAL_janela": ("sala", {}, {"pos": [0.25, -4.7, 1.7], "alvo": [0.0, 0.6, 1.15], "lente_mm": 24}),
     "SAL_frente": ("sala", {}, {"pos": [0.35, 3.05, 1.12], "alvo": [-0.15, 0.5, 1.05], "lente_mm": 26}),            # da lareira: o Sebastião de frente e a janela atrás
-    "SAL_dudu": ("sala", {}, {"pos": [0.3, -0.3, 1.4], "alvo": [0.1, -3.1, 1.4], "lente_mm": 28}),             # de dentro: o Dudu na janela, de frente
+    "SAL_dudu": ("sala", {}, {"pos": [0.35, -0.3, 1.4], "alvo": [0.55, -3.1, 1.4], "lente_mm": 28}),             # de dentro: o Dudu na janela, de frente
     "SAL_lado": ("sala", {}, {"pos": [2.9, 0.75, 1.85], "alvo": [-0.35, 0.75, 0.7], "lente_mm": 30}),               # de lado, um pouco de cima: sentado de PERFIL
     "SAL_perto": ("sala", {}, {"pos": [0.05, 2.35, 1.22], "alvo": [-0.3, 0.62, 1.1], "lente_mm": 42}),             # da lareira, bem perto: o rosto dele por cima do sofá
     "UNI_rua": ("unido", {}, {"pos": [0.5, 12.0, 1.6], "alvo": [-0.5, 36.0, 2.5], "lente_mm": 20}),
