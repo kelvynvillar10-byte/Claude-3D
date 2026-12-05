@@ -502,7 +502,7 @@ def B04(tl, d):   # "estava Seu Sebastião!": de frente, da cintura para cima; o
     Pc = placa("SAL_frente"); ts = wl("B04", "sebastião")
     trj, st = seb_sentado(Pc, tl, "frente", 1, "convencido", item=False)
     trj.rosto(0.0, "sereno", (0.0, 0.0)).rosto(ts, "convencido", (0.0, 0.0))
-    est = dict(placa="SAL_frente", cam=cam(Pc, (SEB_SOFA[0], SEB_SOFA[1], 1.16), tl, d, 2.25, 2.55, curva=suave), atores=[st], hora="sala")
+    est = dict(placa="SAL_frente", cam=cam(Pc, (SEB_SOFA[0], SEB_SOFA[1], 1.05), tl, d, 2.25, 2.55, curva=suave), atores=[st], hora="sala")
     return fx(est, lambda cv, X: GF.rotulo(cv, "SEU SEBASTIÃO", None, *X.cabeca(0, 0.9, -0.2)[:2], lado=1, k=k_(tl, ts - 0.1, 0.35)))
 
 
