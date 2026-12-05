@@ -155,7 +155,8 @@ def main(video):
     ex = aq["expressividade_preservada"]
     ok("expressividade_no_master", ex["ok"], f"pior mudança {ex['pior']['mudanca_db']:+.1f} dB (frase {ex['pior']['n']}; tolerância ±1 dB)")
     vt = aq["voz_acima_da_trilha_db"]
-    ok("trilha_atras_da_voz", vt["mediana"] >= 15, f"voz acima da trilha nas palavras: mediana {vt['mediana']} dB, mínimo {vt['minimo']} dB (o mínimo é o \"Ao\" de 55,68 s, que o alinhamento marcou em quase silêncio)")
+    ok("trilha_atras_da_voz", vt["mediana"] >= 15 and vt["minimo"] >= 8, f"voz acima da trilha nas palavras: mediana {vt['mediana']} dB, mínimo {vt['minimo']} dB "
+       f"(ducking de −12 dB + margem: a trilha fica ≥ 10 dB abaixo da voz onde ela soa)")
     leg = CE.LEG.b; npal = [len(l["txt"].split()) for l in leg]; dest = sum(1 for l in leg if l["dest"]) / len(leg)
     ok("legendas", 2.0 <= np.mean(npal) <= 3.2 and max(npal) <= 3, f"{len(leg)} blocos · média {np.mean(npal):.1f} palavras · máx {max(npal)} · destaque amarelo em {100 * dest:.0f} % dos blocos")
     import graficos_ep02 as GF, graficos_ep11 as G11, inspect
