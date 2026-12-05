@@ -502,7 +502,7 @@ def B04(tl, d):   # "estava Seu Sebastião!": de frente, da cintura para cima; o
     Pc = placa("SAL_frente"); ts = wl("B04", "sebastião")
     trj, st = seb_sentado(Pc, tl, "frente", 1, "convencido", item=False)
     trj.rosto(0.0, "sereno", (0.0, 0.0)).rosto(ts, "convencido", (0.0, 0.0))
-    est = dict(placa="SAL_frente", cam=cam(Pc, (SEB_SOFA[0], SEB_SOFA[1], 1.05), tl, d, 2.25, 2.55, curva=suave), atores=[st], hora="sala")
+    est = dict(placa="SAL_frente", cam=cam(Pc, (SEB_SOFA[0], SEB_SOFA[1], 1.16), tl, d, 2.25, 2.55, curva=suave), atores=[st], hora="sala")
     return fx(est, lambda cv, X: GF.rotulo(cv, "SEU SEBASTIÃO", None, *X.cabeca(0, 0.9, -0.2)[:2], lado=1, k=k_(tl, ts - 0.1, 0.35)))
 
 
@@ -561,7 +561,7 @@ def F10(tl, d):   # '"Então você finalmente descobriu..."': bem perto do rosto
     Pc = placa("SAL_perto")
     trj, sb = seb_sentado(Pc, tl, "frente", 1, "falando", item=False)
     trj.rosto(0.0, "falando", (0.0, 0.0)).rosto(1.6, "convencido", (0.0, 0.0))
-    return dict(placa="SAL_perto", cam=cam(Pc, (SEB_SOFA[0], SEB_SOFA[1], 1.12), tl, d, 2.2, 2.6, curva=suave), atores=[sb], hora="sala")
+    return dict(placa="SAL_perto", cam=cam(Pc, (SEB_SOFA[0], SEB_SOFA[1], 1.05), tl, d, 1.05, 1.25, curva=suave), atores=[sb], hora="sala")
 
 
 def G11(tl, d):   # "Dudu perguntou, assustado:": o Dudu na janela, de frente
@@ -584,14 +584,14 @@ def H13(tl, d):   # "Seu Sebastião deu uma risada e respondeu:": a risada (HA H
     trj, sb = seb_sentado(Pc, tl, "frente", 1, "alegria", item=False)
     trj.faz(tipo="funcao", t0=tr_ - 0.2, fn=lambda v, t, tl_: dict(sentado_sofa(SB, v, t, 0, False), tronco=-6 * abs(math.sin(tl_ * 9)), cabeca=-5), ease=0.15)
     trj.rosto(0.0, "convencido").rosto(tr_ - 0.1, "grito_feliz", (0.0, -0.3))
-    est = dict(placa="SAL_perto", cam=cam(Pc, (SEB_SOFA[0], SEB_SOFA[1], 1.12), tl, d, 1.9, 2.3, curva=suave), atores=[sb], hora="sala")
+    est = dict(placa="SAL_perto", cam=cam(Pc, (SEB_SOFA[0], SEB_SOFA[1], 1.05), tl, d, 1.0, 1.2, curva=suave), atores=[sb], hora="sala")
     return fx(est, lambda cv, X: GX.risada(cv, *X.cabeca(0), tl - tr_ + 0.2, k_(tl, tr_, 0.3)))
 
 
 def H14(tl, d):   # '"Claro que sabia!"': mais perto, falando
     Pc = placa("SAL_perto")
     trj, sb = seb_sentado(Pc, tl, "frente", 1, "falando", item=False)
-    return dict(placa="SAL_perto", cam=cam(Pc, (SEB_SOFA[0], SEB_SOFA[1], 1.15), tl, d, 2.7, 2.95, curva=suave), atores=[sb], hora="sala")
+    return dict(placa="SAL_perto", cam=cam(Pc, (SEB_SOFA[0], SEB_SOFA[1], 1.07), tl, d, 1.3, 1.45, curva=suave), atores=[sb], hora="sala")
 
 
 # 5. a mentira
@@ -632,7 +632,7 @@ def J17(tl, d):   # "eu controlava tudo daqui de cima!": a câmera abre: fios de
 def J18(tl, d):   # "daqui de cima!": o sorriso dele, a mão aberta
     Pc = placa("SAL_perto")
     trj, sb = seb_sentado(Pc, tl, "frente", 1, "convencido", item=False)
-    return dict(placa="SAL_perto", cam=cam(Pc, (SEB_SOFA[0], SEB_SOFA[1], 1.12), tl, d, 2.5, 2.8, curva=suave), atores=[sb], hora="sala")
+    return dict(placa="SAL_perto", cam=cam(Pc, (SEB_SOFA[0], SEB_SOFA[1], 1.05), tl, d, 1.2, 1.38, curva=suave), atores=[sb], hora="sala")
 
 
 def K19(tl, d):   # "Dudu não conseguia acreditar.": balança a cabeça devagar
