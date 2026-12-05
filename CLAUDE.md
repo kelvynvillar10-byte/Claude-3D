@@ -53,6 +53,7 @@ Responda em português do Brasil. O usuário é o diretor do estúdio. Ele aprov
   - Roteiro e narração do diretor: `narracao/edicoes/ep11_narracao/` (648,7 s, QA 14/14).
   - Vídeo: `producoes/ep11_100_anos/export/MC_ep11_100_anos_v1.mp4` (650,6 s, 316 planos, **QA 24/24**). Tem 250 MB e fica fora do git: versionado em 4 partes em `export/partes/` (corte sem recodificar).
   - Decupagem em `DECUPAGEM.md`. README com limitações. **Aguardando avaliação do diretor.**
+  - **Versão 16:9 em tela inteira (05/12/2026, pedido do diretor):** `export/MC_ep11_100_anos_v1_16x9.mp4` (1920×1080, QA 24/24; partes em `export/partes/*16x9*`), aguardando avaliação. `FORMATO=16x9` em `placas_ep11.py` e `cenas_ep11.py`. Lições: chamar `tela_fmt` já na importação (senão marca d'água e gráficos ficam na posição do vertical até o 1º insert); balão de pensamento precisa de margem de 1 largura no topo; tarefa em segundo plano com limite de tempo mata o processo filho: render longo com `setsid nohup`; durante o render de placas, só teste em prévia (OOM).
   - O "você" é o Dudu (EP10), de camiseta "Modo Curioso" em 1926. Elenco de 1926 PROPOSTA em `personagens/elenco_v2/elenco_ep11.py`.
   - 41 placas novas (`codigo/placas_ep11.py`): quarto, capital, cidade pequena, cafezal, venda, fábrica, consultório, oficina do relojoeiro.
   - Trilha procedural de choro; a trilha fica ≥ 10 dB abaixo da voz onde ela soa (mínimo medido 15,3 dB). Master −15,6 LUFS sem limitador. **Áudio não ouvido.**

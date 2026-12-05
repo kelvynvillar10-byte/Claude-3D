@@ -12,6 +12,17 @@
 - Decupagem cena por cena: `DECUPAGEM.md`.
 - Mapa fala → imagem: `saida/mapa_fala_imagem.json`.
 
+**Versão 16:9 em tela inteira: `export/MC_ep11_100_anos_v1_16x9.mp4`** (pedido do diretor em 05/12/2026: "Quero que faça o 16:9 em tela inteira"; 650,6 s, 1920×1080, 30 qps, crf 20, 269 MB). Aguardando avaliação.
+- Mesmo vídeo, mesma narração, mixagem, planos e tempos; a imagem foi refeita para a tela larga (não é o vertical com bordas):
+  - as 43 placas renderizadas de novo na horizontal (mesma câmera, saída deitada, lente ×1,4);
+  - inserts desenhados numa tela virtual larga e reduzidos para 1920×1080; telas divididas lado a lado;
+  - legendas menores (70 px; topo 18 %, base 79 %); a cabeça de quem está em pé nunca sai pelo alto (`manter_cabecas`);
+  - reenquadrados à mão: B06, A06b (celular erguido), E08a (casal fora de trás do carro), K04 (rótulo acima da legenda) e os balões de pensamento (M03, M04, G12).
+- Como gerar: `FORMATO=16x9` em `placas_ep11.py --fixar` e em `cenas_ep11.py` (cache em `_cache_16x9/`, saídas em `saida_16x9/`, chaves em `saida/placas_chaves_16x9.json`); o vertical continua igual sem a variável.
+- No repositório em **4 partes** em `export/partes/` (`MC_ep11_100_anos_v1_16x9_parte1..4.mp4`: 0–124 s, 124–302 s, 302–472 s, 472–651 s); o inteiro foi enviado direto ao diretor.
+- QA: **24/24** (`saida_16x9/qa_relatorio.json`); folha de contato `saida_16x9/folha_contato_1q4s.jpg`.
+- Limitações: o mesmo rosto em faixa branca do Dudu deitado visto de cima (K01) que existe no vertical; a placa do quarto de hoje (do EP09) acusa um livro 2,3 cm acima do apoio (igual ao vertical).
+
 Padrão aprovado, ligado por padrão em `codigo/cenas_ep11.py`:
 - `ELENCO=v2`;
 - `ATUACAO=natural`;
