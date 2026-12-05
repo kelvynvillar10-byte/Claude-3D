@@ -1,0 +1,1171 @@
+[
+ {
+  "palavra": "voltasse",
+  "t": 0.78,
+  "plano": "A01",
+  "plano_no_instante": "A01",
+  "acao": "o Dudu de hoje na rua"
+ },
+ {
+  "palavra": "acordar",
+  "t": 4.1,
+  "plano": "A02",
+  "plano_no_instante": "A02",
+  "acao": "o Dudu dormindo; o celular vibra"
+ },
+ {
+  "palavra": "tempo",
+  "t": 7.56,
+  "plano": "A03",
+  "plano_no_instante": "A03",
+  "acao": "o calendário 2026 → 1926 no túnel"
+ },
+ {
+  "palavra": "viagem",
+  "t": 8.88,
+  "plano": "A04",
+  "plano_no_instante": "A04",
+  "acao": "a silhueta cai no túnel"
+ },
+ {
+  "palavra": "1926",
+  "t": 11.28,
+  "plano": "A05",
+  "plano_no_instante": "A05s1",
+  "acao": "a capital de 1926 e o carimbo"
+ },
+ {
+  "palavra": "internet",
+  "t": 14.06,
+  "plano": "A06a",
+  "plano_no_instante": "A06a",
+  "acao": "rede sem fio riscada"
+ },
+ {
+  "palavra": "celular",
+  "t": 15.78,
+  "plano": "A06b",
+  "plano_no_instante": "A06b",
+  "acao": "ergue o celular: sem sinal"
+ },
+ {
+  "palavra": "televisão",
+  "t": 17.28,
+  "plano": "A06c",
+  "plano_no_instante": "A06c",
+  "acao": "TV riscada"
+ },
+ {
+  "palavra": "comida",
+  "t": 20.9,
+  "plano": "A06d",
+  "plano_no_instante": "A06d",
+  "acao": "entrega riscada"
+ },
+ {
+  "palavra": "dinheiro",
+  "t": 23.0,
+  "plano": "A07a",
+  "plano_no_instante": "A07a",
+  "acao": "bolsos vazios; moedas riscadas"
+ },
+ {
+  "palavra": "ninguém",
+  "t": 24.32,
+  "plano": "A07b",
+  "plano_no_instante": "A07b",
+  "acao": "passam sem olhar"
+ },
+ {
+  "palavra": "sobreviver",
+  "t": 26.28,
+  "plano": "A07c",
+  "plano_no_instante": "A07c",
+  "acao": "pequeno no meio da rua"
+ },
+ {
+  "palavra": "calma",
+  "t": 29.52,
+  "plano": "A08a",
+  "plano_no_instante": "A08a",
+  "acao": "respira fundo"
+ },
+ {
+  "palavra": "surpreendente",
+  "t": 32.8,
+  "plano": "A08b",
+  "plano_no_instante": "A08bs1",
+  "acao": "o bonde chega; ele sorri"
+ },
+ {
+  "palavra": "olhos",
+  "t": 35.2,
+  "plano": "B01",
+  "plano_no_instante": "B01",
+  "acao": "abre os olhos"
+ },
+ {
+  "palavra": "errada",
+  "t": 38.7,
+  "plano": "B02",
+  "plano_no_instante": "B02",
+  "acao": "senta na cama, desconfiado"
+ },
+ {
+  "palavra": "colchão",
+  "t": 39.58,
+  "plano": "B03a",
+  "plano_no_instante": "B03a",
+  "acao": "a mão aperta o colchão de palha"
+ },
+ {
+  "palavra": "simples",
+  "t": 41.3,
+  "plano": "B03b",
+  "plano_no_instante": "B03b",
+  "acao": "o quarto simples"
+ },
+ {
+  "palavra": "janela",
+  "t": 42.62,
+  "plano": "B03c",
+  "plano_no_instante": "B03c",
+  "acao": "a janela aberta e o feixe de sol"
+ },
+ {
+  "palavra": "parede",
+  "t": 45.62,
+  "plano": "B04",
+  "plano_no_instante": "B04",
+  "acao": "olha a parede; contorno do celular"
+ },
+ {
+  "palavra": "lá",
+  "t": 48.48,
+  "plano": "B05",
+  "plano_no_instante": "B05",
+  "acao": "só a lamparina no criado"
+ },
+ {
+  "palavra": "levanta",
+  "t": 51.7,
+  "plano": "B07a",
+  "plano_no_instante": "B07a",
+  "acao": "levanta e anda"
+ },
+ {
+  "palavra": "1926",
+  "t": 54.22,
+  "plano": "B07b",
+  "plano_no_instante": "B07b",
+  "acao": "a folhinha 1926"
+ },
+ {
+  "palavra": "rua",
+  "t": 56.86,
+  "plano": "C01",
+  "plano_no_instante": "C01",
+  "acao": "sai pela porta"
+ },
+ {
+  "palavra": "silêncio",
+  "t": 59.66,
+  "plano": "C02",
+  "plano_no_instante": "C02",
+  "acao": "a rua calma"
+ },
+ {
+  "palavra": "carros",
+  "t": 61.1,
+  "plano": "C03a",
+  "plano_no_instante": "C03a",
+  "acao": "carro riscado"
+ },
+ {
+  "palavra": "motos",
+  "t": 63.24,
+  "plano": "C03b",
+  "plano_no_instante": "C03b",
+  "acao": "moto riscada"
+ },
+ {
+  "palavra": "telas",
+  "t": 65.82,
+  "plano": "C03c",
+  "plano_no_instante": "C03c",
+  "acao": "pessoas de cabeça erguida se cumprimentam"
+ },
+ {
+  "palavra": "bondes",
+  "t": 69.22,
+  "plano": "C04a",
+  "plano_no_instante": "C04a",
+  "acao": "o bonde passa"
+ },
+ {
+  "palavra": "carroças",
+  "t": 71.98,
+  "plano": "C04b",
+  "plano_no_instante": "C04b",
+  "acao": "a carroça atravessa"
+ },
+ {
+  "palavra": "automóveis",
+  "t": 74.0,
+  "plano": "C04c",
+  "plano_no_instante": "C04c",
+  "acao": "o automóvel antigo passa"
+ },
+ {
+  "palavra": "menores",
+  "t": 77.86,
+  "plano": "D01",
+  "plano_no_instante": "D01",
+  "acao": "a cidade pequena"
+ },
+ {
+  "palavra": "animais",
+  "t": 82.12,
+  "plano": "D02",
+  "plano_no_instante": "D02",
+  "acao": "galinhas e carroça"
+ },
+ {
+  "palavra": "casas",
+  "t": 82.74,
+  "plano": "D03",
+  "plano_no_instante": "D03",
+  "acao": "casa de pau a pique"
+ },
+ {
+  "palavra": "tecnologia",
+  "t": 88.3,
+  "plano": "D04",
+  "plano_no_instante": "D04s2",
+  "acao": "o lavrador com o balde"
+ },
+ {
+  "palavra": "século",
+  "t": 93.32,
+  "plano": "D05",
+  "plano_no_instante": "D05s1",
+  "acao": "o Dudu para no meio da rua"
+ },
+ {
+  "palavra": "mundo",
+  "t": 95.06,
+  "plano": "D06",
+  "plano_no_instante": "D06",
+  "acao": "a câmera sobe"
+ },
+ {
+  "palavra": "caminhar",
+  "t": 96.5,
+  "plano": "E01",
+  "plano_no_instante": "E01",
+  "acao": "anda pela calçada"
+ },
+ {
+  "palavra": "paulo",
+  "t": 100.26,
+  "plano": "E02",
+  "plano_no_instante": "E02s1",
+  "acao": "alfinete em São Paulo"
+ },
+ {
+  "palavra": "janeiro",
+  "t": 101.18,
+  "plano": "E02",
+  "plano_no_instante": "E02s1",
+  "acao": "alfinete no Rio"
+ },
+ {
+  "palavra": "construções",
+  "t": 102.42,
+  "plano": "E03a",
+  "plano_no_instante": "E03a",
+  "acao": "os casarões"
+ },
+ {
+  "palavra": "cafés",
+  "t": 105.46,
+  "plano": "E03b",
+  "plano_no_instante": "E03b",
+  "acao": "senhores no café"
+ },
+ {
+  "palavra": "vestidas",
+  "t": 106.56,
+  "plano": "E03c",
+  "plano_no_instante": "E03c",
+  "acao": "olha a própria camiseta"
+ },
+ {
+  "palavra": "chapéus",
+  "t": 110.26,
+  "plano": "E04",
+  "plano_no_instante": "E04",
+  "acao": "o senhor de palheta"
+ },
+ {
+  "palavra": "paletós",
+  "t": 110.99,
+  "plano": "E04s1",
+  "plano_no_instante": "E04s1",
+  "acao": "o paletó"
+ },
+ {
+  "palavra": "vestidos",
+  "t": 119.0,
+  "plano": "E05s1",
+  "plano_no_instante": "E05s1",
+  "acao": "senhora e moça de cloche"
+ },
+ {
+  "palavra": "desigual",
+  "t": 124.66,
+  "plano": "E07",
+  "plano_no_instante": "E07",
+  "acao": "palacete × casebre"
+ },
+ {
+  "palavra": "luxuosas",
+  "t": 127.52,
+  "plano": "E08a",
+  "plano_no_instante": "E08as1",
+  "acao": "casal rico no portão"
+ },
+ {
+  "palavra": "precárias",
+  "t": 132.54,
+  "plano": "E08b",
+  "plano_no_instante": "E08bs1",
+  "acao": "o casebre"
+ },
+ {
+  "palavra": "básicos",
+  "t": 134.68,
+  "plano": "E08c",
+  "plano_no_instante": "E08c",
+  "acao": "torneira seca e lampião"
+ },
+ {
+  "palavra": "filmes",
+  "t": 137.84,
+  "plano": "E09",
+  "plano_no_instante": "E09s1",
+  "acao": "o filme antigo que se rasga"
+ },
+ {
+  "palavra": "dura",
+  "t": 142.22,
+  "plano": "E10",
+  "plano_no_instante": "E10s1",
+  "acao": "o lavrador com a enxada"
+ },
+ {
+  "palavra": "rural",
+  "t": 145.06,
+  "plano": "F01",
+  "plano_no_instante": "F01s1",
+  "acao": "o mapa rural"
+ },
+ {
+  "palavra": "agricultura",
+  "t": 147.94,
+  "plano": "F02a",
+  "plano_no_instante": "F02as1",
+  "acao": "lavradores colhendo café"
+ },
+ {
+  "palavra": "café",
+  "t": 151.38,
+  "plano": "F02b",
+  "plano_no_instante": "F02b",
+  "acao": "o galho de café e as sacas"
+ },
+ {
+  "palavra": "pobre",
+  "t": 153.88,
+  "plano": "F03a",
+  "plano_no_instante": "F03a",
+  "acao": "a família na porta do casebre"
+ },
+ {
+  "palavra": "estômago",
+  "t": 160.7,
+  "plano": "G01",
+  "plano_no_instante": "G01s1",
+  "acao": "a mão na barriga"
+ },
+ {
+  "palavra": "venda",
+  "t": 165.22,
+  "plano": "G03",
+  "plano_no_instante": "G03",
+  "acao": "a fachada SECOS E MOLHADOS"
+ },
+ {
+  "palavra": "aplicativo",
+  "t": 166.58,
+  "plano": "G04",
+  "plano_no_instante": "G04",
+  "acao": "celular riscado"
+ },
+ {
+  "palavra": "aproximação",
+  "t": 170.0,
+  "plano": "G04",
+  "plano_no_instante": "G04s1",
+  "acao": "pagamento por aproximação riscado"
+ },
+ {
+  "palavra": "comerciante",
+  "t": 173.08,
+  "plano": "G05s1",
+  "plano_no_instante": "G05s1",
+  "acao": "o Seu Bento cumprimenta"
+ },
+ {
+  "palavra": "arroz",
+  "t": 175.48,
+  "plano": "G06",
+  "plano_no_instante": "G06",
+  "acao": "o saco de arroz acende"
+ },
+ {
+  "palavra": "feijão",
+  "t": 176.34,
+  "plano": "G06",
+  "plano_no_instante": "G06",
+  "acao": "o saco de feijão"
+ },
+ {
+  "palavra": "milho",
+  "t": 178.06,
+  "plano": "G06s1",
+  "plano_no_instante": "G06s1",
+  "acao": "o saco de milho"
+ },
+ {
+  "palavra": "ovos",
+  "t": 187.72,
+  "plano": "G07",
+  "plano_no_instante": "G07s3",
+  "acao": "os ovos"
+ },
+ {
+  "palavra": "detalhe",
+  "t": 190.52,
+  "plano": "G08",
+  "plano_no_instante": "G08",
+  "acao": "o dedo levantado"
+ },
+ {
+  "palavra": "conservação",
+  "t": 191.92,
+  "plano": "G09",
+  "plano_no_instante": "G09",
+  "acao": "a carne-seca pendurada"
+ },
+ {
+  "palavra": "geladeiras",
+  "t": 194.7,
+  "plano": "G10",
+  "plano_no_instante": "G10",
+  "acao": "geladeira riscada"
+ },
+ {
+  "palavra": "gelada",
+  "t": 208.44,
+  "plano": "G12",
+  "plano_no_instante": "G12",
+  "acao": "balão com a lata gelada"
+ },
+ {
+  "palavra": "sorte",
+  "t": 209.58,
+  "plano": "G13",
+  "plano_no_instante": "G13",
+  "acao": "o Seu Bento ri"
+ },
+ {
+  "palavra": "refrigerante",
+  "t": 213.8,
+  "plano": "G14",
+  "plano_no_instante": "G14s1",
+  "acao": "lata riscada"
+ },
+ {
+  "palavra": "cozinha",
+  "t": 219.7,
+  "plano": "G15",
+  "plano_no_instante": "G15s2",
+  "acao": "a cozinha de hoje riscada"
+ },
+ {
+  "palavra": "whatsapp",
+  "t": 224.98,
+  "plano": "H02",
+  "plano_no_instante": "H02",
+  "acao": "celular sem conexão"
+ },
+ {
+  "palavra": "pessoalmente",
+  "t": 230.24,
+  "plano": "H03as1",
+  "plano_no_instante": "H03as1",
+  "acao": "os senhores conversam"
+ },
+ {
+  "palavra": "cartas",
+  "t": 231.6,
+  "plano": "H03b",
+  "plano_no_instante": "H03b",
+  "acao": "o envelope"
+ },
+ {
+  "palavra": "telefone",
+  "t": 232.6,
+  "plano": "H03c",
+  "plano_no_instante": "H03c",
+  "acao": "o telefone de manivela"
+ },
+ {
+  "palavra": "carta",
+  "t": 243.14,
+  "plano": "H05",
+  "plano_no_instante": "H05s1",
+  "acao": "o envelope viaja no mapa"
+ },
+ {
+  "palavra": "escrever",
+  "t": 246.74,
+  "plano": "H07a",
+  "plano_no_instante": "H07a",
+  "acao": "a pena escrevendo"
+ },
+ {
+  "palavra": "postais",
+  "t": 248.74,
+  "plano": "H07b",
+  "plano_no_instante": "H07b",
+  "acao": "a caixa de correio"
+ },
+ {
+  "palavra": "esperar",
+  "t": 249.58,
+  "plano": "H07c",
+  "plano_no_instante": "H07c",
+  "acao": "a folhinha virando"
+ },
+ {
+  "palavra": "amor",
+  "t": 253.42,
+  "plano": "H08",
+  "plano_no_instante": "H08s1",
+  "acao": "a carta de amor"
+ },
+ {
+  "palavra": "dias",
+  "t": 257.26,
+  "plano": "H09s1",
+  "plano_no_instante": "H09s1",
+  "acao": "a Lia lê a carta"
+ },
+ {
+  "palavra": "online",
+  "t": 263.42,
+  "plano": "H10",
+  "plano_no_instante": "H10s1",
+  "acao": "o celular: online e sem resposta"
+ },
+ {
+  "palavra": "real",
+  "t": 269.88,
+  "plano": "H12",
+  "plano_no_instante": "H12",
+  "acao": "AO VIVO riscado"
+ },
+ {
+  "palavra": "região",
+  "t": 274.64,
+  "plano": "H13",
+  "plano_no_instante": "H13s1",
+  "acao": "regiões apagadas"
+ },
+ {
+  "palavra": "jornais",
+  "t": 276.14,
+  "plano": "H14a",
+  "plano_no_instante": "H14a",
+  "acao": "o jornaleiro"
+ },
+ {
+  "palavra": "rádio",
+  "t": 277.66,
+  "plano": "H14b",
+  "plano_no_instante": "H14b",
+  "acao": "o rádio de madeira"
+ },
+ {
+  "palavra": "emprego",
+  "t": 286.12,
+  "plano": "I02",
+  "plano_no_instante": "I02",
+  "acao": "o portão da fábrica PRECISA-SE"
+ },
+ {
+  "palavra": "videochamada",
+  "t": 290.26,
+  "plano": "I03",
+  "plano_no_instante": "I03s1",
+  "acao": "videochamada riscada"
+ },
+ {
+  "palavra": "lavouras",
+  "t": 300.22,
+  "plano": "I05b",
+  "plano_no_instante": "I05b",
+  "acao": "o lavrador"
+ },
+ {
+  "palavra": "fábricas",
+  "t": 301.03,
+  "plano": "I05c",
+  "plano_no_instante": "I05c",
+  "acao": "as máquinas"
+ },
+ {
+  "palavra": "oficinas",
+  "t": 301.87,
+  "plano": "I05d",
+  "plano_no_instante": "I05d",
+  "acao": "a oficina"
+ },
+ {
+  "palavra": "milhões",
+  "t": 304.72,
+  "plano": "I05e",
+  "plano_no_instante": "I05es1",
+  "acao": "a multidão"
+ },
+ {
+  "palavra": "industrialização",
+  "t": 307.16,
+  "plano": "I06",
+  "plano_no_instante": "I06",
+  "acao": "as chaminés crescendo no mapa"
+ },
+ {
+  "palavra": "difíceis",
+  "t": 313.22,
+  "plano": "I07s1",
+  "plano_no_instante": "I07s1",
+  "acao": "o operário exausto"
+ },
+ {
+  "palavra": "jornadas",
+  "t": 314.05,
+  "plano": "I08",
+  "plano_no_instante": "I08",
+  "acao": "o relógio de ponto"
+ },
+ {
+  "palavra": "clt",
+  "t": 323.98,
+  "plano": "I10",
+  "plano_no_instante": "I10s1",
+  "acao": "a CLT em contorno pontilhado"
+ },
+ {
+  "palavra": "1943",
+  "t": 327.62,
+  "plano": "I11",
+  "plano_no_instante": "I11s1",
+  "acao": "a linha do tempo 1943"
+ },
+ {
+  "palavra": "reclamasse",
+  "t": 331.1,
+  "plano": "I12a",
+  "plano_no_instante": "I12a",
+  "acao": "o Dudu reclama"
+ },
+ {
+  "palavra": "trabalhistas",
+  "t": 337.76,
+  "plano": "I12bs1",
+  "plano_no_instante": "I12bs1",
+  "acao": "o capataz aponta o portão"
+ },
+ {
+  "palavra": "descansar",
+  "t": 342.4,
+  "plano": "J01s1",
+  "plano_no_instante": "J01s1",
+  "acao": "senta no banco"
+ },
+ {
+  "palavra": "netflix",
+  "t": 344.34,
+  "plano": "J02",
+  "plano_no_instante": "J02",
+  "acao": "streaming riscado"
+ },
+ {
+  "palavra": "videogame",
+  "t": 347.12,
+  "plano": "J02",
+  "plano_no_instante": "J02s1",
+  "acao": "controle riscado"
+ },
+ {
+  "palavra": "praças",
+  "t": 351.46,
+  "plano": "J04a",
+  "plano_no_instante": "J04a",
+  "acao": "gente passeando na praça"
+ },
+ {
+  "palavra": "festas",
+  "t": 354.24,
+  "plano": "J04b",
+  "plano_no_instante": "J04b",
+  "acao": "as bandeirinhas"
+ },
+ {
+  "palavra": "cinemas",
+  "t": 356.3,
+  "plano": "J04c",
+  "plano_no_instante": "J04c",
+  "acao": "a fachada do cinema"
+ },
+ {
+  "palavra": "futebol",
+  "t": 357.14,
+  "plano": "J05",
+  "plano_no_instante": "J05",
+  "acao": "o jogo no campinho"
+ },
+ {
+  "palavra": "mudos",
+  "t": 364.0,
+  "plano": "J06",
+  "plano_no_instante": "J06s1",
+  "acao": "a tela em preto e branco"
+ },
+ {
+  "palavra": "diálogos",
+  "t": 370.94,
+  "plano": "J07",
+  "plano_no_instante": "J07s1",
+  "acao": "a cartela de diálogo"
+ },
+ {
+  "palavra": "música",
+  "t": 374.24,
+  "plano": "J08",
+  "plano_no_instante": "J08",
+  "acao": "o gramofone"
+ },
+ {
+  "palavra": "transformar",
+  "t": 378.3,
+  "plano": "J09",
+  "plano_no_instante": "J09",
+  "acao": "as ondas do rádio"
+ },
+ {
+  "palavra": "dinheiro",
+  "t": 382.28,
+  "plano": "J10",
+  "plano_no_instante": "J10",
+  "acao": "o ingresso e as moedas"
+ },
+ {
+  "palavra": "pobre",
+  "t": 387.52,
+  "plano": "J11",
+  "plano_no_instante": "J11",
+  "acao": "o operário de fora"
+ },
+ {
+  "palavra": "onde",
+  "t": 392.74,
+  "plano": "J12",
+  "plano_no_instante": "J12",
+  "acao": "capital × cidade pequena"
+ },
+ {
+  "palavra": "doente",
+  "t": 397.8,
+  "plano": "K01s1",
+  "plano_no_instante": "K01s1",
+  "acao": "deitado, compressa na testa"
+ },
+ {
+  "palavra": "infecção",
+  "t": 399.36,
+  "plano": "K02",
+  "plano_no_instante": "K02",
+  "acao": "as bactérias"
+ },
+ {
+  "palavra": "medicina",
+  "t": 406.12,
+  "plano": "K03",
+  "plano_no_instante": "K03",
+  "acao": "o doutor ausculta"
+ },
+ {
+  "palavra": "antibióticos",
+  "t": 413.02,
+  "plano": "K04",
+  "plano_no_instante": "K04",
+  "acao": "a cápsula pontilhada"
+ },
+ {
+  "palavra": "1928",
+  "t": 422.18,
+  "plano": "K05",
+  "plano_no_instante": "K05s2",
+  "acao": "a linha do tempo 1928"
+ },
+ {
+  "palavra": "vacinas",
+  "t": 428.3,
+  "plano": "K06",
+  "plano_no_instante": "K06",
+  "acao": "o mapa dos postos"
+ },
+ {
+  "palavra": "higiene",
+  "t": 441.9,
+  "plano": "K07",
+  "plano_no_instante": "K07s3",
+  "acao": "os serviços longe"
+ },
+ {
+  "palavra": "antigamente",
+  "t": 446.5,
+  "plano": "K08s1",
+  "plano_no_instante": "K08s1",
+  "acao": "pensativo na janela"
+ },
+ {
+  "palavra": "tranquilas",
+  "t": 449.5,
+  "plano": "K09",
+  "plano_no_instante": "K09",
+  "acao": "a praça calma"
+ },
+ {
+  "palavra": "risco",
+  "t": 452.2,
+  "plano": "K10",
+  "plano_no_instante": "K10",
+  "acao": "escurece; vinheta"
+ },
+ {
+  "palavra": "bernardes",
+  "t": 458.62,
+  "plano": "L01b",
+  "plano_no_instante": "L01bs1",
+  "acao": "o jornal com a manchete"
+ },
+ {
+  "palavra": "instabilidade",
+  "t": 461.84,
+  "plano": "L02",
+  "plano_no_instante": "L02s1",
+  "acao": "as manchetes tremendo"
+ },
+ {
+  "palavra": "sítio",
+  "t": 467.32,
+  "plano": "L03",
+  "plano_no_instante": "L03s1",
+  "acao": "ESTADO DE SÍTIO"
+ },
+ {
+  "palavra": "república",
+  "t": 470.02,
+  "plano": "L04",
+  "plano_no_instante": "L04",
+  "acao": "a linha 1889–1930"
+ },
+ {
+  "palavra": "mulheres",
+  "t": 475.28,
+  "plano": "L05a",
+  "plano_no_instante": "L05as1",
+  "acao": "a mulher barrada na urna"
+ },
+ {
+  "palavra": "excluída",
+  "t": 481.0,
+  "plano": "L05b",
+  "plano_no_instante": "L05bs1",
+  "acao": "a fila em cinza"
+ },
+ {
+  "palavra": "raciais",
+  "t": 486.76,
+  "plano": "L06",
+  "plano_no_instante": "L06s1",
+  "acao": "a balança desequilibrada"
+ },
+ {
+  "palavra": "1888",
+  "t": 489.86,
+  "plano": "L07a",
+  "plano_no_instante": "L07as1",
+  "acao": "a corrente que se parte"
+ },
+ {
+  "palavra": "barreiras",
+  "t": 496.68,
+  "plano": "L07b",
+  "plano_no_instante": "L07bs1",
+  "acao": "o caminho com barreiras"
+ },
+ {
+  "palavra": "roupas",
+  "t": 503.56,
+  "plano": "L08",
+  "plano_no_instante": "L08s1",
+  "acao": "pessoas de 1926 passando"
+ },
+ {
+  "palavra": "carros",
+  "t": 504.85,
+  "plano": "L08",
+  "plano_no_instante": "L08s1",
+  "acao": "o automóvel"
+ },
+ {
+  "palavra": "históricas",
+  "t": 506.9,
+  "plano": "L08",
+  "plano_no_instante": "L08s3",
+  "acao": "os casarões do alto"
+ },
+ {
+  "palavra": "sociedade",
+  "t": 508.7,
+  "plano": "L09",
+  "plano_no_instante": "L09",
+  "acao": "a cidade ao entardecer"
+ },
+ {
+  "palavra": "casa",
+  "t": 514.42,
+  "plano": "M01",
+  "plano_no_instante": "M01s1",
+  "acao": "volta pela rua dos lampiões"
+ },
+ {
+  "palavra": "cansado",
+  "t": 516.7,
+  "plano": "M02",
+  "plano_no_instante": "M02",
+  "acao": "senta na cama, exausto"
+ },
+ {
+  "palavra": "banho",
+  "t": 518.26,
+  "plano": "M03",
+  "plano_no_instante": "M03",
+  "acao": "balão do chuveiro"
+ },
+ {
+  "palavra": "vídeo",
+  "t": 519.74,
+  "plano": "M03",
+  "plano_no_instante": "M03s2",
+  "acao": "balão do vídeo"
+ },
+ {
+  "palavra": "comer",
+  "t": 522.86,
+  "plano": "M03s1",
+  "plano_no_instante": "M03s1",
+  "acao": "balão da comida"
+ },
+ {
+  "palavra": "funciona",
+  "t": 524.44,
+  "plano": "M04",
+  "plano_no_instante": "M04",
+  "acao": "os balões estouram"
+ },
+ {
+  "palavra": "saneamento",
+  "t": 529.44,
+  "plano": "M05",
+  "plano_no_instante": "M05s1",
+  "acao": "os serviços por região"
+ },
+ {
+  "palavra": "iluminação",
+  "t": 535.08,
+  "plano": "M06",
+  "plano_no_instante": "M06s2",
+  "acao": "os lampiões acendem"
+ },
+ {
+  "palavra": "limitada",
+  "t": 541.08,
+  "plano": "M07s1",
+  "plano_no_instante": "M07s1",
+  "acao": "só lamparinas"
+ },
+ {
+  "palavra": "ar-condicionado",
+  "t": 543.06,
+  "plano": "M08",
+  "plano_no_instante": "M08",
+  "acao": "o ar-condicionado riscado"
+ },
+ {
+  "palavra": "gps",
+  "t": 545.88,
+  "plano": "M09",
+  "plano_no_instante": "M09",
+  "acao": "o alfinete riscado"
+ },
+ {
+  "palavra": "google",
+  "t": 548.84,
+  "plano": "M10",
+  "plano_no_instante": "M10",
+  "acao": "a busca riscada"
+ },
+ {
+  "palavra": "informação",
+  "t": 552.72,
+  "plano": "M11s1",
+  "plano_no_instante": "M11s1",
+  "acao": "o senhor aponta o caminho"
+ },
+ {
+  "palavra": "estímulos",
+  "t": 561.66,
+  "plano": "M13",
+  "plano_no_instante": "M13s1",
+  "acao": "a tempestade de notificações"
+ },
+ {
+  "palavra": "notificações",
+  "t": 564.6,
+  "plano": "M14",
+  "plano_no_instante": "M14",
+  "acao": "o cartão SEM NOTIFICAÇÕES"
+ },
+ {
+  "palavra": "falta",
+  "t": 575.78,
+  "plano": "N01",
+  "plano_no_instante": "N01s1",
+  "acao": "na janela à noite"
+ },
+ {
+  "palavra": "família",
+  "t": 578.06,
+  "plano": "N02",
+  "plano_no_instante": "N02",
+  "acao": "o retrato da família"
+ },
+ {
+  "palavra": "felicidade",
+  "t": 591.3,
+  "plano": "N04s1",
+  "plano_no_instante": "N04s1",
+  "acao": "a Lia e a moça rindo"
+ },
+ {
+  "palavra": "amigos",
+  "t": 593.72,
+  "plano": "N05a",
+  "plano_no_instante": "N05a",
+  "acao": "os senhores se cumprimentam"
+ },
+ {
+  "palavra": "famílias",
+  "t": 595.1,
+  "plano": "N05b",
+  "plano_no_instante": "N05b",
+  "acao": "o casal passeando"
+ },
+ {
+  "palavra": "melhor",
+  "t": 601.98,
+  "plano": "N06",
+  "plano_no_instante": "N06",
+  "acao": "a balança pende"
+ },
+ {
+  "palavra": "gigantesca",
+  "t": 608.44,
+  "plano": "N07",
+  "plano_no_instante": "N07",
+  "acao": "a cortina 1926 → hoje"
+ },
+ {
+  "palavra": "máquina",
+  "t": 615.02,
+  "plano": "O02a",
+  "plano_no_instante": "O02a",
+  "acao": "a máquina acende"
+ },
+ {
+  "palavra": "2026",
+  "t": 617.96,
+  "plano": "O02b",
+  "plano_no_instante": "O02bs1",
+  "acao": "o mostrador em 2026"
+ },
+ {
+  "palavra": "pergunta",
+  "t": 621.0,
+  "plano": "O03",
+  "plano_no_instante": "O03s1",
+  "acao": "o relojoeiro sai da sombra"
+ },
+ {
+  "palavra": "escolher",
+  "t": 622.62,
+  "plano": "O04a",
+  "plano_no_instante": "O04a",
+  "acao": "o relojoeiro pergunta"
+ },
+ {
+  "palavra": "continuar",
+  "t": 626.48,
+  "plano": "O04b",
+  "plano_no_instante": "O04b",
+  "acao": "a tela dividida 1926 × 2026"
+ },
+ {
+  "palavra": "simples",
+  "t": 633.18,
+  "plano": "O05s1",
+  "plano_no_instante": "O05s1",
+  "acao": "o Dudu na luz do portal"
+ },
+ {
+  "palavra": "coragem",
+  "t": 641.66,
+  "plano": "P02",
+  "plano_no_instante": "P02s1",
+  "acao": "a cartela da pergunta"
+ },
+ {
+  "palavra": "comenta",
+  "t": 642.48,
+  "plano": "P03",
+  "plano_no_instante": "P03",
+  "acao": "o balão e o SEGUIR"
+ }
+]
