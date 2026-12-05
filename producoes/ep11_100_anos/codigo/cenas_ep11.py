@@ -735,7 +735,7 @@ def balao(est, i, tipo, k, kx=0.0, dx=0.9, dy=-1.6, w=330):
     def f(cv, X):
         x, y = X.cabeca(i, dx, dy)[:2]
         if H16:      # 16:9: a tela é mais baixa; o balão não sai pelo alto nem pelas laterais
-            m = w * KF * 0.6; x, y = min(max(x, m), OW - m), max(y, m)
+            ww = w * KF; x, y = min(max(x, 0.3 * ww), OW - 0.8 * ww), max(y, 1.0 * ww)   # nuvem: centro em (x + 0,25 w, y − 0,44 w), altura 0,8 w
         G11.balao_icone(cv, x, y, w * KF, k, tipo, kx)
     return fx(est, f)
 
