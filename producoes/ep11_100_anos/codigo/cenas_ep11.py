@@ -732,7 +732,12 @@ def extras(cv, Pc, camr, est, tl, t):
 # ======================================================================= ajudantes de cena
 def balao(est, i, tipo, k, kx=0.0, dx=0.9, dy=-1.6, w=330):
     """Balão de pensamento com um ícone de hoje sobre a cabeça do ator i."""
-    return fx(est, lambda cv, X: G11.balao_icone(cv, *X.cabeca(i, dx, dy)[:2], w * KF, k, tipo, kx))
+    def f(cv, X):
+        x, y = X.cabeca(i, dx, dy)[:2]
+        if H16:      # 16:9: a tela é mais baixa; o balão não sai pelo alto nem pelas laterais
+            m = w * KF * 0.6; x, y = min(max(x, m), OW - m), max(y, m)
+        G11.balao_icone(cv, x, y, w * KF, k, tipo, kx)
+    return fx(est, f)
 
 
 def selo(est, txt, k, x=OW / 2, y=OH * 0.3, tam=150, cor=0xFFC8231F, ang=-10):
@@ -1733,9 +1738,9 @@ def K04(tl, d):   # "Os antibióticos modernos… ainda não estavam disponívei
         k = k_(tl, ta - 0.1, 0.3)
         if k <= 0:
             return
-        x, y = OW / 2, OH * 0.45; p = skia.Paint(AntiAlias=True, Style=skia.Paint.kStroke_Style, StrokeWidth=12, Color=GF.BRANCO, PathEffect=skia.DashPathEffect.Make([30, 20], tl * 40))
-        p.setAlphaf(k); cv.save(); cv.translate(x, y); cv.rotate(-30); cv.drawRRect(G11._rr(-210 * GF.pop(k), -90, 420 * GF.pop(k), 180, 90), p); cv.restore()
-        GF.centro(cv, "ANTIBIÓTICO", x, y + 220, 74 * GF.pop(k), GF.AMARELO); GF.centro(cv, "AINDA NÃO", x, y + 310, 64 * GF.pop(k_(tl, wl("K04", "disponíveis") - 0.2)), GF.BRANCO)
+        x, y = OW / 2, OH * (0.33 if H16 else 0.45); p = skia.Paint(AntiAlias=True, Style=skia.Paint.kStroke_Style, StrokeWidth=12 * KF, Color=GF.BRANCO, PathEffect=skia.DashPathEffect.Make([30 * KF, 20 * KF], tl * 40))
+        p.setAlphaf(k); cv.save(); cv.translate(x, y); cv.scale(KF, KF); cv.rotate(-30); cv.drawRRect(G11._rr(-210 * GF.pop(k), -90, 420 * GF.pop(k), 180, 90), p); cv.restore()
+        GF.centro(cv, "ANTIBIÓTICO", x, y + 220 * KF, 74 * KF * GF.pop(k), GF.AMARELO); GF.centro(cv, "AINDA NÃO", x, y + 310 * KF, 64 * KF * GF.pop(k_(tl, wl("K04", "disponíveis") - 0.2)), GF.BRANCO)
     return fx(est, caps)
 
 
