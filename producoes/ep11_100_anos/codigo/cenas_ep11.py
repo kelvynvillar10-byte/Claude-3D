@@ -561,6 +561,12 @@ def _item(cv, st, x, y, u, t):
         for i in range(6):
             cv.drawLine(-0.35 * u, -0.45 * u + i * 0.17 * u, 0.33 * u, -0.45 * u + i * 0.17 * u, GF.borda(0xFF3A3AA0, 0.025 * u))
         cv.restore()
+    elif tipo == "relogio_bolso":      # relógio de bolso dourado na mão (os ponteiros andam)
+        r = 0.16 * u; cy_ = my - 0.05 * u
+        cv.drawCircle(mx, cy_ - r * 1.15, r * 0.22, GF.borda(0xFFD9B04A, 0.035 * u))
+        cv.drawCircle(mx, cy_, r, GF.pt(0xFFD9B04A)); cv.drawCircle(mx, cy_, r * 0.8, GF.pt(0xFFF6F0E0))
+        for a_, L_ in ((t * 1.2, 0.62), (t * 0.1, 0.42)):
+            cv.drawLine(mx, cy_, mx + math.sin(a_) * r * L_, cy_ - math.cos(a_) * r * L_, GF.borda(0xFF2A2A2A, 0.025 * u))
     elif tipo == "compressa":
         hxx, hyy = x, y - (P.altura_H - 0.3) * u        # na testa (0,3 cabeça abaixo do topo), não nos olhos
         cv.drawRRect(G11._rr(hxx - 0.3 * u, hyy - 0.09 * u, 0.6 * u, 0.18 * u, 0.06 * u), GF.pt(0xFFF4F2EE))
@@ -1472,12 +1478,19 @@ def I05c(tl, d):   # "fábricas,": as fileiras de máquinas
 
 
 def I05d(tl, d):   # "oficinas": a oficina do relojoeiro de dia
-    # de costas, debruçado na bancada: cotovelos um pouco para fora e as mãos escondidas na frente do corpo (nunca por cima das costas);
-    # a cabeça desce até o relógio, ajusta com a direita, depois com a esquerda
+    # em 3/4 na ponta da bancada, com o relógio de bolso nas mãos: olha o relógio, ajusta, ergue o olhar satisfeito
+    # (de costas a franja branca na nuca parecia máscara e as mãos sumiam na frente do corpo)
     Pc = placa("O_oficina")
-    tra = lambda bd, be, cab, tro: (lambda v, t, tl_: pose(RJ, v, t, braco_d=bd + 4 * math.sin(tl_ * 2.4), antebraco_d=-40, braco_e=-be, antebraco_e=40, cabeca=cab, tronco=tro))
-    a = fica(RJ, Pc, (-1.6, 1.85, 0.0), "costas", 1, None, [(0.0, tra(12, 10, 6, 2)), (d * 0.4, tra(8, 15, 14, 5)), (d * 0.8, tra(14, 9, 3, 1))])
-    return dict(placa="O_oficina", cam=cam(Pc, (-1.4, 2.4, 1.4), tl, d, 1.2, 1.35), atores=[ator(a, tl)], hora="oficina", artificial=1.4)
+    def olha(cab):     # só a mão direita sobe com o relógio diante do peito; a esquerda fica solta
+        def f(v, t, tl_):
+            p = pose(RJ, v, t, cabeca=cab); pr = RJ.H.PROP
+            RJ.G.ik_braco(p, v, "d", (-RJ.G.lado_tela(v, "d") * 0.1, -(pr["ombro"] - 1.12)), cotovelo=None)
+            p["dedos_d"] = RJ.G.mao("segurar"); return p
+        return f
+    a = fica(RJ, Pc, (-1.9, 1.75, 0.0), "tres_quartos", -1, "pensativo", [(0.0, olha(12)), (d * 0.45, olha(16)), (d * 0.8, olha(2))])
+    a.rosto(0.0, "pensativo", (-0.2, 0.7)).rosto(d * 0.8, "sorriso", (-0.5, 0.0))
+    st = ator(a, tl); st["item"] = ("relogio_bolso", "d")
+    return dict(placa="O_oficina", cam=cam(Pc, (-1.9, 1.9, 1.35), tl, d, 1.3, 1.45), atores=[st], hora="oficina", artificial=1.4)
 
 
 def I05e(tl, d):   # "e comércios fazia parte da vida de milhões de pessoas.": a venda; bonequinhos se multiplicando
