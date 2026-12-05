@@ -82,7 +82,8 @@ FPS = 30; OW, OH = 1080, 1920
 NARR = RAIZ / "narracao" / "edicoes" / "ep12_narracao"
 PAL = json.loads((NARR / "voz_palavras.json").read_text()); PAL = PAL["palavras"] if isinstance(PAL, dict) else PAL; FIM_VOZ = PAL[-1]["fim"]
 PAL_INI = [p["ini"] for p in PAL]
-S = PL.specs(previa=os.environ.get("PREVIA_PLACAS") == "1"); _PL = {}
+S = PL.specs(); _PL = {}
+S_PREVIA = PL.specs(previa=True) if os.environ.get("PREVIA_PLACAS") == "1" else None
 V = np.asarray; suave, saida, lerp = AE.suave, AE.saida, AE.lerp
 FIM_CARTELA = 2.2
 TZ = PL.TZ; MY = PL.MURO_Y; ESC = PL.ESC; PX = PL.PORTA_X
@@ -92,7 +93,10 @@ def placa(nome):
     if nome not in _PL:
         if len(_PL) >= int(os.environ.get("MAX_PLACAS", "2")):
             _PL.pop(next(iter(_PL)))
-        _PL[nome] = Placa(PL.pasta(nome, S))
+        pasta = PL.pasta(nome, S)
+        if S_PREVIA is not None and not (pasta / "manifest.json").exists():   # pré-QA de atuação: a prévia serve (poses e tempos; a imagem não é usada)
+            pasta = PL.pasta(nome, S_PREVIA)
+        _PL[nome] = Placa(pasta)
     return _PL[nome]
 
 
@@ -158,6 +162,8 @@ def tr(P, Pc, pos, vista, direcao=1, rosto="neutro", base=None):
 def ator(trj, t, **props):
     """Estado do personagem, com a trava de cotovelo (nunca invertido)."""
     st = trj.estado(t); st.update(props)
+    if getattr(trj, "clip", None) is not None:
+        st.setdefault("clip_mundo", trj.clip)
     G = st["P"].G
     for l in "de":
         if G.cotovelo_invertido(st["pose"], st["vista"], l)[0]:
@@ -336,6 +342,7 @@ DU_JANELA = (JANELA_X + 0.05, -0.42, 0.45)       # mansão: de pé na plataforma
 DU_SALA = (0.25, -3.15, -0.1)                    # sala: o Dudu do lado de fora da janela (peitoril 0,8 m acima dos pés)
 SEB_SOFA = (-0.3, 0.62, 0.0)                     # sala: o Seu Sebastião sentado no sofá (de frente para a lareira, +y)
 ASSENTO = 0.45
+ENCOSTO = (SEB_SOFA[0], 0.2, 0.98)                # topo do encosto do sofá (visto de trás, da janela, o corpo some abaixo dele)
 
 
 def porta_aberta(est, ab):
@@ -397,8 +404,9 @@ def seb_sentado(Pc, tl, vista="perfil", direcao=1, rosto="sereno", gole=None, it
     return trj, st
 
 
-def du_sala(Pc, tl, rosto="vidrado", fn=None, vista="frente"):
+def du_sala(Pc, tl, rosto="curioso", fn=None, vista="frente"):
     trj = tr(DU, Pc, DU_SALA, vista, 1, rosto)
+    trj.clip = (DU_SALA[0], -2.8, 0.7)
     if fn:
         trj.faz(tipo="funcao", t0=0.0, fn=fn, ease=0.35)
     return trj
@@ -465,17 +473,17 @@ def correr_perfil(P, Pc, p0, eixo, sentido, tl, mult=1.0, rosto="determinado"):
 # 1. a janela
 def A01(tl, d):   # "Dudu estava olhando pela janela daquela mansão gigantesca,": de dentro, o rosto do Dudu na janela; a câmera chega perto
     Pc = placa("SAL_dudu")
-    trj = du_sala(Pc, tl, "vidrado", lambda v, t, tl_: pose(DU, v, t, tronco=-3 * suave(tl_ / 1.2), cabeca=-4))
-    trj.rosto(0.0, "vidrado", (0.1, 0.2)).rosto(1.4, "curioso", (0.15, 0.3))
-    return dict(placa="SAL_dudu", cam=cam(Pc, (DU_SALA[0], DU_SALA[1], 1.48), tl, d, 1.55, 1.95, curva=suave), atores=[ator(trj, tl)], hora="sala",
+    trj = du_sala(Pc, tl, "curioso", lambda v, t, tl_: pose(DU, v, t, tronco=-3 * suave(tl_ / 1.2), cabeca=-4))
+    trj.rosto(0.0, "curioso", (0.1, 0.2)).rosto(1.4, "curioso", (0.15, 0.3))
+    return dict(placa="SAL_dudu", cam=cam(Pc, (DU_SALA[0], DU_SALA[1], 1.42), tl, d, 1.0, 1.3, curva=suave), atores=[ator(trj, tl)], hora="sala",
                 apoios=[("parede da janela", -3.0, 0.7, False)])
 
 
 def A02(tl, d):   # "sem acreditar no que seus olhos estavam vendo...": por cima do ombro do Dudu, a sala: alguém no sofá
     Pc = placa("SAL_janela")
-    du = tr(DU, Pc, (0.55, -3.3, -0.1), "costas", 1, "vidrado")
+    du = tr(DU, Pc, (0.55, -3.3, -0.1), "costas", 1, "curioso")
     du.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(DU, v, t, tronco=4, cabeca=3), ease=0.3)
-    trj, sb = seb_sentado(Pc, tl, "costas", 1, "sereno", item=False)
+    trj, sb = seb_sentado(Pc, tl, "costas", 1, "sereno", item=False); sb["clip_mundo"] = ENCOSTO
     est = dict(placa="SAL_janela", cam=cam(Pc, (0.1, 0.0, 1.25), tl, d, 1.3, 1.6, xf=0.46, curva=suave), atores=[ator(du, tl, desfoque=9), sb], hora="sala")
     return est
 
@@ -486,7 +494,7 @@ def B03(tl, d):   # "Sentado no sofá, tomando tranquilamente uma xícara de caf
     g = lambda s: suave((s - tt + 0.2) / 0.6) * (1 - suave((s - tt - 1.1) / 0.6))
     trj, st = seb_sentado(Pc, tl, "perfil", 1, "sereno", gole=g)
     trj.rosto(0.0, "sereno", (0.4, 0.0)).rosto(tt + 0.3, "dormindo").rosto(tt + 1.0, "sereno", (0.4, 0.0))
-    return dict(placa="SAL_lado", cam=cam(Pc, (SEB_SOFA[0], SEB_SOFA[1] + 0.15, 0.9), tl, d, 1.35, 1.65, curva=suave), atores=[st], hora="sala",
+    return dict(placa="SAL_lado", cam=cam(Pc, (SEB_SOFA[0], SEB_SOFA[1] + 0.15, 0.9), tl, d, 1.35, 1.65, curva=suave), atores=[st], hora="sala", prof_fator=0.42,
                 apoios=[("sofá", 0.85, ASSENTO, True)])
 
 
@@ -526,7 +534,7 @@ def D07(tl, d):   # "Dudu ficou paralisado.": o susto; a câmera entra e o fundo
     Pc = placa("SAL_dudu"); tp = wl("D07", "paralisado")
     trj = du_sala(Pc, tl, "surpresa", lambda v, t, tl_: pose(DU, v, t, tronco=-5 * suave(tl_ / 0.2), braco_d=6, braco_e=-6))
     trj.rosto(0.0, "surpresa", (0.0, 0.0))
-    est = dict(placa="SAL_dudu", cam=cam(Pc, (DU_SALA[0], DU_SALA[1], 1.5), tl, d, 2.1, 2.5, curva=suave), atores=[ator(trj, tl)], hora="sala",
+    est = dict(placa="SAL_dudu", cam=cam(Pc, (DU_SALA[0], DU_SALA[1], 1.5), tl, d, 2.3, 2.75, curva=suave), atores=[ator(trj, tl)], hora="sala",
                tremida=(tp, tp + 0.35), tremida_forca=0.3, apoios=[("parede da janela", -3.0, 0.7, False)])
     return est
 
@@ -536,7 +544,7 @@ def E08(tl, d):   # "Mas, antes que pudesse perguntar qualquer coisa,": da larei
     g = lambda s: suave((s - 0.4) / 0.6) * (1 - suave((s - 1.6) / 0.5))
     trj, st = seb_sentado(Pc, tl, "frente", 1, "sereno", item=False)
     du = du_sala(Pc, tl, "aflito", lambda v, t, tl_: pose(DU, v, t, braco_d=10, braco_e=-10))
-    est = dict(placa="SAL_frente", cam=cam(Pc, (0.1, -1.0, 1.25), tl, d, 1.55, 1.75, xf=0.5, curva=suave), atores=[st, ator(du, tl, desfoque=6)], hora="sala")
+    est = dict(placa="SAL_frente", cam=cam(Pc, (-0.1, -0.4, 1.2), tl, d, 1.12, 1.28, xf=0.5, curva=suave), atores=[st, ator(du, tl, desfoque=11)], hora="sala")
     return est
 
 
@@ -544,7 +552,7 @@ def E09(tl, d):   # "Seu Sebastião olhou diretamente para ele e disse:": por ci
     Pc = placa("SAL_janela"); to = wl("E09", "olhou")
     du = tr(DU, Pc, (0.6, -3.3, -0.1), "costas", 1, "aflito")
     trj, sb = seb_sentado(Pc, tl, "costas", 1, "sereno", item=False, giro=(to + 0.05, ["costas", "tres_quartos"]))
-    trj.rosto(0.0, "sereno").rosto(to + 0.3, "convencido", (0.0, 0.0))
+    trj.rosto(0.0, "sereno").rosto(to + 0.3, "convencido", (0.0, 0.0)); sb["clip_mundo"] = ENCOSTO
     return dict(placa="SAL_janela", cam=cam(Pc, (SEB_SOFA[0], SEB_SOFA[1], 1.15), tl, d, 1.9, 2.25, xf=0.48, curva=suave), atores=[ator(du, tl, desfoque=9), sb],
                 hora="sala")
 
@@ -559,7 +567,7 @@ def F10(tl, d):   # '"Então você finalmente descobriu..."': bem perto do rosto
 def G11(tl, d):   # "Dudu perguntou, assustado:": o Dudu na janela, de frente
     Pc = placa("SAL_dudu")
     trj = du_sala(Pc, tl, "aflito", lambda v, t, tl_: pose(DU, v, t, braco_d=18, antebraco_d=40, braco_e=-18, antebraco_e=-40))
-    return dict(placa="SAL_dudu", cam=cam(Pc, (DU_SALA[0], DU_SALA[1], 1.5), tl, d, 1.8, 2.0, curva=suave), atores=[ator(trj, tl)], hora="sala",
+    return dict(placa="SAL_dudu", cam=cam(Pc, (DU_SALA[0], DU_SALA[1], 1.5), tl, d, 2.1, 2.35, curva=suave), atores=[ator(trj, tl)], hora="sala",
                 apoios=[("parede da janela", -3.0, 0.7, False)])
 
 
@@ -567,7 +575,7 @@ def G12(tl, d):   # '"Foi você que criou esse muro? Você sabia que os dois lad
     Pc = placa("SAL_dudu"); tv = wl("G12", "você", perto=INI["G12"] + 1.9)
     trj = du_sala(Pc, tl, "falando", lambda v, t, tl_: gesto_fala(DU, v, t, tl_, 0.9, "d"))
     trj.rosto(0.0, "falando", (0.0, 0.0)).rosto(tv + 1.2, "preocupado", (0.0, 0.0))
-    return dict(placa="SAL_dudu", cam=cam(Pc, (DU_SALA[0], DU_SALA[1], 1.45), tl, d, 1.55, 1.8, curva=suave), atores=[ator(trj, tl)], hora="sala",
+    return dict(placa="SAL_dudu", cam=cam(Pc, (DU_SALA[0], DU_SALA[1], 1.45), tl, d, 1.75, 2.05, curva=suave), atores=[ator(trj, tl)], hora="sala",
                 apoios=[("parede da janela", -3.0, 0.7, False)])
 
 
@@ -630,7 +638,7 @@ def J18(tl, d):   # "daqui de cima!": o sorriso dele, a mão aberta
 def K19(tl, d):   # "Dudu não conseguia acreditar.": balança a cabeça devagar
     Pc = placa("SAL_dudu")
     trj = du_sala(Pc, tl, "triste", lambda v, t, tl_: pose(DU, v, t, cabeca=7 * math.sin(tl_ * 4.2) * (1 - suave(tl_ / 1.4)), tronco=2))
-    return dict(placa="SAL_dudu", cam=cam(Pc, (DU_SALA[0], DU_SALA[1], 1.5), tl, d, 1.9, 2.15, curva=suave), atores=[ator(trj, tl)], hora="sala",
+    return dict(placa="SAL_dudu", cam=cam(Pc, (DU_SALA[0], DU_SALA[1], 1.5), tl, d, 2.2, 2.45, curva=suave), atores=[ator(trj, tl)], hora="sala",
                 apoios=[("parede da janela", -3.0, 0.7, False)])
 
 
@@ -638,7 +646,7 @@ def K19(tl, d):   # "Dudu não conseguia acreditar.": balança a cabeça devagar
 def L20(tl, d):   # "Seu Sebastião explicou que": ele explica, gesticulando
     Pc = placa("SAL_lado")
     trj, st = seb_sentado(Pc, tl, "perfil", 1, "falando", item=True)
-    return dict(placa="SAL_lado", cam=cam(Pc, (SEB_SOFA[0], SEB_SOFA[1] + 0.1, 0.95), tl, d, 1.6, 1.85, curva=suave), atores=[st], hora="sala",
+    return dict(placa="SAL_lado", cam=cam(Pc, (SEB_SOFA[0], SEB_SOFA[1] + 0.1, 0.95), tl, d, 1.6, 1.85, curva=suave), atores=[st], hora="sala", prof_fator=0.42,
                 apoios=[("sofá", 0.85, ASSENTO, True)])
 
 
@@ -681,7 +689,7 @@ def L24(tl, d):   # "que ele tirava dos próprios moradores.": moradores trabalh
 def M25(tl, d):   # "Revoltado,": o rosto do Dudu muda; o vapor da raiva
     Pc = placa("SAL_dudu")
     trj = du_sala(Pc, tl, "furioso", lambda v, t, tl_: punhos_lado(DU, v, t, suave(tl_ / 0.3)))
-    est = dict(placa="SAL_dudu", cam=cam(Pc, (DU_SALA[0], DU_SALA[1], 1.5), tl, d, 2.0, 2.3, curva=suave), atores=[ator(trj, tl)], hora="sala",
+    est = dict(placa="SAL_dudu", cam=cam(Pc, (DU_SALA[0], DU_SALA[1], 1.5), tl, d, 2.3, 2.6, curva=suave), atores=[ator(trj, tl)], hora="sala",
                apoios=[("parede da janela", -3.0, 0.7, False)])
     return fx(est, lambda cv, X: G8.vapor_raiva(cv, *X.cabeca(0), tl, k_(tl, 0.2, 0.3)))
 
@@ -985,7 +993,7 @@ def _planos():
          ("V50", _c("mentira", 121.51), V50, "flash"), ("W51", _c("porque", 124.25), W51, "corte"), ("W52", _c("tijolos", 129.17), W52, "corte"),
          ("X53", _c("e", 134.92), X53, "chicote"), ("FIM", round(FIM_VOZ + 0.15, 3), FIM, "flash")]
     # Subcortes (mesma ação, outro enquadramento) na palavra: o ritmo da v22 (~35 cortes/min, plano mediano ~1,5 s)
-    SUB = [("A01", "mansão", 2.15, 0.78, (0.0, 0.0)), ("B03", "xícara", 9.33, 1.45, (0.0, 0.0)), ("C05", "atravessava", 14.37, 1.25, (0.0, 0.0)),
+    SUB = [("A01", "mansão", 2.15, 1.3, (0.0, 0.0)), ("B03", "xícara", 9.33, 1.45, (0.0, 0.0)), ("C05", "atravessava", 14.37, 1.25, (0.0, 0.0)),
            ("E08", "seu", 22.01, 1.25, (0.0, 0.0)), ("G12", "você", 32.18, 1.2, (0.0, 0.0)), ("I15", "moradores", 41.39, 1.25, (0.0, 0.0)),
            ("L20", "explicou", 52.73, 1.2, (0.0, 0.0)), ("L24", "moradores", 60.35, 1.15, (0.0, 0.0)), ("N27", "rápido", 66.75, 1.12, (0.0, 0.0)),
            ("O30", "ruas", 75.59, 1.2, (0.0, 0.0)), ("O31", "descobri", 77.91, 1.2, (0.0, 0.0)), ("P32", "entender", 82.09, 1.2, (0.0, 0.0)),
@@ -1159,6 +1167,8 @@ def cena_canvas(Pc, est, t):
             f(cv, X)
         for st, pe, tp in ordem:
             x, y, _ = proj(*pe); _, yt, _ = proj(*tp)
+            if st.get("clip_mundo") is not None:     # parte de baixo escondida atrás de uma parede/peitoril (o teste de profundidade usa um só z)
+                _, yc, _ = proj(*ET.projetar(Pc, tuple(st["clip_mundo"]))); st = dict(st, clip_y=yc)
             desenhar_ator(cv, st, x, y, y - yt, t)
         for f in est.get("objs_frente", []):
             f(cv, X)
