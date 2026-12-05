@@ -133,6 +133,14 @@ def luz(est, Pc, t):
         grade["bloom"] = REF["bloom"]; grade["bloom_limiar"] = REF["bloom_limiar"]
         grade["saturacao"] = grade.get("saturacao", 1.0) * REF["saturacao_fator"]
         grade["exposicao"] = grade["exposicao"] + REF["exposicao_extra"]
+    if est.get("placa") not in MODERNAS and h in ("manha", "tarde"):
+        # ruas de 1926 (fachadas claras, calçada branca, sol): o bloom do LUZ=ref estourava o céu e as sombras ficavam azuis.
+        # Grade de época testada em 05/12 (scratchpad grade2): menos exposição e bloom, menos luz de céu, saturação 0,9 (+ balanço quente no render)
+        grade["exposicao"] -= 0.55; grade["bloom"] = 0.3; pesos["ceu"] = 0.6; grade["saturacao"] = grade.get("saturacao", 1.0) * 0.9
+        if str(est.get("placa", "")).startswith("P_") and h == "tarde":
+            # cidade pequena à tarde (terra clara + cal + sol baixo): medido na prévia L mediana 73–84 e preto p5 31–63 contra 36–58 / 16–27
+            # na capital; −0,7 de exposição e saturação ×0,82 tiram o véu sem perder o sol (scratchpad grade_p, 05/12)
+            grade["exposicao"] -= 0.7; grade["saturacao"] *= 0.82
     grade["exposicao"] = grade["exposicao"] + est.get("exp_extra", 0.0)
     if est.get("sepia"):              # lembrança / filme antigo
         grade["saturacao"] = grade.get("saturacao", 1.0) * (1 - 0.8 * est["sepia"])
@@ -155,13 +163,24 @@ def ator(trj, t, **props):
 
 
 def pose(P, v, t, base=None, **k):
+    if v == "perfil" and "braco_d" in k:     # gestos escritos na convenção de frente (braco_d > 0 = para fora); de perfil braço < 0 = para a frente
+        k = dict(k, braco_d=-k["braco_d"])
     p = AE.parado(P, v, t, base=base); p.update(AE.espelhar_bracos({a: b for a, b in k.items() if a in AE.BRACOS}, v))
-    p.update({a: b for a, b in k.items() if a not in AE.BRACOS}); return p
+    p.update({a: b for a, b in k.items() if a not in AE.BRACOS})
+    for l in "de":    # ângulo pedido que inverteria o cotovelo: mesma dobra para o lado certo (senão a trava do ator() estica o braço)
+        a = f"antebraco_{l}"
+        if a in k and P.G.cotovelo_invertido(p, v, l)[0]:
+            p[a] = -p[a]
+            if P.G.cotovelo_invertido(p, v, l)[0]:
+                p[a] = -p[a]
+    return p
 
 
 def cam(Pc, alvo, tl, d, z0, z1, xf=0.5, yf=0.45, atraso=0.0, curva=None):
     k = (curva or saida)(min(1.0, max(0.0, tl / max(1e-3, d))))
     f = alvo if callable(alvo) else (lambda s: V(alvo, float))
+    if S_PREVIA is not None:      # placa de prévia (338 × 600): a saída equivalente tem a mesma proporção do overscan (senão o pan dá zero)
+        return AT.seguir(Pc, f, tl, xf, yf, lerp(z0, z1, k), atraso=atraso, OW=Pc.W * OW / (OW * 1.25), OH=Pc.H * OH / (OH * 1.25))
     return AT.seguir(Pc, f, tl, xf, yf, lerp(z0, z1, k), atraso=atraso)
 
 
@@ -208,8 +227,8 @@ def fica(P, Pc, pos, vista="frente", direcao=1, rosto="neutro", batidas=(), ease
 
 def gestos(trj, P, batidas, ease=0.25):
     """batidas: [(t, fn(v, t, tl) → pose)] — pose a pose nas palavras (atuação natural: pose segurada entre as trocas)."""
-    for t0, fn in batidas:
-        trj.faz(tipo="funcao", t0=max(0.0, t0), fn=fn, ease=ease)
+    for i, (t0, fn) in enumerate(batidas):    # a pose do começo do plano entra já pronta (sem transição da pose em pé: o braço passaria pelo apoio)
+        trj.faz(tipo="funcao", t0=max(0.0, t0), fn=fn, ease=1e-3 if (i == 0 and t0 <= 0.0) else ease)
     return trj
 
 
@@ -273,7 +292,8 @@ def g_dedo(P):
 def g_celular(P, alto=0.0):
     """Segura o celular diante do peito (antebraço para cima), olhando a tela."""
     def f(v, t, tl):
-        p = pose(P, v, t, braco_d=18 + 8 * alto, antebraco_d=108 + 14 * alto, cabeca=8 - 10 * alto); p["dedos_d"] = P.G.mao("segurar"); return p
+        sa = -1.0 if v == "perfil" else 1.0      # de perfil o antebraço dobrado para cima tem sinal negativo (senão o cotovelo inverte)
+        p = pose(P, v, t, braco_d=18 + 8 * alto, antebraco_d=sa * (108 + 14 * alto), cabeca=8 - 10 * alto); p["dedos_d"] = P.G.mao("segurar"); return p
     return f
 
 
@@ -307,17 +327,18 @@ def g_barriga(P):
 
 
 def g_aceno(P, alto=1.0):
-    return lambda v, t, tl: pose(P, v, t, braco_d=128 * alto + 12 * math.sin(tl * 7.5), antebraco_d=28, dedos_d=P.G.mao("acenar"), cabeca=-4)
+    """Aceno: braço aberto para o lado, antebraço em pé, a mão balança (1,2 Hz)."""
+    return lambda v, t, tl: pose(P, v, t, braco_d=(88 + 12 * alto) + 4 * math.sin(tl * 7.5), antebraco_d=62 + 16 * math.sin(tl * 7.5), dedos_d=P.G.mao("acenar"), cabeca=-4)
 
 
 def g_cumprimenta(P):
     """Cumprimento de 1926: inclina a cabeça e levanta a mão aberta."""
-    return lambda v, t, tl: pose(P, v, t, braco_d=52, antebraco_d=96, dedos_d=P.G.mao("aberta"), cabeca=-9 * math.sin(math.pi * cl(tl / 0.8)))
+    return lambda v, t, tl: pose(P, v, t, braco_d=50, antebraco_d=92, dedos_d=P.G.mao("aberta"), cabeca=-9 * math.sin(math.pi * cl(tl / 0.8)))
 
 
 def g_abana(P):
     """Abana-se com a mão aberta diante do peito (calor)."""
-    return lambda v, t, tl: pose(P, v, t, braco_d=30, antebraco_d=100 + 22 * math.sin(tl * 12), dedos_d=P.G.mao("aberta"))
+    return lambda v, t, tl: pose(P, v, t, braco_d=30, antebraco_d=100 + 18 * math.sin(tl * 7), dedos_d=P.G.mao("aberta"))   # 1,1 Hz: abano, não tremor
 
 
 def g_murcha(P):
@@ -327,7 +348,13 @@ def g_murcha(P):
 def g_segura(P, ab=24, ante=104):
     """As duas mãos à frente do peito (segurando jornal, carta, balde, ingresso)."""
     def f(v, t, tl):
-        p = pose(P, v, t, braco_d=ab, antebraco_d=ante, braco_e=-ab, antebraco_e=-ante); p["dedos_d"] = P.G.mao("segurar"); p["dedos_e"] = P.G.mao("segurar"); return p
+        if v == "perfil":
+            p = pose(P, v, t, braco_d=ab, antebraco_d=ante, braco_e=-ab, antebraco_e=-ante)
+        else:       # de frente/3-4 os ângulos abririam os braços em "V": as mãos vão por IK para diante do peito
+            p = pose(P, v, t); pr = P.H.PROP; y = -(pr["ombro"] - 0.9)
+            for l in "de":
+                P.G.ik_braco(p, v, l, (-P.G.lado_tela(v, l) * 0.3, y), cotovelo=None)
+        p["dedos_d"] = P.G.mao("segurar"); p["dedos_e"] = P.G.mao("segurar"); return p
     return f
 
 
@@ -453,23 +480,27 @@ def fumaca_em(est, pts, t, k=1.0, escala=1.0):
 
 # --------------------------------------------------------------- veículos em sprite (placa só com o veículo)
 _SPR = {}
+PONTO_BONDE = (4.0, 27.0, CALCADA_Z)   # Dudu no ponto do bonde (calçada direita: meio-fio em x = 3,6), no terço direito do quadro
 
 
 def _sprite(nome, pesos_key):
     """Imagem RGBA (8 bits) do veículo isolado: a placa-sprite composta e recortada pelo alfa da camada 'meio'."""
     ch = (nome, pesos_key)
     if ch not in _SPR:
-        Ps = placa(nome); pesos = dict(Ps.m["pesos_padrao"]); _, grade = luz({"hora": "manha"}, Ps, 0.0)
+        Ps = placa(nome); pesos = dict(Ps.m["pesos_padrao"]); _, grade = luz({"hora": "manha", "placa": nome}, Ps, 0.0)   # mesma gradação de 1926 da cena (os pesos do sprite ficam os dele)
         img = np.asarray(Ps.compor(pesos=pesos, grade=grade))
         if img.dtype != np.uint8:
             img = np.clip(img * 255 if img.max() <= 1.5 else img, 0, 255).astype(np.uint8)
-        a = np.clip(Ps.camadas["meio"]["alfa"], 0, 1)
+        a_full = np.clip(Ps.camadas["meio"]["alfa"], 0, 1)
+        oy, ox = (a_full.shape[0] - img.shape[0]) // 2, (a_full.shape[1] - img.shape[1]) // 2   # a composição sai recortada (sem o overscan)
+        a = a_full[oy:oy + img.shape[0], ox:ox + img.shape[1]]
+        a = np.minimum(a, cv2.erode(np.ascontiguousarray(a, np.float32), np.ones((3, 3), np.uint8)))   # a borda semitransparente traz a cor do céu (contorno claro): tira 1 px
         ys, xs = np.where(a > 0.02)
         y0, y1, x0, x1 = max(0, ys.min() - 4), ys.max() + 5, max(0, xs.min() - 4), xs.max() + 5
         rgba = np.dstack([img[y0:y1, x0:x1, :3], (a[y0:y1, x0:x1] * 255).astype(np.uint8)])
         rgba[..., :3] = (rgba[..., :3].astype(np.float32) * (rgba[..., 3:4] / 255.0)).astype(np.uint8)   # pré-multiplicado
         im = skia.Image.fromarray(np.ascontiguousarray(rgba), colorType=skia.kRGBA_8888_ColorType, alphaType=skia.kPremul_AlphaType)
-        _SPR[ch] = (im, x0, y0)
+        _SPR[ch] = (im, x0 + ox, y0 + oy)      # canto em coordenadas da placa inteira (as de ET.projetar)
         _PL.pop(nome, None)
     return _SPR[ch]
 
@@ -559,6 +590,10 @@ def desenhar_ator(cv, st, x, y, tam, t):
         cv.clipRect(skia.Rect.MakeLTRB(-9999, -9999, 9999, st["clip_y"]))
     if st.get("incl"):
         px, py = pelve_px(st, x, y, tam); cv.translate(px, py); cv.rotate(st["incl"] * dr); cv.translate(-px, -py)
+    if st.get("deitado", 0.0) > 0.5:      # sombra de contato no colchão (a cena tira a sombra do chão): sem ela o corpo parece flutuar
+        px, py = pelve_px(st, x, y, tam); cv.save(); cv.translate(px, py + 0.05 * tam); cv.rotate(st.get("incl", -90) * dr + 90 * dr)
+        cv.drawOval(skia.Rect.MakeXYWH(-0.55 * tam, -0.045 * tam, 1.1 * tam, 0.09 * tam), G8.pt(0xFF000000, 0.38, MaskFilter=G11._blur(0.03 * tam)))
+        cv.restore()
     alfa = st.get("alfa", 1.0)
     camada = alfa < 0.999 or st.get("sepia_ator")
     if camada:
@@ -799,19 +834,22 @@ def A08a(tl, d):   # "Mas calma…": close do Dudu respirando fundo
 
 def A08b(tl, d):   # "…pode ser muito mais surpreendente do que imagina": o bonde chega tocando a sineta; o Dudu sorri, curioso
     Pc = placa("C_bonde"); ts = wl("A08b", "surpreendente")
-    trj = fica(DU, Pc, (2.05, 32.3, 0.0), "tres_quartos", -1, "curioso", [(0.0, g_neutro(DU)), (ts - 0.2, g_abre(DU, 0.55))])
+    trj = fica(DU, Pc, PONTO_BONDE, "tres_quartos", -1, "curioso", [(0.0, g_neutro(DU)), (ts - 0.2, g_abre(DU, 0.55))])
     trj.rosto(0.0, "curioso", (-0.8, -0.1)).rosto(ts, "alegria", (-0.6, -0.1))
-    est = dict(placa="C_bonde", cam=cam(Pc, (1.4, 32.6, 1.3), tl, d, 1.15, 1.35), atores=[ator(trj, tl)], hora="manha")
-    s = -16.0 * (1 - saida(cl(tl / (d * 0.75))))      # chega da esquerda e freia
+    est = dict(placa="C_bonde", cam=cam(Pc, (2.2, 30.0, 1.6), tl, d, 1.0, 1.12), atores=[ator(trj, tl)], hora="manha")
+    s = 13.0 * (1 - saida(cl(tl / (d * 0.8))))      # vem do fundo pelo trilho e freia no ponto
     veiculo(est, "BONDE_SPR", (0.0, 33.0, 1.5), (0.0, s, 0.0))
     fx(est, lambda cv, X: G11.faisca(cv, *X.tela((0.0, 33.0 + s + 2.0, 5.6)), 60, tl, 1.0 - cl((tl - d * 0.8) / 0.4)))
     return fx(est, lambda cv, X: GF.rotulo(cv, "DING DING!", None, OW * 0.25, OH * 0.22, 1, k_(tl, 0.3) * (1 - k_(tl, 1.6)), 0xFFFFF1C2) if tl < 1.9 else None)
 
 
 # B2 — o despertar (quarto de 1926)
-def _deitado(Pc, tl, rosto="dormindo", lista=(), extra=None, dr=1):
+def _deitado(Pc, tl, rosto="dormindo", lista=(), extra=None, dr=1, cabecas=()):
     trj = tr(DU, Pc, (CAMA_P[0], CAMA_P[1], 0.0), "perfil", dr, rosto)
-    gestos(trj, DU, [(0.0, lambda v, t, tl_: deitado_pose(DU, v, t, extra=extra))], 0.05)
+    bat = [(0.0, lambda v, t, tl_: deitado_pose(DU, v, t, extra=extra))]
+    for t0, ang in cabecas:     # vira a cabeça no travesseiro (ação visível de quem está deitado)
+        bat.append((t0, (lambda ang: lambda v, t, tl_: deitado_pose(DU, v, t, extra=dict(extra or {}, cabeca=ang)))(ang)))
+    gestos(trj, DU, bat, 0.3)
     rostos(trj, lista)
     return na_cama(ator(trj, tl), -90, COLCHAO + 0.09)
 
@@ -872,7 +910,7 @@ def _beira(Pc, tl, rosto="curioso", batidas_extra=None, lista=()):
 def B04(tl, d):   # "Você olha para a parede procurando seu celular.": sentado de perfil na beira da cama, olha a parede; o contorno do celular
     Pc = placa("Q_parede"); tp = wl("B04", "procurando")
     st = _beira(Pc, tl, lista=[(0.0, "curioso", (-0.8, -0.2)), (tp, "curioso", (-0.9, -0.4))])
-    est = dict(placa="Q_parede", cam=cam(Pc, (0.6, 0.6, 1.0), tl, d, 1.15, 1.35), atores=[st], hora="manha", apoios=[("cama", 9.0, 0.58, False)])
+    est = dict(placa="Q_parede", cam=cam(Pc, (0.8, 0.6, 1.0), tl, d, 1.05, 1.25), atores=[st], hora="manha", apoios=[("cama", 9.0, 0.58, False)])
     def contorno(cv, X):
         k = k_(tl, tp, 0.3)
         if k <= 0:
@@ -946,18 +984,18 @@ def C03b(tl, d):   # "motos fazendo barulho": a moto é riscada
 
 def C03c(tl, d):   # "ou pessoas olhando para telas enquanto caminham.": em 1926 andam de cabeça erguida e se cumprimentam
     Pc = placa("C_calcada"); e = V((0.0, 1.0, 0.0)); tt = wl("C03c", "telas")
-    a = andar(SF, Pc, (-5.6, 17.0, CALCADA_Z), 1, 0.0, 1.05, "sorriso", eixo=e, centro_t=0.6)
-    b = andar(MO, Pc, (-5.6, 18.6, CALCADA_Z), -1, 0.0, 1.05, "sorriso", eixo=e, centro_t=0.6)
+    a = andar(SF, Pc, (-5.6, 16.5, CALCADA_Z), 1, 0.0, 1.05, "sorriso", eixo=e, centro_t=0.6)      # param a 1,1 m um do outro, os dois no quadro
+    b = andar(MO, Pc, (-5.6, 18.0, CALCADA_Z), -1, 0.0, 1.05, "sorriso", eixo=e, centro_t=0.6)
     gestos(a, SF, [(1.15, g_cumprimenta(SF))]); gestos(b, MO, [(1.15, g_cumprimenta(MO))])
-    est = dict(placa="C_calcada", cam=cam(Pc, (-5.6, 17.8, 1.25), tl, d, 1.4, 1.55), atores=[ator(a, tl), ator(b, tl)], hora="manha")
+    est = dict(placa="C_calcada", cam=cam(Pc, (-5.6, 17.2, 1.25), tl, d, 1.3, 1.42), atores=[ator(a, tl), ator(b, tl)], hora="manha")
     return icone_tela(est, "telas", k_(tl, tt - 0.4), k_(tl, tt + 0.2, 0.3), OW * 0.8, OH * 0.2, 105)
 
 
 def C04a(tl, d):   # "Em algumas cidades, você encontra bondes elétricos circulando pelos trilhos,": o bonde passa na frente da câmera; faísca
-    Pc = placa("C_bonde"); s = -14.0 + 28.0 * cl(tl / d)
-    trj = fica(DU, Pc, (2.05, 31.3, 0.0), "tres_quartos", -1, "alegria", [(0.0, g_neutro(DU)), (wl("C04a", "bondes") - 0.1, g_aponta(DU, 0.8, 0.2))])
+    Pc = placa("C_bonde"); s = 14.0 - 21.0 * cl(tl / d)      # passa inteiro pelo trilho (~7 m/s), do fundo até sair do quadro (nunca atrás da câmera)
+    trj = fica(DU, Pc, PONTO_BONDE, "tres_quartos", 1, "alegria", [(0.0, g_neutro(DU)), (wl("C04a", "bondes") - 0.1, g_aponta(DU, 0.8, 0.2))])   # virado para o bonde (à esquerda)
     trj.rosto(0.0, "curioso", (-0.6, -0.1)).rosto(wl("C04a", "bondes"), "alegria", (-0.7, -0.2))
-    est = dict(placa="C_bonde", cam=cam(Pc, (0.0, 33.0, 2.0), tl, d, 1.0, 1.12), atores=[ator(trj, tl)], hora="manha")
+    est = dict(placa="C_bonde", cam=cam(Pc, (1.8, 31.0, 1.8), tl, d, 1.0, 1.12), atores=[ator(trj, tl)], hora="manha")
     veiculo(est, "BONDE_SPR", (0.0, 33.0, 1.5), (0.0, s, 0.0))
     return fx(est, lambda cv, X: G11.faisca(cv, *X.tela((0.0, 33.0 + s + 2.0, 5.6)), 70, tl, 1.0))
 
@@ -992,7 +1030,7 @@ def D02(tl, d):   # "Ruas de terra, animais,": rente ao chão: galinhas ciscando
     Pc = placa("P_baixo")
     est = dict(placa="P_baixo", cam=cam(Pc, (-0.5, 9.0, 0.6), tl, d, 1.05, 1.2), hora="tarde", cena_anima=True)
     galinhas_em(est, [(-0.6, 5.2, 0.0, 1), (0.5, 6.4, 0.0, -1), (-1.4, 7.6, 0.0, 1), (1.3, 8.8, 0.0, -1)], tl)
-    return carroca_em(est, V((-6.0, 14.0, 0.0)), eixo_x(Pc), 1, tl, vel=1.6, poeira=1.0)
+    return carroca_em(est, V((-4.5, 24.0, 0.0)), eixo_x(Pc), 1, tl, vel=1.4, poeira=1.0)   # lá atrás, cruzando o meio do quadro
 
 
 def D03(tl, d):   # "casas simples": a casa de pau a pique; a lavradora varre a porta
@@ -1072,11 +1110,12 @@ def E04(tl, d):   # "Os homens costumam usar chapéus, paletós e roupas sociais
 
 def E05(tl, d):   # "As mulheres também seguem padrões de vestimenta… vestidos, saias e chapéus.": a senhora e a moça de cloche passam conversando
     Pc = placa("C_calcada"); e = V((0.0, 1.0, 0.0))
-    a = andar(SE, Pc, (-5.0, 16.0, CALCADA_Z), 1, 0.0, d + 1, "falando", eixo=e, centro_t=d * 0.5)
-    b = andar(MO, Pc, (-5.6, 16.6, CALCADA_Z), 1, 0.0, d + 1, "sorriso", eixo=e, centro_t=d * 0.5)
+    # o par passa à DIREITA do lampião de y = 15,5 (no meio do plano estão em y ≈ 17,2), a câmera centra no par
+    a = andar(SE, Pc, (-5.0, 17.0, CALCADA_Z), 1, 0.0, d + 1, "falando", eixo=e, centro_t=d * 0.45)
+    b = andar(MO, Pc, (-5.6, 17.5, CALCADA_Z), 1, 0.0, d + 1, "sorriso", eixo=e, centro_t=d * 0.45)
     a.rosto(1.5, "sorriso").rosto(3.0, "falando"); b.rosto(2.0, "alegria").rosto(3.6, "sorriso")
-    sa, sb = ator(a, tl), ator(b, tl); y = float(sa["pos"][1])
-    est = dict(placa="C_calcada", cam=cam(Pc, (-5.3, y, 1.15), tl, d, 1.35, 1.6, atraso=0.2), atores=[sa, sb], hora="manha")
+    sa, sb = ator(a, tl), ator(b, tl); y = 0.5 * (float(sa["pos"][1]) + float(sb["pos"][1]))
+    est = dict(placa="C_calcada", cam=cam(Pc, (-5.3, y, 1.15), tl, d, 1.25, 1.45, atraso=0.2), atores=[sa, sb], hora="manha")
     rotulo(est, "VESTIDOS", k_(tl, wl("E05", "vestidos")) * (1 - k_(tl, wl("E05", "saias") - 0.1)), y=OH * 0.18)
     rotulo(est, "SAIAS", k_(tl, wl("E05", "saias")) * (1 - k_(tl, wl("E05", "chapéus") - 0.1)), y=OH * 0.18)
     return rotulo(est, "CHAPÉUS", k_(tl, wl("E05", "chapéus")), y=OH * 0.18)
@@ -1104,7 +1143,8 @@ def E08a(tl, d):   # "Enquanto algumas famílias viviam em casas luxuosas,": o c
 
 def E08b(tl, d):   # "outras enfrentavam condições extremamente difíceis, com moradias precárias": o casebre; a lavradora na porta
     Pc = placa("P_casebre")
-    a = fica(LA, Pc, (-5.2, -8.2, 0.0), "frente", 1, "triste", [(0.0, g_neutro(LA)), (1.4, g_murcha(LA))])
+    a = fica(LA, Pc, (-5.2, -8.2, 0.0), "frente", 1, "triste", [(0.0, g_neutro(LA)), (1.4, g_murcha(LA)), (2.6, g_neutro(LA, cabeca=-4))])
+    a.rosto(0.0, "triste", (0.6, -0.2)).rosto(1.4, "triste", (-0.2, 0.4)).rosto(2.6, "exausto", (0.0, 0.2))
     return dict(placa="P_casebre", cam=cam(Pc, (-5.6, -8.0, 1.4), tl, d, 1.15, 1.45, curva=suave), atores=[ator(a, tl)], hora="tarde", exp_extra=-0.15)
 
 
@@ -1118,8 +1158,9 @@ def E09(tl, d):   # "E não pense que todo mundo vivia como nos filmes antigos."
 
 def E10(tl, d):   # "A realidade da maioria dos brasileiros era muito mais dura.": o lavrador com a enxada sob o sol, suando
     Pc = placa("F_perto")
-    a = fica(LV, Pc, (-5.6, 21.8, 0.0), "perfil", -1, "exausto", [(0.0, g_enxada(LV))])
-    est = dict(placa="F_perto", cam=cam(Pc, (-5.6, 21.8, 1.3), tl, d, 1.35, 1.6, curva=suave), atores=[ator(a, tl, item=("enxada", "d"))], hora="manha", exp_extra=0.1)
+    # na cabeceira da rua entre duas fileiras (fileiras em y = −19 + 2,4k; o terreiro, x > −4, é livre): nada entre ele e a câmera
+    a = fica(LV, Pc, (-4.5, 20.6, 0.0), "perfil", -1, "exausto", [(0.0, g_enxada(LV))])      # no eixo da câmera
+    est = dict(placa="F_perto", cam=cam(Pc, (-4.7, 20.7, 1.3), tl, d, 1.3, 1.5, curva=suave), atores=[ator(a, tl, item=("enxada", "d"))], hora="manha", exp_extra=0.1)
     return suor(est, 0, tl)
 
 
@@ -1132,7 +1173,7 @@ def F02a(tl, d):   # "Grande parte da população trabalhava na agricultura,": o
     Pc = placa("F_geral")
     a = fica(LV, Pc, (-6.6, 11.0, 0.0), "perfil", 1, "neutro", [(0.0, g_colhe(LV))])
     b = fica(LA, Pc, (-9.2, 13.4, 0.0), "perfil", 1, "neutro", [(0.0, g_colhe(LA))])
-    return dict(placa="F_geral", cam=cam(Pc, lambda s: V((-2.0 + 1.5 * s, 30.0, 4.0)), tl, d, 1.15, 1.3), atores=[ator(a, tl), ator(b, tl)], hora="manha")
+    return dict(placa="F_geral", cam=cam(Pc, lambda s: V((-7.9 + 0.4 * s, 12.2, 1.4)), tl, d, 1.45, 1.65), atores=[ator(a, tl), ator(b, tl)], hora="manha")   # nos dois lavradores (entre as fileiras)
 
 
 def F02b(tl, d):   # "especialmente nas regiões ligadas à produção de café.": o galho com as cerejas e as sacas empilhadas
@@ -1141,7 +1182,7 @@ def F02b(tl, d):   # "especialmente nas regiões ligadas à produção de café.
 
 def F03a(tl, d):   # "E se você tivesse nascido em uma família pobre do campo,": a família na porta do casebre
     Pc = placa("P_casebre")
-    a = fica(LV, Pc, (-5.0, -7.4, 0.0), "frente", 1, "exausto", [(0.0, g_neutro(LV))])
+    a = fica(LV, Pc, (-5.0, -7.4, 0.0), "frente", 1, "exausto", [(0.0, g_neutro(LV)), (0.8, g_quadril(LV)), (2.2, g_neutro(LV, cabeca=6))])
     b = fica(LA, Pc, (-5.3, -8.6, 0.0), "frente", 1, "triste", [(0.0, g_neutro(LA)), (1.6, g_fala(LA, 0.6, "e"))])
     return dict(placa="P_casebre", cam=cam(Pc, (-5.2, -8.0, 1.3), tl, d, 1.2, 1.5, curva=suave), atores=[ator(a, tl), ator(b, tl)], hora="tarde")
 
@@ -1170,7 +1211,7 @@ def G01(tl, d):   # "Depois de caminhar bastante, seu estômago começa a reclam
 
 def G02(tl, d):   # "Você procura algum lugar para comer.": olha para um lado e para o outro
     Pc = placa("P_rua")
-    trj = fica(DU, Pc, (-1.6, 13.0, 0.0), "frente", 1, "curioso", [(0.0, g_barriga(DU))])
+    trj = fica(DU, Pc, (-1.6, 13.0, 0.0), "frente", 1, "curioso", [(0.0, g_barriga(DU)), (0.75, g_neutro(DU, cabeca=-4)), (1.55, g_quadril(DU)), (d - 0.5, g_barriga(DU))])
     virar(trj, 0.2, ["frente", "tres_quartos"], 1); virar(trj, 1.1, ["tres_quartos", "frente", "tres_quartos"], -1)
     trj.rosto(0.0, "curioso", (0.8, 0.0)).rosto(1.1, "curioso", (-0.8, 0.0))
     return dict(placa="P_rua", cam=cam(Pc, (-1.6, 13.0, 1.2), tl, d, 1.6, 1.75), atores=[ator(trj, tl)], hora="tarde")
@@ -1220,7 +1261,8 @@ def G07(tl, d):   # "Dependendo da região… também era comum consumir carne, 
 
 def G08(tl, d):   # "Mas existe um detalhe importante.": o Seu Bento levanta o dedo
     Pc = placa("V_balcao")
-    be = fica(BE, Pc, (0.25, 1.55, 0.0), "frente", 1, "convencido", [(0.0, g_neutro(BE)), (0.2, g_dedo(BE))])
+    be = fica(BE, Pc, (0.25, 1.55, 0.0), "frente", 1, "convencido", [(0.0, g_neutro(BE)), (0.2, g_dedo(BE)), (1.6, g_fala(BE)), (2.5, g_abre(BE, 0.5))])
+    be.rosto(0.0, "convencido").rosto(1.6, "falando").rosto(2.5, "curioso")
     return dict(placa="V_balcao", cam=cam(Pc, (0.25, 1.55, 1.45), tl, d, 1.9, 2.1), atores=[ator(be, tl)], hora="interior")
 
 
@@ -1280,9 +1322,10 @@ def H02(tl, d):   # "Mas como vai fazer isso sem WhatsApp?": o celular com o bal
 
 def H03a(tl, d):   # "Em 1926, as pessoas se comunicavam principalmente pessoalmente,": dois senhores conversam e gesticulam
     Pc = placa("C_calcada")
-    a = fica(SF, Pc, (-5.3, 16.4, CALCADA_Z), "perfil", 1, "falando", [(0.0, g_fala(SF)), (1.6, g_abre(SF, 0.6)), (2.6, g_fala(SF))])
-    b = fica(SC, Pc, (-5.3, 17.5, CALCADA_Z), "perfil", -1, "sorriso", [(0.0, g_neutro(SC)), (1.0, g_fala(SC, 0.8)), (2.2, g_dedo(SC))])
-    a.rosto(1.6, "sorriso").rosto(2.6, "falando"); b.rosto(1.0, "falando").rosto(2.2, "convencido")
+    a = fica(SF, Pc, (-5.3, 16.4, CALCADA_Z), "perfil", 1, "falando", [(0.0, g_fala(SF)), (1.6, g_abre(SF, 0.6)), (2.6, g_fala(SF)), (3.8, g_dedo(SF)), (4.7, g_fala(SF, 0.8))])
+    b = fica(SC, Pc, (-5.3, 17.5, CALCADA_Z), "perfil", -1, "sorriso", [(0.0, g_neutro(SC)), (1.0, g_fala(SC, 0.8)), (2.2, g_dedo(SC)), (3.3, g_abre(SC, 0.6)), (4.3, g_neutro(SC))])
+    a.rosto(1.6, "sorriso").rosto(2.6, "falando").rosto(3.8, "convencido").rosto(4.7, "falando")
+    b.rosto(1.0, "falando").rosto(2.2, "convencido").rosto(3.3, "grito_feliz").rosto(4.3, "sorriso")
     return dict(placa="C_calcada", cam=cam(Pc, (-5.3, 16.95, 1.3), tl, d, 1.5, 1.7), atores=[ator(a, tl), ator(b, tl)], hora="manha")
 
 
@@ -1410,11 +1453,15 @@ def I05b(tl, d):   # "e o trabalho nas lavouras,": o lavrador com a enxada
 
 def I05c(tl, d):   # "fábricas,": as fileiras de máquinas
     Pc = placa("I_int"); a = fica(OP, Pc, (2.35, 4.2, 0.0), "perfil", 1, "neutro", [(0.0, g_maquina(OP))])
-    return dict(placa="I_int", cam=cam(Pc, lambda s: V((0.8, 8.0 + 1.5 * s, 1.6)), tl, d, 1.15, 1.3), atores=[ator(a, tl)], hora="interior")
+    return dict(placa="I_int", cam=cam(Pc, lambda s: V((1.7, 4.4 + 0.5 * s, 1.5)), tl, d, 1.15, 1.3), atores=[ator(a, tl)], hora="interior")   # no operário, as fileiras de máquinas ao fundo
 
 
 def I05d(tl, d):   # "oficinas": a oficina do relojoeiro de dia
-    Pc = placa("O_oficina"); a = fica(RJ, Pc, (-1.6, 1.85, 0.0), "costas", 1, None, [(0.0, lambda v, t, tl_: pose(RJ, v, t, braco_d=-20 - 6 * math.sin(tl_ * 5), antebraco_d=-30))])
+    # de costas, debruçado na bancada: cotovelos um pouco para fora e as mãos escondidas na frente do corpo (nunca por cima das costas);
+    # a cabeça desce até o relógio, ajusta com a direita, depois com a esquerda
+    Pc = placa("O_oficina")
+    tra = lambda bd, be, cab, tro: (lambda v, t, tl_: pose(RJ, v, t, braco_d=bd + 4 * math.sin(tl_ * 2.4), antebraco_d=-40, braco_e=-be, antebraco_e=40, cabeca=cab, tronco=tro))
+    a = fica(RJ, Pc, (-1.6, 1.85, 0.0), "costas", 1, None, [(0.0, tra(12, 10, 6, 2)), (d * 0.4, tra(8, 15, 14, 5)), (d * 0.8, tra(14, 9, 3, 1))])
     return dict(placa="O_oficina", cam=cam(Pc, (-1.4, 2.4, 1.4), tl, d, 1.2, 1.35), atores=[ator(a, tl)], hora="oficina", artificial=1.4)
 
 
@@ -1449,7 +1496,9 @@ def I08(tl, d):   # "Jornadas longas, pouca proteção e direitos trabalhistas m
 
 
 def I09(tl, d):   # "E tem outro detalhe.": close do Dudu erguendo a sobrancelha
-    Pc = placa("I_int"); trj = fica(DU, Pc, (0.7, 3.0, 0.0), "frente", 1, "desconfiada", [(0.0, g_dedo(DU))])
+    Pc = placa("I_int"); td = wl("I09", "detalhe")
+    trj = fica(DU, Pc, (0.7, 3.0, 0.0), "frente", 1, "curioso", [(0.0, g_neutro(DU, cabeca=-3)), (td - 0.3, g_dedo(DU)), (td + 0.5, lambda v, t, tl_: g_dedo(DU)(v, t, tl_) | {"cabeca": 6})])
+    trj.rosto(0.0, "curioso", (0.3, 0.0)).rosto(td - 0.25, "desconfiada", (0.0, -0.1))
     return dict(placa="I_int", cam=cam(Pc, (0.7, 3.0, 1.45), tl, d, 2.3, 2.5), atores=[ator(trj, tl)], hora="interior")
 
 
@@ -1493,7 +1542,7 @@ def J01(tl, d):   # "Depois de um dia inteiro trabalhando, você finalmente quer
         st["pos"] = V((bx + (1.4 - AE.vel(DU, "caminhada") * 1.3) * (1 - k), by, bz)); st["direcao"] = 1
     trj.rosto(0.0, "exausto").rosto(ts, "sereno")
     st["rosto"] = trj._rosto(tl)
-    return dict(placa="C_banco", cam=cam(Pc, (bx, by, 1.0), tl, d, 1.2, 1.35), atores=[st], hora="tarde", apoios=[("banco", 99.0, PRACA_Z + 0.5, False)])
+    return dict(placa="C_banco", cam=cam(Pc, (bx + 0.6, by, 1.0), tl, d, 1.05, 1.2), atores=[st], hora="tarde", apoios=[("banco", 99.0, PRACA_Z + 0.5, False)])
 
 
 def J02(tl, d):   # "Mas não existe Netflix, YouTube, TikTok ou videogame.": quatro ícones genéricos riscados, um por nome (sem logotipo)
@@ -1576,7 +1625,7 @@ def J10(tl, d):   # "E se você tivesse dinheiro e acesso, poderia aproveitar al
 
 def J11(tl, d):   # "Mas, se fosse uma pessoa pobre, suas opções seriam muito mais limitadas.": o operário olha de fora; a luz da porta se apaga
     Pc = placa("C_cinema"); tp = wl("J11", "pobre")
-    a = fica(OP, Pc, (1.8, 23.2, PRACA_Z), "tres_quartos", -1, "triste", [(0.0, g_neutro(OP)), (tp, g_murcha(OP))])
+    a = fica(OP, Pc, (1.8, 23.2, PRACA_Z), "tres_quartos", -1, "triste", [(0.0, g_neutro(OP)), (0.9, g_neutro(OP, cabeca=-6)), (tp, g_murcha(OP)), (tp + 1.2, g_bolsos(OP))])
     a.rosto(0.0, "curioso", (-0.6, -0.4)).rosto(tp, "triste", (-0.6, 0.2))
     return dict(placa="C_cinema", cam=cam(Pc, (1.6, 23.6, 1.6), tl, d, 1.5, 1.7), atores=[ator(a, tl)], hora="tarde", efeito=1.0 - 0.8 * k_(tl, tp + 0.6, 0.6))
 
@@ -1589,7 +1638,8 @@ def J12(tl, d):   # "A diversão também dependia bastante de onde você morava 
 
 # B11 — saúde
 def K01(tl, d):   # "Agora imagine que você fica doente.": deitado, abatido, compressa na testa
-    Pc = placa("Q_cama"); st = _deitado(Pc, tl, "exausto", [(0.0, "exausto", (0.0, -0.4)), (wl("K01", "doente"), "aflito", (0.0, -0.6))])
+    Pc = placa("Q_cama"); st = _deitado(Pc, tl, "exausto", [(0.0, "exausto", (0.0, -0.4)), (wl("K01", "doente"), "aflito", (0.0, -0.6)), (1.9, "exausto", (0.4, -0.3))],
+                                        cabecas=[(0.9, -9.0), (1.9, 6.0)])
     st["item"] = ("compressa", "d")
     return dict(placa="Q_cama", cam=cam(Pc, (1.2, 0.8, 0.8), tl, d, 1.6, 1.9, curva=suave), atores=[st], hora="manha", prof_fator=0.92, exp_extra=-0.25,
                 apoios=[("colchão", 9.0, COLCHAO, True)])
@@ -1601,7 +1651,11 @@ def K02(tl, d):   # "Uma simples infecção que hoje poderia ser tratada… pode
 
 def K03(tl, d):   # "A medicina já tinha avançado bastante… mas ainda não contava com muitos dos recursos atuais.": o doutor ausculta com o estetoscópio
     Pc = placa("K_consult")
-    du = fica(DU, Pc, (1.5, 0.25, 0.0), "perfil", -1, "preocupado", [(0.0, lambda v, t, tl_: sentado_banco(DU, v, t, 0.72))])
+    tm = wl("K03", "mas")
+    du = fica(DU, Pc, (1.5, 0.25, 0.0), "perfil", -1, "preocupado", [(0.0, lambda v, t, tl_: sentado_banco(DU, v, t, 0.72)),
+                                                                      (1.2, lambda v, t, tl_: sentado_banco(DU, v, t, 0.72) | {"cabeca": 9, "tronco": 3}),       # olha o estetoscópio no peito
+                                                                      (tm + 0.4, lambda v, t, tl_: sentado_banco(DU, v, t, 0.72) | {"cabeca": -6})])             # ergue o olhar para o doutor
+    du.rosto(0.0, "preocupado").rosto(1.2, "curioso", (0.2, 0.5)).rosto(tm + 0.4, "preocupado", (0.6, -0.3))
     dr = fica(DR, Pc, (0.72, 0.25, 0.0), "perfil", 1, "pensativo", [(0.0, g_neutro(DR)), (0.5, g_estetoscopio(DR)), (wl("K03", "mas") + 0.2, g_dedo(DR))])
     dr.rosto(0.0, "pensativo").rosto(wl("K03", "mas") + 0.2, "falando")
     sd = ator(du, tl); sd["sem_sombra"] = True
@@ -1641,8 +1695,11 @@ def K07(tl, d):   # "Em muitas regiões, a população enfrentava dificuldades p
 
 
 def K08(tl, d):   # "E é aqui que você começa a perceber que nem tudo era mais simples antigamente.": o Dudu pensativo na janela
-    Pc = placa("Q_janela"); trj = fica(DU, Pc, (-0.75, -1.45, 0.0), "costas", 1, None, [(0.0, lambda v, t, tl_: pose(DU, v, t, braco_d=-8, braco_e=8, cabeca=4))])
-    virar(trj, d * 0.55, ["costas", "tres_quartos"], 1); trj.rosto(0.0, "pensativo", (0.6, -0.2))
+    Pc = placa("Q_janela"); trj = fica(DU, Pc, (-0.75, -1.45, 0.0), "costas", 1, None, [(0.0, lambda v, t, tl_: pose(DU, v, t, braco_d=-8, braco_e=8, cabeca=4)),
+                                                                                         (0.55, lambda v, t, tl_: pose(DU, v, t, braco_d=-8, braco_e=8, cabeca=-3, tronco=-2)),   # respira fundo, olha lá fora
+                                                                                         (1.1, lambda v, t, tl_: pose(DU, v, t, braco_d=-6, braco_e=6, cabeca=12, tronco=3))])
+    virar(trj, d * 0.5, ["costas", "tres_quartos"], 1); gestos(trj, DU, [(d * 0.5 + 0.7, g_cabeca(DU))])
+    trj.rosto(0.0, "pensativo", (0.6, -0.2)).rosto(d * 0.5 + 0.7, "curioso", (0.5, -0.3))
     return dict(placa="Q_janela", cam=cam(Pc, (-0.75, -1.6, 1.4), tl, d, 1.3, 1.55, curva=suave), atores=[ator(trj, tl)], hora="tarde")
 
 
@@ -1655,7 +1712,7 @@ def K09(tl, d):   # "Algumas coisas eram até mais tranquilas.": a tarde calma n
 
 
 def K10(tl, d):   # "Mas outras poderiam colocar sua vida em risco.": de volta à cama à noite; escurece; vinheta
-    Pc = placa("Q_cama_n"); st = _deitado(Pc, tl, "aflito", [(0.0, "aflito", (0.0, -0.6))])
+    Pc = placa("Q_cama_n"); st = _deitado(Pc, tl, "aflito", [(0.0, "aflito", (0.0, -0.6)), (1.2, "preocupado", (0.5, -0.4))], cabecas=[(0.6, -10.0), (1.6, 4.0)])
     return dict(placa="Q_cama_n", cam=cam(Pc, (1.2, 0.8, 0.8), tl, d, 1.5, 1.85, curva=suave), atores=[st], hora="noite", prof_fator=0.92,
                 vinheta=0.4 + 0.5 * cl(tl / d), apoios=[("colchão", 9.0, COLCHAO, True)])
 
@@ -1755,12 +1812,12 @@ def M01(tl, d):   # "Agora imagine chegar em casa depois de tudo isso.": o Dudu 
 def M02(tl, d):   # "Você está cansado.": senta na beira da cama (de perfil), exausto
     Pc = placa("Q_parede_n")
     st = _beira(Pc, tl, "exausto", [(0.5, lambda v, t, tl_: sentado_banco(DU, v, t, 0.6) | {"tronco": 10.0, "cabeca": 12.0})], [(0.0, "exausto", (-0.4, 0.4))])
-    return dict(placa="Q_parede_n", cam=cam(Pc, (0.6, 0.2, 1.0), tl, d, 1.35, 1.55), atores=[st], hora="noite", apoios=[("cama", 9.0, 0.58, False)])
+    return dict(placa="Q_parede_n", cam=cam(Pc, (0.9, 0.2, 1.0), tl, d, 1.35, 1.55), atores=[st], hora="noite", apoios=[("cama", 9.0, 0.58, False)])
 
 
 def _m_cama(tl, d, z0=1.4, z1=1.6):
     Pc = placa("Q_parede_n")
-    return Pc, dict(placa="Q_parede_n", cam=cam(Pc, (0.75, 0.1, 1.1), tl, d, z0, z1), hora="noite", apoios=[("cama", 9.0, 0.58, False)])
+    return Pc, dict(placa="Q_parede_n", cam=cam(Pc, (0.9, 0.1, 1.1), tl, d, z0, z1), hora="noite", apoios=[("cama", 9.0, 0.58, False)])
 
 
 def M03(tl, d):   # "Quer tomar um banho quente, assistir a um vídeo, conversar com seus amigos e pedir alguma coisa para comer.": os balões
@@ -1797,9 +1854,12 @@ def M07(tl, d):   # "Em outras, a infraestrutura seria bastante limitada.": só 
 
 def M08(tl, d):   # "Não existiria ar-condicionado para enfrentar o calor.": o Dudu se abana; o ícone riscado
     Pc, est = _m_cama(tl, d, 1.5, 1.7); ta = wl("M08", "ar-condicionado")
-    est["atores"] = [_beira(Pc, tl, "exausto", [(0.2, lambda v, t, tl_: g_abana(DU)(v, t, tl_) | {"raiz": sentado_banco(DU, v, t, 0.6)["raiz"],
-                                                                                              **{k: sentado_banco(DU, v, t, 0.6)[k] for k in ("coxa_d", "coxa_e", "canela_d", "canela_e") if k in sentado_banco(DU, v, t, 0.6)}})],
-                            [(0.0, "exausto", (-0.4, 0.0))])]
+    def abana_sentado(v, t, tl_):   # sentado na beira da cama: a mão esquerda fica na coxa, a direita abana diante do peito
+        p = sentado_banco(DU, v, t, 0.6); a = g_abana(DU)(v, t, tl_)
+        for k_ in ("braco_d", "antebraco_d", "dedos_d"):
+            p[k_] = a[k_]
+        return p
+    est["atores"] = [_beira(Pc, tl, "exausto", [(0.2, abana_sentado)], [(0.0, "exausto", (-0.4, 0.0))])]
     suor(est, 0, tl)
     return icone_tela(est, "ar_condicionado", k_(tl, ta - 0.1), k_(tl, ta + 0.6, 0.3))
 
@@ -1821,8 +1881,10 @@ def M11(tl, d):   # "E se você se perdesse, teria que pedir informação para a
 
 
 def M12(tl, d):   # "Mas talvez a maior dificuldade fosse outra.": pensativo na beira da cama; a lamparina tremula
-    Pc, est = _m_cama(tl, d, 1.7, 1.95)
-    est["atores"] = [_beira(Pc, tl, "pensativo", [], [(0.0, "pensativo", (-0.6, -0.4))])]
+    Pc, est = _m_cama(tl, d, 1.45, 1.65)
+    est["atores"] = [_beira(Pc, tl, "pensativo", [(1.0, lambda v, t, tl_: sentado_banco(DU, v, t, 0.6) | {"cabeca": 11, "tronco": 4}),
+                                                  (2.3, lambda v, t, tl_: sentado_banco(DU, v, t, 0.6) | {"cabeca": -5})],
+                            [(0.0, "pensativo", (-0.6, -0.4)), (1.0, "pensativo2", (-0.2, 0.5)), (2.3, "curioso", (-0.7, -0.5))])]
     est["artificial"] = 0.9 + 0.2 * math.sin(tl * 11) * math.sin(tl * 3.7)
     return est
 
@@ -2235,6 +2297,9 @@ def estado(n):
     return est
 
 
+WB_RUA = np.array([1.09, 1.01, 0.80], np.float32); WB_INT = np.array([1.04, 1.0, 0.92], np.float32)
+
+
 def render_cena(est, n, t, tl):
     Pc = placa(est["placa"]); camr = est["cam"]
     pesos, grade = luz(est, Pc, t)
@@ -2248,6 +2313,9 @@ def render_cena(est, n, t, tl):
         kw["tom_personagem"] = X1.fazer_tom({"pe_mundo": list(map(float, st0["pos"])), "altura_m": AE.altura(st0["P"])})
         _, rosto_y, _ = cabeca_tela(Pc, camr, st0)
     img = np.ascontiguousarray(AT.compor(Pc, camr, **kw))
+    if est["placa"] not in MODERNAS:      # balanço de branco "de época": quente nas ruas, mais leve nos interiores e à noite
+        wb = WB_RUA if est.get("hora") in ("manha", "tarde") else WB_INT
+        img = np.clip(img.astype(np.float32) * wb, 0, 255).astype(np.uint8)
     s = skia.Surface(OW, OH); cv = s.getCanvas(); cv.drawImage(GF.skimg(img), 0, 0)
     sombras(cv, Pc, camr, est)
     extras(cv, Pc, camr, est, tl, t)
