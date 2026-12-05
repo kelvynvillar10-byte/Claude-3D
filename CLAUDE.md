@@ -49,6 +49,20 @@ Responda em português do Brasil. O usuário é o diretor do estúdio. Ele aprov
     - mármore claro + sol de frente + bloom do `LUZ=ref` = névoa branca: na hora "ceu", bloom 0,2 e exposição −1,0;
     - o pan não passa do overscan da placa: meça a posição do ator na tela antes do render;
     - ciclo de caminhada acelerado acima de ×1,7 reprova no QA de tremor.
+- **EP11 PRODUZIDO (05/12/2026): "E se você voltasse 100 anos no passado no Brasil?"**: formato especial longo, pedido do diretor ("vídeo longo bem detalhado e sem erros, analisar cena por cena").
+  - Roteiro e narração do diretor: `narracao/edicoes/ep11_narracao/` (648,7 s, QA 14/14).
+  - Vídeo: `producoes/ep11_100_anos/export/MC_ep11_100_anos_v1.mp4` (650,6 s, 316 planos, **QA 24/24**). Tem 250 MB e fica fora do git: versionado em 4 partes em `export/partes/` (corte sem recodificar).
+  - Decupagem em `DECUPAGEM.md`. README com limitações. **Aguardando avaliação do diretor.**
+  - O "você" é o Dudu (EP10), de camiseta "Modo Curioso" em 1926. Elenco de 1926 PROPOSTA em `personagens/elenco_v2/elenco_ep11.py`.
+  - 41 placas novas (`codigo/placas_ep11.py`): quarto, capital, cidade pequena, cafezal, venda, fábrica, consultório, oficina do relojoeiro.
+  - Trilha procedural de choro; a trilha fica ≥ 10 dB abaixo da voz onde ela soa (mínimo medido 15,3 dB). Master −15,6 LUFS sem limitador. **Áudio não ouvido.**
+  - Lições:
+    - o pan de `AT.seguir` não passa de ~98 % da placa: ator perto da borda da placa fica na borda do quadro em qualquer zoom; mude o ator de lugar, não o zoom;
+    - teste em resolução cheia durante o render derruba trabalhador (falta de memória); durante o render, só prévia (`PREVIA_PLACAS=1`);
+    - render longo (> 10 min de vídeo): 2 processos, não 3; retomar só as caudas que faltam (`seg_Nb`);
+    - vídeo acima de 100 MB: versionar em partes e enviar o inteiro direto;
+    - portal/efeito que deve ficar atrás do ator vai em `obj()`, não em `fx()`;
+    - sprite 2D de lado (carroça) não serve em câmera quase de cima.
 - **EP03 (Brasil em 5 países): CANCELADO pelo diretor em 02/12/2026** (narração tratada, dados do IBGE, kit `cenografia/componentes/regioes_ep03.py`, 5 placas e o mapa 2.5D ficam no repositório para reaproveitar).
 - **EP04 (02/12/2026): "E se o Julius fosse presidente do Brasil?"** — narração do diretor recebida (`producoes/ep04_presidente_economico/`). Personagem **Julius** (decisão do diretor: esse nome, careca, negro, alto e forte, sem barba e sem óculos) em `personagens/adultos/` (chave `presidente`, terno com patch "Modo Curioso"). O nome vem de personagem de terceiros por decisão do diretor; o desenho é do canal, sem copiar a arte da série nem o rosto de ator. **EP04 PRODUZIDO** (02/12/2026): `producoes/ep04_presidente_economico/export/MC_ep04_presidente_economico_v1.mp4` (139,9 s, QA 15/16; única falha: duração acima de 120 s porque a narração tem 136,6 s), README com limitações, **aguardando avaliação do diretor**. Novidades reutilizáveis: `corte()` (corte de câmera dentro da cena), vida de atuação em `ator()` com trava de cotovelo, ministros sentados em camada por cima, kit `cenografia/componentes/governo_ep04.py`.
 - **EP05 (02/12/2026): "E se Heitor, Jubileu e Davi acordassem com superpoderes?" (Parte 1)** — roteiro e narração do diretor (`narracao/edicoes/ep05_narracao/`, 13/13). Pedidos do diretor: cabeça sem balanço contínuo (dinâmico com ações com intenção, tabela `MOV`), nenhum erro de camada, boas expressões, **braços e pernas mais fortes** (elenco novo, PROPOSTA, em `personagens/criancas/`: Heitor forte (cópia do v2.2, só membros), Jubileu (terra), Davi (voo), vilão de armadura com patch "Modo Curioso"). Efeitos 2D próprios dos poderes em `producoes/ep05_superpoderes/codigo/graficos_ep05.py`. **EP05 PRODUZIDO**: `producoes/ep05_superpoderes/export/MC_ep05_superpoderes_v1.mp4` (131,5 s; única falha do QA: duração acima de 120 s, narração de 129,2 s), README com limitações, **aguardando avaliação do diretor** (inclusive a aparência do Jubileu, do Davi e do vilão).

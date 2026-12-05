@@ -4,8 +4,11 @@
 - Pedido: "Fazer esse vídeo longo bem detalhado e sem erros, analisar cena por cena e fazer ser bem interessante".
 - **Formato especial longo:** a duração é a da narração (648,7 s) mais a cartela final. Fica fora da faixa principal de 60–120 s por decisão do diretor. Nada foi esticado nem cortado.
 
-**Vídeo: `export/MC_ep11_100_anos_v1.mp4`** (__DUR__ s, 1080×1920, 30 qps, __NQ__ quadros, crf 20)
-- QA: **__QA__** (`saida/qa_relatorio.json`).
+**Vídeo: `export/MC_ep11_100_anos_v1.mp4`** (650,6 s ≈ 10 min 51 s, 1080×1920, 30 qps, 19.518 quadros, crf 20, 250 MB)
+- O arquivo inteiro passa do limite de 100 MB do GitHub e não vai para o repositório: foi enviado direto ao diretor. No repositório ele está em **4 partes** em `export/partes/` (cortadas sem recodificar, mesma qualidade): parte 1 (0–166 s), parte 2 (166–334 s), parte 3 (334–499 s), parte 4 (499–651 s).
+- Para juntar de novo: `ffmpeg -f concat -safe 0 -i lista.txt -c copy MC_ep11_100_anos_v1.mp4` (lista com as 4 partes em ordem).
+- QA: **24/24** (`saida/qa_relatorio.json`).
+- Folha de contato (1 quadro a cada 4 s): `saida/folha_contato_1q4s.jpg`.
 - Decupagem cena por cena: `DECUPAGEM.md`.
 - Mapa fala → imagem: `saida/mapa_fala_imagem.json`.
 
@@ -102,4 +105,5 @@ Carroça e cavalo, galinhas e fumaça das chaminés são desenho 2D no composito
 - **"Ao" (55,7 s):** o alinhamento marcou essa palavra num trecho de quase silêncio. A legenda dela pode entrar uma fração de segundo antes.
 - **Pose segurada:** a atuação natural (padrão aprovado) segura as poses. Em planos sentados ou deitados, o corpo troca de pose em ~20 % dos quadros. A câmera se move em todos os planos.
 - **Planos abertos:** em alguns planos de estabelecimento (praça, cafezal, fábrica) as pessoas aparecem pequenas, de propósito.
-- __OUTRAS__
+- **Render retomado:** o container reiniciou no meio do render, e seis segmentos foram cortados por falta de memória com 3 processos. Eles foram completados a partir do quadro onde pararam, com 2 processos. Medi a diferença entre quadros em cada emenda: as duas maiores caem em cortes de plano (C03b→C03c, E10→E10s1). Nas outras emendas a diferença é normal, sem pulo nem quadro corrompido.
+- **D06 ("outro mundo"):** plano aberto de cima, com o Dudu pequeno no meio da rua; é o plano com menos ação (12 %). A carroça saiu porque o desenho 2D de lado ficava maior que o Dudu nesse ângulo.

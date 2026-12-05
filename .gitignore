@@ -22,3 +22,5 @@ narracao/edicoes/ep11_narracao/voz_final.wav
 
 # EP11: mix de 648 s em 24 bits (179 MB, acima do limite do GitHub); refeito por audio_ep11.py
 producoes/ep11_100_anos/saida/mix.wav
+# EP11: vídeo inteiro de 250 MB (acima do limite do GitHub); versionado em 4 partes em export/partes/ (corte sem recodificar)
+producoes/ep11_100_anos/export/MC_ep11_100_anos_v1.mp4
