@@ -27,3 +27,5 @@ producoes/ep11_100_anos/export/MC_ep11_100_anos_v1.mp4
 # EP11 16:9: cache de render e vídeo inteiro (acima de 100 MB; versionado em partes)
 producoes/*/_cache_16x9/
 producoes/ep11_100_anos/export/MC_ep11_100_anos_v1_16x9.mp4
+# EP12: mix de 24 bits refeito por audio_ep12.py (o mix entra no vídeo final)
+producoes/ep12_muro_parte2/saida/mix.wav

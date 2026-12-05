@@ -52,3 +52,18 @@ Medido com `vref.py` (skill analisar-referencias-video): `summary.md`, `shots.js
 3. Profundidade de campo forte nos closes; textura de papel leve; contorno de luz colorida.
 4. Efeitos de poder com aura pulsando, partículas subindo e linhas de energia; rachaduras com luz no chão.
 5. Transições especiais em momentos-chave (rasgo de vidro, desenho a lápis, rolo de filme), no máximo 2–3 por vídeo.
+
+## Por que os personagens da v22 parecem "mais vivos" (pergunta do diretor, 05/12/2026)
+Comparação visual de 8 quadros de cada (`comparacao_v22_x_ep10.jpg`) + medidas do vref:
+- **É principalmente a LUZ, não o foco.** Nitidez medida (variância do Laplaciano): v22 803 × nosso 1010. Os closes da v22
+  têm o fundo só um pouco mais suave (névoa + menos contraste lá atrás), não um desfoque forte.
+- **Fundo escuro e frio, personagem quente e claro (figura × fundo).** Luma 0,53 × 0,70; saturação 0,41 × 0,29. Os nossos
+  fundos ficam creme/brancos e leitosos (bloom + exposição do LUZ=ref): o personagem "afunda" no fundo.
+- **Sombreado de volume no personagem.** Na v22 o corpo tem lado iluminado e lado na sombra, luz da cena colorindo a pele
+  (laranja do fogo, azul da noite), contorno de luz na borda e sombra de contato. Os nossos têm preenchimento quase chapado
+  (áreas lisas medidas: 0,55 × 0,40 na v22) e o tom de luz X1 é suave.
+- Contraste global igual (0,18 × 0,18): a diferença está em ONDE fica o claro (no personagem) e o escuro (no fundo/cantos;
+  vinheta 0,57 × 0,78).
+O que vai para a cena de prova: exposição menor e sem névoa de bloom; fundo mais frio; passe de volume no personagem
+(luz principal de um lado, sombra do outro, contorno, sombra de contato) como acabamento por cima do desenho, sem mexer no rig;
+foco raso moderado só nos closes.

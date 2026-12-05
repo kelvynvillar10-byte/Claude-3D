@@ -1,0 +1,345 @@
+[
+ {
+  "palavra": "janela",
+  "t": 1.37,
+  "plano": "A01",
+  "plano_no_instante": "A01",
+  "acao": "o rosto do Dudu na janela, de dentro"
+ },
+ {
+  "palavra": "vendo",
+  "t": 5.75,
+  "plano": "A02",
+  "plano_no_instante": "A02",
+  "acao": "por cima do ombro: alguém no sofá"
+ },
+ {
+  "palavra": "sofá",
+  "t": 7.29,
+  "plano": "B03",
+  "plano_no_instante": "B03",
+  "acao": "sentado no sofá, de perfil"
+ },
+ {
+  "palavra": "café",
+  "t": 9.89,
+  "plano": "B03",
+  "plano_no_instante": "B03s1",
+  "acao": "a xícara com vapor"
+ },
+ {
+  "palavra": "sebastião",
+  "t": 11.23,
+  "plano": "B04",
+  "plano_no_instante": "B04",
+  "acao": "o Seu Sebastião de frente; o nome"
+ },
+ {
+  "palavra": "porta",
+  "t": 15.81,
+  "plano": "C06",
+  "plano_no_instante": "C06",
+  "acao": "a lembrança: ele entra na portinha do muro"
+ },
+ {
+  "palavra": "paralisado",
+  "t": 17.77,
+  "plano": "D07",
+  "plano_no_instante": "D07",
+  "acao": "o susto do Dudu"
+ },
+ {
+  "palavra": "olhou",
+  "t": 22.73,
+  "plano": "E09",
+  "plano_no_instante": "E09",
+  "acao": "ele vira a cabeça para a janela"
+ },
+ {
+  "palavra": "descobriu",
+  "t": 27.11,
+  "plano": "F10",
+  "plano_no_instante": "F10",
+  "acao": "o rosto dele, falando"
+ },
+ {
+  "palavra": "assustado",
+  "t": 29.25,
+  "plano": "G11",
+  "plano_no_instante": "G11",
+  "acao": "o Dudu aflito"
+ },
+ {
+  "palavra": "muro",
+  "t": 31.47,
+  "plano": "G12",
+  "plano_no_instante": "G12",
+  "acao": "o Dudu pergunta, a mão aberta"
+ },
+ {
+  "palavra": "risada",
+  "t": 36.51,
+  "plano": "H13",
+  "plano_no_instante": "H13",
+  "acao": "a risada (HA HA)"
+ },
+ {
+  "palavra": "rico",
+  "t": 43.41,
+  "plano": "I15",
+  "plano_no_instante": "I15s1",
+  "acao": "LADO RICO sobre a cidade"
+ },
+ {
+  "palavra": "pobre",
+  "t": 44.42,
+  "plano": "I15",
+  "plano_no_instante": "I15s1",
+  "acao": "LADO POBRE sobre a cidade"
+ },
+ {
+  "palavra": "brigavam",
+  "t": 45.73,
+  "plano": "J16",
+  "plano_no_instante": "J16",
+  "acao": "dois moradores discutindo"
+ },
+ {
+  "palavra": "controlava",
+  "t": 47.65,
+  "plano": "J17",
+  "plano_no_instante": "J17",
+  "acao": "os fios de marionete"
+ },
+ {
+  "palavra": "acreditar",
+  "t": 51.01,
+  "plano": "K19",
+  "plano_no_instante": "K19",
+  "acao": "o Dudu balança a cabeça"
+ },
+ {
+  "palavra": "mansão",
+  "t": 53.41,
+  "plano": "L21",
+  "plano_no_instante": "L21",
+  "acao": "a fachada da mansão"
+ },
+ {
+  "palavra": "escada",
+  "t": 54.17,
+  "plano": "L22",
+  "plano_no_instante": "L22",
+  "acao": "a escada de ouro"
+ },
+ {
+  "palavra": "dinheiro",
+  "t": 58.65,
+  "plano": "L23",
+  "plano_no_instante": "L23",
+  "acao": "moedas subindo a escada"
+ },
+ {
+  "palavra": "moradores",
+  "t": 60.35,
+  "plano": "L24",
+  "plano_no_instante": "L24s1",
+  "acao": "moradores trabalhando, as moedas saindo deles"
+ },
+ {
+  "palavra": "revoltado",
+  "t": 61.4,
+  "plano": "M25",
+  "plano_no_instante": "M25",
+  "acao": "o vapor da raiva"
+ },
+ {
+  "palavra": "correndo",
+  "t": 63.87,
+  "plano": "M26",
+  "plano_no_instante": "M26",
+  "acao": "ele vira e dispara"
+ },
+ {
+  "palavra": "escadaria",
+  "t": 65.39,
+  "plano": "N27",
+  "plano_no_instante": "N27",
+  "acao": "descendo a escada correndo"
+ },
+ {
+  "palavra": "nuvens",
+  "t": 69.39,
+  "plano": "N28",
+  "plano_no_instante": "N28",
+  "acao": "correndo sobre as nuvens"
+ },
+ {
+  "palavra": "cenouras",
+  "t": 72.39,
+  "plano": "N29",
+  "plano_no_instante": "N29",
+  "acao": "a escalada com as cenouras"
+ },
+ {
+  "palavra": "ruas",
+  "t": 75.59,
+  "plano": "O30",
+  "plano_no_instante": "O30s1",
+  "acao": "correndo pela calçada"
+ },
+ {
+  "palavra": "acordem",
+  "t": 76.44,
+  "plano": "O31",
+  "plano_no_instante": "O31",
+  "acao": "gritando, a onda do grito"
+ },
+ {
+  "palavra": "casas",
+  "t": 81.57,
+  "plano": "P32",
+  "plano_no_instante": "P32",
+  "acao": "moradores saindo para a calçada"
+ },
+ {
+  "palavra": "entender",
+  "t": 82.09,
+  "plano": "P32",
+  "plano_no_instante": "P32s1",
+  "acao": "as interrogações"
+ },
+ {
+  "palavra": "apontou",
+  "t": 83.65,
+  "plano": "Q33",
+  "plano_no_instante": "Q33",
+  "acao": "aponta a porta"
+ },
+ {
+  "palavra": "sebastião",
+  "t": 87.13,
+  "plano": "Q34",
+  "plano_no_instante": "Q34",
+  "acao": "gritando e apontando"
+ },
+ {
+  "palavra": "mundo",
+  "t": 89.39,
+  "plano": "Q35",
+  "plano_no_instante": "Q35",
+  "acao": "a multidão vira para ele"
+ },
+ {
+  "palavra": "iguais",
+  "t": 91.15,
+  "plano": "Q36",
+  "plano_no_instante": "Q36",
+  "acao": "tela dividida com o igual"
+ },
+ {
+  "palavra": "controlar",
+  "t": 94.61,
+  "plano": "Q37",
+  "plano_no_instante": "Q37s1",
+  "acao": "os fios sobre a multidão"
+ },
+ {
+  "palavra": "silêncio",
+  "t": 98.41,
+  "plano": "R38",
+  "plano_no_instante": "R38s1",
+  "acao": "todos parados"
+ },
+ {
+  "palavra": "chorar",
+  "t": 100.39,
+  "plano": "R39",
+  "plano_no_instante": "R39",
+  "acao": "lágrimas"
+ },
+ {
+  "palavra": "furiosos",
+  "t": 102.03,
+  "plano": "R40",
+  "plano_no_instante": "R40",
+  "acao": "punhos fechados e o vapor"
+ },
+ {
+  "palavra": "porta",
+  "t": 105.28,
+  "plano": "S41",
+  "plano_no_instante": "S41",
+  "acao": "a porta abre e ele sai"
+ },
+ {
+  "palavra": "centenas",
+  "t": 106.43,
+  "plano": "S42",
+  "plano_no_instante": "S42",
+  "acao": "a rua tomada de gente"
+ },
+ {
+  "palavra": "fugir",
+  "t": 111.65,
+  "plano": "T43",
+  "plano_no_instante": "T43",
+  "acao": "o medo, a vertigem"
+ },
+ {
+  "palavra": "derrubar",
+  "t": 113.73,
+  "plano": "U44",
+  "plano_no_instante": "U44",
+  "acao": "o muro racha"
+ },
+ {
+  "palavra": "cidade",
+  "t": 116.03,
+  "plano": "U46",
+  "plano_no_instante": "U46s1",
+  "acao": "os dois lados se encontram"
+ },
+ {
+  "palavra": "uniram",
+  "t": 117.51,
+  "plano": "U47",
+  "plano_no_instante": "U47",
+  "acao": "do alto, a festa e o confete"
+ },
+ {
+  "palavra": "dudu",
+  "t": 118.53,
+  "plano": "V48",
+  "plano_no_instante": "V48",
+  "acao": "ele vira para nós"
+ },
+ {
+  "palavra": "mentira",
+  "t": 121.51,
+  "plano": "V50",
+  "plano_no_instante": "V50",
+  "acao": "o jornal do bairro"
+ },
+ {
+  "palavra": "tijolos",
+  "t": 129.17,
+  "plano": "W51",
+  "plano_no_instante": "W52",
+  "acao": "o entulho"
+ },
+ {
+  "palavra": "mentiras",
+  "t": 130.79,
+  "plano": "W52",
+  "plano_no_instante": "W52",
+  "acao": "os tijolos de MENTIRA caem"
+ },
+ {
+  "palavra": "coragem",
+  "t": 136.09,
+  "plano": "X53",
+  "plano_no_instante": "X53",
+  "acao": "o Dudu fala com a gente; balão e SEGUIR"
+ }
+]
