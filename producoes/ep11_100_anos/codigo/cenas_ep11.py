@@ -1067,7 +1067,7 @@ def D05(tl, d):   # "E você percebe uma coisa: você não está apenas em outro
 def D06(tl, d):   # "Você está em outro mundo.": a câmera sobe; o Dudu pequeno na cidade
     Pc = placa("P_alto"); trj = fica(DU, Pc, (-1.2, 13.3, 0.0), "frente", 1, "curioso", [(0.0, g_abre(DU, 0.7))])
     est = dict(placa="P_alto", cam=cam(Pc, (-1.0, 16.0, 0.0), tl, d, 1.9, 1.15, curva=suave), atores=[ator(trj, tl)], hora="tarde", cena_anima=True)
-    return carroca_em(est, V((2.0, 30.0, 0.0)), eixo_x(Pc), -1, tl, vel=1.2, poeira=0.6)
+    return est   # sem a carroça: na câmera quase a pino o desenho 2D de perfil saía maior que o Dudu (ela aparece de perto em D01–D02)
 
 
 # B5 — a capital, as roupas e a desigualdade
@@ -1128,9 +1128,11 @@ def E05(tl, d):   # "As mulheres também seguem padrões de vestimenta… vestid
     a.rosto(1.5, "sorriso").rosto(3.0, "falando"); b.rosto(2.0, "alegria").rosto(3.6, "sorriso")
     sa, sb = ator(a, tl), ator(b, tl); y = 0.5 * (float(sa["pos"][1]) + float(sb["pos"][1]))
     est = dict(placa="C_calcada", cam=cam(Pc, (-5.3, y, 1.15), tl, d, 1.25, 1.45, atraso=0.2), atores=[sa, sb], hora="manha")
-    rotulo(est, "VESTIDOS", k_(tl, wl("E05", "vestidos")) * (1 - k_(tl, wl("E05", "saias") - 0.1)), y=OH * 0.18)
-    rotulo(est, "SAIAS", k_(tl, wl("E05", "saias")) * (1 - k_(tl, wl("E05", "chapéus") - 0.1)), y=OH * 0.18)
-    return rotulo(est, "CHAPÉUS", k_(tl, wl("E05", "chapéus")), y=OH * 0.18)
+    # um rótulo sai por completo antes do próximo entrar (antes "SAIAS" entrava por cima de "VESTIDOS")
+    ws, wc = wl("E05", "saias"), wl("E05", "chapéus")
+    rotulo(est, "VESTIDOS", k_(tl, wl("E05", "vestidos")) * (1 - k_(tl, ws - 0.32, 0.2)), y=OH * 0.18)
+    rotulo(est, "SAIAS", k_(tl, ws - 0.08, 0.25) * (1 - k_(tl, wc - 0.32, 0.2)), y=OH * 0.18)
+    return rotulo(est, "CHAPÉUS", k_(tl, wc - 0.08, 0.25), y=OH * 0.18)
 
 
 def E06(tl, d):   # "Mas existe uma diferença ainda maior.": close do Dudu ficando sério

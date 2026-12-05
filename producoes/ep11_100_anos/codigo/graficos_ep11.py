@@ -205,9 +205,11 @@ def _video_chamada(cv, x, y, r):
     cv.drawPath(p, pt(0xFF3FA7F0)); silhueta_pessoa(cv, x - r * 0.15, y + r * 0.35, r * 0.6, BRANCO)
 
 
-def _lata(cv, x, y, r, cor=0xFFD8343A):
+def _lata(cv, x, y, r, cor=0xFF2E9A6A):
+    # lata genérica: verde com faixa reta clara (vermelho com onda branca lembrava a identidade de uma marca de refrigerante)
     cv.drawRRect(_rr(x - r * 0.28, y - r * 0.5, r * 0.56, r * 1.0, r * 0.08), pt(cor))
-    cv.drawRect(skia.Rect.MakeXYWH(x - r * 0.28, y - r * 0.5, r * 0.56, r * 0.08), pt(0xFFC8CDD2)); cv.drawLine(x - r * 0.28, y - r * 0.05, x + r * 0.28, y + r * 0.1, borda(BRANCO, r * 0.06))
+    cv.drawRect(skia.Rect.MakeXYWH(x - r * 0.28, y - r * 0.5, r * 0.56, r * 0.08), pt(0xFFC8CDD2))
+    cv.drawRect(skia.Rect.MakeXYWH(x - r * 0.28, y - r * 0.06, r * 0.56, r * 0.16), pt(0xFFF2E6B0))
 
 
 def _prato(cv, x, y, r):
@@ -956,7 +958,7 @@ def insert_objeto(t, tipo, k=1.0, k2=0.0, k3=0.0, f=0.0, titulo_=None, pre=(0.0,
             elif f > 0:
                 cv.drawRect(skia.Rect.MakeXYWH(x_, y_ - 70, 150, 300), pt(0xFF000000, 0.35 * _cl(f)))
         if f > 0.3:
-            centro(cv, "3 EM 24", OW / 2, OH * 0.9, 90 * pop(_cl((f - 0.3) * 2)), AMARELO)
+            centro(cv, "3 EM 24", OW / 2, OH * 0.265, 90 * pop(_cl((f - 0.3) * 2)), AMARELO)
     elif tipo == "longe_servicos":   # estrada comprida: a pessoa aqui, médico, remédio e higiene lá no fim (k, k2, k3 entram; f = tempo)
         cv.clear(0xFF2A3A4A)
         cv.drawRect(skia.Rect.MakeXYWH(0, OH * 0.38, OW, OH * 0.62), pt(0xFF5A6A3A))
