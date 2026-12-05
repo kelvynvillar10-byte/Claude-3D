@@ -1,0 +1,99 @@
+{
+ "dur": 123.0,
+ "fps": 30.0,
+ "resol": "1080x1920",
+ "shots": 95,
+ "cuts_per_min": 46.3,
+ "asl_mean": 1.29,
+ "asl_median": 1.17,
+ "asl_p10": 0.28,
+ "asl_p90": 2.67,
+ "cam_tags": {
+  "push-in": 47,
+  "parada": 18,
+  "crash-zoom": 14,
+  "tilt baixo": 11,
+  "tilt cima": 10,
+  "chicote": 9,
+  "pull-out forte": 8,
+  "pan esq": 7,
+  "pull-out": 7,
+  "pan dir": 6,
+  "giro": 3
+ },
+ "push_rate_med": 8.8,
+ "pull_rate_med": -14.0,
+ "ease": {
+  "ease-out": 29,
+  "ease-in-out": 33,
+  "n/a": 15,
+  "ease-in": 8,
+  "linear": 10
+ },
+ "fx": {
+  "flash": 3,
+  "punch": 17,
+  "whip": 24,
+  "shake": 72,
+  "hold": 0,
+  "fade": 2,
+  "dissolve": 3
+ },
+ "punch_med": 7.5,
+ "lum": 0.5292,
+ "sat": 0.4103,
+ "warm": 0.0506,
+ "con": 0.185,
+ "vig": 0.6018,
+ "flat": 0.4255,
+ "ink": 0.0177,
+ "ncol": 641.4412,
+ "sharp": 1000.8517,
+ "res": 1.2896,
+ "mov": 0.1067,
+ "shadow": [
+  20.0,
+  6.7,
+  -11.7
+ ],
+ "highlight": [
+  79.8,
+  -4.0,
+  27.1
+ ],
+ "caps": 142,
+ "cap_words_mean": 3.48,
+ "cap_dur_mean": 0.79,
+ "cap_y": 0.711,
+ "cap_h": 0.036,
+ "cap_w": 0.446,
+ "cap_col": 0.26,
+ "cap_hue": 42,
+ "cap_pop": [
+  0.975,
+  0.997,
+  1.0,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "hook": "V ELE ABRIU | / OSOLHOS | O DAVI NEM | ESPEROU | SEM PODER | NENHUM, FOI",
+ "tail": "VOU CONTAR | DIREITO | SEGUE Al | ESSA HISTORIA | COMEÇA AGORA",
+ "audio": {
+  "I": -14.0,
+  "LRA": 4.4,
+  "TP": -2.0,
+  "bass": 38.6,
+  "voice": 33.5,
+  "onsets_per_s": 1.75
+ },
+ "detail_t": [
+  13.08,
+  18.37,
+  53.68,
+  74.47,
+  95.13,
+  116.42
+ ],
+ "analysis_s": 1001
+}
