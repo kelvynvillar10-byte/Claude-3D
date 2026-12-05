@@ -118,14 +118,15 @@ def cl(x):
 # ======================================================================= luz
 LUZ_MODO = os.environ.get("LUZ", "v22")
 REF = {"bloom": 0.7, "bloom_limiar": 0.7, "saturacao_fator": 0.86, "exposicao_extra": 0.5}
+TARDE = {"exp": float(os.environ.get("T_EXP", -0.25)), "sol": float(os.environ.get("T_SOL", 1.5)), "ceu": float(os.environ.get("T_CEU", 0.6))}
 LUZ_DIR = {"tarde": (-0.75, -0.35), "ceu": (0.2, -0.9), "sala": (-0.3, -0.9), "crep": (0.75, -0.3)}   # de onde vem a luz (tela)
 
 
 def luz(est, Pc, t):
     pesos = dict(Pc.m["pesos_padrao"]); h = est.get("hora", "tarde")
     grade = dict(ET.GRADE); exp = 0.0
-    if h == "tarde":
-        exp = 0.05
+    if h == "tarde":     # tarde dourada: mais sol (quente), menos céu (azul) — a referência tem personagem quente sobre fundo frio
+        exp = TARDE["exp"]; pesos["sol"] = TARDE["sol"]; pesos["ceu"] = TARDE["ceu"]
     elif h == "ceu":
         pesos["sol"] = 1.15; exp = -0.75
     elif h == "sala":
@@ -143,6 +144,8 @@ def luz(est, Pc, t):
         b = grade.get("bloom"); grade = V22.grade(grade)
         if h == "ceu":
             grade["bloom"] = min(b, 0.2)
+        if h in ("tarde", "crep"):   # a rua fica na sombra do muro: menos roxo nas sombras, luz mais quente
+            grade["sombra_tinta"] = 0.09; grade["luz_quente"] = grade.get("luz_quente", 0.0) + 0.8
     grade["exposicao"] = grade["exposicao"] + est.get("exp_extra", 0.0)
     return pesos, grade
 
@@ -596,17 +599,17 @@ def I15(tl, d):   # "Durante todos esses anos, fiz os moradores acreditarem que 
 
 def J16(tl, d):   # "Enquanto eles brigavam e se odiavam,": dois moradores discutindo diante do muro
     Pc = placa("MUR_rua"); sts = []
-    for P, x, dr, l in ((PA, -1.25, 1, "d"), (JC, 0.25, -1, "e")):
-        trj = tr(P, Pc, (x, 15.5, 0.0), "perfil", dr, "furioso")
+    for P, x, dr, l in ((PA, -0.95, 1, "d"), (JC, -0.05, -1, "e")):
+        trj = tr(P, Pc, (x, 7.0, 0.0), "perfil", dr, "furioso")
         trj.faz(tipo="funcao", t0=0.0, fn=(lambda P_, l_: lambda v, t, tl_: gesto_fala(P_, v, t, tl_ + (0.5 if l_ == "e" else 0), 1.1, "d"))(P, l), ease=0.3)
         sts.append(ator(trj, tl))
-    est = dict(placa="MUR_rua", cam=cam(Pc, (-0.5, 15.5, 1.35), tl, d, 2.0, 2.3, curva=suave), atores=sts, hora="tarde")
+    est = dict(placa="MUR_rua", cam=cam(Pc, (-0.5, 7.0, 1.3), tl, d, 1.3, 1.5, curva=suave), atores=sts, hora="tarde")
     return fx(est, lambda cv, X: [G8.vapor_raiva(cv, *X.cabeca(i), tl + i, 1.0) for i in range(2)])
 
 
 def J17(tl, d):   # "eu controlava tudo daqui de cima!": a câmera abre: fios de marionete descem sobre os dois
     est = J16(tl + 1.9, d); Pc = placa("MUR_rua")
-    est["cam"] = cam(Pc, (-0.5, 15.5, 1.9), tl, d, 1.35, 1.2, curva=suave)
+    est["cam"] = cam(Pc, (-0.5, 7.0, 1.7), tl, d, 1.15, 1.02, curva=suave)
 
     def f(cv, X):
         alvos = []
@@ -721,7 +724,7 @@ def N29(tl, d):   # "e escalou novamente o muro usando suas duas cenouras.": a e
 
 def O30(tl, d):   # "Quando chegou ao outro lado, correu pelas ruas gritando:": correndo pela calçada, a câmera acompanha
     Pc = placa("MUR_corrida")
-    trj = correr_perfil(DU, Pc, (-5.0, 15.0, 0.15), (0.0, -1.0, 0.0), -1, tl, rosto="furioso")
+    trj = correr_perfil(DU, Pc, (-5.0, 11.6, 0.15), (0.0, -1.0, 0.0), -1, tl, rosto="furioso")
     est = dict(placa="MUR_corrida", cam=cam(Pc, lambda s: V(ator(trj, s)["pos"]) + V((0, 0, 1.0)), tl, d, 1.25, 1.3, atraso=0.2), atores=[ator(trj, tl)], hora="tarde")
     return fx(est, lambda cv, X: GF.linhas_velocidade(cv, tl, OW, OH, 0.4))
 
@@ -729,8 +732,8 @@ def O30(tl, d):   # "Quando chegou ao outro lado, correu pelas ruas gritando:": 
 def O31(tl, d):   # '"ACORDEM! EU DESCOBRI QUEM ESTÁ POR TRÁS DE TUDO!"': de frente, gritando com as mãos em concha; a onda do grito
     Pc = placa("MUR_rua")
     trj = tr(DU, Pc, (-0.6, 5.0, 0.0), "frente", 1, "furioso")
-    trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(DU, v, t, braco_d=55, antebraco_d=118, braco_e=-55, antebraco_e=-118, cabeca=-4, tronco=-4), ease=0.15)
-    trj.rosto(0.0, "desespero", (0.0, -0.2))
+    trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: dict(bracos_abertos(DU, v, t, 1.0, ab=118, ante=28), cabeca=-5, tronco=-3), ease=0.18)
+    trj.rosto(0.0, "furioso", (0.0, -0.1))
     est = dict(placa="MUR_rua", cam=cam(Pc, (-0.6, 5.0, 1.45), tl, d, 1.9, 2.25, curva=suave), atores=[ator(trj, tl)], hora="tarde",
                tremida=(0.0, 0.45), tremida_forca=0.35)
     return fx(est, lambda cv, X: GX.onda_grito(cv, *X.cabeca(0, 0.0, 0.25)[:2], X.cabeca(0)[2], tl, 1.0))
@@ -760,7 +763,7 @@ def Q34(tl, d):   # '"É O SEU SEBASTIÃO!"': close, gritando e apontando
     Pc = placa("MUR_porta_perto")
     trj = tr(DU, Pc, (-3.9, 21.2, 0.0), "tres_quartos", -1, "furioso")
     trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: apontar(DU, v, t, 1.0, alto=0.3), ease=0.1)
-    trj.rosto(0.0, "desespero", (-0.3, 0.0))
+    trj.rosto(0.0, "furioso", (-0.3, 0.0))
     est = dict(placa="MUR_porta_perto", cam=cam(Pc, (-3.9, 21.2, 1.5), tl, d, 1.6, 1.9, curva=suave), atores=[ator(trj, tl)], hora="tarde",
                tremida=(0.0, 0.3), tremida_forca=0.3)
     return fx(est, lambda cv, X: GX.onda_grito(cv, *X.cabeca(0, -0.2, 0.25)[:2], X.cabeca(0)[2], tl, 1.0, lado=-1))
@@ -814,9 +817,9 @@ def R39(tl, d):   # "Alguns começaram a chorar.": uma moradora chora
 
 def R40(tl, d):   # "Outros ficaram furiosos.": outro morador, punhos fechados e o vapor
     Pc = placa("MUR_calcada")
-    trj = tr(MORADORES[3], Pc, (-5.3, 15.6, 0.15), "frente", 1, "furioso")
+    trj = tr(MORADORES[3], Pc, (-5.1, 13.4, 0.15), "frente", 1, "furioso")
     trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: punhos_lado(MORADORES[3], v, t, suave(tl_ / 0.3)), ease=0.2)
-    est = dict(placa="MUR_calcada", cam=cam(Pc, (-5.3, 15.6, 1.45), tl, d, 2.1, 2.4, curva=suave), atores=[ator(trj, tl)], hora="tarde")
+    est = dict(placa="MUR_calcada", cam=cam(Pc, (-5.1, 13.4, 1.45), tl, d, 2.1, 2.4, curva=suave), atores=[ator(trj, tl)], hora="tarde")
     return fx(est, lambda cv, X: G8.vapor_raiva(cv, *X.cabeca(0), tl, k_(tl, 0.15, 0.3)))
 
 
@@ -1269,7 +1272,7 @@ def _tom(st0, h):
         return t1
     ld = LUZ_DIR.get(h, LUZ_DIR["tarde"])
     rim = (1.0, 0.82, 0.55) if h in ("tarde", "crep") else (1.0, 0.92, 0.78)
-    return lambda fig, d, P, cam: V22.volume(t1(fig, d, P, cam), luz_dir=ld, forca=0.9, rim_cor=rim, rim=0.6)
+    return lambda fig, d, P, cam: V22.volume(t1(fig, d, P, cam), luz_dir=ld, forca=0.9, rim_cor=rim, rim=0.9)
 
 
 def render_cena(est, n, t, tl):

@@ -133,7 +133,7 @@ def rachaduras(cv, cx, cy, s, k, semente=5, luz=0xFFFFD27A):
             a += rng.normal(0, 0.35); px += math.cos(a) * L / n; py += math.sin(a) * L / n; cam.lineTo(px, py)
             if nv < 2 and rng.random() < 0.25:
                 galhos.append((px, py, a + rng.choice([-1, 1]) * rng.uniform(0.5, 1.1), L * 0.5, nv + 1)); cam.moveTo(px, py)
-    cv.drawPath(cam, borda(luz, max(4, s * 0.02), 0.65 * k, MaskFilter=_blur(max(4, s * 0.02))))
+    pb = borda(luz, max(4, s * 0.02), 0.65 * k); pb.setMaskFilter(_blur(max(4, s * 0.02))); cv.drawPath(cam, pb)
     cv.drawPath(cam, borda(0xFF1E1714, max(2.5, s * 0.008), 0.95))
     cv.drawPath(cam, borda(luz, max(1.0, s * 0.003), 0.9 * k))
 
