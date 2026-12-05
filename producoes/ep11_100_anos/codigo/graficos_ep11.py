@@ -269,10 +269,12 @@ def insert_riscados(t, itens, titulo_=None, k_tit=1.0, cols=None, sepia=False, r
     dy = (OH * 0.52) / max(1, linhas - 1) if linhas > 1 else 0
     if linhas == 2:
         dy = OH * 0.26
+    if OW > OH:      # tela larga (16:9): o grupo desce para o meio da tela
+        y0 += OH * 0.08
     for i, (tipo, ke, kx, rot) in enumerate(itens):
         c, l = i % cols, i // cols
         nc = min(cols, n - l * cols)
-        x = OW / 2 + (c - (nc - 1) / 2) * (OW * 0.42)
+        x = OW / 2 + (c - (nc - 1) / 2) * min(OW * 0.42, 560)    # na tela larga (16:9) os ícones ficam juntos no meio
         y = y0 + l * dy
         icone(cv, x, y, r, tipo, ke, kx)
         if rot and ke > 0:
@@ -330,11 +332,13 @@ CIDADES = {"SÃO PAULO": (-46.6, -23.5), "RIO DE JANEIRO": (-43.2, -22.9), "SALV
            "PORTO ALEGRE": (-51.2, -30.0), "BELÉM": (-48.5, -1.45), "MANAUS": (-60.0, -3.1), "CUIABÁ": (-56.1, -15.6), "FORTALEZA": (-38.5, -3.7)}
 
 
-def mapa_xy(lon, lat, cx=OW / 2, cy=OH * 0.5, esc=21.0):
+def mapa_xy(lon, lat, cx=None, cy=None, esc=21.0):
+    cx = OW / 2 if cx is None else cx; cy = OH * 0.5 if cy is None else cy
     return cx + (lon + 53.5) * esc, cy + (-(lat + 14.5)) * esc
 
 
-def mapa_brasil(cv, cx=OW / 2, cy=OH * 0.5, esc=21.0, cor=0xFF4F8A3A, contorno=0xFFF3E6C4, a=1.0):
+def mapa_brasil(cv, cx=None, cy=None, esc=21.0, cor=0xFF4F8A3A, contorno=0xFFF3E6C4, a=1.0):
+    cx = OW / 2 if cx is None else cx; cy = OH * 0.5 if cy is None else cy
     p = skia.Path(); x0, y0 = mapa_xy(*BR[0], cx, cy, esc); p.moveTo(x0, y0)
     for lon, lat in BR[1:]:
         p.lineTo(*mapa_xy(lon, lat, cx, cy, esc))
@@ -745,12 +749,13 @@ def insert_objeto(t, tipo, k=1.0, k2=0.0, k3=0.0, f=0.0, titulo_=None, pre=(0.0,
             x_ = rng.uniform(cx - 430, cx + 430); cv.drawLine(x_, OH * 0.22, x_, OH * 0.22 + 600, borda(0xFFFFFFFF, 1.5, 0.25))
         p = skia.Path(); p.moveTo(cx, OH * 0.95); p.lineTo(cx - 470, OH * 0.22); p.lineTo(cx + 470, OH * 0.22); p.close()
         cv.drawPath(p, pt(0xFFFFF6DE, 0.07))
-        for i in range(9):   # plateia de costas
+        mais = int((OW - 1080) // 250)    # tela larga: a plateia ocupa a largura toda
+        for i in range(-mais, 9 + mais):   # plateia de costas
             for j in range(2):
-                silhueta_pessoa(cv, 60 + i * 125 + j * 60, OH * 0.98 + j * 80, 380, 0xFF050403)
+                silhueta_pessoa(cv, OW / 2 - 540 + 60 + i * 125 + j * 60, OH * 0.98 + j * 80, 380, 0xFF050403)
         if k3 > 0:   # o Dudu (cabelo alto) na plateia
             cv.drawCircle(cx + 10, OH * 0.83, 70, pt(0xFF050403)); cv.drawCircle(cx + 10, OH * 0.785, 85, pt(0xFF050403))
-        cv.drawRect(skia.Rect.MakeXYWH(40, OH * 0.7, 230, 160), pt(0xFF1A120C)); notas(cv, 160, OH * 0.7, 140, t, 0.9)
+        cv.drawRect(skia.Rect.MakeXYWH(OW / 2 - 500, OH * 0.7, 230, 160), pt(0xFF1A120C)); notas(cv, OW / 2 - 380, OH * 0.7, 140, t, 0.9)
     elif tipo == "festas":   # bandeirinhas, cortina de teatro, casal dançando
         for i in range(12):
             xx = i * 100 + 20; yy = OH * 0.14 + 30 * math.sin(i * 0.6)
@@ -948,7 +953,7 @@ def insert_objeto(t, tipo, k=1.0, k2=0.0, k3=0.0, f=0.0, titulo_=None, pre=(0.0,
         com = {3, 11, 19}
         for i in range(24):
             col, lin = i % 6, i // 6
-            x_ = 60 + col * 165; y_ = OH * 0.36 + lin * 300 * e
+            x_ = OW / 2 - 540 + 60 + col * 165; y_ = OH * 0.36 + lin * 300 * e
             cv.drawRect(skia.Rect.MakeXYWH(x_, y_, 140, 220), pt(0xFF2A2A3A)); p = skia.Path(); p.moveTo(x_ - 10, y_); p.lineTo(x_ + 70, y_ - 70); p.lineTo(x_ + 150, y_); p.close(); cv.drawPath(p, pt(0xFF3A2A2A))
             tem = i in com; aceso = tem and k > 0
             cv.drawRect(skia.Rect.MakeXYWH(x_ + 35, y_ + 50, 70, 80), pt(0xFFFFD27A if aceso else 0xFF1A1A26))

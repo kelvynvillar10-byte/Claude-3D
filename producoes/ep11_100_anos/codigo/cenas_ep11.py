@@ -10,6 +10,10 @@ costas; caminhada de PERFIL; sentado de corpo inteiro só de PERFIL; mão e bra�
 deitado, os braços ficam por cima do colchão; sentado, as mãos sobre as coxas ou EM CIMA do assento).
 Marcas de terceiros (Netflix, YouTube, TikTok, WhatsApp, Google) só faladas e na legenda: na imagem, ícones genéricos.
 Uso: cenas_ep11.py [--png pasta --quadros ID,ID:s,N...] | [--seg arq --de N --ate M] | (sem argumentos: vídeo sem áudio)
+FORMATO=16x9 (pedido do diretor, 05/12/2026): o mesmo episódio em 1920×1080, tela inteira. Placas horizontais
+(placas_ep11.py com FORMATO=16x9), atores e efeitos na tela larga, insertos desenhados numa tela virtual 2880×1620
+(mesmo desenho do vertical, reduzido a 2/3, fundo de ponta a ponta), tela dividida lado a lado, legenda e marca d'água
+na tela larga. Saídas em _cache_16x9/ e saida_16x9/. Sem FORMATO, tudo fica como no vertical.
 """
 import os
 os.environ.setdefault("ELENCO", "v2"); os.environ.setdefault("ATUACAO", "natural"); os.environ.setdefault("LUZ", "ref")
@@ -57,6 +61,29 @@ AE.parado = _parado_natural
 NATURAL = True
 
 FPS = 30; OW, OH = 1080, 1920
+H16 = os.environ.get("FORMATO") == "16x9"
+VIRT_ALTO = (3200, 1800)     # 16:9: insertos com desenho alto (cartela da pergunta, notificações, serviços): 0,6×
+ALTO16 = {"E08c", "P02", "M13", "H04", "I08", "H05"}
+VIRT = (2880, 1620)          # 16:9: tela virtual dos insertos (o desenho do vertical cabe nela; sai reduzida a 2/3)
+KF = 1.0                     # 16:9: escala dos efeitos de tela (ícones, rótulos, selos) — ajustada na revisão
+CACHE_VID = P_ / ("_cache_16x9" if H16 else "_cache"); SAIDA_DIR = P_ / ("saida_16x9" if H16 else "saida")
+if H16:
+    OW, OH = 1920, 1080; KF = float(os.environ.get("KF_16x9", "0.75"))
+    AT.enquadrar.__defaults__ = (OW, OH); AT.seguir.__defaults__ = (0.3, 0.35, OW, OH); AT.tela.__defaults__ = (OW, OH)
+    AT.Poeira.desenhar.__defaults__ = (0.0, 0.0, 1.0, OW, OH, 1.0)
+    GF.Legendas.TAM, GF.Legendas.TOPO, GF.Legendas.BAIXO = 70, 0.18, 0.79
+_MODS = None
+
+
+def tela_fmt(w, h):
+    """16:9: troca o tamanho de tela de todos os módulos de gráficos (OW/OH importados do graficos_ep02) e deste."""
+    global _MODS
+    if _MODS is None:
+        _MODS = [m for m in list(sys.modules.values()) if m is not None and m is not sys.modules.get(__name__)
+                 and getattr(m, "OW", None) == 1080 and getattr(m, "OH", None) == 1920]
+    for m in _MODS:
+        m.OW, m.OH = w, h
+    globals()["OW"], globals()["OH"] = w, h
 NARR = RAIZ / "narracao" / "edicoes" / "ep11_narracao"
 PAL = json.loads((NARR / "voz_palavras.json").read_text()); PAL = PAL["palavras"] if isinstance(PAL, dict) else PAL; FIM_VOZ = PAL[-1]["fim"]
 S = PL.specs(); _PL = {}
@@ -67,7 +94,7 @@ CACHE_CEN = RAIZ / ".cache" / "cenografia"
 # Placas de HOJE reaproveitadas (o Dudu em 2026, no gancho): a rua do EP08 e o quarto do EP09 (pastas fixas do cache)
 MODERNAS = {"HOJE_rua": "2158dfb98c90f32ef958c64a2216784076ab07abbe68214d3c955b4513da9e43",
             "HOJE_quarto": "595e9a68332eba1457281a5b2e82fe7424874ca1428839ab069e5fe9161ce536"}
-_CHAVES = P_ / "saida" / "placas_chaves.json"
+_CHAVES = P_ / "saida" / ("placas_chaves_16x9.json" if H16 else "placas_chaves.json")
 CHAVES = json.loads(_CHAVES.read_text()) if _CHAVES.exists() else {}
 CALCADA_Z = 0.15                     # calçada da capital (a rua de paralelepípedo fica em z = 0)
 COLCHAO = 0.61                       # topo da coberta da cama de ferro do quarto de 1926
@@ -78,7 +105,7 @@ def placa(nome):
     if nome not in _PL:
         if len(_PL) >= int(os.environ.get("MAX_PLACAS", "2")):
             _PL.pop(next(iter(_PL)))
-        if nome in MODERNAS:
+        if nome in MODERNAS and not H16:     # no 16:9 as placas de hoje entram pelas receitas deitadas (placas_ep11.specs)
             _PL[nome] = Placa(CACHE_CEN / MODERNAS[nome])
         elif os.environ.get("PREVIA_PLACAS") == "1":    # só para o pré-QA de atuação (poses e tempos; a imagem não é usada)
             _PL[nome] = Placa(PL.pasta(nome, S_PREVIA))
@@ -692,7 +719,7 @@ def extras(cv, Pc, camr, est, tl, t):
     for f in est.get("fx", []):
         f(cv, X)
     if est.get("vinheta"):
-        k = est["vinheta"]; sh = skia.GradientShader.MakeRadial((OW / 2, OH / 2), OH * 0.62, [skia.ColorSetARGB(0, 0, 0, 0), skia.ColorSetARGB(int(235 * k), 0, 0, 0)], [0.45, 1.0])
+        k = est["vinheta"]; sh = skia.GradientShader.MakeRadial((OW / 2, OH / 2), max(OW, OH) * 0.62, [skia.ColorSetARGB(0, 0, 0, 0), skia.ColorSetARGB(int(235 * k), 0, 0, 0)], [0.45, 1.0])
         cv.drawRect(skia.Rect.MakeWH(OW, OH), skia.Paint(Shader=sh))
     if est.get("sepia_tela"):
         cv.drawRect(skia.Rect.MakeWH(OW, OH), skia.Paint(Color=skia.ColorSetARGB(int(80 * est["sepia_tela"]), 120, 80, 30), BlendMode=skia.BlendMode.kMultiply))
@@ -701,19 +728,19 @@ def extras(cv, Pc, camr, est, tl, t):
 # ======================================================================= ajudantes de cena
 def balao(est, i, tipo, k, kx=0.0, dx=0.9, dy=-1.6, w=330):
     """Balão de pensamento com um ícone de hoje sobre a cabeça do ator i."""
-    return fx(est, lambda cv, X: G11.balao_icone(cv, *X.cabeca(i, dx, dy)[:2], w, k, tipo, kx))
+    return fx(est, lambda cv, X: G11.balao_icone(cv, *X.cabeca(i, dx, dy)[:2], w * KF, k, tipo, kx))
 
 
 def selo(est, txt, k, x=OW / 2, y=OH * 0.3, tam=150, cor=0xFFC8231F, ang=-10):
-    return fx(est, lambda cv, X: G11.carimbo(cv, x, y, txt, tam, k, cor, ang))
+    return fx(est, lambda cv, X: G11.carimbo(cv, x, y, txt, tam * KF, k, cor, ang))
 
 
 def rotulo(est, txt, k, x=OW / 2, y=OH * 0.2, tam=96, cor=GF.AMARELO):
-    return fx(est, lambda cv, X: G11.titulo(cv, txt, k, y / OH, tam, cor) if k > 0 else None)
+    return fx(est, lambda cv, X: G11.titulo(cv, txt, k, y / OH, tam * KF, cor) if k > 0 else None)
 
 
 def icone_tela(est, tipo, k, kx, x=OW * 0.78, y=OH * 0.24, r=120):
-    return fx(est, lambda cv, X: G11.icone(cv, x, y, r, tipo, k, kx))
+    return fx(est, lambda cv, X: G11.icone(cv, x, y, r * KF, tipo, k, kx))
 
 
 def interrogacoes(est, i, tl, k=1.0):
@@ -803,7 +830,8 @@ def A06b(tl, d):   # "não existe celular,": na calçada de 1926, o Dudu ergue o
     tc = wl("A06b", "celular")
     Pc, trj = _du_calcada(tl, d, batidas=[(0.0, g_celular(DU)), (tc - 0.2, g_ergue_celular(DU))])
     trj.rosto(0.0, "curioso", (0.0, 0.4)).rosto(tc, "preocupado", (0.3, -0.8))
-    est = dict(placa="C_calcada", cam=cam(Pc, (-4.75, 17.0, CALCADA_Z + 1.25), tl, d, 1.9, 2.2), atores=[ator(trj, tl, item=("celular", "d", True))], hora="manha")
+    # 16:9: tela mais baixa; mira mais alta e menos zoom para o celular erguido caber no quadro
+    est = dict(placa="C_calcada", cam=cam(Pc, (-4.75, 17.0, CALCADA_Z + (1.5 if H16 else 1.25)), tl, d, *((1.6, 1.8) if H16 else (1.9, 2.2))), atores=[ator(trj, tl, item=("celular", "d", True))], hora="manha")
     return fx(est, lambda cv, X: G11.icone(cv, OW * 0.74, OH * 0.2, 105, "sem_sinal", k_(tl, tc, 0.25), k_(tl, tc + 0.5, 0.3)))
 
 
@@ -1156,9 +1184,12 @@ def E07(tl, d):   # "A vida era muito mais desigual.": tela dividida: o palacete
 def E08a(tl, d):   # "Enquanto algumas famílias viviam em casas luxuosas,": o casal rico no portão do palacete; o automóvel
     Pc = placa("C_palacete")
     # o casal no portão, à direita do automóvel estacionado (antes o carro em primeiro plano os escondia)
-    a = fica(SC, Pc, (6.2, 21.7, CALCADA_Z), "tres_quartos", -1, "convencido", [(0.0, g_neutro(SC)), (1.2, g_fala(SC, 0.8))])
-    b = fica(SE, Pc, (6.3, 22.6, CALCADA_Z), "tres_quartos", -1, "sorriso", [(0.0, g_neutro(SE)), (1.8, g_abre(SE, 0.4))])
-    est = dict(placa="C_palacete", cam=cam(Pc, (6.1, 22.2, 1.6), tl, d, 1.15, 1.35), atores=[ator(a, tl), ator(b, tl)], hora="manha")
+    # 16:9: o quadro largo mostra o automóvel inteiro na frente do casal; o casal anda para a direita da tela, fora do carro
+    dx = V(eixo_x(Pc), float) * (float(os.environ.get("E08A_DX", "3.2")) if H16 else 0.0)
+    pa, pb, al = V((6.2, 21.7, CALCADA_Z)) + dx, V((6.3, 22.6, CALCADA_Z)) + dx, V((6.1, 22.2, 1.6)) + dx
+    a = fica(SC, Pc, tuple(pa), "tres_quartos", -1, "convencido", [(0.0, g_neutro(SC)), (1.2, g_fala(SC, 0.8))])
+    b = fica(SE, Pc, tuple(pb), "tres_quartos", -1, "sorriso", [(0.0, g_neutro(SE)), (1.8, g_abre(SE, 0.4))])
+    est = dict(placa="C_palacete", cam=cam(Pc, tuple(al), tl, d, 1.15 * (float(os.environ.get("E08A_Z", "1.3")) if H16 else 1.0), 1.35 * (float(os.environ.get("E08A_Z", "1.3")) if H16 else 1.0)), atores=[ator(a, tl), ator(b, tl)], hora="manha")
     return fx(est, lambda cv, X: GF.brilhos(cv, *X.tela((9.5, 24.0, 4.0)), 260, tl, n=10, forca=0.6))
 
 
@@ -2103,6 +2134,30 @@ def manter_atores(est, c, margem=0.1, z_min=None):
     c = dict(c); c["pan"] = (max(-mx, min(mx, px - dx / z)), py); return c
 
 
+def manter_cabecas(est, c, margem=0.045):
+    """16:9: a tela é mais baixa que a do vertical; a cabeça de quem está em pé, visível e de corpo inteiro ou médio
+    não sai pelo alto. Só desce o pan (contínuo, no máximo 22 % da altura, dentro da placa); closes ficam como estão."""
+    if not est.get("placa"):
+        return c
+    atores = [st for st in est.get("atores") or [] if st.get("alfa", 1.0) > 0.3 and not st.get("incl")]
+    if not atores:
+        return c
+    Pc = placa(est["placa"]); OWe, OHe = Pc.W * OW / (OW * 1.25), Pc.H * OH / (OH * 1.25)
+    tops = []
+    for st in atores:
+        pos = V(st["pos"], float); alt = AE.altura(st["P"]) * 1.04
+        xb, yb = AT.tela(Pc, c, ET.projetar(Pc, (pos[0], pos[1], pos[2] + alt * 0.5)), OWe, OHe)
+        yp = AT.tela(Pc, c, ET.projetar(Pc, tuple(pos)), OWe, OHe)[1]
+        yt = AT.tela(Pc, c, ET.projetar(Pc, (pos[0], pos[1], pos[2] + alt)), OWe, OHe)[1]
+        if -0.05 * OWe < xb < 1.05 * OWe and yb < OHe and (yp - yt) < 1.6 * OHe:     # na tela e não é close
+            tops.append(yt)
+    if not tops or min(tops) >= margem * OHe:
+        return c
+    z = c.get("zoom", 1.0); px, py = c.get("pan", (0.0, 0.0)); my = max(0.0, (Pc.H - OHe / z) / 2 - 6)
+    desce = min(margem * OHe - min(tops), 0.22 * OHe)
+    c = dict(c); c["pan"] = (px, max(-my, min(my, py - desce / z))); return c
+
+
 def corte(pai_id, pai_fn, filho_id, fator, desloc=(0.0, 0.0), zins=None):
     SUBS[filho_id] = pai_id
 
@@ -2342,6 +2397,8 @@ def _pos_estado(est, tl, d):
             st["pose"] = AN.corrigir_cruzamento(st["P"], st["pose"], st["vista"])
     if est.get("cam"):
         est["cam"] = dict(est["cam"], zoom=est["cam"]["zoom"] * (1 + 0.03 * tl / d))
+        if H16:
+            est["cam"] = manter_cabecas(est, est["cam"])
     return est
 
 
@@ -2362,7 +2419,7 @@ def render_cena(est, n, t, tl):
     Pc = placa(est["placa"]); camr = est["cam"]
     pesos, grade = luz(est, Pc, t)
     des, perto, atores = cena_canvas(Pc, est, t)
-    kw = dict(pesos=pesos, grade=grade, semente_grao=n)
+    kw = dict(pesos=pesos, grade=grade, semente_grao=n, saida=(OW, OH))
     rosto_y = None
     if perto is not None or est.get("objs") or est.get("objs_frente"):
         kw.update(personagem=des, profundidade_personagem=(perto * est.get("prof_fator", 1.0) if perto is not None else est.get("prof_objs", 0.05)))
@@ -2394,6 +2451,8 @@ def render_split(est, n, t, tl):
         G11.carimbo(cv, OW * 0.25, OH * 0.34, "1926", 90, cl(1 - f * 2) if f < 0.5 else 0.0, 0xFF8A5A2A)
         G11.carimbo(cv, OW * 0.75, OH * 0.34, "HOJE", 90, cl(f * 2 - 1), 0xFF3FA7F0)
         return GF.snap(s)
+    if H16:
+        return _split_lados(a, b, est, tipo)
     h = OH // 2; y0 = OH // 4
     img = np.concatenate([a[y0:y0 + h], b[y0:y0 + h]], axis=0)
     s = skia.Surface(OW, OH); cv = s.getCanvas(); cv.drawImage(GF.skimg(img), 0, 0)
@@ -2412,10 +2471,41 @@ def render_split(est, n, t, tl):
     return GF.snap(s)
 
 
+def _split_lados(a, b, est, tipo):
+    """16:9: tela dividida lado a lado (esquerda × direita), cada metade é o meio da sua cena."""
+    w = OW // 2; x0 = OW // 4
+    img = np.concatenate([a[:, x0:x0 + w], b[:, x0:x0 + w]], axis=1)
+    s = skia.Surface(OW, OH); cv = s.getCanvas(); cv.drawImage(GF.skimg(img), 0, 0)
+    cv.drawRect(skia.Rect.MakeXYWH(w - 5, 0, 10, OH), G8.pt(0xFFFFFFFF))
+    k = est.get("split_k", 0.0)
+    if tipo == "desigual":
+        G11.carimbo(cv, w * 0.5, OH * 0.2, "LUXO", 80, k, 0xFFD9A84A, -6); G11.carimbo(cv, w * 1.5, OH * 0.2, "PRECÁRIO", 80, k, 0xFF8A5A2A, 6)
+        G11.balanca_desenho(cv, w, OH * 0.86, 130 * GF.pop(k), 14 * k) if k > 0 else None
+    elif tipo == "moedas":
+        G11.carimbo(cv, w * 0.5, OH * 0.2, "CAPITAL", 72, k, 0xFFD9A84A, -6); G11.carimbo(cv, w * 1.5, OH * 0.2, "CIDADE PEQUENA", 62, k, 0xFF8A5A2A, 6)
+        for i in range(int(8 * k)):
+            cv.drawOval(skia.Rect.MakeXYWH(w * 0.5 - 55, OH * 0.9 - i * 15, 110, 31), G8.pt(G11.LATAO)); cv.drawOval(skia.Rect.MakeXYWH(w * 0.5 - 55, OH * 0.9 - i * 15, 110, 31), GF.borda(0xFF8A6A1A, 3))
+    elif tipo == "escolha":
+        G11.carimbo(cv, w * 0.5, OH * 0.22, "1926", 130, est.get("split_k1", k), 0xFF8A5A2A, -6); G11.carimbo(cv, w * 1.5, OH * 0.22, "2026", 130, est.get("split_k2", 0.0), 0xFF3FA7F0, 6)
+        cv.drawCircle(w, OH / 2, 80 * GF.pop(k), G8.pt(GF.AMARELO)); GF.centro(cv, "?", w, OH / 2 + 40, 125 * GF.pop(k), GF.ESCURO)
+    return GF.snap(s)
+
+
+def _insert(est, t):
+    if not H16:
+        return est["insert"](t)
+    tela_fmt(*(VIRT_ALTO if re.sub(r"s\d+$", "", est["id"]) in ALTO16 else VIRT))   # o inserto desenha na tela virtual larga (fundo de ponta a ponta)
+    try:
+        img = est["insert"](t)
+    finally:
+        tela_fmt(1920, 1080)
+    return cv2.resize(np.ascontiguousarray(img), (OW, OH), interpolation=cv2.INTER_AREA)
+
+
 def quadro(n):
     est = estado(n); tl, t = est["tl"], est["t"]; rosto_y = None
     if est.get("insert"):
-        img = est["insert"](t)
+        img = _insert(est, t)
         z = est.get("zoom_insert")
         if z and abs(z - 1.0) > 1e-3:     # subcorte do inserto: aproximação centrada um pouco acima do meio (o título continua no quadro)
             Mz = np.float32([[z, 0, OW / 2 * (1 - z)], [0, z, OH * 0.22 * (1 - z)]])
@@ -2437,7 +2527,7 @@ def quadro(n):
         img = cv2.warpAffine(img, Mt, (OW, OH), borderMode=cv2.BORDER_REFLECT)
     s = skia.Surface(OW, OH); cv = s.getCanvas(); cv.drawImage(GF.skimg(img), 0, 0)
     if t < FIM_VOZ + 0.1 and not est.get("sem_legenda"):
-        LEG.desenhar(cv, t, rosto_y, fixo=est.get("leg_fixo"))
+        LEG.desenhar(cv, t, rosto_y, fixo=est.get("leg_fixo") or (0.9 if H16 and est.get("insert") else None))
     GF.marca_dagua(cv)
     return GF.snap(s)
 
@@ -2453,7 +2543,7 @@ def segmento(n0, n1, saida_):
 
 
 def gravar_saidas():
-    sd = P_ / "saida"; sd.mkdir(exist_ok=True); mapa = []
+    sd = SAIDA_DIR; sd.mkdir(exist_ok=True); mapa = []
     for item in MAPA:
         pal, pid, acao = item[:3]; nth = item[3] if len(item) > 3 else 1; ini = INI[pid]
         cands = sorted(p["ini"] for p in PAL if _limpa(p["w"]) == pal.lower() and p["ini"] >= ini - 0.05)
@@ -2485,7 +2575,7 @@ def main():
     if "--seg" in a:
         segmento(int(a[a.index("--de") + 1]), int(a[a.index("--ate") + 1]), Path(a[a.index("--seg") + 1])); return
     simult = int(os.environ.get("TRABALHADORES", "3")); trab = int(os.environ.get("SEGMENTOS", "36"))
-    tmp = P_ / "_cache" / "segmentos"; tmp.mkdir(parents=True, exist_ok=True)
+    tmp = CACHE_VID / "segmentos"; tmp.mkdir(parents=True, exist_ok=True)
     so = os.environ.get("SO_SEGMENTOS")          # refazer só alguns segmentos (lista "3,7,12")
     alvo = [int(x) for x in so.split(",")] if so else list(range(trab))
     for i in alvo:
@@ -2518,10 +2608,10 @@ def main():
             ordem.append(tmp / f"seg_{i}b.mp4")
     (tmp / "lista.txt").write_text("".join(f"file '{p}'\n" for p in ordem))
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(tmp / "lista.txt"), "-c", "copy",
-                    str(P_ / "_cache" / "video_sem_audio.mp4")], check=True)
+                    str(CACHE_VID / "video_sem_audio.mp4")], check=True)
     nq = int(subprocess.run(["ffprobe", "-v", "error", "-count_frames", "-select_streams", "v", "-show_entries", "stream=nb_read_frames",
-                             "-of", "csv=p=0", str(P_ / "_cache" / "video_sem_audio.mp4")], capture_output=True, text=True).stdout.strip() or 0)
-    print("ok:", P_ / "_cache" / "video_sem_audio.mp4", nq, "quadros (esperado", N, ")")
+                             "-of", "csv=p=0", str(CACHE_VID / "video_sem_audio.mp4")], capture_output=True, text=True).stdout.strip() or 0)
+    print("ok:", CACHE_VID / "video_sem_audio.mp4", nq, "quadros (esperado", N, ")")
 
 
 if __name__ == "__main__":

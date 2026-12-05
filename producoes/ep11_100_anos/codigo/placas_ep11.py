@@ -13,8 +13,12 @@ Receitas (kits `cenografia/componentes/epoca_1926.py` e `interiores_1926.py`):
 - Interiores: QUARTO, VENDA, CONSULTORIO, OFICINA (com a máquina do tempo), FABRICA_INT.
 - Noite: as câmeras *_N usam o preset "noite" (lampiões e lamparinas acesos).
 - Sprites: BONDE_SPR / AUTO_SPR (só o veículo, mesma câmera do plano) para o veículo atravessar o quadro no 2D.
-Uso: placas_ep11.py [--previa] [--so=C_geral,Q_cama] [--fixar]  (--fixar grava saida/placas_chaves.json)"""
-import copy, json, math, sys, time
+Uso: placas_ep11.py [--previa] [--so=C_geral,Q_cama] [--fixar]  (--fixar grava saida/placas_chaves.json)
+FORMATO=16x9: versão horizontal (1920×1080, pedido do diretor em 05/12/2026). Mesma câmera e mesma cena; a saída deita e a
+lente é multiplicada por LENTE_16x9 (o sensor é ajustado na vertical: a lente igual mostraria a mesma altura e 3,2× a largura;
+×LENTE_16x9 aproxima os personagens). Inclui as duas placas de hoje (HOJE_rua do EP08, HOJE_quarto do EP09) pelas receitas
+gravadas no cache. Chaves em saida/placas_chaves_16x9.json."""
+import copy, json, math, os, sys, time
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[3]; sys.path.insert(0, str(RAIZ))
@@ -283,15 +287,34 @@ CAMS = {   # nome: (receita, opções, câmera)
 }
 
 
+FORMATO = os.environ.get("FORMATO", "9x16")
+H16 = FORMATO == "16x9"
+LENTE_16x9 = float(os.environ.get("LENTE_16x9", "1.4"))
+MODERNAS = {"HOJE_rua": "2158dfb98c90f32ef958c64a2216784076ab07abbe68214d3c955b4513da9e43",
+            "HOJE_quarto": "595e9a68332eba1457281a5b2e82fe7424874ca1428839ab069e5fe9161ce536"}
+
+
+def deitar(r):
+    """Receita vertical → horizontal (mesma câmera; saída 1920×1080; lente ×LENTE_16x9)."""
+    s = r["saida"]; s["largura"], s["altura"] = s["altura"], s["largura"]
+    r["camera"]["lente_mm"] = round(r["camera"].get("lente_mm", 35.0) * LENTE_16x9, 3)
+    return r
+
+
 def specs(previa=False):
     S = {}
     for nome, (rec, op, cam) in CAMS.items():
         r = REC[rec](**op); r["camera"] = copy.deepcopy(cam); r["nome"] = f"ep11_{nome.lower()}"
         S[nome] = dict(receita=r)
+    if H16:
+        for nome, k in MODERNAS.items():
+            S[nome] = dict(receita=json.loads((C.pasta(k) / "manifest.json").read_text())["receita"])
+        for sp in S.values():
+            deitar(sp["receita"])
     if previa:
         for sp in S.values():
-            r = sp["receita"]
-            r["saida"].update(largura=270, altura=480, amostras=8, amostras_por_camada={k: 2 for k in r["saida"].get("amostras_por_camada", {"ceu": 1})})
+            r = sp["receita"]; w, h = (480, 270) if H16 else (270, 480)
+            r["saida"].update(largura=w, altura=h, amostras=8, amostras_por_camada={k: 2 for k in r["saida"].get("amostras_por_camada", {"ceu": 1})})
     return S
 
 
@@ -311,7 +334,7 @@ if __name__ == "__main__":
         print(nome, k[:12], "cache" if hit else f"{time.time() - t:.0f} s", "flutuando:", qa.get("nada_flutuando", {}).get("flutuando"),
               "textos:", qa.get("textos"), C.pasta(k), flush=True)
     if "--fixar" in sys.argv and not previa:
-        arq = AQUI.parent / "saida" / "placas_chaves.json"; arq.parent.mkdir(parents=True, exist_ok=True)
+        arq = AQUI.parent / "saida" / ("placas_chaves_16x9.json" if H16 else "placas_chaves.json"); arq.parent.mkdir(parents=True, exist_ok=True)
         antigo = json.loads(arq.read_text()) if arq.exists() else {}
         antigo.update(chaves); arq.write_text(json.dumps(antigo, indent=1, ensure_ascii=False))
         print("chaves fixadas:", arq)

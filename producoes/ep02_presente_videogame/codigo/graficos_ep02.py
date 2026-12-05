@@ -70,6 +70,8 @@ def marca_dagua(cv):
 
 # ---------------------------------------------------------------- legendas (2–3 palavras, troca na fala)
 class Legendas:
+    TAM, TOPO, BAIXO = 96, 0.215, 0.745      # vertical (padrão); o 16:9 do EP11 ajusta estes três
+
     def __init__(self, blocos):
         self.b = blocos; self.pos = {}
 
@@ -79,12 +81,12 @@ class Legendas:
                 if i not in self.pos:
                     self.pos[i] = "topo" if (rosto_y is not None and 0.6 * OH < rosto_y < 0.86 * OH) else "baixo"
                 tl = t - lg["ini"]; esc = 0.97 + 0.03 * min(1, tl / (2 / 30))
-                tam = 96 * esc; f = skia.Font(ROBOTO, tam); palavras = lg["txt"].split(); dest = set(lg["dest"])
+                tam = self.TAM * esc; f = skia.Font(ROBOTO, tam); palavras = lg["txt"].split(); dest = set(lg["dest"])
                 esp = f.measureText(" "); larg = sum(f.measureText(w) for w in palavras) + esp * (len(palavras) - 1)
                 if larg > OW * 0.86:
                     tam *= OW * 0.86 / larg; f = skia.Font(ROBOTO, tam); esp = f.measureText(" ")
                     larg = sum(f.measureText(w) for w in palavras) + esp * (len(palavras) - 1)
-                pos = fixo or (0.215 if self.pos[i] == "topo" else 0.745)
+                pos = fixo or (self.TOPO if self.pos[i] == "topo" else self.BAIXO)
                 cy = OH * pos; base = cy + tam * 0.711 / 2; x = OW / 2 - larg / 2
                 for w in palavras:
                     cor = AMARELO if w.strip("?!.,…") in dest else BRANCO

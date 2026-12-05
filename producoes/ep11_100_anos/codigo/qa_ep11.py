@@ -4,7 +4,7 @@ Uma passada só pelos 19 500 quadros (o estado de cada quadro é calculado uma v
 Formato especial longo (pedido do diretor: "fazer esse vídeo longo"): a diretriz de 60–120 s não se aplica; a duração = narração + cartela.
 mao_no_apoio adaptado: deitado (corpo girado em torno da pelve) e sentado (pelve na altura do assento) — a mão no mundo nunca fica
 abaixo da superfície do apoio.
-Uso: qa_ep11.py <video.mp4>"""
+Uso: qa_ep11.py <video.mp4>  (FORMATO=16x9 para a versão horizontal 1920×1080)"""
 import json, math, os, re, subprocess, sys
 from pathlib import Path
 import numpy as np
@@ -106,7 +106,7 @@ def main(video):
     pr = json.loads(subprocess.run(["ffprobe", "-v", "error", "-show_streams", "-show_format", "-of", "json", str(video)], capture_output=True, text=True).stdout)
     v = next(s for s in pr["streams"] if s["codec_type"] == "video"); a = next((s for s in pr["streams"] if s["codec_type"] == "audio"), None)
     dur = float(pr["format"]["duration"]); fps = eval(v["r_frame_rate"])
-    ok("formato", (v["width"], v["height"]) == (1080, 1920) and abs(fps - 30) < 0.01 and a is not None, f"{v['width']}×{v['height']} · {fps:.0f} qps · {v['codec_name']} + {a['codec_name'] if a else '—'}")
+    ok("formato", (v["width"], v["height"]) == (CE.OW, CE.OH) and abs(fps - 30) < 0.01 and a is not None, f"{v['width']}×{v['height']} · {fps:.0f} qps · {v['codec_name']} + {a['codec_name'] if a else '—'}")
     ok("duracao", abs(dur - CE.DUR) < 0.15, f"{dur:.2f} s = narração {CE.FIM_VOZ:.2f} s + cartela final; FORMATO ESPECIAL LONGO (pedido do diretor: \"fazer esse vídeo longo\"), "
        f"fora da faixa principal de 60–120 s por decisão dele; nada foi esticado nem cortado")
     durs = [p[2] - p[1] for p in CE.PLANOS]; med = float(np.median(durs)); cpm = (len(durs) - 1) / (CE.DUR / 60)
@@ -179,7 +179,7 @@ def main(video):
     ok("bracos_sem_cruzar", Q["cruz_q"] == 0, f"{Q['tot_pe']} poses verificadas; {Q['cruz_q']} com braço cruzando" + (f" ({ {k: sorted(v_) for k, v_ in Q['cruz'].items()} })" if Q["cruz"] else ""))
     ok("mao_no_apoio", not Q["apoio_f"], f"{Q['apoio_n']} verificações (deitado, sentado ou mão sobre o apoio) em {len(Q['apoio_planos'])} planos: {', '.join(sorted(Q['apoio_planos']))}"
        + (f"; FALHAS: { {k: sorted(v_) for k, v_ in Q['apoio_f'].items()} }" if Q["apoio_f"] else "; mão e braço nunca abaixo da superfície do apoio"))
-    saida = P / "saida"
+    saida = CE.SAIDA_DIR; saida.mkdir(exist_ok=True)       # 16:9 (FORMATO=16x9): relatório em saida_16x9/
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(video), "-vf", "fps=1/4,scale=150:-1,tile=18x9", "-frames:v", "1", str(saida / "folha_contato_1q4s.jpg")], check=True)
     (saida / "qa_relatorio.json").write_text(json.dumps({"video": Path(video).name, "verificacoes": R,
                                                          "acao_por_plano": {k: round(x / y, 3) for k, (x, y, _) in pp.items()}}, ensure_ascii=False, indent=1) + "\n")
