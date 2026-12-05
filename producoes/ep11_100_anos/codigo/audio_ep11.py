@@ -14,6 +14,7 @@
 import json, subprocess, sys
 from pathlib import Path
 import numpy as np, soundfile as sf
+from scipy import ndimage
 from scipy import signal
 
 P = Path(__file__).resolve().parents[1]; RAIZ = P.parents[1]
@@ -292,6 +293,11 @@ if __name__ == "__main__":
     e = np.sqrt(np.convolve(pista ** 2, np.ones(int(0.05 * SR)) / int(0.05 * SR), "same"))
     b_, a_ = signal.butter(1, 4.0 / (SR / 2)); g = signal.filtfilt(b_, a_, np.where(e > 0.004, db(-12), 1.0))
     ge = signal.filtfilt(b_, a_, np.where(e > 0.004, db(-5), 1.0))
+    # margem mínima: onde a voz soa, a trilha fica ≥ 10 dB abaixo dela (finais de frase ditos baixinho ficavam a 5 dB);
+    # o ganho extra segue o mínimo numa janela de 0,3 s e é suavizado (4 Hz) para não "bombear"
+    w = int(0.05 * SR); em = np.sqrt(np.convolve((musica * g) ** 2, np.ones(w) / w, "same"))
+    ext = np.where(e > 0.004, np.minimum(1.0, e * db(-10) / (em + 1e-9)), 1.0)
+    ext = ndimage.minimum_filter1d(ext, int(0.3 * SR)); g = g * np.clip(signal.filtfilt(b_, a_, ext), 0.05, 1.0)
     mix = np.stack([pista] * 2, 1) + np.stack([musica * g] * 2, 1) + ef * ge[:, None]
     saida = P / "saida"; saida.mkdir(exist_ok=True); bruto = P / "_cache" / "mix_bruto.wav"; bruto.parent.mkdir(exist_ok=True)
     sf.write(bruto, mix.astype(np.float32), SR, subtype="FLOAT")
