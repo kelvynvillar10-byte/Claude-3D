@@ -84,6 +84,10 @@ def tela_fmt(w, h):
     for m in _MODS:
         m.OW, m.OH = w, h
     globals()["OW"], globals()["OH"] = w, h
+
+
+if H16:
+    tela_fmt(OW, OH)      # desde o início (marca d'água, legendas e gráficos em 1920×1080, não só depois do 1º insert)
 NARR = RAIZ / "narracao" / "edicoes" / "ep11_narracao"
 PAL = json.loads((NARR / "voz_palavras.json").read_text()); PAL = PAL["palavras"] if isinstance(PAL, dict) else PAL; FIM_VOZ = PAL[-1]["fim"]
 S = PL.specs(); _PL = {}
