@@ -814,7 +814,14 @@ def insert_objeto(t, tipo, k=1.0, k2=0.0, k3=0.0, f=0.0, titulo_=None, pre=(0.0,
                 cv.drawRRect(_rr(cx + dx - 120, cy + 330 + dy - 100 * pop(kk), 240, 200, 60), pt(0xFFD8C8A0)); cv.drawRRect(_rr(cx + dx - 120, cy + 330 + dy - 100 * pop(kk), 240, 200, 60), borda(0xFF8A7A5A, 6))
                 centro(cv, "CAFÉ", cx + dx, cy + 330 + dy + 20, 54, 0xFF5A3A22)
     elif tipo == "fogao":   # relógio correndo, fogão a lenha, sal e banha
-        G10.relogio_rapido(cv, cx - 280, cy - 450, 120, t * 3, _cl(k * 2))
+        m_ = ease(_cl(k2 * 1.4))       # antes de "preparados": relógio grande no centro e o prato fumegante ("consumidos rapidamente")
+        if m_ < 1.0:
+            a_ = (1 - m_) * _cl(k * 2); py_ = cy + 150
+            cv.drawOval(skia.Rect.MakeXYWH(cx - 250, py_ - 40, 500, 120), pt(0xFFF4F0E6, a_)); cv.drawOval(skia.Rect.MakeXYWH(cx - 250, py_ - 40, 500, 120), borda(SEPIA_ESC, 6) if a_ > 0.5 else pt(0, 0))
+            cv.drawOval(skia.Rect.MakeXYWH(cx - 170, py_ - 30, 340, 70), pt(0xFFB8742E, a_))
+            for i in range(3):
+                fumaca(cv, cx - 90 + 90 * i, py_ - 50, 70, t + i * 0.7, 0.9 * a_)
+        G10.relogio_rapido(cv, cx + (-280) * m_, cy - 200 - 250 * m_, 220 - 100 * m_, t * 3, _cl(k * 2))
         if k2 > 0:
             cv.drawRect(skia.Rect.MakeXYWH(cx - 380, cy - 60, 760, 380), pt(0xFFE6DCC8)); cv.drawRect(skia.Rect.MakeXYWH(cx - 380, cy - 60, 760, 380), borda(SEPIA_ESC, 8))
             cv.drawRect(skia.Rect.MakeXYWH(cx - 380, cy - 90, 760, 40), pt(0xFF3A3A3A))

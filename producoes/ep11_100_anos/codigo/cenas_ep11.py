@@ -1083,11 +1083,14 @@ def E03a(tl, d):   # "encontrará construções antigas, bondes,": panorâmica n
 
 def E03b(tl, d):   # "lojas, cafés": senhores sentados de perfil no café
     Pc = placa("C_cafe")
-    a = fica(SC, Pc, (-5.55, 7.15, CALCADA_Z), "perfil", 1, "sorriso", [(0.0, lambda v, t, tl_: sentado_banco(SC, v, t, 0.46))])
-    b = fica(SF, Pc, (-5.55, 10.75, CALCADA_Z), "perfil", -1, "falando", [(0.0, lambda v, t, tl_: sentado_banco(SF, v, t, 0.46))])
+    # os dois na MESMA mesa (y = 10,1; cadeiras a ±0,62 m), frente a frente, de perfil e à mesma distância da câmera
+    a = fica(SC, Pc, (-5.55, 9.48, CALCADA_Z), "perfil", 1, "sorriso", [(0.0, lambda v, t, tl_: sentado_banco(SC, v, t, 0.49)),
+                                                                     (1.0, lambda v, t, tl_: sentado_banco(SC, v, t, 0.49) | {"cabeca": -6})])
+    b = fica(SF, Pc, (-5.55, 10.72, CALCADA_Z), "perfil", -1, "falando", [(0.0, lambda v, t, tl_: sentado_banco(SF, v, t, 0.49)),
+                                                                      (0.6, lambda v, t, tl_: sentado_banco(SF, v, t, 0.49) | {"cabeca": 5})])
     sa, sb = ator(a, tl), ator(b, tl); sa["sem_sombra"] = sb["sem_sombra"] = True
-    est = dict(placa="C_cafe", cam=cam(Pc, (-5.6, 8.9, 1.0), tl, d, 1.25, 1.4), atores=[sa, sb], hora="manha", apoios=[("cadeira", 99.0, 0.47, False)])
-    return fx(est, lambda cv, X: [G9.vapor(cv, *X.tela((-5.55, y, 0.98)), 30, tl) if hasattr(G9, "vapor") else None for y in (7.7, 10.1)])
+    est = dict(placa="C_cafe", cam=cam(Pc, (-5.6, 10.1, 1.0), tl, d, 1.35, 1.5), atores=[sa, sb], hora="manha", apoios=[("cadeira", 99.0, CALCADA_Z + 0.5, False)])
+    return fx(est, lambda cv, X: [G9.vapor(cv, *X.tela((-5.55, y, 0.98)), 30, tl) if hasattr(G9, "vapor") else None for y in (9.95, 10.25)])
 
 
 def E03c(tl, d):   # "e pessoas vestidas de maneira muito diferente.": o Dudu olha a própria camiseta, depois os outros
@@ -1110,9 +1113,12 @@ def E04(tl, d):   # "Os homens costumam usar chapéus, paletós e roupas sociais
 
 def E05(tl, d):   # "As mulheres também seguem padrões de vestimenta… vestidos, saias e chapéus.": a senhora e a moça de cloche passam conversando
     Pc = placa("C_calcada"); e = V((0.0, 1.0, 0.0))
-    # o par passa à DIREITA do lampião de y = 15,5 (no meio do plano estão em y ≈ 17,2), a câmera centra no par
-    a = andar(SE, Pc, (-5.0, 17.0, CALCADA_Z), 1, 0.0, d + 1, "falando", eixo=e, centro_t=d * 0.45)
-    b = andar(MO, Pc, (-5.6, 17.5, CALCADA_Z), 1, 0.0, d + 1, "sorriso", eixo=e, centro_t=d * 0.45)
+    # entram conversando, param à DIREITA do lampião de y = 15,5 e seguem a conversa (andando o plano todo saíam do alcance da câmera)
+    tp = 2.4
+    a = andar(SE, Pc, (-5.0, 17.0, CALCADA_Z), 1, 0.0, tp, "falando", eixo=e, centro_t=tp)
+    b = andar(MO, Pc, (-5.6, 17.6, CALCADA_Z), 1, 0.0, tp, "sorriso", eixo=e, centro_t=tp)
+    parar(a, tp); parar(b, tp); virar(b, tp + 0.35, ["perfil", "tres_quartos"])
+    gestos(a, SE, [(tp + 0.4, g_fala(SE, 0.8)), (d - 1.3, g_neutro(SE))]); gestos(b, MO, [(tp + 0.9, g_abre(MO, 0.35)), (d - 1.8, g_neutro(MO))])
     a.rosto(1.5, "sorriso").rosto(3.0, "falando"); b.rosto(2.0, "alegria").rosto(3.6, "sorriso")
     sa, sb = ator(a, tl), ator(b, tl); y = 0.5 * (float(sa["pos"][1]) + float(sb["pos"][1]))
     est = dict(placa="C_calcada", cam=cam(Pc, (-5.3, y, 1.15), tl, d, 1.25, 1.45, atraso=0.2), atores=[sa, sb], hora="manha")
@@ -1135,9 +1141,10 @@ def E07(tl, d):   # "A vida era muito mais desigual.": tela dividida: o palacete
 
 def E08a(tl, d):   # "Enquanto algumas famílias viviam em casas luxuosas,": o casal rico no portão do palacete; o automóvel
     Pc = placa("C_palacete")
-    a = fica(SC, Pc, (6.2, 23.4, CALCADA_Z), "tres_quartos", -1, "convencido", [(0.0, g_neutro(SC)), (1.2, g_fala(SC, 0.8))])
-    b = fica(SE, Pc, (6.3, 24.4, CALCADA_Z), "tres_quartos", -1, "sorriso", [(0.0, g_neutro(SE))])
-    est = dict(placa="C_palacete", cam=cam(Pc, (6.0, 23.9, 1.6), tl, d, 1.15, 1.35), atores=[ator(a, tl), ator(b, tl)], hora="manha")
+    # o casal no portão, à direita do automóvel estacionado (antes o carro em primeiro plano os escondia)
+    a = fica(SC, Pc, (6.2, 21.7, CALCADA_Z), "tres_quartos", -1, "convencido", [(0.0, g_neutro(SC)), (1.2, g_fala(SC, 0.8))])
+    b = fica(SE, Pc, (6.3, 22.6, CALCADA_Z), "tres_quartos", -1, "sorriso", [(0.0, g_neutro(SE)), (1.8, g_abre(SE, 0.4))])
+    est = dict(placa="C_palacete", cam=cam(Pc, (6.1, 22.2, 1.6), tl, d, 1.15, 1.35), atores=[ator(a, tl), ator(b, tl)], hora="manha")
     return fx(est, lambda cv, X: GF.brilhos(cv, *X.tela((9.5, 24.0, 4.0)), 260, tl, n=10, forca=0.6))
 
 
@@ -1189,8 +1196,8 @@ def F03a(tl, d):   # "E se você tivesse nascido em uma família pobre do campo,
 
 def F03b(tl, d):   # "provavelmente teria uma vida de trabalho pesado desde muito cedo.": o sol atravessa o céu depressa; o lavrador continua
     Pc = placa("F_perto"); f = cl(tl / d)
-    a = fica(LV, Pc, (-5.6, 21.8, 0.0), "perfil", -1, "exausto", [(0.0, g_enxada(LV))])
-    est = dict(placa="F_perto", cam=cam(Pc, (-5.6, 21.8, 1.2), tl, d, 1.2, 1.35), atores=[ator(a, tl, item=("enxada", "d"))], hora="manha",
+    a = fica(LV, Pc, (-4.5, 20.6, 0.0), "perfil", -1, "exausto", [(0.0, g_enxada(LV))])      # mesma posição do E10 (entre as fileiras, no eixo da câmera)
+    est = dict(placa="F_perto", cam=cam(Pc, (-4.7, 20.7, 1.2), tl, d, 1.15, 1.3), atores=[ator(a, tl, item=("enxada", "d"))], hora="manha",
                exp_extra=-0.5 * abs(2 * f - 1), sepia=0.0)
     def sol(cv, X):
         x = OW * (0.1 + 0.8 * f); y = OH * (0.2 - 0.1 * math.sin(math.pi * f))
@@ -1285,7 +1292,7 @@ def G12(tl, d):   # "E se você quisesse uma bebida gelada?": o Dudu suando se a
     Pc = placa("V_balcao")
     trj = fica(DU, Pc, (-0.25, -0.2, 0.0), "frente", 1, "exausto", [(0.0, g_abana(DU))])
     trj.rosto(0.0, "exausto").rosto(wl("G12", "gelada"), "sonolento")
-    est = dict(placa="V_balcao", cam=cam(Pc, (-0.25, -0.2, 1.3), tl, d, 1.9, 2.1), atores=[ator(trj, tl)], hora="interior")
+    est = dict(placa="V_balcao", cam=cam(Pc, (-0.25, -0.2, 1.3), tl, d, 1.5, 1.7), atores=[ator(trj, tl)], hora="interior")
     suor(est, 0, tl)
     return balao(est, 0, "lata", k_(tl, wl("G12", "bebida") - 0.1, 0.3))
 
@@ -2046,13 +2053,40 @@ INSERTS = set("A03 A04 A06a A06c A06d B07b C03a C03b E02 E07 E08c E09 F01 F02b G
               "L07b M05 M09 M10 M13 M14 N02 N06 N07 O02b O04b P02 FIM J06 L08".split())
 
 
+def manter_atores(est, c, margem=0.1):
+    """Subcorte (zoom + deslocamento): corrige o pan para que os atores visíveis (peito e cabeça) fiquem dentro da margem da tela."""
+    atores = [st for st in est.get("atores") or [] if st.get("alfa", 1.0) > 0.3]
+    if any(st.get("incl") for st in atores):      # deitado: o corpo é mais largo que o quadro; o enquadramento do plano já privilegia o rosto
+        return c
+    if not atores or not est.get("placa"):
+        return c
+    Pc = placa(est["placa"]); OWe, OHe = Pc.W * OW / (OW * 1.25), Pc.H * OH / (OH * 1.25); z = c.get("zoom", 1.0)
+    los, his = [], []
+    for st in atores:      # extensão do corpo na tela: eixo (peito e cabeça) ± 0,3 m
+        pos = V(st["pos"], float); alt = AE.altura(st["P"])
+        tl_ = lambda zf: AT.tela(Pc, c, ET.projetar(Pc, (pos[0], pos[1], pos[2] + alt * zf)), OWe, OHe)
+        ppm = abs(tl_(1.0)[1] - tl_(0.0)[1]) / alt; meia = 0.3 * ppm
+        xs = [tl_(zf)[0] for zf in (0.55, 0.9)]
+        los.append(min(xs) - meia); his.append(max(xs) + meia)
+    lo, hi = min(los), max(his); m = margem * OWe
+    if hi - lo > OWe - 2 * m:
+        dx = OWe / 2 - (lo + hi) / 2
+    else:
+        dx = (m - lo) if lo < m else ((OWe - m) - hi if hi > OWe - m else 0.0)
+    if abs(dx) < 0.5:
+        return c
+    px, py = c.get("pan", (0.0, 0.0)); mx = max(0.0, (Pc.W - OWe / z) / 2 - 6)
+    c = dict(c); c["pan"] = (max(-mx, min(mx, px - dx / z)), py); return c
+
+
 def corte(pai_id, pai_fn, filho_id, fator, desloc=(0.0, 0.0), zins=None):
     SUBS[filho_id] = pai_id
 
     def f(tl, d):
         off = INI[filho_id] - INI[pai_id]; gi, gf = grupo(filho_id); est = pai_fn(tl + off, gf - gi)
         if est.get("cam"):
-            c = dict(est["cam"]); c["zoom"] = c["zoom"] * fator; px, py = c.get("pan", (0.0, 0.0)); c["pan"] = (px + desloc[0], py + desloc[1]); est["cam"] = c
+            c = dict(est["cam"]); c["zoom"] = c["zoom"] * fator; px, py = c.get("pan", (0.0, 0.0)); c["pan"] = (px + desloc[0], py + desloc[1])
+            est["cam"] = manter_atores(est, c)
         if zins is not None and est.get("insert"):
             est["zoom_insert"] = zins
         return est
