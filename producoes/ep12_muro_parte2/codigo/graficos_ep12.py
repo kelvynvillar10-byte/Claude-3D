@@ -278,6 +278,7 @@ def lupa(img, cx, cy, r, fator=2.0, k=1.0, ox=None, oy=None):
     src = img[max(0, y0):min(H, y1), max(0, x0):min(W, x1)]
     src = cv2.copyMakeBorder(src, max(0, -y0), max(0, y1 - H), max(0, -x0), max(0, x1 - W), cv2.BORDER_REPLICATE)
     zoom = cv2.resize(src, (2 * rr, 2 * rr), interpolation=cv2.INTER_CUBIC)
+    zoom = cv2.convertScaleAbs(zoom, alpha=1.3, beta=14)          # o detalhe "acende" dentro da lupa
     m = np.zeros((2 * rr, 2 * rr), np.float32); cv2.circle(m, (rr, rr), rr, 1.0, -1, cv2.LINE_AA)
     a0, b0 = int(oy - rr), int(ox - rr)
     ya, yb = max(0, a0), min(H, a0 + 2 * rr); xa, xb = max(0, b0), min(W, b0 + 2 * rr)

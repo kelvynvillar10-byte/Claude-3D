@@ -515,8 +515,8 @@ def B04(tl, d):   # "estava Seu Sebastião!": de frente, da cintura para cima; o
 # 3. a lembrança: a portinha do muro (flashback em moldura oval)
 def C05(tl, d):   # "O mesmo senhor que todos os dias atravessava": ele caminha até a porta do muro
     Pc = placa("MUR_porta")
-    trj = tr(SB, Pc, (-5.15, 20.6, 0.15), "costas", 1, "sereno")
-    trj.faz(tipo="andar", t0=0.0, dur=99, vista="costas", eixo_vet=V((0.0, 1.0, 0.0)), sentido=1)
+    trj = tr(SB, Pc, (-4.45, 21.95, 0.0), "costas", 1, "sereno")      # anda na diagonal até a porta (dentro do quadro desde o início)
+    trj.faz(tipo="andar", t0=0.0, dur=99, vista="costas", eixo_vet=V((-0.45, 0.89, 0.0)), sentido=1)
     st = ator(trj, tl); pos = V(st["pos"], float); pos[1] = min(pos[1], MY - 0.12); st["pos"] = pos
     return dict(placa="MUR_porta", cam=cam(Pc, (PX, MY - 1.0, 1.3), tl, d, 1.1, 1.3, curva=suave), atores=[st], hora="tarde", flashback=True)
 
@@ -776,19 +776,20 @@ def P32(tl, d):   # "Os moradores saíram de suas casas, sem entender nada.": as
     return fx(est, lambda cv, X: [G9.interrogacoes(cv, *X.cabeca(i), tl, k_(tl, te + 0.1 * i, 0.3), n=2) for i in range(4)])
 
 
-def Q33(tl, d):   # "Dudu apontou para a pequena porta no muro e revelou:": ele aponta a porta; os moradores atrás
-    Pc = placa("MUR_porta"); ta = wl("Q33", "apontou")
-    trj = tr(DU, Pc, (-3.7, 20.8, 0.0), "perfil", -1, "determinado")
-    trj.faz(tipo="funcao", t0=ta - 0.1, fn=lambda v, t, tl_: apontar(DU, v, t, suave(tl_ / 0.3), alto=0.4), ease=0.15)
-    sts = [ator(trj, tl)] + multidao(Pc, tl, n=7, y0=17.8, y1=19.6, x0=-3.6, x1=-1.0, vista="tres_quartos", rosto="curioso", semente=3)
-    est = dict(placa="MUR_porta", cam=cam(Pc, (-4.4, 22.0, 1.3), tl, d, 1.05, 1.25, curva=suave), atores=sts, hora="tarde")
-    tp = wl("Q33", "porta")
+def Q33(tl, d):   # "Dudu apontou para a pequena porta no muro e revelou:": de trás dele, a rua; ele aponta a porta lá no fundo; lupa na porta (v23)
+    Pc = placa("MUR_rua"); ta = wl("Q33", "apontou"); tp = wl("Q33", "porta")
+    trj = tr(DU, Pc, (0.9, 5.2, 0.0), "perfil", -1, "determinado")
+    trj.faz(tipo="funcao", t0=ta - 0.1, fn=lambda v, t, tl_: apontar(DU, v, t, suave(tl_ / 0.3), alto=0.45), ease=0.15)
+    sts = [ator(trj, tl)] + multidao(Pc, tl, n=12, y0=9.0, y1=15.0, x0=-4.2, x1=2.0, vista="tres_quartos", direcao=1, rosto="curioso", semente=3,
+                                    evitar=[(-3.7, 8.5, -0.8, 15.5)])   # corredor até a porta
+    est = dict(placa="MUR_rua", cam=cam(Pc, (-1.2, 13.0, 1.7), tl, d, 1.0, 1.12, curva=suave), atores=sts, hora="tarde", foco_forca=6.0)
 
-    def f(cv, X):   # lupa na pequena porta (v23): o detalhe ampliado no alto do quadro
+    def f(cv, X):   # lupa na pequena porta, no alto do quadro, com a etiqueta
         x, y = X.tela((PX, MY - 0.75, 0.95)); k = k_(tl, tp - 0.1, 0.25)
         if k > 0:
-            est["_lupa"] = (x, y, OW * 0.2, 2.4, k, OW * 0.66, OH * 0.27)
-            GX.etiqueta(cv, "a porta", OW * 0.66, OH * 0.27 + OW * 0.2 + 62, k, tam=44)
+            ox, oy, r = OW * 0.36, OH * 0.2, OW * 0.17
+            est["_lupa"] = (x, y, r, 2.4, k, ox, oy)
+            GX.etiqueta(cv, "a porta", ox, oy + r + 58, k, tam=44)
     return fx(est, f)
 
 
