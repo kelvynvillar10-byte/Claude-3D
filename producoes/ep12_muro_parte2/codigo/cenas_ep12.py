@@ -171,6 +171,12 @@ def ator(trj, t, **props):
     return st
 
 
+def com_rastro(st, estado_em, tl, n=3, dt=0.045, alfa=0.32):
+    """Rastro de movimento (v23): cópias semitransparentes do corpo nos instantes anteriores, atrás dele (corrida, salto, queda)."""
+    st["rastro"] = [(dict(estado_em(tl - k * dt), sem_sombra=True), alfa * (1 - (k - 1) / n)) for k in range(n, 0, -1) if tl - k * dt >= 0]
+    return st
+
+
 def pose(P, v, t, base=None, **k):
     p = AE.parado(P, v, t, base=base); p.update(AE.espelhar_bracos({a: b for a, b in k.items() if a in AE.BRACOS}, v))
     p.update({a: b for a, b in k.items() if a not in AE.BRACOS}); return p
@@ -699,14 +705,18 @@ def M26(tl, d):   # "Dudu deu meia-volta e saiu correndo.": do lado de fora, ele
     trj = tr(DU, Pc, DU_JANELA, "costas", -1, "furioso")
     trj.faz(tipo="virar", t0=tv, vistas=["costas", "tres_quartos", "perfil"], passo=0.08, direcao=-1)
     trj.faz(tipo="correr", t0=tv + 0.3, dur=99, vista="perfil", eixo_vet=V((1.0, 0.0, 0.0)), sentido=-1)
-    return dict(placa="MAN_janela", cam=cam(Pc, lambda s: V(ator(trj, s)["pos"]) + V((0, 0, 1.0)), tl, d, 1.1, 1.0, atraso=0.25), atores=[ator(trj, tl)],
-                hora="ceu")
+    return dict(placa="MAN_janela", cam=cam(Pc, lambda s: V(ator(trj, s)["pos"]) + V((0, 0, 1.0)), tl, d, 1.1, 1.0, atraso=0.25),
+                atores=[com_rastro(ator(trj, tl), lambda s: ator(trj, s), tl) if tl > tv + 0.45 else ator(trj, tl)], hora="ceu")
 
 
 def N27(tl, d):   # "Desceu aquela escadaria dourada o mais rápido que conseguiu,": descendo a escada correndo, de perfil
     Pc = placa("ESC_lado"); y0 = 48.0; vel_ = AE.vel(DU, "corrida") * 1.25
-    y = y0 - vel_ * tl * INC[1]; st = ator(tr(DU, Pc, (ESC["x"], y, z_escada(y)), "perfil", -1, "determinado"), tl)
-    st["pose"], _ = DU.A.pose_locomocao(tl * 1.25, vista="perfil", tipo="corrida"); st["pos"] = V((ESC["x"], y, z_escada(y))); st["sem_sombra"] = True
+
+    def du(s):
+        y = y0 - vel_ * s * INC[1]; st = ator(tr(DU, Pc, (ESC["x"], y, z_escada(y)), "perfil", -1, "determinado"), s)
+        st["pose"], _ = DU.A.pose_locomocao(s * 1.25, vista="perfil", tipo="corrida"); st["pos"] = V((ESC["x"], y, z_escada(y))); st["sem_sombra"] = True
+        return st
+    st = com_rastro(du(tl), du, tl)
     alvo = lambda s: V((ESC["x"], y0 - vel_ * s * INC[1], z_escada(y0 - vel_ * s * INC[1]) + 1.0))
     est = dict(placa="ESC_lado", cam=cam(Pc, alvo, tl, d, 1.5, 1.6, atraso=0.2), atores=[st], hora="tarde")
     return fx(est, lambda cv, X: GF.linhas_velocidade(cv, tl, OW, OH, 0.6))
@@ -715,8 +725,14 @@ def N27(tl, d):   # "Desceu aquela escadaria dourada o mais rápido que consegui
 def N28(tl, d):   # "atravessou o caminho entre as nuvens": correndo sobre as nuvens
     Pc = placa("MAN_nuvens")
     trj = correr_perfil(DU, Pc, (6.0, -23.0, 0.0), (0.0, -1.0, 0.0), 1, tl)
-    est = dict(placa="MAN_nuvens", cam=cam(Pc, lambda s: V(ator(trj, s)["pos"]) + V((0, 0, 0.9)), tl, d, 1.2, 1.3, atraso=0.25), atores=[ator(trj, tl)], hora="ceu")
-    return est
+    est = dict(placa="MAN_nuvens", cam=cam(Pc, lambda s: V(ator(trj, s)["pos"]) + V((0, 0, 0.9)), tl, d, 2.0, 2.2, atraso=0.25), atores=[com_rastro(ator(trj, tl), lambda s: ator(trj, s), tl)], hora="ceu",
+               exp_extra=-0.9)
+
+    def f(cv, X):
+        _, yh = X.tela(V(ator(trj, tl)["pos"]) + V((0.0, -60.0, 0.0)))     # o horizonte lá atrás
+        GX.ceu_gradiente(cv, OW, max(OH * 0.25, min(OH * 0.6, yh)), 0.85)
+        GX.nuvens_passando(cv, tl, OW, OH, 1.0, sentido=1)                  # paralaxe de velocidade no primeiro plano
+    return fx(est, f)
 
 
 def N29(tl, d):   # "e escalou novamente o muro usando suas duas cenouras.": a escalada rápida, de lado
@@ -733,7 +749,7 @@ def N29(tl, d):   # "e escalou novamente o muro usando suas duas cenouras.": a e
 def O30(tl, d):   # "Quando chegou ao outro lado, correu pelas ruas gritando:": correndo pela calçada, a câmera acompanha
     Pc = placa("MUR_corrida")
     trj = correr_perfil(DU, Pc, (-5.0, 11.6, 0.15), (0.0, -1.0, 0.0), -1, tl, rosto="furioso")
-    est = dict(placa="MUR_corrida", cam=cam(Pc, lambda s: V(ator(trj, s)["pos"]) + V((0, 0, 1.0)), tl, d, 1.25, 1.3, atraso=0.2), atores=[ator(trj, tl)], hora="tarde")
+    est = dict(placa="MUR_corrida", cam=cam(Pc, lambda s: V(ator(trj, s)["pos"]) + V((0, 0, 1.0)), tl, d, 1.25, 1.3, atraso=0.2), atores=[com_rastro(ator(trj, tl), lambda s: ator(trj, s), tl)], hora="tarde")
     return fx(est, lambda cv, X: GF.linhas_velocidade(cv, tl, OW, OH, 0.4))
 
 
@@ -764,7 +780,15 @@ def Q33(tl, d):   # "Dudu apontou para a pequena porta no muro e revelou:": ele 
     trj = tr(DU, Pc, (-3.7, 20.8, 0.0), "perfil", -1, "determinado")
     trj.faz(tipo="funcao", t0=ta - 0.1, fn=lambda v, t, tl_: apontar(DU, v, t, suave(tl_ / 0.3), alto=0.4), ease=0.15)
     sts = [ator(trj, tl)] + multidao(Pc, tl, n=7, y0=17.8, y1=19.6, x0=-3.6, x1=-1.0, vista="tres_quartos", rosto="curioso", semente=3)
-    return dict(placa="MUR_porta", cam=cam(Pc, (-4.4, 22.0, 1.3), tl, d, 1.05, 1.25, curva=suave), atores=sts, hora="tarde")
+    est = dict(placa="MUR_porta", cam=cam(Pc, (-4.4, 22.0, 1.3), tl, d, 1.05, 1.25, curva=suave), atores=sts, hora="tarde")
+    tp = wl("Q33", "porta")
+
+    def f(cv, X):   # lupa na pequena porta (v23): o detalhe ampliado no alto do quadro
+        x, y = X.tela((PX, MY - 0.75, 0.95)); k = k_(tl, tp - 0.1, 0.25)
+        if k > 0:
+            est["_lupa"] = (x, y, OW * 0.2, 2.4, k, OW * 0.66, OH * 0.27)
+            GX.etiqueta(cv, "a porta", OW * 0.66, OH * 0.27 + OW * 0.2 + 62, k, tam=44)
+    return fx(est, f)
 
 
 def Q34(tl, d):   # '"É O SEU SEBASTIÃO!"': close, gritando e apontando
@@ -856,8 +880,12 @@ def T43(tl, d):   # "Pela primeira vez, ele não tinha para onde fugir.": o medo
     trj = tr(SB, Pc, (PX + 0.05, MY - 0.7, 0.15), "frente", 1, "medo")
     trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(SB, v, t, braco_d=14, antebraco_d=40, braco_e=-14, antebraco_e=-40, tronco=-3), ease=0.3)
     trj.rosto(0.0, "medo", (-0.6, 0.0)).rosto(0.9, "medo", (0.6, 0.0)).rosto(tf, "medo", (0.0, 0.0))
-    return dict(placa="MUR_porta_perto", cam=cam(Pc, (PX + 0.05, MY - 0.7, 1.5), tl, d, 1.7, 2.3, curva=suave), atores=[ator(trj, tl)], hora="tarde",
-                vertigem=True)
+    est = dict(placa="MUR_porta_perto", cam=cam(Pc, (PX + 0.05, MY - 0.7, 1.5), tl, d, 1.7, 2.3, curva=suave), atores=[ator(trj, tl)], hora="tarde",
+               vertigem=True)
+
+    def f(cv, X):   # anéis de mira em volta dele (v23): cercado
+        x, y, u = X.cabeca(0); GX.aneis(cv, x, y + 0.9 * u, 2.6 * u, tl, k_(tl, tf - 0.2, 0.3))
+    return fx(est, f)
 
 
 # 10. o muro cai
@@ -868,6 +896,8 @@ def U44(tl, d):   # "Os moradores decidiram derrubar o muro,": de baixo, o muro 
     def f(cv, X):
         x, y = X.tela((-3.2, MY - 0.75, 6.0))
         GX.rachaduras(cv, x, y, OW * 0.9, cl((tl - td + 0.3) / 1.0))
+        xt, yt = X.tela((-3.2, MY - 0.75, 16.0)); xb, yb = X.tela((-3.2, MY - 0.75, 0.0))
+        GX.etiqueta(cv, "16 m", min(OW - 120, xt + 150), (yt + min(yb, OH)) / 2, k_(tl, 0.1, 0.3), traco=(xt + 20, yt))   # altura do muro (v23)
     return fx(est, f)
 
 
@@ -1166,6 +1196,9 @@ def cena_canvas(Pc, est, t):
         for f in est.get("objs", []):
             f(cv, X)
         for st, pe, tp in ordem:
+            for s2, a2 in st.get("rastro", []):
+                pe2, tp2 = proj_ator(Pc, s2); x2, y2, _ = proj(*pe2); _, yt2, _ = proj(*tp2)
+                desenhar_ator(cv, dict(s2, alfa=a2 * s2.get("alfa", 1.0)), x2, y2, y2 - yt2, t)
             x, y, _ = proj(*pe); _, yt, _ = proj(*tp)
             if st.get("clip_mundo") is not None:     # parte de baixo escondida atrás de uma parede/peitoril (o teste de profundidade usa um só z)
                 _, yc, _ = proj(*ET.projetar(Pc, tuple(st["clip_mundo"]))); st = dict(st, clip_y=yc)
@@ -1352,6 +1385,8 @@ def quadro(n):
     else:
         img, rosto_y = render_cena(est, n, t, tl)
     ent = est["entrada"]
+    if est.get("_lupa"):
+        img = GX.lupa(img, *est["_lupa"])
     if est.get("vertigem"):
         img = _vertigem(img, k_(tl, 0.1, 0.8))
     if est.get("flashback"):

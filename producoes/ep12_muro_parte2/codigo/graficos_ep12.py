@@ -234,3 +234,84 @@ def cartela_final(t, k):
         x = OW / 2 - (w1 + esp + w2) / 2; y = OH * 0.88
         texto_contorno(cv, "MODO", x, y, f, BRANCO, w=8); texto_contorno(cv, "CURIOSO", x + w1 + esp, y, f, AMARELO, w=8)
     return GF.snap(s)
+
+
+# ====================================================================== edição da referência v23
+def etiqueta(cv, txt, x, y, k=1.0, tam=46.0, cor=BRANCO, traco=None):
+    """Etiqueta de dado (v23): texto pequeno branco com a unidade, sem caixa, junto do objeto; aparece com pop.
+    traco=(x0, y0): fio fino do objeto até a etiqueta."""
+    if k <= 0:
+        return
+    e = pop(_cl(k))
+    if traco is not None:
+        cv.drawLine(traco[0], traco[1], x, y + tam * 0.15, borda(cor, 3.0, 0.85 * _cl(k * 2)))
+        cv.drawCircle(traco[0], traco[1], 6.0, pt(cor, 0.9 * _cl(k * 2)))
+    f = skia.Font(NUNITO, tam * e)
+    sh = pt(0xFF000000, 0.55 * _cl(k)); sh.setMaskFilter(_blur(5))
+    w = f.measureText(txt)
+    cv.drawString(txt, x - w / 2 + 2, y + 3, f, sh)
+    cv.drawString(txt, x - w / 2, y, f, pt(cor, _cl(k * 1.5)))
+
+
+def aneis(cv, x, y, r, t, k=1.0, cor=BRANCO):
+    """Anéis de mira/impacto em volta do personagem (v23): dois círculos finos, o de fora tracejado girando."""
+    if k <= 0:
+        return
+    e = pop(_cl(k))
+    cv.drawCircle(x, y, r * e, borda(cor, 3.0, 0.55 * _cl(k)))
+    p = borda(cor, 2.5, 0.4 * _cl(k)); p.setPathEffect(skia.DashPathEffect.Make([28.0, 18.0], t * 60.0))
+    cv.drawCircle(x, y, r * 1.28 * e, p)
+    for a in (0, 90, 180, 270):
+        ca, sa = math.cos(math.radians(a + t * 25)), math.sin(math.radians(a + t * 25))
+        cv.drawLine(x + ca * r * 0.88 * e, y + sa * r * 0.88 * e, x + ca * r * 1.12 * e, y + sa * r * 1.12 * e, borda(cor, 3.0, 0.6 * _cl(k)))
+
+
+def lupa(img, cx, cy, r, fator=2.0, k=1.0, ox=None, oy=None):
+    """Lupa circular (v23): o detalhe em (cx, cy) ampliado dentro de um círculo de borda branca fina, desenhado em (ox, oy)."""
+    if k <= 0:
+        return img
+    H, W = img.shape[:2]; ox = cx if ox is None else ox; oy = cy if oy is None else oy
+    rr = max(4, int(r * pop(_cl(k)))); s = r / fator
+    x0, y0 = int(cx - s), int(cy - s); x1, y1 = int(cx + s), int(cy + s)
+    if x1 <= 0 or y1 <= 0 or x0 >= W or y0 >= H:
+        return img
+    src = img[max(0, y0):min(H, y1), max(0, x0):min(W, x1)]
+    src = cv2.copyMakeBorder(src, max(0, -y0), max(0, y1 - H), max(0, -x0), max(0, x1 - W), cv2.BORDER_REPLICATE)
+    zoom = cv2.resize(src, (2 * rr, 2 * rr), interpolation=cv2.INTER_CUBIC)
+    m = np.zeros((2 * rr, 2 * rr), np.float32); cv2.circle(m, (rr, rr), rr, 1.0, -1, cv2.LINE_AA)
+    a0, b0 = int(oy - rr), int(ox - rr)
+    ya, yb = max(0, a0), min(H, a0 + 2 * rr); xa, xb = max(0, b0), min(W, b0 + 2 * rr)
+    if yb <= ya or xb <= xa:
+        return img
+    out = img.copy(); mm = m[ya - a0:yb - a0, xa - b0:xb - b0, None] * _cl(k * 2)
+    out[ya:yb, xa:xb] = (out[ya:yb, xa:xb] * (1 - mm) + zoom[ya - a0:yb - a0, xa - b0:xb - b0] * mm).astype(out.dtype)
+    cv2.circle(out, (int(ox), int(oy)), rr, (255, 255, 255) if out.shape[2] == 3 else (255, 255, 255, 255), 4, cv2.LINE_AA)
+    return out
+
+
+def nuvens_passando(cv, t, W, H, k=1.0, sentido=1, semente=7, cor=0xFFFFF4E6, sombra=0xFF8A7FA8):
+    """Nuvens de primeiro plano passando rápido (paralaxe de velocidade; v22/v23): blocos fofos com a base sombreada."""
+    if k <= 0:
+        return
+    rng = np.random.default_rng(semente)
+    for i in range(9):
+        camada = i % 3; vel = (0.55 + 0.35 * camada) * W; esc = 0.7 + 0.45 * camada
+        y = H * (0.80 + 0.07 * camada + rng.uniform(-0.03, 0.03)) if i < 6 else H * rng.uniform(0.08, 0.2)
+        x = ((rng.uniform(0, 1) * W * 2.2 - sentido * vel * t) % (W * 2.2)) - W * 0.6
+        r = W * 0.13 * esc * (1.0 if i < 6 else 0.55)
+        sh = pt(sombra, 0.45 * k); sh.setMaskFilter(_blur(r * 0.25))
+        p = pt(cor, 0.96 * k); p.setMaskFilter(_blur(r * 0.035))
+        bolas = [(dx * r, dy * r, rr * r) for dx, dy, rr in ((0, 0, 1.0), (0.9, 0.15, 0.8), (-0.85, 0.2, 0.75), (0.35, -0.45, 0.7), (-0.4, -0.35, 0.6))]
+        for dx, dy, rr in bolas:
+            cv.drawCircle(x + dx, y + dy + rr * 0.35, rr, sh)
+        for dx, dy, rr in bolas:
+            cv.drawCircle(x + dx, y + dy, rr, p)
+
+
+def ceu_gradiente(cv, W, y_horiz, k=1.0, topo=0xFF2C3E86, meio=0xFFE9A27A):
+    """Céu de fim de tarde por cima de um céu de placa muito claro: azul no alto, laranja perto do horizonte (multiplica)."""
+    if k <= 0:
+        return
+    p = skia.Paint(BlendMode=skia.BlendMode.kMultiply)
+    p.setShader(skia.GradientShader.MakeLinear([(0, 0), (0, y_horiz)], [topo, meio, 0x00FFFFFF], [0.0, 0.75, 1.0]))
+    p.setAlphaf(k); cv.drawRect(skia.Rect.MakeLTRB(0, 0, W, y_horiz), p)
