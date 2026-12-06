@@ -5,7 +5,7 @@ description: "Padrão de produção dos vídeos \"E se…?\" do Modo Curioso, me
 
 # Padrão Modo Curioso
 
-Base: 22 vídeos de referência medidos quadro a quadro (o v22, enviado pelo diretor em 05/12/2026, é a referência de CENÁRIO, APROXIMAÇÃO DE CÂMERA e EFEITOS: ver a seção 12) (≈36 min, ≈105 mil quadros; o v21 é a referência de ANIMAÇÃO de personagem: câmera por fluxo óptico, cortes, cor em Lab, OCR das legendas, áudio EBU R128) + revisão visual de 1 quadro por segundo. Números = mediana (faixa típica p25–p75). Guia visual com gráficos: https://claude.ai/artifact/D6R7BkymKEDAH7QLAZFYgt
+Base: 23 vídeos de referência medidos quadro a quadro (o v22, enviado pelo diretor em 05/12/2026, é a referência de CENÁRIO, APROXIMAÇÃO DE CÂMERA e EFEITOS: ver a seção 12; o v23, de 06/12/2026, é a referência de EDIÇÃO: ver a seção 13) (≈36 min, ≈105 mil quadros; o v21 é a referência de ANIMAÇÃO de personagem: câmera por fluxo óptico, cortes, cor em Lab, OCR das legendas, áudio EBU R128) + revisão visual de 1 quadro por segundo. Números = mediana (faixa típica p25–p75). Guia visual com gráficos: https://claude.ai/artifact/D6R7BkymKEDAH7QLAZFYgt
 
 ## 0. Regras fixas do canal (valem sempre, acima de tudo)
 - Nada de personagens, logos, marcas ou trechos com direito autoral. As referências citam anime, jogos e pessoas reais — nós NÃO. Não copiar personagem nem arte de terceiros: recriar no nosso estilo. Exceção decidida pelo diretor no EP02: a NARRAÇÃO pode citar o nome de um produto como fã ("PS5", "GTA 6"); na IMAGEM nunca há logotipo, arte, fonte, mapa ou design de terceiros (console, controle, jogo e cidade sempre genéricos, desenho próprio).
@@ -246,6 +246,29 @@ Pedido do diretor: "nos próximos vídeos seja exatamente parecido os detalhes d
 - **Regra do diretor (05/12/2026): TODOS os cenários no nível de detalhe das referências** ("quero que mantenha os detalhes de todos os cenários igual aos vídeos de referência"). Em toda rua/bairro: componente `detalhe_urbano` (`cenografia/componentes/detalhe_v22.py`: pichação genérica nas portas de aço, rodapés e muretas; cartazes colados; estandartes; sujeira e manchas no chão) além de postes, fios, toldos, carros e vitrines. Nada de fachada lisa e rua limpa. Pichação e cartaz sempre genéricos (formas, sem marca nem nome de terceiros); a única marca legível é "MODO CURIOSO".
 - **Por que a v22 parece "mais viva" (medido, 05/12/2026):** principalmente LUZ e separação figura-fundo (fundo mais escuro e frio, personagem quente e claro, contorno de luz) e VOLUME no personagem (lado iluminado e lado na sombra); o foco raso ajuda, mas é secundário. Movimento: o corpo nunca para (balanço lento do tronco, peso trocando de pé, braços com atraso), a câmera nunca para (aproximação contínua + flutuação), autocorrelação do movimento 0,36 × 0,15 nossa (movimentos mais longos e contínuos, menos "pose e para").
 - **`LUZ=v22` (PROPOSTA, EP12 em diante até o diretor decidir):** `producoes/ep12_muro_parte2/codigo/estilo_v22.py` — grade (bloom 0,38, saturação ×1,12, sombra roxa, vinheta e grão no acabamento), `volume()` no personagem por cima do X1 (sem mexer no rig), `foco()` pela profundidade de cada pixel (fundo suave atrás do personagem em foco; o ator do primeiro plano no "por cima do ombro" desfocado), `acabamento()` (vinheta forte, aberração leve nas bordas, papel e grão), `crash()` e `chicote()` com giro. No `cenas_ep12.py`: corpo vivo em `_parado_natural` (tronco ±2°, peso ±1,8 cm, braços pendulares; a cabeça compensa e fica quase parada), câmera com +2,5 %/s contínuos além do movimento do plano e flutuação de ±5 px, vertigem no espanto, flashback em moldura oval sépia.
+
+## 13. Referência v23 (06/12/2026): a EDIÇÃO — etiquetas, lupa, rastro, legenda que se move
+Pedido do diretor: "analisar quadro por quadro e manter as edições exatamente como os vídeos de referência utilizam". Medição e notas em `docs/dados/referencias/v23/` (`notes.md`). Mesmo estilo da v22 (cidade noturna azul, janelas quentes, closes, OTS). Copiar o ESTILO, nunca os personagens, o @ do criador ou a história.
+
+| Medida | v23 | v22 |
+|---|---|---|
+| Planos/min (detector) · plano mediano | 43,9 · 1,33 s (chicotes inflam a contagem) | 34,6 (filtrado) · 1,5 s |
+| Push-in · crash-zoom · chicote · giro (planos) | 39 · 12 · 8 · 9 de 81 | quase todo plano · ~15 % |
+| Tremida | 42 trechos/min, só nos impactos | 35/min |
+| Luma · saturação · vinheta | 0,42 · 0,49 · 0,47 | 0,53 · 0,41 · 0,60 |
+| Sombra L/a/b · luz alta L/a/b | 12/+12/−22 · 60/+13/+17 | 20/+7/−12 · 80/·/+27 |
+| Legendas: palavras · s/bloco · destaque | 2,8 · 0,70 · 36 % | 3,5 · 0,79 · 26 % |
+| Legenda no terço de baixo / meio / alto | 66 % / 22 % / 12 % | ~todas embaixo |
+| Áudio | −14,1 LUFS, voz 39,9 % | −14,0 LUFS |
+
+- **Etiqueta de dado** quando a narração cita número, medida ou nome de coisa: texto branco pequeno com a unidade junto do objeto, sem caixa, com pop, fio fino opcional (`graficos_ep12.etiqueta`). Ex.: "70 kg", "35 mil N", "5,1°".
+- **Lupa circular** com o detalhe ampliado e borda branca fina (`graficos_ep12.lupa`, aplicada no quadro final pelo `_lupa` do plano); **anéis de mira/impacto** em volta do personagem nos momentos fortes (`graficos_ep12.aneis`).
+- **Rastro de movimento** em corrida, salto e queda: 3 cópias semitransparentes do corpo nos instantes anteriores (`com_rastro` no `cenas_ep12.py`) + linhas de velocidade.
+- **Transformação numa só tomada** (1 s) emendada num chicote com borrão; estilhaço de vidro/clarão no impacto; parede explodindo com destroços na direção da câmera; super close do olho.
+- **Câmera**: ease-out na maioria dos planos (chega rápido e assenta), push-in contínuo ~5 %/s, tilt para cima para o gigante, crash-zoom/chicote/tremida só nos impactos.
+- **Legenda que se move**: sobe para o meio/alto quando o rosto ou a ação está no terço de baixo (nunca cobre o rosto).
+- **Final de série**: gancho de suspense com personagem misterioso ("segue aí pra ver… na parte N").
+- **Paralaxe de velocidade**: nuvens/objetos de primeiro plano passando rápido quando o personagem corre num cenário vazio (`graficos_ep12.nuvens_passando`).
 
 ## 11. Checklist antes de entregar
 1. Gancho dentro do 1º segundo, quebrado em 3–5 legendas.
