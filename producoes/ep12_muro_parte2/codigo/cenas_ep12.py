@@ -155,8 +155,16 @@ def luz(est, Pc, t):
 
 
 # ======================================================================= atores
+_ROSTO_PARECIDO = {"preocupado": "triste", "aflito": "triste", "sereno": "neutro", "emocionado": "alegria", "pensativo2": "pensativo"}
+
+
+def rosto_de(P, r):
+    """Expressão que o rig do personagem tem (o José e a Esposa do EP08 não têm 5 das expressões do elenco v2.1)."""
+    return r if r in P.A.H.EXPRESSOES else _ROSTO_PARECIDO.get(r, "neutro")
+
+
 def tr(P, Pc, pos, vista, direcao=1, rosto="neutro", base=None):
-    return AE.Trajeto(P, Pc, V(pos, float), vista, direcao, rosto=rosto, base=base)
+    return AE.Trajeto(P, Pc, V(pos, float), vista, direcao, rosto=rosto_de(P, rosto), base=base)
 
 
 def ator(trj, t, **props):
@@ -436,7 +444,7 @@ def multidao(Pc, tl, n=34, y0=7.0, y1=20.5, x0=-6.4, x1=6.2, vista="frente", dir
         if fn:
             trj.faz(tipo="funcao", t0=0.0, fn=(lambda P_, f_: lambda v, t, tl_: fn(P_, v, t + f_, tl_))(P, fase), ease=0.4)
         if reacao:
-            trj.rosto(reacao[0] + rng.uniform(0, 0.25), reacao[1], (0.0, 0.0))
+            trj.rosto(reacao[0] + rng.uniform(0, 0.25), rosto_de(P, reacao[1]), (0.0, 0.0))
         st = ator(trj, tl)
         sts.append(st)
     return sts
@@ -527,7 +535,7 @@ def C06(tl, d):   # "aquela pequena porta no muro.": de perto, a porta abre e el
     trj.faz(tipo="andar", t0=tp + 0.2, dur=99, vista="costas", eixo_vet=V((0.0, 1.0, 0.0)), sentido=1)
     st = ator(trj, tl); pos = V(st["pos"], float); pos[1] = min(pos[1], MY - 0.12); st["pos"] = pos
     st["alfa"] = 1.0 - cl((tl - tp - 0.6) / 0.35)
-    est = dict(placa="MUR_porta_perto", cam=cam(Pc, (PX, MY, 1.35), tl, d, 1.15, 1.35, curva=suave), atores=[st] if st["alfa"] > 0.01 else [],
+    est = dict(placa="MUR_porta_perto", cam=cam(Pc, (PX, MY, 1.5), tl, d, 1.0, 1.1, curva=suave), atores=[st] if st["alfa"] > 0.01 else [],
                hora="tarde", flashback=True)
     porta_aberta(est, cl((tl - tp + 0.15) / 0.4))
     if not est["atores"]:
@@ -794,22 +802,22 @@ def Q33(tl, d):   # "Dudu apontou para a pequena porta no muro e revelou:": de t
 
 
 def Q34(tl, d):   # '"É O SEU SEBASTIÃO!"': close, gritando e apontando
-    Pc = placa("MUR_porta_perto")
-    trj = tr(DU, Pc, (-3.9, 21.2, 0.0), "tres_quartos", -1, "furioso")
+    Pc = placa("MUR_porta")      # (a câmera da porta de perto fica rente à porta: o Dudu ficaria atrás dela)
+    trj = tr(DU, Pc, (-3.7, 22.5, 0.0), "tres_quartos", -1, "furioso")
     trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: apontar(DU, v, t, 1.0, alto=0.3), ease=0.1)
     trj.rosto(0.0, "furioso", (-0.3, 0.0))
-    est = dict(placa="MUR_porta_perto", cam=cam(Pc, (-3.9, 21.2, 1.5), tl, d, 1.6, 1.9, curva=suave), atores=[ator(trj, tl)], hora="tarde",
+    est = dict(placa="MUR_porta", cam=cam(Pc, (-3.7, 22.5, 1.42), tl, d, 1.55, 1.8, curva=suave), atores=[ator(trj, tl)], hora="tarde",
                tremida=(0.0, 0.3), tremida_forca=0.3)
     return fx(est, lambda cv, X: GX.onda_grito(cv, *X.cabeca(0, -0.2, 0.25)[:2], X.cabeca(0)[2], tl, 1.0, lado=-1))
 
 
 def Q35(tl, d):   # '"ELE MENTIU PRA TODO MUNDO!"': de cima: a multidão vira para ele
     Pc = placa("MUR_alto_mult")
-    sts = multidao(Pc, tl, n=30, y0=12.0, y1=20.0, rosto="surpresa", semente=8, evitar=[(-4.4, 19.6, -3.0, 22.0)])
+    sts = multidao(Pc, tl, n=36, y0=12.0, y1=20.0, rosto="curioso", semente=8, evitar=[(-4.4, 19.6, -3.0, 22.0)])
     du = tr(DU, Pc, (-3.7, 20.8, 0.0), "frente", 1, "furioso")
     du.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: bracos_abertos(DU, v, t, 0.8), ease=0.2)
     est = dict(placa="MUR_alto_mult", cam=cam(Pc, (-3.0, 17.0, 0.5), tl, d, 1.1, 1.25, curva=suave), atores=sts + [ator(du, tl)], hora="tarde")
-    return fundo_multidao(est, y0=4.0, y1=12.0, n=70)
+    return est     # (de cima, as silhuetas do fundo cairiam perto da câmera)
 
 
 def Q36(tl, d):   # '"OS DOIS LADOS SÃO IGUAIS!"': tela dividida (o lado de cá e o de lá) e o sinal de igual
@@ -836,9 +844,9 @@ def Q37(tl, d):   # '"ELE FEZ A GENTE ACREDITAR QUE ÉRAMOS DIFERENTES PARA CONT
 # 8. o silêncio
 def R38(tl, d):   # "Naquele momento, todos ficaram em silêncio.": de cima, todos parados; a câmera desce devagar
     Pc = placa("MUR_alto_mult")
-    sts = multidao(Pc, tl, n=34, y0=11.5, y1=20.5, rosto="triste", semente=8)
+    sts = multidao(Pc, tl, n=40, y0=10.5, y1=20.5, rosto="triste", semente=8)
     est = dict(placa="MUR_alto_mult", cam=cam(Pc, (-3.0, 17.0, 0.5), tl, d, 1.0, 1.18, curva=suave), atores=sts, hora="tarde")
-    return fundo_multidao(est, y0=4.0, y1=11.5, n=80)
+    return est
 
 
 def R39(tl, d):   # "Alguns começaram a chorar.": uma moradora chora
@@ -882,7 +890,7 @@ def T43(tl, d):   # "Pela primeira vez, ele não tinha para onde fugir.": o medo
     trj = tr(SB, Pc, (PX + 0.05, MY - 0.7, 0.15), "frente", 1, "medo")
     trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(SB, v, t, braco_d=14, antebraco_d=40, braco_e=-14, antebraco_e=-40, tronco=-3), ease=0.3)
     trj.rosto(0.0, "medo", (-0.6, 0.0)).rosto(0.9, "medo", (0.6, 0.0)).rosto(tf, "medo", (0.0, 0.0))
-    est = dict(placa="MUR_porta_perto", cam=cam(Pc, (PX + 0.05, MY - 0.7, 1.5), tl, d, 1.7, 2.3, curva=suave), atores=[ator(trj, tl)], hora="tarde",
+    est = dict(placa="MUR_porta_perto", cam=cam(Pc, (PX + 0.05, MY - 0.7, 1.45), tl, d, 1.05, 1.3, curva=suave), atores=[ator(trj, tl)], hora="tarde",
                vertigem=True)
 
     def f(cv, X):   # anéis de mira em volta dele (v23): cercado
