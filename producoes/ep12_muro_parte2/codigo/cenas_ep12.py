@@ -906,15 +906,31 @@ def T43(tl, d):   # "Pela primeira vez, ele não tinha para onde fugir.": o medo
 
 
 # 10. o muro cai
-def U44(tl, d):   # "Os moradores decidiram derrubar o muro,": de baixo, o muro racha com luz; tudo treme
+def U44(tl, d):   # "Os moradores decidiram derrubar o muro,": de baixo, o muro racha com luz; tudo treme (a placa de baixo não mostra gente: testado)
     Pc = placa("MUR_base"); td = wl("U44", "derrubar")
-    est = dict(placa="MUR_base", cam=cam(Pc, (-3.2, MY, 7.5), tl, d, 1.0, 1.2, curva=suave), hora="tarde", tremida=(td, d), tremida_forca=0.55)
+    est = dict(placa="MUR_base", cam=cam(Pc, (-3.2, MY, 7.5), tl, d, 1.0, 1.2, curva=suave), hora="tarde",
+               tremida=(td, d), tremida_forca=0.55)
 
     def f(cv, X):
+        # só sobre a face do muro: recorta abaixo da aresta de cima (z = 16 m)
+        a = X.tela((-16.0, MY - 0.75, 16.0)); b = X.tela((9.0, MY - 0.75, 16.0))
+        clip = skia.Path(); clip.moveTo(a[0] - (b[0] - a[0]), a[1] - (b[1] - a[1])); clip.lineTo(b[0] + (b[0] - a[0]), b[1] + (b[1] - a[1]))
+        clip.lineTo(OW * 3, OH * 3); clip.lineTo(-OW * 2, OH * 3); clip.close()
+        cv.save(); cv.clipPath(clip, doAntiAlias=True)
         x, y = X.tela((-3.2, MY - 0.75, 6.0))
         GX.rachaduras(cv, x, y, OW * 0.9, cl((tl - td + 0.3) / 1.0))
-        xt, yt = X.tela((-3.2, MY - 0.75, 16.0)); xb, yb = X.tela((-3.2, MY - 0.75, 0.0))
-        GX.etiqueta(cv, "16 m", min(OW - 120, xt + 150), (yt + min(yb, OH)) / 2, k_(tl, 0.1, 0.3), traco=(xt + 20, yt))   # altura do muro (v23)
+        cv.restore()
+        # cota da altura do muro (v23): linha ao longo da quina, do topo até a base, com o número ao lado
+        k = k_(tl, 0.1, 0.3)
+        if k > 0:
+            xt, yt = X.tela((-6.0, MY - 0.75, 16.0)); xb, yb = X.tela((-6.0, MY - 0.75, 0.0))
+            if yb > OH:
+                fr = (OH - yt) / max(1.0, yb - yt); xb, yb = xt + (xb - xt) * fr, OH
+            yb2 = yt + (yb - yt) * k; xb2 = xt + (xb - xt) * k
+            p_ = G8.pt(0xFFFFFFFF, 0.9 * k); p_.setStyle(skia.Paint.kStroke_Style); p_.setStrokeWidth(4)
+            cv.drawLine(xt, yt, xb2, yb2, p_); cv.drawLine(xt - 18, yt, xt + 18, yt, p_)
+            ym = yt + (yb - yt) * 0.42; xm = xt + (xb - xt) * 0.42
+            GX.etiqueta(cv, "16 m", xm + 95, ym, k)
     return fx(est, f)
 
 
@@ -923,7 +939,6 @@ def U45(tl, d):   # "e as duas partes da cidade": o muro desaba numa nuvem de po
     est = dict(placa="MUR_rua", cam=cam(Pc, (-0.8, MY, 4.0), tl, d, 1.25, 1.03, curva=suave), hora="tarde", tremida=(0.0, 0.6), tremida_forca=0.7)
 
     def f(cv, X):
-        x, y = X.tela((-0.8, MY - 0.75, 7.0)); GX.rachaduras(cv, x, y, OW * 1.1, 1.0)
         _, yb = X.tela((-0.8, MY, 0.0))
         cv.drawRect(skia.Rect.MakeWH(OW, OH), G8.pt(0xFFFFF6E6, 0.9 * (1 - cl(tl / 0.25))))
         GX.poeira_queda(cv, OW, OH, yb, tl, cl(tl / 0.4))
