@@ -316,3 +316,55 @@ def ceu_gradiente(cv, W, y_horiz, k=1.0, topo=0xFF2C3E86, meio=0xFFE9A27A):
     p = skia.Paint(BlendMode=skia.BlendMode.kMultiply)
     p.setShader(skia.GradientShader.MakeLinear([(0, 0), (0, y_horiz)], [topo, meio, 0x00FFFFFF], [0.0, 0.75, 1.0]))
     p.setAlphaf(k); cv.drawRect(skia.Rect.MakeLTRB(0, 0, W, y_horiz), p)
+
+
+def ceu_janela(img, alfa, t, deriva=14.0, semente=7):
+    """Céu de dia com mar de nuvens na abertura da janela (a mansão fica sobre as nuvens).
+    Troca só a área clara e sem cor do fundo (o vidro estourado), atrás do personagem; a moldura (saturada) fica.
+    img: RGB uint8 (tela); alfa: alfa do personagem na tela (0–1) ou None; t: tempo do vídeo (nuvens andam devagar)."""
+    H, W = img.shape[:2]
+    f = img.astype(np.float32) / 255.0
+    hsv = cv2.cvtColor(img, cv2.COLOR_RGB2HSV)
+    L = f.max(axis=2); S = hsv[..., 1].astype(np.float32) / 255.0
+    m = np.clip((L - 0.78) / 0.08, 0, 1) * np.clip((0.32 - S) / 0.12, 0, 1)
+    m = cv2.morphologyEx(m, cv2.MORPH_OPEN, np.ones((15, 15), np.uint8))
+    m = cv2.GaussianBlur(m, (0, 0), 4)
+    if alfa is not None:
+        m = m * (1 - np.clip(alfa, 0, 1))
+    if m.max() < 0.05:
+        return img
+    ys, xs = np.nonzero(m > 0.5)
+    if len(ys) < 50:
+        return img
+    y0, y1 = float(ys.min()), float(ys.max())
+    rel = np.clip((np.arange(H, dtype=np.float32) - y0) / max(1.0, y1 - y0), 0, 1)[:, None, None]
+    topo = np.array([0.42, 0.62, 0.93], np.float32); horiz = np.array([0.97, 0.88, 0.78], np.float32)
+    ceu = np.broadcast_to(topo * (1 - rel) + horiz * rel, (H, W, 3)).copy()
+    # nuvens: mar de nuvens no terço de baixo da abertura + alguns tufos soltos, andando devagar
+    k = 4; h4, w4 = H // k, W // k
+    nv = np.zeros((h4, w4), np.float32)
+    rng = np.random.default_rng(semente)
+    yb = (y0 + 0.62 * (y1 - y0)) / k
+    for i in range(26):
+        vel = rng.uniform(0.6, 1.4) * deriva / k
+        cx = (rng.uniform(0, 1.4) * w4 + t * vel) % (1.4 * w4) - 0.2 * w4
+        cy = yb + rng.uniform(-0.05, 0.45) * (y1 - y0) / k
+        r = rng.uniform(0.06, 0.16) * w4
+        for j in range(4):
+            cv2.ellipse(nv, (int(cx + rng.uniform(-1.2, 1.2) * r), int(cy + rng.uniform(-0.35, 0.2) * r)),
+                        (int(r * rng.uniform(0.7, 1.2)), int(r * rng.uniform(0.45, 0.7))), 0, 0, 360, 1.0, -1)
+    for i in range(5):
+        cx = (rng.uniform(0, 1.4) * w4 + t * deriva * 0.5 / k) % (1.4 * w4) - 0.2 * w4
+        cy = (y0 + rng.uniform(0.12, 0.45) * (y1 - y0)) / k; r = rng.uniform(0.04, 0.08) * w4
+        for j in range(3):
+            cv2.ellipse(nv, (int(cx + rng.uniform(-1.5, 1.5) * r), int(cy + rng.uniform(-0.3, 0.3) * r)),
+                        (int(r * 1.3), int(r * 0.55)), 0, 0, 360, 0.85, -1)
+    nv = cv2.GaussianBlur(nv, (0, 0), 2.2)
+    sombra = np.clip(cv2.GaussianBlur(np.roll(nv, -3, axis=0), (0, 0), 3.0) - nv, 0, 1) + 0.35 * np.clip(1 - cv2.GaussianBlur(nv, (0, 0), 1.2) / np.maximum(nv, 1e-3), 0, 1) * (nv > 0.05)
+    nv = cv2.resize(nv, (W, H), interpolation=cv2.INTER_LINEAR)[..., None]
+    sombra = cv2.resize(sombra.astype(np.float32), (W, H), interpolation=cv2.INTER_LINEAR)[..., None]
+    branco = np.array([1.0, 0.99, 0.97], np.float32); base = np.array([0.78, 0.79, 0.90], np.float32)
+    cor_nv = branco * (1 - sombra) + base * sombra
+    ceu = ceu * (1 - np.clip(nv, 0, 1)) + cor_nv * np.clip(nv, 0, 1)
+    out = f * (1 - m[..., None]) + ceu * m[..., None]
+    return (np.clip(out, 0, 1) * 255 + 0.5).astype(np.uint8)
