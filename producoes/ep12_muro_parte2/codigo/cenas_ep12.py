@@ -32,7 +32,8 @@ import graficos_ep08 as G8, graficos_ep09 as G9, graficos_ep10 as G10           
 import placas_ep12 as PL, graficos_ep12 as GX, estilo_v22 as V22                          # noqa: E402
 import e10_testes as ET, tom_de_luz as X1                                                 # noqa: E402
 import atuacao_natural as AN, elenco_ep08 as E8, elenco_ep09 as E9, elenco_ep10 as E10    # noqa: E402
-import elenco_ep12 as E12                                                                 # noqa: E402
+import elenco_ep12 as E12
+import estilo_cine as CI                                                                 # noqa: E402
 from cenografia.nucleo.compositor import Placa                                            # noqa: E402
 
 AT, PO = AE.AT, AE.PO
@@ -48,7 +49,7 @@ for _P in TODOS:
         _P.A._loc_orig = _P.A.pose_locomocao; _P.A._loc_natural = True
         _P.A.pose_locomocao = (lambda P_: (lambda t, vista="perfil", tipo="caminhada": AN.locomocao(P_, P_.A._loc_orig, t, vista, tipo)))(_P)
 _parado = AE.parado
-FLUIDO = os.environ.get("LUZ", "v22") == "v22"
+FLUIDO = os.environ.get("LUZ", "v22") in ("v22", "cine")
 
 
 def _fase(P):
@@ -123,6 +124,12 @@ def cl(x):
 LUZ_MODO = os.environ.get("LUZ", "v22")
 REF = {"bloom": 0.7, "bloom_limiar": 0.7, "saturacao_fator": 0.86, "exposicao_extra": 0.5}
 TARDE = {"exp": float(os.environ.get("T_EXP", -0.25)), "sol": float(os.environ.get("T_SOL", 1.5)), "ceu": float(os.environ.get("T_CEU", 0.6))}
+CINE_CORES = {   # cores das três luzes por hora (principal, preenchimento do ambiente, contraluz, rebatida do chão)
+    "tarde": dict(key_cor=(1.0, 0.88, 0.7), fill_cor=(0.6, 0.6, 1.0), back_cor=(1.0, 0.8, 0.52), bounce_cor=(0.7, 0.68, 0.9)),
+    "crep": dict(key_cor=(1.0, 0.8, 0.6), fill_cor=(0.62, 0.55, 0.95), back_cor=(1.0, 0.72, 0.45), bounce_cor=(0.75, 0.6, 0.8)),
+    "ceu": dict(key_cor=(1.0, 0.95, 0.85), fill_cor=(0.7, 0.8, 1.0), back_cor=(1.0, 0.93, 0.78), bounce_cor=(0.95, 0.95, 1.0)),
+    "sala": dict(key_cor=(1.0, 0.9, 0.72), fill_cor=(0.75, 0.65, 0.9), back_cor=(1.0, 0.86, 0.62), bounce_cor=(0.95, 0.75, 0.6)),
+}
 LUZ_DIR = {"tarde": (-0.75, -0.35), "ceu": (0.2, -0.9), "sala": (-0.3, -0.9), "crep": (0.75, -0.3)}   # de onde vem a luz (tela)
 
 
@@ -138,13 +145,13 @@ def luz(est, Pc, t):
     elif h == "crep":
         exp = 0.25
     grade["exposicao"] = grade.get("exposicao", 0.0) + exp
-    if LUZ_MODO in ("ref", "v22"):
+    if LUZ_MODO in ("ref", "v22", "cine"):
         grade["bloom"] = REF["bloom"]; grade["bloom_limiar"] = REF["bloom_limiar"]
         grade["saturacao"] = grade.get("saturacao", 1.0) * REF["saturacao_fator"]
         grade["exposicao"] = grade["exposicao"] + REF["exposicao_extra"]
     if h == "ceu":   # mármore claro + sol de frente: bloom alto vira névoa branca (lição do EP10)
         grade.update(bloom=0.2, exposicao=-1.0, saturacao=1.25, luz_quente=ET.GRADE.get("luz_quente", 0.0))
-    if LUZ_MODO == "v22":
+    if LUZ_MODO in ("v22", "cine"):
         b = grade.get("bloom"); grade = V22.grade(grade)
         if h == "ceu":
             grade["bloom"] = min(b, 0.2)
@@ -1321,10 +1328,13 @@ def estado(n):
 def _tom(st0, h):
     """Tom de luz X1 (aprovado) e, no LUZ=v22, o passe de volume por cima (PROPOSTA)."""
     t1 = X1.fazer_tom({"pe_mundo": list(map(float, st0["pos"])), "altura_m": AE.altura(st0["P"])})
-    if LUZ_MODO != "v22":
+    if LUZ_MODO not in ("v22", "cine"):
         return t1
     ld = LUZ_DIR.get(h, LUZ_DIR["tarde"])
     rim = (1.0, 0.82, 0.55) if h in ("tarde", "crep") else (1.0, 0.92, 0.78)
+    if LUZ_MODO == "cine":      # PROPOSTA 06/12: principal + preenchimento + contraluz com glow + rebatida do chão
+        c = CINE_CORES.get(h, CINE_CORES["tarde"])
+        return lambda fig, d, P, cam: CI.volume_cine(t1(fig, d, P, cam), luz_dir=ld, **c)
     return lambda fig, d, P, cam: V22.volume(t1(fig, d, P, cam), luz_dir=ld, forca=0.9, rim_cor=rim, rim=0.9)
 
 
@@ -1340,7 +1350,7 @@ def render_cena(est, n, t, tl):
         st0 = min(atores, key=lambda r: r[1][2])[0]
         kw["tom_personagem"] = _tom(st0, est.get("hora", "tarde"))
         _, rosto_y, _ = cabeca_tela(Pc, camr, st0)
-    v22 = LUZ_MODO == "v22"
+    v22 = LUZ_MODO in ("v22", "cine")
     if v22:
         kw["efeitos"] = V22.EfVazio()
     img = np.ascontiguousarray(AT.compor(Pc, camr, **kw))
@@ -1356,6 +1366,8 @@ def render_cena(est, n, t, tl):
         if fm is None:
             fm = float(np.percentile(z[z < 4e3], 30)) if (z < 4e3).any() else 30.0
         img = V22.foco(img, z, al, fm, forca=est.get("foco_forca", 16.0))
+        if LUZ_MODO == "cine" and est.get("hora") != "sala":
+            img = CI.volumetrica(img, al, forca=0.3)
     s = skia.Surface(OW, OH); cv = s.getCanvas(); cv.drawImage(GF.skimg(img), 0, 0)
     sombras(cv, Pc, camr, est)
     extras(cv, Pc, camr, est, tl, t)
@@ -1413,7 +1425,7 @@ def quadro(n):
         amp = 0.014 * OW * f * (1 - 0.7 * (tl - trm[0]) / max(1e-3, trm[1] - trm[0]))
         Mt = np.float32([[1.03, 0, rng.uniform(-amp, amp) - 0.015 * OW], [0, 1.03, rng.uniform(-amp, amp) - 0.015 * OH]])
         img = cv2.warpAffine(img, Mt, (OW, OH), borderMode=cv2.BORDER_REFLECT)
-    if LUZ_MODO == "v22":
+    if LUZ_MODO in ("v22", "cine"):
         img = V22.acabamento(img, n, vinheta=0.7 if est.get("insert") else 1.05)
     s = skia.Surface(OW, OH); cv = s.getCanvas(); cv.drawImage(GF.skimg(img), 0, 0)
     if t < FIM_VOZ + 0.1 and not est.get("sem_legenda"):
