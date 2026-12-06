@@ -1,0 +1,42 @@
+{
+ "A_padrao_aprovado": {
+  "luma_quadro": 0.411,
+  "nitidez": 87.5,
+  "luma_personagem": 0.406,
+  "luma_fundo_em_volta": 0.543,
+  "separacao_figura_fundo": -0.137,
+  "cor_media_personagem_lab": [
+   103.6,
+   125.6,
+   122.5
+  ]
+ },
+ "B_v22_proposta": {
+  "luma_quadro": 0.402,
+  "nitidez": 62.8,
+  "luma_personagem": 0.403,
+  "luma_fundo_em_volta": 0.538,
+  "separacao_figura_fundo": -0.135,
+  "cor_media_personagem_lab": [
+   102.8,
+   125.5,
+   122.7
+  ]
+ },
+ "C_cine_proposta": {
+  "luma_quadro": 0.413,
+  "nitidez": 60.0,
+  "luma_personagem": 0.468,
+  "luma_fundo_em_volta": 0.544,
+  "separacao_figura_fundo": -0.076,
+  "cor_media_personagem_lab": [
+   119.4,
+   125.6,
+   123.2
+  ]
+ },
+ "silhueta_IoU_vs_padrao": {
+  "B": 1.0,
+  "C": 1.0
+ }
+}
