@@ -786,7 +786,7 @@ def Q33(tl, d):   # "Dudu apontou para a pequena porta no muro e revelou:": de t
 
     def f(cv, X):   # lupa na pequena porta, no alto do quadro, com a etiqueta
         x, y = X.tela((PX, MY - 0.75, 0.95)); k = k_(tl, tp - 0.1, 0.25)
-        if k > 0:
+        if k > 0 and not str(est.get("id", "")).endswith("s1"):     # só no plano principal (o subcorte reenquadra depois)
             ox, oy, r = OW * 0.36, OH * 0.2, OW * 0.17
             est["_lupa"] = (x, y, r, 2.4, k, ox, oy)
             GX.etiqueta(cv, "a porta", ox, oy + r + 58, k, tam=44)
