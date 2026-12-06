@@ -675,14 +675,15 @@ def L23(tl, d):   # "eram sustentados pelo trabalho e pelo dinheiro": moedas sob
 
 def L24(tl, d):   # "que ele tirava dos próprios moradores.": moradores trabalhando; as moedas saem deles e sobem
     Pc = placa("POB_casas"); sts = []
-    for P, x, y, item in ((MA, -5.2, 6.6, ("vassoura", "d")), (PA, -4.6, 9.0, ("caixa", "d"))):
+    for i, (P, x, y) in enumerate(((MA, -5.2, 6.6), (PA, -4.6, 9.0))):     # cansados: enxuga o suor da testa / os ombros caem
         trj = tr(P, Pc, (x, y, 0.15), "tres_quartos", 1, "exausto")
-        if item[0] == "vassoura":
-            trj.faz(tipo="funcao", t0=0.0, fn=(lambda P_: lambda v, t, tl_: pose(P_, v, t, braco_d=40 + 12 * math.sin(tl_ * 5), antebraco_d=60, braco_e=-20 - 12 * math.sin(tl_ * 5), antebraco_e=-80))(P), ease=0.3)
+        if i == 0:
+            trj.faz(tipo="funcao", t0=0.2, fn=(lambda P_: lambda v, t, tl_: dict(mao_cabeca(P_, v, t, suave(tl_ / 0.5)), tronco=4))(P), ease=0.3)
         else:
-            trj.faz(tipo="funcao", t0=0.0, fn=(lambda P_: lambda v, t, tl_: pose(P_, v, t, braco_d=22, antebraco_d=95, braco_e=-22, antebraco_e=-95, tronco=6))(P), ease=0.3)
-        sts.append(ator(trj, tl, item=item))
-    est = dict(placa="POB_casas", cam=cam(Pc, (-4.9, 7.8, 1.4), tl, d, 1.25, 1.45, curva=suave), atores=sts, hora="tarde")
+            trj.faz(tipo="funcao", t0=0.0, fn=(lambda P_: lambda v, t, tl_: pose(P_, v, t, braco_d=4, antebraco_d=8, braco_e=-4, antebraco_e=-8,
+                                                                                  tronco=7 + 2 * math.sin(tl_ * 2.2), cabeca=8))(P), ease=0.3)
+        sts.append(ator(trj, tl))
+    est = dict(placa="POB_casas", cam=cam(Pc, (-4.9, 7.8, 1.0), tl, d, 1.5, 1.65, curva=suave), atores=sts, hora="tarde")
 
     def f(cv, X):
         for i in range(2):
@@ -771,7 +772,7 @@ def P32(tl, d):   # "Os moradores saíram de suas casas, sem entender nada.": as
         trj.faz(tipo="virar", t0=0.15 * i + 1.1, vistas=["perfil", "tres_quartos", "frente"], passo=0.1)
         trj.faz(tipo="funcao", t0=te - 0.2, fn=(lambda P_: lambda v, t, tl_: mao_cabeca(P_, v, t, suave(tl_ / 0.35)))(P), ease=0.2)
         sts.append(ator(trj, tl))
-    est = dict(placa="POB_casas", cam=cam(Pc, (-5.6, 7.6, 1.3), tl, d, 1.1, 1.3, curva=suave), atores=sts, hora="tarde")
+    est = dict(placa="POB_casas", cam=cam(Pc, (-5.8, 7.6, 1.0), tl, d, 1.3, 1.45, curva=suave), atores=sts, hora="tarde")
     return fx(est, lambda cv, X: [G9.interrogacoes(cv, *X.cabeca(i), tl, k_(tl, te + 0.1 * i, 0.3), n=2) for i in range(4)])
 
 
