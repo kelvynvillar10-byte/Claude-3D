@@ -801,7 +801,7 @@ def _escalada_cena(est, E, st, x0, z0, tl, desde, pelo_menos=-99):
 
 def N29(tl, d):   # "e escalou novamente o muro usando suas duas cenouras.": a escalada rápida, de lado
     Pc = placa("MUR_esc_lado"); x0, z0 = -3.2, 5.0
-    E = Escalada(DU, "perfil", t0=0.1, h=0.46, passo=0.2)     # h 0,34 reprovou no QA de tremor
+    E = Escalada(DU, "perfil", t0=0.1, h=0.52, passo=0.2)     # h 0,34 e 0,46 reprovaram no QA de tremor (antebraço 5 trocas/s); 0,52 = 4
     trj = tr(DU, Pc, (x0, MY - 0.33, z0), "perfil", 1, "determinado")
     st = ator(trj, tl, item=("cenouras", 1.0)); st["pose"] = E.pose(tl); st["sem_sombra"] = True
     st["pos"] = V((x0, MY - 0.33, z0 + E.dz(tl)))
