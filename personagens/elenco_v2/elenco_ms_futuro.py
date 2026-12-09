@@ -1,0 +1,326 @@
+#!/usr/bin/env python3
+"""Minissérie "E se Matheus pudesse ver o futuro de qualquer pessoa?" (4 episódios): elenco no padrão aprovado em
+09/12/2026 (elenco v2.1 + rosto v24 chamativo + acabamento HD + camiseta comprida + tênis próprio). PROPOSTA, 09/12/2026.
+
+Personagens originais do canal (nenhum rig aprovado é alterado; cada um é uma especificação nova):
+- **Matheus** (~17 anos, 1,70 m, 6,1 cabeças): pele morena clara, cabelo castanho-escuro com topete; camiseta vinho
+  "Modo Curioso", jeans escuro, tênis cano alto preto com o raio amarelo. **Apetrechos (pedido do diretor):** relógio de
+  pulso no braço esquerdo (pulseira preta, mostrador azul-petróleo que ACENDE durante as visões: o fio visual da série) e
+  pulseira de cordão vermelho trançado no direito. Desenho nosso, sem copiar acessório de outro criador.
+- **O homem** (Rui, ~38 anos, 1,80 m, 6,3 cabeças; o nome não é dito na narração do EP1): cabelo curto preto, barba rala;
+  camiseta cinza-azulada "Modo Curioso", calça cáqui, tênis robusto. É o homem do esbarrão, da corrida e do banco; volta
+  nos episódios seguintes, então o visual fica fixo.
+- **A mulher da notícia** (~30 anos, 1,65 m): cabelo longo castanho, camiseta amarela-mostarda "Modo Curioso".
+- **O criminoso** (~35 anos, 1,82 m): roupa toda escura (camiseta grafite, calça preta, tênis preto), **boné preto e
+  balaclava preta** (pedido do diretor, 09/12/2026): só os olhos e o começo das sobrancelhas aparecem pela abertura. Boné
+  liso, sem logotipo. O rosto nunca aparece, o que guarda a identidade para os próximos episódios.
+
+Uso:
+    import elenco_ms_futuro as MS
+    MT = MS.carregar("matheus"); HO = MS.carregar("homem"); MU = MS.carregar("mulher"); CR = MS.carregar("criminoso")
+    MS.relogio_aceso(0.0..1.0)      # brilho do mostrador (visão)
+"""
+import copy, math, sys
+from pathlib import Path
+
+import skia
+
+AQUI = Path(__file__).resolve().parent
+sys.path.insert(0, str(AQUI))
+import elenco as EL           # noqa: E402
+import elenco_ep08 as E8      # noqa: E402
+import elenco_ep09 as E9      # noqa: E402  (registra "topete" e "calvo" e as expressões novas)
+import acabamento_hd as HD    # noqa: E402
+RA = EL.RA
+_esp = E8._esp
+
+MATHEUS_PAL = {"pele": "#c98a5e", "pele_s": "#a96c44", "cabelo": "#2a1a14", "cabelo_s": "#170e0a", "cabelo_b": "#4d342a",
+               "olho": "#3a2214", "pupila": "#140a05", "boca": "#7a3a2c", "boca_interna": "#2a0e0a", "barba": "#2a1a14",
+               "camisa": "#9c3a3f", "camisa_s": "#7a2a30", "gola": "#5e1f24", "jeans": "#33425f", "jeans_s": "#232f47", "barra": "#4a5b7d",
+               "tenis": "#1f2024", "tenis_s": "#131417", "tenis_faixa": "#f2c230", "sola": "#ece8df"}
+HOMEM_PAL = {"pele": "#b8774f", "pele_s": "#985a35", "cabelo": "#16100d", "cabelo_s": "#0b0807", "cabelo_b": "#3a2b25",
+             "olho": "#2a170d", "pupila": "#100703", "boca": "#6e3427", "boca_interna": "#2a0e0a", "barba": "#16100d",
+             "camisa": "#5d7184", "camisa_s": "#475868", "gola": "#36434f", "jeans": "#a08a68", "jeans_s": "#806c4f", "barra": "#a08a68",
+             "tenis": "#6b5a48", "tenis_s": "#4e4134", "tenis_faixa": "#6b5a48", "sola": "#2a241e"}
+MULHER_PAL = {"pele": "#f0b98c", "pele_s": "#d89a6b", "cabelo": "#4a2a1c", "cabelo_s": "#2f1a11", "cabelo_b": "#7a4a34",
+              "olho": "#3a2214", "pupila": "#170c06", "boca": "#a14a45", "boca_interna": "#3a1210",
+              "camisa": "#e0b23a", "camisa_s": "#bb8f24", "gola": "#946f18", "jeans": "#41608f", "jeans_s": "#2e486f", "barra": "#5a78a8",
+              "tenis": "#f6f4f0", "tenis_s": "#d9d4ca", "tenis_faixa": "#e0b23a", "sola": "#ece8df"}
+CRIM_PAL = {"pele": "#c88a62", "pele_s": "#a46a45", "cabelo": "#121212", "cabelo_s": "#080808", "cabelo_b": "#2a2a2a",
+            "olho": "#2a170d", "pupila": "#100703", "boca": "#6e3427", "boca_interna": "#2a0e0a", "barba": "#121212",
+            "camisa": "#2b2e35", "camisa_s": "#1d1f25", "gola": "#15171b", "jeans": "#1c1d22", "jeans_s": "#121317", "barra": "#1c1d22",
+            "tenis": "#1a1a1d", "tenis_s": "#0f0f11", "tenis_faixa": "#1a1a1d", "sola": "#2a2a2e"}
+
+L_MATHEUS = dict(E8.L_JOSE)
+L_HOMEM = dict(E8.L_JOSE, ombro=0.8, cintura=0.66, barra=0.64, quadril=0.62, braco_x=0.72, perfil_frente=[0.32, 0.38, 0.29])
+L_CRIM = dict(E8.L_JOSE, ombro=0.82, cintura=0.68, barra=0.66, quadril=0.63, braco_x=0.73, perfil_frente=[0.32, 0.4, 0.29])
+
+ESPECS = {
+    "matheus": _esp("Matheus", 6.1, 1.70, MATHEUS_PAL, copy.deepcopy(L_MATHEUS), cabelo="topete", crianca=True, queixo=0.08,
+                    manga_barra=dict(E8.MB_JOSE), apetrechos=("relogio", "pulseira"),
+                    tenis_modelo=("cano_alto", "#1f2024", "#131417", "#f2c230", "#ece8df", "raio"),
+                    descricao="~17 anos, 1,70 m, topete castanho-escuro, camiseta vinho, relógio e pulseira de cordão"),
+    "homem": _esp("Homem", 6.3, 1.80, HOMEM_PAL, copy.deepcopy(L_HOMEM), cabelo="social", crianca=True, queixo=0.13,
+                  manga_barra=dict(E8.MB_JOSE), tenis_modelo=("robusto", "#6b5a48", "#4e4134", "#c9a56a", "#2a241e", "hexagono"),
+                  descricao="~38 anos, 1,80 m, cabelo curto, barba rala, camiseta cinza-azulada, calça cáqui"),
+    "mulher": _esp("Mulher", 6.1, 1.65, MULHER_PAL, copy.deepcopy(E8.L_ESPOSA), cabelo="longo", cilios=True, queixo=0.05, crianca=True,
+                   manga_barra=dict(E8.MB_JOSE), tenis_modelo=("corrida", "#f6f4f0", "#d9d4ca", "#e0b23a", "#ece8df", "seta"),
+                   descricao="~30 anos, 1,65 m, cabelo longo castanho, camiseta mostarda"),
+    "criminoso": _esp("Criminoso", 6.4, 1.82, CRIM_PAL, copy.deepcopy(L_CRIM), cabelo="calvo", crianca=True, queixo=0.14,
+                      manga_barra=dict(E8.MB_JOSE), tenis_modelo=("skate", "#1a1a1d", "#0f0f11", "#2a2a2e", "#2a2a2e", "seta"),
+                      apetrechos=("balaclava", "bone"),
+                      descricao="~35 anos, 1,82 m, roupa toda escura, boné preto e balaclava preta (só os olhos à mostra)"),
+}
+RA.ESPECS.update(ESPECS)
+for _k in ESPECS:
+    EL.NOMES.setdefault(_k, _k)
+
+# ---------------------------------------------------------------------------------------------- apetrechos
+_RELOGIO = {"aceso": 0.0}
+
+
+def relogio_aceso(k):
+    """0 = mostrador normal; 1 = aceso (azul-ciano com brilho), usado durante as visões."""
+    _RELOGIO["aceso"] = max(0.0, min(1.0, float(k)))
+
+
+def _p(cor, a=1.0, estilo=skia.Paint.kFill_Style, w=0.0, blur=0.0):
+    p = skia.Paint(AntiAlias=True, Color=skia.Color4f(*cor[:3], a) if isinstance(cor, tuple) else cor, Style=estilo, StrokeWidth=w)
+    if blur > 0:
+        p.setMaskFilter(skia.MaskFilter.MakeBlur(skia.kNormal_BlurStyle, blur))
+    return p
+
+
+def _rgb(h):
+    h = h.lstrip("#"); return tuple(int(h[i:i + 2], 16) / 255 for i in (0, 2, 4))
+
+
+def _relogio(c, larg, frente=True):
+    """Relógio no pulso (sistema do antebraço/mão: o pulso em y≈0, o antebraço para y<0). larg = largura do pulso."""
+    y = -0.13; bw = larg * 1.08; bh = 0.062
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeLTRB(-bw / 2, y - bh / 2, bw / 2, y + bh / 2), 0.02, 0.02), _p(_rgb("#17181c")))
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeLTRB(-bw / 2, y - bh / 2, bw / 2, y - bh / 2 + 0.012), 0.01, 0.01), _p(_rgb("#3a3d45"), 0.8))
+    if not frente:
+        return
+    r = larg * 0.36; k = _RELOGIO["aceso"]
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeLTRB(-r, y - r, r, y + r), r * 0.45, r * 0.45), _p(_rgb("#c9ced6")))   # caixa
+    ri = r * 0.78
+    base = _rgb("#1f4f5c"); luz = _rgb("#6ff3ff")
+    cor = tuple(base[i] * (1 - k) + luz[i] * k for i in range(3))
+    if k > 0.02:
+        c.drawCircle(0, y, r * (1.6 + 1.4 * k), _p(luz, 0.55 * k, blur=r * 0.9))
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeLTRB(-ri, y - ri, ri, y + ri), ri * 0.4, ri * 0.4), _p(cor))
+    # ponteiros + marcador (sem número nem marca)
+    c.drawLine(0, y, 0, y - ri * 0.62, _p((0.95, 0.95, 0.95), 0.9, skia.Paint.kStroke_Style, ri * 0.14))
+    c.drawLine(0, y, ri * 0.45, y + ri * 0.12, _p((0.95, 0.95, 0.95), 0.9, skia.Paint.kStroke_Style, ri * 0.14))
+    c.drawCircle(-ri * 0.55, y - ri * 0.55, ri * 0.1, _p(_rgb("#f2c230")))
+    c.drawCircle(-ri * 0.3, y - ri * 0.35, ri * 0.22, _p((1, 1, 1), 0.35))                                                  # reflexo
+
+
+def _pulseira(c, larg):
+    y = -0.12; bw = larg * 1.06
+    for i, dy in enumerate((-0.012, 0.0, 0.012)):
+        c.drawLine(-bw / 2, y + dy, bw / 2, y + dy + 0.004, _p(_rgb("#c0392b") if i != 1 else _rgb("#e0574a"), 1.0, skia.Paint.kStroke_Style, 0.014))
+    c.drawCircle(bw * 0.18, y + 0.02, 0.016, _p(_rgb("#f2c230")))       # continha
+
+
+def _instalar_apetrechos(P):
+    H = P.H
+    if getattr(H, "_apetrechos", False):
+        return
+    H._apetrechos = True
+    ap = P.esp.get("apetrechos", ())
+    estado = {"vista": "frente"}
+    _esq = H.esqueleto
+
+    def esqueleto(pose, vista):
+        estado["vista"] = vista
+        return _esq(pose, vista)
+    H.esqueleto = esqueleto
+    larg = P.esp["larguras_H"]["antebraco"][1]
+    _mao = H.desenhar_mao
+
+    def desenhar_mao(c, dedos, mv, espelho, ll, objeto=None):
+        vista = estado["vista"]
+        lado = "e" if espelho == (vista != "costas") else "d"
+        _mao(c, dedos, mv, espelho, ll, objeto)
+        if lado == "e" and "relogio" in ap:
+            _relogio(c, larg, frente=vista != "costas")
+        elif lado == "d" and "pulseira" in ap:
+            _pulseira(c, larg)
+    H.desenhar_mao = desenhar_mao
+
+
+# ---------------------------------------------------------------------------------------------- boné e balaclava
+_SHV = {"frente": 0.0, "tres_quartos": 0.12, "perfil": 0.26, "costas": 0.0}
+_PRETO = _rgb("#18191d"); _PRETO_S = _rgb("#0c0c0f"); _PRETO_L = _rgb("#34363d")
+_BONE = _rgb("#141518"); _BONE_S = _rgb("#08080a"); _BONE_L = _rgb("#3b3e46")
+
+
+def _ov(cx, cy, rx, ry):
+    p = skia.Path(); p.addOval(skia.Rect.MakeLTRB(cx - rx, cy - ry, cx + rx, cy + ry)); return p
+
+
+def _rr(x0, y0, x1, y1, r):
+    p = skia.Path(); p.addRRect(skia.RRect.MakeRectXY(skia.Rect.MakeLTRB(x0, y0, x1, y1), r, r)); return p
+
+
+def _un(a, b):
+    return skia.Op(a, b, skia.PathOp.kUnion_PathOp) or a
+
+
+def _dif(a, b):
+    return skia.Op(a, b, skia.PathOp.kDifference_PathOp) or a
+
+
+def _inter(a, b):
+    return skia.Op(a, b, skia.PathOp.kIntersect_PathOp) or a
+
+
+def _sombreia(c, forma, base, sombra, luz, lado_luz, blur=0.05):
+    """Preenche com o lado da sombra em degradê e um brilho suave (malha/tecido escuro)."""
+    c.drawPath(forma, _p(base))
+    c.save(); c.clipPath(forma, doAntiAlias=True)
+    b = forma.getBounds()
+    lado = skia.Path(forma); lado.offset(-lado_luz * b.width() * 0.32, -0.02)
+    cr = _dif(forma, lado); cr.offset(-lado_luz * 0.03, 0)
+    c.drawPath(cr, _p(sombra, 0.95, blur=blur))
+    c.drawOval(skia.Rect.MakeXYWH(b.centerX() - lado_luz * b.width() * 0.22 - 0.14, b.top() + 0.06, 0.28, 0.2), _p(luz, 0.35, blur=0.06))
+    c.restore()
+
+
+def _balaclava(c, vista, hy, rw, pw, pb, lado_luz):
+    """Gorro-máscara de malha preta: cobre cabeça, orelhas e pescoço; abertura só nos olhos."""
+    sh = _SHV[vista]
+    if vista == "perfil":
+        cab = _un(_ov(0, hy, rw * 1.07, 0.52), _ov(rw * 0.22, hy + 0.15, rw * 0.86, 0.38))
+        cab = _un(cab, _ov(rw * 1.0, hy + 0.13, 0.055, 0.05))
+    else:
+        cab = _un(_ov(0, hy, rw * 1.07, 0.52), _ov(sh * 0.25, hy + 0.14, rw * (1.0 - sh * 0.4), 0.39))
+    # orelhas cobertas pela malha (volume arredondado no lugar da orelha)
+    if vista in ("frente", "costas"):
+        for xo in (-rw * 0.97, rw * 0.97):
+            cab = _un(cab, _ov(xo, hy + 0.08, 0.1, 0.12))
+    elif vista == "tres_quartos":
+        cab = _un(cab, _ov(-rw * 0.93, hy + 0.08, 0.1, 0.12))
+    elif vista == "perfil":
+        pass                                            # a orelha do perfil fica dentro do crânio
+    larg_p = pw * 1.25
+    forma = _un(cab, _rr(-larg_p, hy + 0.2, larg_p, pb + 0.02, 0.05))
+    oy = hy + 0.035                                   # linha dos olhos (estilo_ref)
+    if vista == "frente":
+        abertura = _rr(-0.29, oy - 0.13, 0.29, oy + 0.075, 0.085)
+    elif vista == "tres_quartos":
+        abertura = _rr(-0.15 + sh * 1.1 - 0.13, oy - 0.13, 0.16 + sh * 0.9 + 0.11, oy + 0.075, 0.08)
+    elif vista == "perfil":
+        abertura = _rr(rw * 0.6 - 0.11, oy - 0.12, rw * 1.3, oy + 0.07, 0.07)
+    else:
+        abertura = skia.Path()
+    abertura = _inter(abertura, cab) if not abertura.isEmpty() else abertura
+    malha = _dif(forma, abertura) if not abertura.isEmpty() else forma
+    _sombreia(c, malha, _PRETO, _PRETO_S, _PRETO_L, lado_luz)
+    c.save(); c.clipPath(malha, doAntiAlias=True)
+    b = malha.getBounds()
+    x = b.left()
+    while x < b.right():                              # malha canelada: nervuras finas verticais
+        c.drawLine(x, b.top(), x + 0.01, b.bottom(), _p(_PRETO_L, 0.18, skia.Paint.kStroke_Style, 0.008))
+        x += 0.045
+    gola = _rr(-larg_p, pb - 0.09, larg_p, pb + 0.02, 0.03)  # punho canelado no pescoço
+    c.drawPath(gola, _p(_PRETO_S, 0.6))
+    c.restore()
+    if not abertura.isEmpty():                        # borda dobrada da abertura (espessura da malha)
+        c.drawPath(abertura, _p(_PRETO_L, 0.9, skia.Paint.kStroke_Style, 0.022))
+        c.save(); c.clipPath(abertura, doAntiAlias=True)
+        sb = skia.Path(abertura); sb.offset(0, 0.03)
+        c.drawPath(_dif(abertura, sb), _p((0.0, 0.0, 0.0), 0.35, blur=0.015))   # sombra da malha sobre a pele
+        c.restore()
+    c.drawPath(malha, _p(_rgb("#050507"), 0.55, skia.Paint.kStroke_Style, 0.012))
+
+
+def _bone(c, vista, hy, rw, lado_luz):
+    """Boné liso preto, sem logotipo: copa com gomos e botão, aba curva na frente; atrás, a regulagem."""
+    sh = _SHV[vista]
+    top = hy - 0.53; yb = hy - 0.15
+    cx = {"frente": 0.0, "tres_quartos": sh * 0.3, "perfil": -0.03, "costas": 0.0}[vista]
+    lc = rw * 1.1
+    copa = skia.Path()
+    copa.moveTo(cx - lc, yb + 0.02)
+    copa.cubicTo(cx - lc * 1.04, top - 0.05, cx + lc * 1.04, top - 0.05, cx + lc, yb + 0.02)
+    copa.quadTo(cx, yb - 0.03, cx - lc, yb + 0.02); copa.close()
+    if vista == "costas":                             # abertura da regulagem mostrando a balaclava
+        reg = _rr(cx - 0.13, yb - 0.13, cx + 0.13, yb + 0.05, 0.1)
+        copa_v = _dif(copa, reg)
+    else:
+        copa_v = copa
+    _sombreia(c, copa_v, _BONE, _BONE_S, _BONE_L, lado_luz, 0.04)
+    c.save(); c.clipPath(copa_v, doAntiAlias=True)
+    pesp = _p(_BONE_L, 0.55, skia.Paint.kStroke_Style, 0.009)
+    for k in (-0.55, 0.0, 0.55):                      # costuras dos gomos
+        p = skia.Path(); p.moveTo(cx, top + 0.01); p.quadTo(cx + k * lc * 0.6, (top + yb) / 2, cx + k * lc * 0.95, yb)
+        c.drawPath(p, pesp)
+    c.drawLine(cx - lc, yb - 0.02, cx + lc, yb - 0.02, _p(_BONE_S, 0.8, skia.Paint.kStroke_Style, 0.03))   # carneira
+    c.restore()
+    c.drawCircle(cx, top + 0.02, 0.028, _p(_BONE_L))  # botão
+    if vista == "costas":
+        c.drawLine(cx - 0.12, yb - 0.005, cx + 0.12, yb - 0.005, _p(_BONE_S, 1.0, skia.Paint.kStroke_Style, 0.03))
+        c.drawRect(skia.Rect.MakeLTRB(cx + 0.02, yb - 0.025, cx + 0.07, yb + 0.015), _p(_rgb("#6b6e75")))   # fivela
+        return
+    aba = skia.Path()
+    if vista == "perfil":
+        aba.moveTo(rw * 0.55, yb - 0.01); aba.quadTo(rw * 1.25, yb - 0.03, rw * 1.55, yb + 0.04)
+        aba.quadTo(rw * 1.25, yb + 0.07, rw * 0.55, yb + 0.04); aba.close()
+    else:
+        ax = cx + (sh * 1.6 if vista == "tres_quartos" else 0.0)
+        la = rw * (0.95 if vista == "frente" else 0.85)
+        aba.moveTo(ax - la, yb); aba.quadTo(ax, yb - 0.04, ax + la, yb)
+        aba.cubicTo(ax + la * 0.95, yb + 0.12, ax - la * 0.95, yb + 0.12, ax - la, yb); aba.close()
+    c.drawPath(aba, _p(_rgb("#1b1c20")))
+    c.save(); c.clipPath(aba, doAntiAlias=True)
+    bb = aba.getBounds()
+    c.drawRect(skia.Rect.MakeLTRB(bb.left(), bb.top(), bb.right(), bb.top() + 0.03), _p(_BONE_L, 0.5, blur=0.01))   # brilho da borda
+    c.drawRect(skia.Rect.MakeLTRB(bb.left(), bb.bottom() - 0.04, bb.right(), bb.bottom()), _p(_BONE_S, 0.9, blur=0.015))
+    c.restore()
+    p = skia.Path(aba); c.drawPath(p, _p(_rgb("#050507"), 0.6, skia.Paint.kStroke_Style, 0.01))
+    # sombra da aba sobre a abertura dos olhos
+    if vista != "costas":
+        c.save()
+        c.drawOval(skia.Rect.MakeLTRB(bb.left() + 0.03, yb + 0.05, bb.right() - 0.03, yb + 0.14), _p((0, 0, 0), 0.28, blur=0.03))
+        c.restore()
+
+
+def _instalar_cabeca(P):
+    ap = P.esp.get("apetrechos", ())
+    if not ({"balaclava", "bone"} & set(ap)):
+        return
+    H = P.H; _cab = H.desenhar_cabeca
+    L = P.esp["larguras_H"]; pw = L.get("pescoco_largura", 0.12); pb = L.get("pescoco_baixo", 0.18)
+
+    def desenhar_cabeca(c, vista, e, ll):
+        _cab(c, vista, e, ll)
+        hy = -0.58; rw = H.PROP["largura_cabeca"] / 2
+        if "balaclava" in ap:
+            _balaclava(c, vista, hy, rw, pw, pb, ll)
+        if "bone" in ap:
+            _bone(c, vista, hy, rw, ll)
+    H.desenhar_cabeca = desenhar_cabeca
+
+
+_CACHE = {}
+
+
+def carregar(nome, hd=True):
+    if nome in _CACHE:
+        return _CACHE[nome]
+    P = EL.carregar(nome)
+    E9._expressoes(P)
+    if hd:
+        HD.instalar(P)
+    _instalar_apetrechos(P)
+    _instalar_cabeca(P)
+    _CACHE[nome] = P
+    return P
+
+
+if __name__ == "__main__":
+    for n in ESPECS:
+        P = carregar(n); print(n, P.nome, P.altura_H, P.altura_m)

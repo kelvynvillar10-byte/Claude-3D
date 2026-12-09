@@ -86,6 +86,16 @@ Responda em português do Brasil. O usuário é o diretor do estúdio. Ele aprov
     - corrida ×1,25 e escalada `h` 0,34/0,46 reprovam no tremor (usar ×1,0 e `h` 0,52);
     - a placa MUR_base não mostra multidão;
     - janela branca chapada: `ceu_janela` troca por céu com nuvens.
+- **Minissérie "E se Matheus pudesse ver o futuro de qualquer pessoa?" (4 episódios), EP1 (09/12/2026): PLANEJAMENTO entregue, aguardando aprovação; nada renderizado** (regra do diretor: apresentar o planejamento antes de renderizar).
+  - Narração do diretor (ElevenLabs) tratada em `narracao/edicoes/ms_futuro_ep01_narracao/` (112,13 s, QA 14/14); roteiro exato em `producoes/ms_futuro_ep01/narracao_texto.txt` (seguir sem resumir, remover nem inventar acontecimentos).
+  - Planejamento: `producoes/ms_futuro_ep01/planejamento/PLANEJAMENTO.md` (70 planos, ~113,6 s, visão do futuro com toque → relógio aceso → mergulho no olho → moldura oval).
+  - Elenco PROPOSTA em `personagens/elenco_v2/elenco_ms_futuro.py`:
+    - Matheus com relógio que acende nas visões e pulseira de cordão;
+    - o homem;
+    - a mulher;
+    - o criminoso de boné preto e balaclava preta (pedido do diretor), cujo rosto nunca aparece.
+    - Folhas em `planejamento/elenco_*.jpg`.
+  - Continuidade com os EPs 2–4: nada da visão 1, do homem caído nem da notícia da mulher é resolvido.
 - **EP03 (Brasil em 5 países): CANCELADO pelo diretor em 02/12/2026** (narração tratada, dados do IBGE, kit `cenografia/componentes/regioes_ep03.py`, 5 placas e o mapa 2.5D ficam no repositório para reaproveitar).
 - **EP04 (02/12/2026): "E se o Julius fosse presidente do Brasil?"** — narração do diretor recebida (`producoes/ep04_presidente_economico/`). Personagem **Julius** (decisão do diretor: esse nome, careca, negro, alto e forte, sem barba e sem óculos) em `personagens/adultos/` (chave `presidente`, terno com patch "Modo Curioso"). O nome vem de personagem de terceiros por decisão do diretor; o desenho é do canal, sem copiar a arte da série nem o rosto de ator. **EP04 PRODUZIDO** (02/12/2026): `producoes/ep04_presidente_economico/export/MC_ep04_presidente_economico_v1.mp4` (139,9 s, QA 15/16; única falha: duração acima de 120 s porque a narração tem 136,6 s), README com limitações, **aguardando avaliação do diretor**. Novidades reutilizáveis: `corte()` (corte de câmera dentro da cena), vida de atuação em `ator()` com trava de cotovelo, ministros sentados em camada por cima, kit `cenografia/componentes/governo_ep04.py`.
 - **EP05 (02/12/2026): "E se Heitor, Jubileu e Davi acordassem com superpoderes?" (Parte 1)** — roteiro e narração do diretor (`narracao/edicoes/ep05_narracao/`, 13/13). Pedidos do diretor: cabeça sem balanço contínuo (dinâmico com ações com intenção, tabela `MOV`), nenhum erro de camada, boas expressões, **braços e pernas mais fortes** (elenco novo, PROPOSTA, em `personagens/criancas/`: Heitor forte (cópia do v2.2, só membros), Jubileu (terra), Davi (voo), vilão de armadura com patch "Modo Curioso"). Efeitos 2D próprios dos poderes em `producoes/ep05_superpoderes/codigo/graficos_ep05.py`. **EP05 PRODUZIDO**: `producoes/ep05_superpoderes/export/MC_ep05_superpoderes_v1.mp4` (131,5 s; única falha do QA: duração acima de 120 s, narração de 129,2 s), README com limitações, **aguardando avaliação do diretor** (inclusive a aparência do Jubileu, do Davi e do vilão).
