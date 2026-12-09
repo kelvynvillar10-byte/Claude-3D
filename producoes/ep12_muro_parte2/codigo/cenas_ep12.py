@@ -676,16 +676,24 @@ def L21(tl, d):   # "a mansão,": a fachada de mármore
     return dict(placa="MAN_fachada", cam=cam(Pc, (-5.0, 0.0, 4.5), tl, d, 1.0, 1.15, curva=suave), hora="ceu")
 
 
+def ceu_escada(cv, X):
+    """Céu da escada de ouro (placa ESC_lado): gradiente por cima do céu estourado, horizonte no mar de nuvens lá longe."""
+    _, yh = X.tela((-3.0, 400.0, 0.0))
+    GX.ceu_gradiente(cv, OW, max(OH * 0.2, min(OH * 0.6, yh)), 0.85)
+
+
 def L22(tl, d):   # "a escada dourada e todo aquele luxo": a escada de ouro subindo
     Pc = placa("ESC_lado")
-    est = dict(placa="ESC_lado", cam=cam(Pc, (-3.0, 44.0, TZ + 9.5), tl, d, 1.0, 1.15, curva=suave), hora="tarde")
+    est = dict(placa="ESC_lado", cam=cam(Pc, (-3.0, 44.0, TZ + 9.5), tl, d, 1.0, 1.15, curva=suave), hora="ceu", exp_extra=-0.9)
+    fx(est, ceu_escada)
     return fx(est, lambda cv, X: G10.brilhos_ouro(cv, *X.tela((-3.0, 46.0, TZ + 10.0)), 220, tl, 1.0))
 
 
 def L23(tl, d):   # "eram sustentados pelo trabalho e pelo dinheiro": moedas sobem pela escada
     Pc = placa("ESC_lado")
-    est = dict(placa="ESC_lado", cam=cam(Pc, (-3.0, 46.0, TZ + 11.0), tl, d, 1.2, 1.4, curva=suave), hora="tarde")
-    return fx(est, lambda cv, X: GX.moedas_subindo(cv, X.tela((-3.0, 30.0, TZ + 2.0)), X.tela((-3.0, 62.0, TZ + 30.0)), tl, k_(tl, 0.0, 0.4), n=34, r=22))
+    est = dict(placa="ESC_lado", cam=cam(Pc, (-3.0, 46.0, TZ + 11.0), tl, d, 1.2, 1.4, curva=suave), hora="ceu", exp_extra=-0.9)
+    fx(est, ceu_escada)
+    return fx(est, lambda cv, X: GX.moedas_subindo(cv, (-0.05 * OW, 0.66 * OH), (1.05 * OW, 0.1 * OH), tl, k_(tl, 0.0, 0.4), n=34, r=26))   # ao longo da escada na tela
 
 
 def L24(tl, d):   # "que ele tirava dos próprios moradores.": moradores trabalhando; as moedas saem deles e sobem
@@ -734,7 +742,8 @@ def N27(tl, d):   # "Desceu aquela escadaria dourada o mais rápido que consegui
         return st
     st = com_rastro(du(tl), du, tl)
     alvo = lambda s: V((ESC["x"], y0 - vel_ * s * INC[1], z_escada(y0 - vel_ * s * INC[1]) + 1.0))
-    est = dict(placa="ESC_lado", cam=cam(Pc, alvo, tl, d, 1.5, 1.6, atraso=0.2), atores=[st], hora="tarde")
+    est = dict(placa="ESC_lado", cam=cam(Pc, alvo, tl, d, 1.75, 1.9, atraso=0.2), atores=[st], hora="ceu", exp_extra=-0.9)
+    fx(est, ceu_escada)
     return fx(est, lambda cv, X: GF.linhas_velocidade(cv, tl, OW, OH, 0.6))
 
 
@@ -1030,7 +1039,7 @@ def V50(tl, d):   # "que aquela cidade já tinha conhecido.": o jornal do bairro
 def W51(tl, d):   # "Porque, no fim das contas, o muro mais difícil de derrubar nunca foi feito de tijolos...": o entulho, a câmera passa rente
     Pc = placa("UNI_rua")
     du = tr(DU, Pc, (1.2, MY - 1.8, 0.0), "tres_quartos", -1, "pensativo")
-    return dict(placa="UNI_rua", cam=cam(Pc, lambda s: V((0.4 - 0.25 * s, MY, 0.9)), tl, d, 1.25, 1.5, curva=suave), atores=[ator(du, tl)], hora="crep")
+    return dict(placa="UNI_rua", cam=cam(Pc, lambda s: V((1.0 - 0.15 * s, MY - 1.8, 1.2)), tl, d, 2.1, 2.45, curva=suave), atores=[ator(du, tl)], hora="crep")
 
 
 def W52(tl, d):   # "Foi feito de mentiras que fizeram as pessoas acreditarem que eram inimigas.": os tijolos de MENTIRA caem
