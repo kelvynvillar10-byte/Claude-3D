@@ -269,11 +269,65 @@ def video_D(de=0, ate=None, suf=""):
         f.stdin.close(); f.wait()
     print("video ok")
 
+
+# ---------------------------------------------------------------- LENTE CINEMATOGRÁFICA (PROPOSTA 09/12/2026)
+# Pedido do diretor: "quando tem uma certa aproximação dos personagens, o desfoque do fundo, profissional e bem cinematográfico".
+# Troca o foco do v22 (borrão gaussiano de força fixa, igual no geral e no close) pela lente de cenografia/nucleo/lente_cine.py:
+# o desfoque do fundo cresce com o tamanho do personagem na tela (zoom), em disco de bokeh, em luz linear, sem halo.
+sys.path.insert(0, str(RAIZ / "cenografia/nucleo"))
+import lente_cine as LC                            # noqa: E402
+_FOCO_V22 = C.V22.foco
+_LENTE = {"zoom": 1.0, "ligada": False, "forca": 1.0}
+
+
+def _foco_lente(img, z, al, fm, forca=16.0, maximo=14.0):
+    if not _LENTE["ligada"]:
+        return _FOCO_V22(img, z, al, fm, forca=forca, maximo=maximo)
+    Pc = C.placa("MUR_calcada")
+    return LC.aplicar(img, z, al, fm, LC.px_por_m_placa(Pc.f, _LENTE["zoom"], fm), forca=_LENTE["forca"])
+
+
+C.V22.foco = _foco_lente
+
+
+def quadro_L(tl, n=0, borrao=False):
+    _LENTE.update(ligada=True, zoom=zoom_D(tl))
+    try:
+        return quadro_D(tl, n, borrao)
+    finally:
+        _LENTE["ligada"] = False
+
+
+def quadros_L(ts=(0.6, 2.55, 4.6, 6.3, 7.4)):
+    for t in ts:
+        n = int(t * FPS); a = quadro_D(t, n); b = quadro_L(t, n)
+        cv2.imwrite(str(SAIDA / f"lente_antes_x_depois_{t:.2f}s.jpg"), cv2.cvtColor(np.hstack([rot(a, "atual"), rot(b, "lente nova")]), cv2.COLOR_RGB2BGR),
+                    [cv2.IMWRITE_JPEG_QUALITY, 93])
+        cv2.imwrite(str(SAIDA / f"L_{t:.2f}s.png"), cv2.cvtColor(b, cv2.COLOR_RGB2BGR))
+        cv2.imwrite(str(SAIDA / f"Lantes_{t:.2f}s.png"), cv2.cvtColor(a, cv2.COLOR_RGB2BGR))
+        print("quadro L", t, "zoom", round(zoom_D(t), 2), flush=True)
+
+
+def video_L(de=0, ate=None, suf=""):
+    ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", "1080x1920", "-r", str(FPS), "-i", "pipe:0",
+                           "-c:v", "libx264", "-crf", "14", "-preset", "slow", "-tune", "animation", "-pix_fmt", "yuv420p",
+                           str(SAIDA / f"prova_hd_lente_tela_cheia{suf}.mp4")], stdin=subprocess.PIPE)
+    for n in range(de, ate if ate is not None else int(DUR * FPS)):
+        ff.stdin.write(np.ascontiguousarray(quadro_L(n / FPS, n, borrao=True)).tobytes())
+        if n % 30 == 0:
+            print("video L", n, flush=True)
+    ff.stdin.close(); ff.wait()
+    print("video L ok")
+
 if __name__ == "__main__":
     if "--quadros" in sys.argv:
         quadros()
     if "--quadros-d" in sys.argv:
         quadros_D()
+    if "--quadros-l" in sys.argv:
+        quadros_L()
+    if "--video-l" in sys.argv:
+        a = sys.argv; video_L(int(a[a.index("--de") + 1]), int(a[a.index("--ate") + 1]), a[a.index("--suf") + 1])
     if "--video-d" in sys.argv:
         a = sys.argv; video_D(int(a[a.index("--de") + 1]), int(a[a.index("--ate") + 1]), a[a.index("--suf") + 1])
     if "--video" in sys.argv:

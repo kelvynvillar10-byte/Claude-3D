@@ -157,6 +157,56 @@ Arquivos em `saida/`:
 
 Uso: `.venv/bin/python producoes/prova_hd/prova_roupa.py`.
 
+## Lente cinematográfica (09/12/2026): fundo desfocado quando a câmera se aproxima
+Pedido do diretor: "fazer exatamente como os vídeos de referência quando tem uma certa aproximação dos personagens o desfoque do fundo, quero algo profissional e bem cinematográfico". PROPOSTA, aguardando aprovação.
+
+**Medido nas referências.** Só recortes de fundo, sem personagem, cartão ou legenda. Desfoque em px de gaussiano equivalente, numa tela de 1080 de largura. Régua: razão de energia de gradiente, calibrada com um fundo nosso nítido borrado em valores conhecidos.
+
+| quadro | desfoque do fundo |
+|---|---|
+| v24 close 1,0 s / 35,3 s / 51,0 s | 4,9 / 5,4 / 5,3 px |
+| v22 close 0,6 s | 5,5 px |
+| v22 plano médio/geral 86,5 s | 1,4 px |
+| v24, mediana por escala (faixa do alto, sem planos com cartão) | geral 0,8 · médio 1,4 · americano 1,8 · close 1,7 (p75 3,3) |
+
+- Conclusão: o fundo borra muito no close e quase nada no plano geral. Até uma parede logo atrás do personagem borra no close (v24 51,0 s).
+- O que mede menos que o visto: na v24 a faixa do alto de muitos closes tem cabelo ou cartão nítido, o que puxa a mediana por escala para baixo. Os recortes escolhidos à mão são o número confiável.
+
+**O que a lente faz** (`cenografia/nucleo/lente_cine.py`, módulo novo; o foco do EP12 não foi alterado):
+1. **Desfoque proporcional à aproximação.** O raio do desfoque cresce com o quadrado do tamanho do personagem na tela, como uma lente mais longa no close. A conta é raio = 24 px × (px por metro no foco ÷ 1650)² × |1 − foco/distância|.
+   - Plano geral: fundo praticamente nítido.
+   - Close: o fundo borra como na referência.
+   - O chão junto aos pés fica na distância do foco e continua nítido.
+2. **Bokeh de disco**, não gaussiano, feito em luz linear.
+   - A luz forte pesa mais na média: janela e luz viram mancha redonda, sem desbotar a cor.
+   - Na 1ª tentativa a janela ficou branca; isso foi corrigido.
+3. **Sem halo.** O fundo é borrado só com pixels de fundo, então a cor do personagem não vaza. A borda do cabelo foi conferida em 100 %.
+4. **Rampa contínua.** O raio vem do zoom de cada quadro, então a aproximação suave da câmera abre o desfoque suavemente.
+5. **Primeiro plano** (mais perto que o foco) espalha por cima da cena, para planos por cima do ombro. A cena de prova não tem primeiro plano, então isso só foi testado em imagem sintética.
+
+**Medido na prova**, mesma régua, no fundo de tijolo sem a marca d'água:
+
+| tempo | zoom | atual | lente |
+|---|---|---|---|
+| 0,6 s | 1,5 | 0,4 | 0,0 |
+| 2,55 s | 3,3 | 3,2 | 4,3 |
+| 4,6 s | 4,1 | 4,3 | 5,9 |
+| 6,3 s | 2,6 | 3,4 | 3,4 |
+| 7,4 s | 4,0 | 4,2 | 5,7 |
+
+- A referência fica em 4,9–5,5 nos closes, já com a compressão do TikTok.
+- A 1ª calibração (R_REF 30) deu 6,2 no close; por isso ficou 24.
+- O "atual" já tem um amaciamento do zoom digital da placa, mas ele não é desfoque de lente: no atual o tijolo ainda se lê no close.
+
+Arquivos em `saida/`:
+- `lente_antes_x_depois_*.jpg`: atual × lente nova, por quadro;
+- `prova_hd_lente_tela_cheia.mp4`: a cena com a lente;
+- `prova_hd_F_x_lente.mp4`: lado a lado, atual × lente.
+
+Ligar numa produção nova: no `render_cena`, no lugar de `V22.foco(...)`, use `LC.aplicar(img, z, al, fm, LC.px_por_m_placa(Pc.f, camr["zoom"], fm))`.
+
+Uso na prova: `prova_hd.py --quadros-l` e `prova_hd.py --video-l --de N --ate M --suf _a`.
+
 ## Limitações e o que não foi feito
 - Acessórios (colar, fone, pulseira, chaveiro) existem na referência, mas são do figurino daquele criador: não copiei. Se o diretor quiser acessórios próprios para os nossos personagens, é uma decisão de figurino à parte.
 - A sombra projetada supõe o ator em pé no chão. Para sentado, deitado ou voando, ela precisa ser desligada ou adaptada na integração.
