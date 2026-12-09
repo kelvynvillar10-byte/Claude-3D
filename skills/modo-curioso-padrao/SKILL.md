@@ -290,9 +290,13 @@ personagens, @ do criador, história e painéis com nomes são de outro criador 
 - **Peso**: agachar, inclinar e tremer ao levantar; carga como contrapeso; preparação antes do susto, passa do ponto e acomoda.
 - Câmera chegando em quase todo plano; mergulho rápido só no susto/impacto; planos de emoção de 2–4 s.
 - Raio-X/rótulo no corpo quando a narração explica algo físico; POV e por cima do ombro nas conversas.
-- **Situação (09/12/2026):** rosto v24 (`personagens/elenco_v2/rosto_v24.py`) e a demonstração de atuação A × B
-  (`producoes/prova_atuacao_v24/`) são PROPOSTA; só viram padrão depois da aprovação do diretor. A regra "olho branco ARREGALADO só em
-  susto" continua valendo: o olho v24 normal é pequeno, o arregalado continua só no susto.
+- **Situação (09/12/2026): APROVADO pelo diretor** (atuação v24 "Aprovo"; acabamento HD com as variantes D e E "Assim está bom"). Padrão dos
+  próximos episódios: rosto v24 com olho chamativo (`rosto_v24.ativar(True, chamativo=True)`), boca na fala, lágrima, "> <";
+  acabamento HD (`personagens/elenco_v2/acabamento_hd.py`: malha, sarja, pespontos, gola canelada, cabelo em mechas/cachos, sombra da
+  silhueta que segue o gesto, manga até 70 % do braço com sombra, dobras e manchas leves, tênis detalhado; `final_hd` e desfoque de
+  movimento vetorial); câmera que APROXIMA por ênfase sem corte (revelação ~×3,6, emoção ~×4,6, decisão ~×4,0; abre para o corpo na ação),
+  sem flutuação nem sacudida, e nenhum tremor no rosto ou no corpo. Prova de referência: `producoes/prova_hd/`. O olho ARREGALADO continua
+  só no susto.
 
 ## 15. Decupagem reversa das três referências (09/12/2026): MONTAGEM plano a plano
 
@@ -320,7 +324,7 @@ O que fazer (montagem, câmera e gráficos; não mexe em personagem nem em rig):
 - **Insert de mão em POV** para objeto com informação, com fundo desfocado.
 - **Plano final de respiro** de 2,5–4,8 s com o gancho da próxima parte.
 
-O rosto das três (olho com branco em quase todo close, lágrima, "> <", rubor) depende da decisão do diretor sobre a demonstração `producoes/prova_atuacao_v24/`. Até lá vale "olho branco arregalado só em susto".
+O rosto das três (olho com branco em quase todo close, lágrima, "> <", rubor) foi aprovado em 09/12/2026 (rosto v24 + olho chamativo). O olho ARREGALADO continua só no susto.
 
 ## 11. Checklist antes de entregar
 1. Gancho dentro do 1º segundo, quebrado em 3–5 legendas.

@@ -91,6 +91,8 @@ Uso: `.venv/bin/python producoes/prova_hd/prova_hd.py --quadros-d` ou `--video-d
 
 Limitação: no close ×4–4,6 o fundo é a placa ampliada e fica desfocado. Funciona como profundidade de campo, mas não é uma câmera nova do Blender. Num episódio, closes assim podem pedir a placa renderizada mais perto.
 
+**Situação: APROVADO pelo diretor em 09/12/2026 ("Assim está bom"): acabamento HD com as variantes D e E (manga de 70 %) é o padrão dos próximos episódios. O EP12 não ganha v2.**
+
 ## Variante E (09/12/2026): manga comprida com sombra, dobras e manchas; tênis detalhado
 
 Pedido do diretor: "mangas da camiseta mais compridas com as sombras, dobras e algumas manchas; em futuros personagens pode fazer com acessórios também, tênis". PROPOSTA. É a D com estas mudanças no `acabamento_hd.py` (só com `HD.ativar(True)`; desligado, o personagem volta ao desenho aprovado):
