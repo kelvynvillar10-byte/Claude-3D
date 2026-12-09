@@ -751,13 +751,52 @@ def N28(tl, d):   # "atravessou o caminho entre as nuvens": correndo sobre as nu
     return fx(est, f)
 
 
+def _escalada_cena(est, E, st, x0, z0, tl, desde, pelo_menos=-99):
+    """(copiado do EP10 v2) Furos (os que ficaram para trás e os novos), lascas e tremida a cada cravada; st = estado do ator na parede."""
+    P = E.P; u = E.u; v = E.v; dr = st["direcao"]; y_at = float(st["pos"][1])
+    c = S[est["placa"]]["receita"]["camera"]; f_ = V(c["alvo"], float) - V(c["pos"], float)
+    dir_ = V((f_[1], -f_[0], 0.0)); dir_ = dir_ / np.linalg.norm(dir_)      # direita da câmera no chão (o boneco é desenhado de frente para ela)
+
+    def ponto(j, lado):
+        """Onde a ponta da cenoura entrou (no plano do personagem: coincide com a ponta desenhada; a câmera da placa é fixa)."""
+        tj = E.t0 + j * E.h; zf = z0 + E.dz_bruto(tj); p = E.pose(tj)
+        hx, hy = P.G.encaixe_mundo(p, v, lado); hx *= dr
+        if v == "perfil":
+            ang, comp = 62 * dr, 0.56
+        else:
+            ang, comp = 8 * (1 if hx > 0 else -1), 0.5
+        tx = hx + math.sin(math.radians(ang)) * 0.68 * comp; ty = hy - math.cos(math.radians(ang)) * 0.68 * comp
+        return V((x0, y_at, zf)) + dir_ * (tx * u) + V((0.0, 0.0, -ty * u))
+    evs = [(j, E.t0 + j * E.h, E.lado(j)) for j in range(min(desde, pelo_menos), E._kf(tl)[0] + 1)]
+    evs = [e for e in evs if z0 + E.dz_bruto(e[1]) >= z0 - 6.0 and (z0 + E.dz_bruto(e[1]) + E.R * u) > 0.6]
+
+    def furos(cv, X):
+        for j, tj, l in evs:
+            x, y = X.tela(ponto(j, l)); _, y2 = X.tela(ponto(j, l) + V((0, 0, 0.1)))
+            r = max(1.5, abs(y - y2) * 0.45)
+            G10.furo(cv, x, y, r, achata=0.45 if v == "perfil" else 0.9, semente=j + 50, k=1.0)
+    obj(est, furos)
+
+    def poeira(cv, X):
+        for j, tj, l in evs:
+            if 0.0 <= tl - tj <= 0.5:
+                x, y = X.tela(ponto(j, l)); _, y2 = X.tela(ponto(j, l) + V((0, 0, 1.0)))
+                G10.lascas(cv, x, y, abs(y - y2), tl - tj, semente=j + 7, dirx=-0.8 if v == "perfil" else (-1 if l == "e" else 1) * 0.5)
+    fx(est, poeira)
+    ult = [tj for j, tj, l in evs if j >= desde and tj <= tl]
+    if ult and tl - ult[-1] <= 0.11:
+        est["tremida"] = (ult[-1], ult[-1] + 0.11); est["tremida_forca"] = 0.22
+    est["cravadas"] = [round(tj, 3) for j, tj, l in evs if j >= desde]
+    return est
+
+
 def N29(tl, d):   # "e escalou novamente o muro usando suas duas cenouras.": a escalada rápida, de lado
     Pc = placa("MUR_esc_lado"); x0, z0 = -3.2, 5.0
     E = Escalada(DU, "perfil", t0=0.1, h=0.34, passo=0.16)
     trj = tr(DU, Pc, (x0, MY - 0.33, z0), "perfil", 1, "determinado")
     st = ator(trj, tl, item=("cenouras", 1.0)); st["pose"] = E.pose(tl); st["sem_sombra"] = True
     st["pos"] = V((x0, MY - 0.33, z0 + E.dz(tl)))
-    est = dict(placa="MUR_esc_lado", cam=cam(Pc, lambda s_: V((x0, MY - 0.3, z0 + 1.55 + E.dz(s_))), tl, d, 1.15, 1.25, atraso=0.1),
+    est = dict(placa="MUR_esc_lado", cam=cam(Pc, lambda s_: V((x0, MY - 0.3, z0 + 1.5 + E.dz(s_))), tl, d, 1.55, 1.7, atraso=0.1),
                atores=[st], hora="tarde", apoios=[("muro", MY, 0.0, False)], prof_fator=0.8)
     return _escalada_cena(est, E, st, x0, z0, tl, desde=0, pelo_menos=-14)
 
