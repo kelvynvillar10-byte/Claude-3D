@@ -25,6 +25,20 @@ FORCA = {"malha": 0.55, "sarja": 0.6, "lona": 0.4, "pesponto": 0.55, "cabelo": 1
 # manga da camiseta (pedido do diretor, 09/12/2026: "mangas mais compridas com as sombras, dobras e algumas manchas"):
 # comprimento em fração do osso do braço (a manga antiga ia a ~0,25) e folga sobre a largura do braço na barra
 MANGA = {"frac": 0.70, "folga": 0.036}     # 09/12: 0,46 → 0,70 (diretor: "mangas mais compridas")
+# camiseta mais comprida (pedido do diretor, 09/12/2026: "a camiseta parece curta para o personagem"):
+# a barra desce "ext" H abaixo da cintura (cobre o cós e o alto do quadril) e abre um pouco embaixo
+CAMISA = {"ext": 0.17, "abre": 0.025}
+# tênis diferentes por personagem (pedido do diretor, 09/12/2026). Marcas: SÓ símbolos próprios do canal, sem texto e sem
+# lembrar marca de terceiros (raio, lupa, seta dupla, hexágono). modelo, cabedal, sombra, detalhe, sola, marca
+TENIS_ELENCO = {
+    "Dudu":    ("corrida",   "#e9e4da", "#cbc5b9", "#d1663a", "#f6f3ec", "raio"),
+    "Heitor":  ("cano_alto", "#c8423a", "#9e2f2a", "#f3efe6", "#f3efe6", "lupa"),
+    "Jubileu": ("robusto",   "#8a8f86", "#6b7068", "#4f7a3a", "#ece8df", "hexagono"),
+    "Davi":    ("skate",     "#23252e", "#16171d", "#cf3f3a", "#f3efe6", "seta"),
+    "Lucas":   ("corrida",   "#5b8fc9", "#43709f", "#f3efe6", "#f6f3ec", "seta"),
+    "Esposa":  ("skate",     "#f6f4f0", "#d9d4ca", "#e0645a", "#f0ece4", "raio"),
+    "Mãe":     ("cano_alto", "#9a7cc4", "#7a5fa3", "#f6f4f0", "#f6f4f0", "lupa"),
+}
 # tênis um pouco maior e mais "robusto" (escala a partir do chão: o pé continua apoiado)
 TENIS = {"sx": 1.22, "sy": 1.12}
 
@@ -160,6 +174,134 @@ def dobra(c, path, cor, cor_luz, w=0.018, a=0.5):
     c.restore()
 
 
+def _hexc(h):
+    return 0xFF000000 | int(h.lstrip("#"), 16) if isinstance(h, str) else h
+
+
+def _faixa_x(forma, y):
+    r = skia.Path(); r.addRect(skia.Rect.MakeLTRB(-5, y, 5, y + 0.004))
+    q = ER._op(forma, r, skia.PathOp.kIntersect_PathOp)
+    if q is None or q.isEmpty():
+        b = forma.getBounds(); return b.left(), b.right()
+    b = q.getBounds(); return b.left(), b.right()
+
+
+def marca(c, tipo, x, y, s, cor, a=1.0):
+    """Marca própria do canal no tênis (só símbolo, sem texto): raio, lupa, seta dupla, hexágono."""
+    s *= {"raio": 1.3, "hexagono": 1.15}.get(tipo, 1.0)
+    c.save(); c.translate(x, y); c.scale(s, s)
+    tinta = skia.Paint(AntiAlias=True, Color=cor); tinta.setAlphaf(a)
+    tr = lambda w: ER._traco(cor, w, a)
+    if tipo == "raio":
+        p = skia.Path(); pts = [(0.15, -0.5), (-0.25, 0.06), (0.02, 0.06), (-0.15, 0.5), (0.26, -0.08), (-0.01, -0.08)]
+        p.moveTo(*pts[0]); [p.lineTo(*q) for q in pts[1:]]; p.close(); c.drawPath(p, tinta)
+    elif tipo == "lupa":
+        c.drawCircle(-0.08, -0.08, 0.26, tr(0.12)); c.drawLine(0.12, 0.12, 0.38, 0.38, tr(0.15))
+    elif tipo == "seta":
+        for dx in (-0.18, 0.12):
+            p = _linha(dx - 0.14, -0.32, dx - 0.14, 0.32, dx + 0.18, 0.0); c.drawPath(p, tr(0.12))
+    elif tipo == "hexagono":
+        p = skia.Path()
+        for k in range(6):
+            t = math.radians(60 * k + 30); (p.moveTo if k == 0 else p.lineTo)(0.4 * math.cos(t), 0.4 * math.sin(t))
+        p.close(); c.drawPath(p, tr(0.11)); c.drawCircle(0, 0, 0.11, tinta)
+    c.restore()
+
+
+def _forma_tenis(modelo, vista):
+    if vista in ("frente", "costas"):
+        top = -0.12 if modelo == "cano_alto" else -0.02
+        p = skia.Path(); p.addRRect(skia.RRect.MakeRectXY(skia.Rect.MakeLTRB(-0.19, top, 0.19, 0.22), 0.1, 0.1)); return p
+    p = skia.Path()
+    if modelo == "cano_alto":
+        p.moveTo(-0.13, -0.17); p.lineTo(0.06, -0.17); p.lineTo(0.09, -0.02); p.quadTo(0.3, 0.04, 0.33, 0.15)
+        p.lineTo(0.33, 0.22); p.lineTo(-0.15, 0.22); p.quadTo(-0.18, 0.0, -0.13, -0.17)
+    elif modelo == "skate":
+        p.moveTo(-0.12, -0.01); p.lineTo(0.06, -0.01); p.quadTo(0.32, 0.05, 0.345, 0.14)
+        p.lineTo(0.345, 0.22); p.lineTo(-0.145, 0.22); p.quadTo(-0.17, 0.1, -0.12, -0.01)
+    elif modelo == "robusto":
+        p.moveTo(-0.12, -0.03); p.lineTo(0.07, -0.03); p.quadTo(0.31, 0.03, 0.345, 0.13)
+        p.lineTo(0.355, 0.22); p.lineTo(-0.155, 0.22); p.quadTo(-0.18, 0.08, -0.12, -0.03)
+    else:   # corrida
+        p.moveTo(-0.12, -0.02); p.lineTo(0.08, -0.02); p.quadTo(0.3, 0.04, 0.33, 0.16)
+        p.lineTo(0.33, 0.22); p.lineTo(-0.14, 0.22); p.quadTo(-0.17, 0.1, -0.12, -0.02)
+    p.close(); return p
+
+
+SOLA_Y = {"corrida": 0.165, "cano_alto": 0.16, "skate": 0.14, "robusto": 0.12}
+
+
+def tenis_modelo(c, H, vista, lado_luz, distante, sp):
+    """Tênis por modelo (coordenadas do pé do rig: chão em 0,22, bico em +x). sp = linha de TENIS_ELENCO."""
+    modelo, cab, cab_s, det, sola, mc = sp
+    cab, cab_s, det, sola = _hexc(cab), _hexc(cab_s), _hexc(det), _hexc(sola)
+    if distante:
+        cab = cab_s; det = _escuro(det, 0.2); sola = _escuro(sola, 0.15)
+    tres = vista == "tres_quartos"
+    if tres:
+        c.save(); c.scale(0.78, 1.0)
+    f = _forma_tenis(modelo, vista); b = f.getBounds(); sy = SOLA_Y[modelo]
+    H.preenche(c, f, cab, cab_s, lado_luz, 0.28, linha=False)
+    c.save(); c.clipPath(f, doAntiAlias=True)
+    tecido(c, f, "lona")
+    lateral = vista not in ("frente", "costas")
+    if modelo == "robusto":              # sola grossa ondulada em dois tons
+        so = skia.Path(); so.moveTo(b.left() - 0.01, 0.23); so.lineTo(b.left() - 0.01, sy + 0.01)
+        n = 6
+        for k in range(n):
+            x0 = b.left() + (b.width() + 0.02) * k / n; x1 = b.left() + (b.width() + 0.02) * (k + 1) / n
+            so.quadTo((x0 + x1) / 2, sy - 0.025, x1, sy + 0.01)
+        so.lineTo(b.right() + 0.01, 0.23); so.close()
+        c.drawPath(so, H.tinta(sola)); c.drawRect(skia.Rect.MakeLTRB(-1, 0.195, 1, 0.23), H.tinta(det))
+    else:
+        c.drawRect(skia.Rect.MakeLTRB(-1, sy, 1, 0.23), H.tinta(sola))
+        c.drawRect(skia.Rect.MakeLTRB(-1, 0.203, 1, 0.23), H.tinta(_escuro(sola, 0.18)))      # piso
+        if modelo in ("skate", "cano_alto"):
+            c.drawLine(-1, sy + 0.022, 1, sy + 0.022, ER._traco(det if modelo == "skate" else _escuro(sola, 0.25), 0.008, 0.9))
+    c.drawLine(-1, sy + 0.004, 1, sy + 0.004, ER._traco(_claro(sola, 0.5), 0.006, 0.7))          # aresta clara da sola
+    if not distante:
+        esc = _escuro(cab_s, 0.3)
+        if lateral:
+            if modelo == "corrida":      # faixa curva de destaque
+                fx = _linha(-0.12, 0.12, 0.15, 0.085, 0.0, 0.06); c.drawPath(fx, ER._traco(det, 0.028))
+            elif modelo == "robusto":    # sobreposições na biqueira e no calcanhar
+                ov = skia.Path(); ov.moveTo(0.14, sy + 0.01); ov.quadTo(0.17, 0.03, 0.3, 0.05); ov.lineTo(0.36, sy + 0.01); ov.close()
+                c.drawPath(ov, H.tinta(_escuro(cab, 0.12)))
+                c.drawPath(H.rrect(-0.2, 0.0, -0.06, sy + 0.01, 0.04), H.tinta(_escuro(cab, 0.12)))
+            elif modelo == "cano_alto":  # contraforte em outra cor e círculo no tornozelo com a marca
+                ct = skia.Path(); ct.moveTo(-0.2, -0.05); ct.quadTo(-0.04, -0.02, -0.03, sy); ct.lineTo(-0.2, sy); ct.close()
+                c.drawPath(ct, H.tinta(_escuro(cab, 0.15)))
+            pesponto(c, _linha(0.215, sy, 0.295, 0.06, 0.205, 0.09), esc, a=0.5)                  # biqueira
+            for k in range(3):                                                                        # cadarço e ilhoses
+                x0 = 0.0 + k * 0.05; y0 = (b.top() + 0.03 if modelo != "cano_alto" else -0.12 + k * 0.045) + k * 0.02
+                c.drawLine(x0, y0, x0 + 0.04, y0 + 0.03, ER._traco(_claro(cab, 0.4) if cab_s < 0xFF606060 else esc, 0.01))
+                c.drawCircle(x0, y0, 0.008, H.tinta(esc))
+            c.drawPath(_linha(b.left() + 0.01, b.top() + 0.01, 0.06, b.top() + 0.01), ER._traco(cab_s, 0.026, 0.8))   # colarinho
+            c.drawPath(H.rrect(b.left() - 0.02, b.top() - 0.01, b.left() + 0.04, b.top() + 0.08, 0.015), H.tinta(det))  # lingueta
+            # marca na lateral da biqueira: a barra do jeans cai sobre o meio do tênis e esconderia a marca no centro
+            mx, my = {"corrida": (0.225, 0.1), "cano_alto": (0.215, 0.098), "skate": (0.235, 0.088), "robusto": (0.24, 0.08)}[modelo]
+            if modelo == "cano_alto":
+                c.drawCircle(mx, my, 0.048, H.tinta(det)); marca(c, mc, mx, my, 0.07, cab)
+            else:
+                marca(c, mc, mx, my, 0.085, _escuro(det, 0.15) if mc == "hexagono" else det)
+            mancha(c, 0.22, 0.05, 0.06, 0.03, _claro(cab, 0.6), 0.3, 0.02, semente=9)                # brilho
+        else:
+            for k in range(3):
+                yy = b.top() + 0.03 + k * 0.03
+                c.drawLine(-0.06, yy, 0.06, yy, ER._traco(_claro(cab, 0.4) if cab_s < 0xFF606060 else esc, 0.01))
+                for sx in (-1, 1):
+                    c.drawCircle(sx * 0.07, yy, 0.009, H.tinta(esc))
+            if modelo == "corrida":
+                c.drawRect(skia.Rect.MakeLTRB(-1, sy - 0.045, 1, sy - 0.015), H.tinta(det))
+            pesponto(c, _linha(-0.16, sy - 0.05, 0.16, sy - 0.05, 0.0, sy - 0.08), esc, a=0.5)
+            marca(c, mc, 0.0, sy - 0.03 if modelo != "corrida" else sy - 0.065, 0.06, det if modelo != "corrida" else cab_s)
+            mancha(c, -0.08, b.top() + 0.05, 0.07, 0.035, _claro(cab, 0.6), 0.3, 0.02, semente=7)
+    c.restore()
+    c.drawPath(f, H.contorno())
+    if tres:
+        c.restore()
+
+
 # ---------------------------------------------------------------------------------------------- instalação na cópia
 def instalar(P):
     H = P.H
@@ -214,11 +356,39 @@ def instalar(P):
     # 3. tronco: malha (fora do decote), gola canelada, pesponto da barra, vinco lateral
     _tr = H.desenhar_tronco
 
+    camiseta = P.esp.get("roupa") in (None, "camiseta")
+    mult = P.esp.get("multiplicar_sombra")
+
     def desenhar_tronco(c, vista, lado_luz, espelhado):
         _tr(c, vista, lado_luz, espelhado)
         if not ATIVO or C["camisa"] not in malha:
             return
-        tr = H._forma_tronco(vista); oy = H.OMBRO_TRONCO_Y
+        tr0 = H._forma_tronco(vista); oy = H.OMBRO_TRONCO_Y
+        ext = CAMISA["ext"] if camiseta else 0.0
+        tr = tr0
+        if ext > 0:                          # camiseta mais comprida: a barra desce sobre o cós e abre um pouco
+            l, r = _faixa_x(tr0, -0.03); a = CAMISA["abre"]
+            sk = skia.Path(); sk.moveTo(l, -0.14); sk.lineTo(r, -0.14); sk.lineTo(r + a, ext - 0.035)
+            sk.quadTo(r + a, ext, r + a - 0.045, ext); sk.quadTo((l + r) / 2, ext + 0.014, l - a + 0.045, ext)
+            sk.quadTo(l - a, ext, l - a, ext - 0.035); sk.close()
+            tr = ER._op(tr0, sk, skia.PathOp.kUnion_PathOp) or tr0
+            corte = skia.Path(); corte.addRect(skia.Rect.MakeLTRB(-5, -0.14, 5, 5))
+            saia = ER._op(tr, corte, skia.PathOp.kIntersect_PathOp) or sk
+            c.saveLayer(None)
+            c.drawPath(saia, H.tinta(C["camisa"]))
+            try:
+                H.sombra(c, saia, C["camisa_s"], lado_luz, 0.28, multiplicar=_hexc(mult) if mult else None)
+            except TypeError:
+                H.sombra(c, saia, C["camisa_s"], lado_luz, 0.28)
+            tecido(c, saia, "malha")
+            g = skia.Paint(Shader=skia.GradientShader.MakeLinear([(0, -0.14), (0, -0.075)], [0x00000000, 0xFF000000]),
+                           BlendMode=skia.BlendMode.kDstIn)
+            c.drawRect(skia.Rect.MakeLTRB(-5, -0.15, 5, 5), g)          # emenda suave com a camiseta original
+            c.restore()
+            c.save(); c.clipRect(skia.Rect.MakeLTRB(-5, -0.06, 5, 5)); c.drawPath(tr, H.contorno()); c.restore()
+            c.save(); c.clipPath(tr, doAntiAlias=True)
+            c.drawLine(-5, ext - 0.035, 5, ext - 0.035, H.traco(C.get("gola", C["camisa_s"]), 0.012))
+            c.restore()
         dec = None
         if vista == "frente":
             dec = _linha(-0.17, oy - 0.1, 0.17, oy - 0.1, 0.0, oy + 0.1)
@@ -230,8 +400,8 @@ def instalar(P):
         c.save(); c.clipPath(tr, doAntiAlias=True)
         tecido(c, corpo, "malha")
         b = tr.getBounds()
-        pesponto(c, _linha(b.left(), -0.075, b.right(), -0.075), _escuro(C["camisa_s"], 0.15), a=0.6)     # barra
-        pesponto(c, _linha(b.left(), -0.105, b.right(), -0.105), _escuro(C["camisa_s"], 0.15), a=0.45)
+        pesponto(c, _linha(b.left(), ext - 0.075, b.right(), ext - 0.075), _escuro(C["camisa_s"], 0.15), a=0.6)     # barra
+        pesponto(c, _linha(b.left(), ext - 0.105, b.right(), ext - 0.105), _escuro(C["camisa_s"], 0.15), a=0.45)
         if dec is not None:                  # gola canelada: riscos curtos perpendiculares à curva do decote
             g = C.get("gola", C["camisa_s"]); pm = skia.PathMeasure(dec, False); L = pm.getLength(); n = max(8, int(L / 0.022))
             for i in range(n + 1):
@@ -351,17 +521,22 @@ def instalar(P):
 
     # 7. tênis: biqueira com pesponto, ilhoses, colarinho acolchoado, sola com friso, brilho e um arranhado leve
     _pe = H.desenhar_pe
-    if "tenis" in C:
+    casual = P.esp.get("calcado", "tenis") == "tenis" and P.esp.get("calca", "jeans") != "social" and P.esp.get("roupa") in (None, "camiseta")
+    if "tenis" in C or casual:
         def desenhar_pe(c, vista, lado_luz, distante=False):
             if not ATIVO:
                 _pe(c, vista, lado_luz, distante); return
             ep = P.esp.get("larguras_H", {}).get("escala_pe", 1.0)      # o elenco v2 já escala o pé a partir da origem
             y0 = 0.22 * ep                                                # sola no chão
             c.save(); c.translate(0.0, y0); c.scale(TENIS["sx"], TENIS["sy"]); c.translate(0.0, -y0)
+            sp_tenis = P.esp.get("tenis_modelo") or (TENIS_ELENCO.get(P.esp.get("nome")) if casual else None)
             try:
-                _pe(c, vista, lado_luz, distante)
-                if not distante:
-                    c.save(); c.scale(ep, ep); _detalhe_pe(c, vista); c.restore()
+                if sp_tenis is not None:
+                    c.save(); c.scale(ep, ep); tenis_modelo(c, H, vista, lado_luz, distante, sp_tenis); c.restore()
+                else:
+                    _pe(c, vista, lado_luz, distante)
+                    if not distante:
+                        c.save(); c.scale(ep, ep); _detalhe_pe(c, vista); c.restore()
             finally:
                 c.restore()
 

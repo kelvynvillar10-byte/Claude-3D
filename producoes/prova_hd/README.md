@@ -125,6 +125,38 @@ Arquivos em `saida/`:
 
 Acessórios: o diretor liberou para personagens FUTUROS. Eles serão desenhados por nós, como figurino próprio de cada personagem (ex.: relógio, boné, mochila), sem copiar os da referência. Nenhum acessório nesta prova.
 
+## Variante F (09/12/2026): camiseta mais comprida e tênis diferentes por personagem, com marcas próprias
+
+Pedido do diretor: "pode fazer a camiseta maior também, dá impressão que a camiseta é curta para o personagem; pode pôr alguns tênis diferentes nos personagens com marcas neles". PROPOSTA, no `acabamento_hd.py` (só com `HD.ativar(True)`):
+
+1. **Camiseta comprida** (`CAMISA = {"ext": 0.17, "abre": 0.025}`):
+   - a barra desce 0,17 H abaixo da cintura, cobre o cós e o alto do quadril e abre um pouco embaixo;
+   - a emenda com a camiseta original é suave (máscara em gradiente) e não aparece em close;
+   - a barra mantém o pesponto duplo;
+   - vale só para quem usa camiseta (terno, jaleco e armadura não mudam).
+2. **Tênis por personagem** (`TENIS_ELENCO`): quatro modelos desenhados por nós.
+
+   | Modelo | Características | Personagens |
+   |---|---|---|
+   | corrida | faixa curva | Dudu (branco/laranja), Lucas (azul) |
+   | cano alto | contraforte e círculo com a marca | Heitor (vermelho), Mãe (lilás) |
+   | skate | sola grossa com friso | Davi (preto), Esposa (branco/coral) |
+   | robusto | sola ondulada em dois tons | Jubileu (cinza/verde) |
+
+   - Personagem novo pode escolher o modelo por `esp["tenis_modelo"]`.
+   - Sapato social e chinelo não mudam.
+3. **Marcas**: só símbolos próprios do canal, sem texto: raio, lupa, seta dupla, hexágono.
+   - Nenhuma marca de terceiros (Nike, Adidas, Puma, Converse, Vans etc.), pela regra do canal.
+   - Ficam na lateral da biqueira, porque a barra do jeans cai sobre o meio do tênis.
+
+Arquivos em `saida/`:
+- `roupa_frente_antes_x_depois.jpg` e `roupa_tres_quartos_antes_x_depois.jpg`: o elenco de camiseta, antes e depois;
+- `tenis_close.jpg`: os tênis de cada personagem em 3/4, perfil e frente;
+- `F_camiseta_cintura.png`: a camiseta comprida no cenário, em close na cintura;
+- `prova_hd_F_tela_cheia.mp4`: a cena de prova com tudo.
+
+Uso: `.venv/bin/python producoes/prova_hd/prova_roupa.py`.
+
 ## Limitações e o que não foi feito
 - Acessórios (colar, fone, pulseira, chaveiro) existem na referência, mas são do figurino daquele criador: não copiei. Se o diretor quiser acessórios próprios para os nossos personagens, é uma decisão de figurino à parte.
 - A sombra projetada supõe o ator em pé no chão. Para sentado, deitado ou voando, ela precisa ser desligada ou adaptada na integração.
