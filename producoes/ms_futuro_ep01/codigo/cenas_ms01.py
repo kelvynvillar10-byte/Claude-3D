@@ -602,16 +602,17 @@ def P41c(tl, d):
     return P41(tl, d, 2)
 
 
-def P42(tl, d):   # visão, de cima: as pessoas se jogam no piso; tilt para baixo
-    Pc = placa("BAN_chao"); vt = visao_t(tl)
+def P42(tl, d):   # visão: as pessoas se jogam no piso; câmera baixa de dentro do banco, tilt para baixo
+    # (a câmera de cima do BAN_chao mostrava os bonecos 2D "de pé" no piso: lição do EP11, sprite não serve visto de cima)
+    Pc = placa("BAN_interior"); vt = visao_t(tl)
     at = []
-    for j, (P, (x, y)) in enumerate(_CLIENTES + [(FIG[5], (11.0, 12.6)), (FIG[11], (12.0, 14.4))]):
-        k = sv((vt - 0.08 * j) / 0.35)
-        s = ator(tr(P, Pc, (x, y, DENTRO), "tres_quartos", 1 if j % 2 else -1, "medo"), vt)
+    for j, (P, (x, y)) in enumerate(_CLIENTES + [(FIG[5], (13.8, 12.3)), (FIG[11], (14.4, 13.4))]):
+        k = sv((vt - 0.1 * j) / 0.35)
+        s = ator(tr(P, Pc, (x + 0.3, y, DENTRO), "tres_quartos", -1 if j % 2 == 0 else 1, "medo"), vt + j)
         s["pose"] = agachar_maos_chao(P, "tres_quartos", vt, k)
         at.append(s)
-    c = cam(Pc, (11.9, 12.8, 0.3), tl, d, 1.25, 1.5, yf=0.5)
-    return dict(placa="BAN_chao", cam=c, atores=at, hora="noite", visao="medo", susto=True)
+    c = cam(Pc, (12.9, 12.6, 1.25 - 0.45 * sv(tl / d)), tl, d, 1.35, 1.6, yf=0.5)
+    return dict(placa="BAN_interior", cam=c, atores=at, hora="noite", visao="medo", susto=True)
 
 
 def P43(tl, d):   # "Matheus ficou desesperado!": sai da visão com clarão; close em desespero (susto), recua um passo
@@ -867,16 +868,17 @@ def P66(tl, d):   # visão (vermelha, escura): a câmera corre baixa até a mang
     return dict(placa="BAN_interior", cam=c, atores=[st], hora="noite", visao="medo", exp_extra=-0.35)
 
 
-def P67(tl, d):   # visão, de cima: o homem caído, olhos fechados, papéis espalhados; SEM sangue e sem mostrar a causa
-    Pc = placa("BAN_chao")
-    st = ator(tr(HO, Pc, (11.4, 12.2, DENTRO), "perfil", 1, "dormindo"), 1.0)
-    st["pose"] = pose(HO, "perfil", 1.0, braco_d=-150, antebraco_d=-20, braco_e=160, antebraco_e=10, coxa_d=-15, canela_d=20)
-    deitar(st, -90)
-    c = cam(Pc, (11.6, 12.2, 0.2), tl, d, 1.9, 1.6, yf=0.5, curva=suave)
-    est = dict(placa="BAN_chao", cam=c, atores=[st], hora="noite", visao="medo", exp_extra=-0.3)
+def P67(tl, d):   # visão: o homem caído no piso, olhos fechados, papéis espalhados; SEM sangue e sem mostrar a causa
+    # câmera baixa de dentro do banco (de cima, o boneco deitado virava um risco)
+    Pc = placa("BAN_interior")
+    st = ator(tr(HO, Pc, (12.15, 11.35, DENTRO), "perfil", 1, "dormindo"), 1.0)
+    st["pose"] = pose(HO, "perfil", 1.0, braco_d=-12, antebraco_d=-25, braco_e=8, antebraco_e=-10, coxa_d=-15, canela_d=20)
+    deitar(st, 90)      # de costas no piso: o rosto (olhos fechados) para cima, braços ao longo do corpo
+    c = cam(Pc, (11.9, 11.6, 0.4), tl, d, 1.15, 1.03, yf=0.55, curva=suave)
+    est = dict(placa="BAN_interior", cam=c, atores=[st], hora="noite", visao="medo", exp_extra=-0.3)
 
     def papeis(cv, X):
-        x, y, u = X.cabeca(0); G8.papeis(cv, x + 0.6 * u, y + 1.2 * u, u * 0.8, 7, 0.0)
+        x, y, u = X.cabeca(0); G8.papeis(cv, x + 0.6 * u, y + 0.4 * u, u * 0.8, 7, 0.0)
     obj(est, papeis)
     return est
 
