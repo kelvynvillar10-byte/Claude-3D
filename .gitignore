@@ -29,3 +29,7 @@ producoes/*/_cache_16x9/
 producoes/ep11_100_anos/export/MC_ep11_100_anos_v1_16x9.mp4
 # EP12: mix de 24 bits refeito por audio_ep12.py (o mix entra no vídeo final)
 producoes/ep12_muro_parte2/saida/mix.wav
+# EP12: vídeo inteiro de 227 MB; versionado em 3 partes em export/partes/ (corte sem recodificar)
+producoes/ep12_muro_parte2/export/MC_ep12_muro_parte2_v1.mp4
+producoes/ep12_muro_parte2/_cache/
+producoes/ep12_muro_parte2/saida/mix.wav
