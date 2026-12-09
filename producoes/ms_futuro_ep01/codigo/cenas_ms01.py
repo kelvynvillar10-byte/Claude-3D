@@ -53,7 +53,7 @@ def visao_t(tl):
 
 # ============================================================ posições (mundo, m)
 CAL_X = -5.1                 # calçada da esquerda (corredor livre)
-PONTO_MU = (5.0, -1.0, 0.15)  # a mulher no ponto de ônibus
+PONTO_MU = (4.95, 0.5, 0.15)  # a mulher no ponto de ônibus
 BANCO_PORTA = (6.85, PL.PORTA_Y, 0.15)
 DENTRO = 0.15
 
@@ -75,7 +75,7 @@ def P02(tl, d, i=0):   # rajada de 3 rostos de desconhecidos, com brilho ciano f
     Pc = placa("CEN_close"); P, r = _ROSTOS_GANCHO[i]
     pos = (-5.05, 6.3, 0.15)
     trj = tr(P, Pc, pos, "frente", 1, r); st = ator(trj, tl + i)
-    c = cam(Pc, (pos[0], pos[1], 1.45), tl, 0.5, 2.9 + 0.15 * i, 3.0 + 0.15 * i, yf=0.42)
+    c = cam(Pc, (pos[0], pos[1], AE.altura(P) * 0.9), tl, 0.5, 1.72 + 0.1 * i, 1.82 + 0.1 * i, yf=0.40)
     est = dict(placa="CEN_close", cam=c, atores=[st], hora="manha")
     fx(est, lambda cv, X: GM.luz_rosto(cv, *X.cabeca(0, 0, -0.1)[:2], X.cabeca(0)[2] * 1.6, 0.5))
     return est
@@ -91,34 +91,34 @@ def P02c(tl, d):
 
 def P03(tl, d):   # "…na vida de qualquer pessoa…": pull-out de um rosto para a multidão
     Pc = placa("CEN_medio")
-    it = [(FIG[10], -5.05, 6.6, 1, 0.0001, 0.0), (FIG[0], -4.5, 3.0, 1, 1.0, 0.2), (FIG[1], -5.5, 9.5, -1, 0.95, 0.5), (FIG[4], -4.3, 11.0, -1, 1.0, 0.1),
-          (FIG[5], -5.6, 1.5, 1, 1.05, 0.7)]
+    it = [(FIG[10], -5.05, 6.6, 1, 0.0001, 0.0), (FIG[0], -4.6, 8.6, -1, 1.0, 0.2), (FIG[1], -5.5, 9.5, -1, 0.95, 0.5), (FIG[4], -4.3, 11.0, -1, 1.0, 0.1),
+          (FIG[5], -5.7, 5.2, 1, 1.05, 0.7)]
     at = passantes(Pc, tl, it[1:])
     trj = tr(FIG[10], Pc, it[0][1:3] + (0.15,), "frente", 1, "neutro"); at.insert(0, ator(trj, tl))
-    c = cam(Pc, (-5.05, 6.6, 1.0 + 0.5 * (1 - saida(tl / d))), tl, d, 3.6, 1.05, yf=0.42)
+    c = cam(Pc, (-5.05, 6.6, 1.0 + 0.42 * (1 - saida(tl / d))), tl, d, 2.5, 1.05, yf=0.42 + 0.06 * (1 - saida(tl / d)))
     return dict(placa="CEN_medio", cam=c, atores=at, hora="manha")
 
 
 def _toque_rua(tl, d, zoom0, zoom1, acende_t=None):
     """Matheus (de perfil) estende a mão até o ombro de um desconhecido na calçada (CEN_calcada)."""
     Pc = placa("CEN_calcada")
-    pm = (CAL_X, 7.55, 0.15); pf = (CAL_X - 0.05, 8.35, 0.15)
+    pm = (CAL_X, 7.82, 0.15); pf = (CAL_X - 0.05, 8.42, 0.15)
     f = tr(FIG[2], Pc, pf, "perfil", -1, "neutro"); stf = ator(f, tl + 3)
     trj = tr(MT, Pc, pm, "perfil", 1, "curioso")
-    trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: alcancar(MT, v, t, "e", (0.78, -(MT.altura_H * 0.79)), k=sv(tl_ / 0.45)), ease=0.05)
+    trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: alcancar(MT, v, t, "e", (1.95, -(MT.altura_H * 0.69)), k=sv(tl_ / 0.45)), ease=0.05)
     st = ator(trj, tl, relogio=0.0 if acende_t is None else sv((tl - acende_t) / 0.2))
-    alvo = (CAL_X, 7.95, 1.25)
+    alvo = (CAL_X, 8.12, 1.25)
     c = cam(Pc, alvo, tl, d, zoom0, zoom1, yf=0.5)
     return dict(placa="CEN_calcada", cam=c, atores=[stf, st], hora="manha"), Pc
 
 
 def P04(tl, d):   # "simplesmente…": a mão do Matheus, com o relógio, indo até um ombro
-    est, Pc = _toque_rua(tl, d, 3.0, 3.8)
+    est, Pc = _toque_rua(tl, d, 2.1, 2.5)
     return est
 
 
 def P05(tl, d):   # "…tocando nela!": o toque: anel ciano, o relógio acende, quadro de impacto
-    est, Pc = _toque_rua(tl + 0.7, d, 3.8, 4.6, acende_t=0.75)
+    est, Pc = _toque_rua(tl + 0.7, d, 2.5, 2.9, acende_t=0.75)
     k = sv((tl - 0.05) / 0.9)
     fx(est, lambda cv, X: GM.anel_toque(cv, *X.mao(1, "e")[0], X.mao(1, "e")[1] * 1.1, tl, k))
     est["impacto"] = 0.12; est["relogio_fx"] = 1
@@ -128,7 +128,7 @@ def P05(tl, d):   # "…tocando nela!": o toque: anel ciano, o relógio acende, 
 # ============================================================ SEQUÊNCIA 2: apresentação, manhã e esbarrão
 def P06(tl, d):   # "Foi exatamente isso…": Matheus andando de perfil na calçada, de manhã; travelling lateral
     Pc = placa("CEN_calcada")
-    trj = andando(MT, Pc, (CAL_X, 5.4, 0.15), (0, 1, 0), tl, rosto="neutro")
+    trj = andando(MT, Pc, (CAL_X, 7.45, 0.15), (0, 1, 0), tl, rosto="neutro")
     st = ator(trj, tl)
     at = [st] + passantes(Pc, tl, [(FIG[3], CAL_X - 0.6, 11.5, -1, 0.9, 0.3)])
     c = cam(Pc, lambda s: V(trj.estado(s)["pos"], float) + [0.35, 0, 1.0], tl, d, 1.45, 1.6, yf=0.5)
@@ -141,7 +141,7 @@ def P07(tl, d):   # "…que aconteceu com Matheus.": plano de apresentação, 3/
     trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(MT, v, t, braco_d=10, antebraco_d=18, braco_e=-12, antebraco_e=-30, cabeca=-3 * volta(tl_ / 0.4)), ease=0.3)
     trj.rosto(0.6, "sorriso", (0.2, 0.0))
     st = ator(trj, tl)
-    c = cam(Pc, (pos[0], pos[1], 1.25), tl, d, 1.9, 2.5, yf=0.45)
+    c = cam(Pc, (pos[0], pos[1], 1.32), tl, d, 1.6, 2.0, yf=0.56)
     est = dict(placa="CEN_medio", cam=c, atores=[st], hora="manha")
     fx(est, lambda cv, X: GM.rotulo_nome(cv, "MATHEUS", X.cabeca(0)[0] + 0.0, X.cabeca(0)[1] - X.cabeca(0)[2] * 1.4, k_(tl, 0.2, 0.3)))
     if 0.7 < tl < 1.3:      # o reflexo de luz passa no relógio
@@ -151,8 +151,8 @@ def P07(tl, d):   # "…que aconteceu com Matheus.": plano de apresentação, 3/
 
 def P08(tl, d):   # "Tudo começou numa manhã comum…": o centro do bairro, sol dourado; pull-out e pan
     Pc = placa("CEN_rua")
-    it = [(FIG[0], -4.9, 4.0, 1, 1.0, 0.0), (FIG[1], -5.4, 12.0, -1, 0.95, 0.4), (FIG[5], 4.9, 6.0, 1, 1.0, 0.2), (FIG[6], 5.3, 13.0, -1, 1.0, 0.6),
-          (FIG[11], -4.4, 8.0, 1, 0.9, 0.8), (MT, -5.1, 1.5, 1, 1.0, 0.3)]
+    it = [(FIG[0], -4.9, 16.0, 1, 1.0, 0.0), (FIG[1], -5.4, 22.0, -1, 0.95, 0.4), (FIG[5], 4.9, 8.0, 1, 1.0, 0.2), (FIG[6], 5.3, 15.0, -1, 1.0, 0.6),
+          (FIG[11], -4.4, 21.0, 1, 0.9, 0.8), (MT, -5.1, 16.2, 1, 1.0, 0.3)]
     at = passantes(Pc, tl, it)
     c = cam(Pc, (-1.5 + 1.8 * saida(tl / d), 14.0, 1.8), tl, d, 1.5, 1.08, yf=0.45)
     return dict(placa="CEN_rua", cam=c, atores=at, hora="manha")
@@ -174,16 +174,16 @@ def _esbarrao(tl, d, z0, z1, alvo_y=8.1):
         sm["pose"] = recuar(MT, "perfil", tl, 0.8 * k * (1 - sv((s - 0.6) / 0.5)))
         sh = ator(tr(HO, Pc, (CAL_X - 0.12, yh + 0.1 * cl(s / 0.25), 0.15), "perfil", -1, "surpresa"), tl)
         sh["pose"] = recuar(HO, "perfil", tl, 0.6 * k * (1 - sv((s - 0.5) / 0.4)))
-    c = cam(Pc, (CAL_X, alvo_y, 1.0), tl, d, z0, z1, yf=0.5)
+    c = cam(Pc, (CAL_X, alvo_y, 1.05), tl, d, z0, z1, yf=0.5)
     return dict(placa="CEN_calcada", cam=c, atores=[sm, sh], hora="manha", borrao=True)
 
 
 def P09(tl, d):   # "…quando ele esbarrou…": câmera baixa; o homem vem apressado no sentido contrário
-    est = _esbarrao(tl, d, 1.5, 1.8); return est
+    est = _esbarrao(tl, d, 1.35, 1.6); return est
 
 
 def P10(tl, d):   # "…em um homem na rua.": o esbarrão, ombro com ombro (antecipação, impacto, acomodação)
-    est = _esbarrao(tl + INI["P10"] - INI["P09"], d, 2.0, 2.3)
+    est = _esbarrao(tl + INI["P10"] - INI["P09"], d, 1.55, 1.75)
     TB = 1.05 - (INI["P10"] - INI["P09"])
     est["tremida"] = (TB, TB + 0.35)
     return est
@@ -193,11 +193,11 @@ def P10(tl, d):   # "…em um homem na rua.": o esbarrão, ombro com ombro (ante
 def _maos(tl, d, z0, z1, acende=None):
     """As mãos se tocando (o Matheus estende a mão para se apoiar no braço do homem): câmera lenta, poeira parada no ar."""
     Pc = placa("CEN_calcada"); yb = 8.1
-    sm = ator(tr(MT, Pc, (CAL_X, yb - 0.32, 0.15), "perfil", 1, "surpresa"), 2.0)
-    sm["pose"] = alcancar(MT, "perfil", 2.0, "e", (0.62, -(MT.altura_H * 0.55)), k=sv(tl / 0.6))
+    sm = ator(tr(MT, Pc, (CAL_X, yb - 0.27, 0.15), "perfil", 1, "surpresa"), 2.0)
+    sm["pose"] = alcancar(MT, "perfil", 2.0, "e", (0.98, -(MT.altura_H * 0.55)), k=sv(tl / 0.6))
     sm["relogio"] = 0.0 if acende is None else sv((tl - acende) / 0.25)
-    sh = ator(tr(HO, Pc, (CAL_X - 0.12, yb + 0.3, 0.15), "perfil", -1, "surpresa"), 2.0)
-    sh["pose"] = alcancar(HO, "perfil", 2.0, "d", (0.6, -(HO.altura_H * 0.52)), k=sv(tl / 0.6))
+    sh = ator(tr(HO, Pc, (CAL_X - 0.12, yb + 0.27, 0.15), "perfil", -1, "surpresa"), 2.0)
+    sh["pose"] = alcancar(HO, "perfil", 2.0, "d", (0.96, -(HO.altura_H * 0.52)), k=sv(tl / 0.6))
     c = cam(Pc, (CAL_X, yb, 0.95), tl, d, z0, z1, yf=0.5)
     est = dict(placa="CEN_calcada", cam=c, atores=[sm, sh], hora="manha")
 
@@ -210,7 +210,7 @@ def _maos(tl, d, z0, z1, acende=None):
 
 
 def P11(tl, d):   # "Mas, no instante em que suas mãos se tocaram…": insert em câmera lenta das mãos se tocando
-    return _maos(tl * 0.5, d, 3.4, 3.9)
+    return _maos(tl * 0.5, d, 2.5, 2.8)
 
 
 def P12(tl, d):   # "…Matheus teve…": o relógio acende e o anel ciano abre no ponto de contato (crash-zoom)
@@ -239,11 +239,12 @@ def P13(tl, d):   # "…uma visão assustadora!": super close do olho (susto); a
 
 
 def P14(tl, d):   # visão: o homem correndo desesperadamente, de perfil, com rastro de movimento
-    Pc = placa("CEN_calcada"); vt = visao_t(tl)
-    trj = andando(HO, Pc, (CAL_X, 4.6, 0.15), (0, 1, 0), vt, "medo", tipo="correr")
+    Pc = placa("CEN_geral"); vt = visao_t(tl)          # do alto, acompanhando a corrida pela calçada (de perfil para a câmera)
+    trj = andando(HO, Pc, (CAL_X, 4.3, 0.15), (0, 1, 0), vt, "medo", tipo="correr")
     st = com_rastro(ator(trj, vt), lambda s: ator(trj, s), vt)
-    c = cam(Pc, lambda s: V(trj.estado(s)["pos"], float) + [0.4, 0, 1.0], vt, d, 1.6, 1.8, yf=0.5)
-    return dict(placa="CEN_calcada", cam=c, atores=[st], hora="manha", visao="medo", borrao=True)
+    at = [st] + passantes(Pc, tl, [(FIG[3], CAL_X + 0.6, 9.5, -1, 0.9, 0.2), (FIG[7], CAL_X - 0.7, 11.5, -1, 1.0, 0.5)])
+    c = cam(Pc, lambda s: V(trj.estado(s)["pos"], float) + [0.0, 0.6, 0.9], vt, d, 2.3, 2.7, yf=0.5)
+    return dict(placa="CEN_geral", cam=c, atores=at, hora="manha", visao="medo", borrao=True)
 
 
 def P15(tl, d):   # visão: uma rua movimentada (avenida, carros e pedestres); plano aberto e pan
@@ -319,7 +320,7 @@ def P19(tl, d):   # Matheus ofegante na calçada; o homem já se afastando, desf
     st = ator(trj, tl, relogio=0.6 * (1 - sv(tl / 0.8)))
     st["pose"] = pose(MT, "tres_quartos", tl, tronco=4 + 2.5 * math.sin(tl * 7), cabeca=3, braco_d=8, braco_e=-8)
     st["pos"] = V(pos) + [0, 0, -0.006 * abs(math.sin(tl * 7))]
-    sh = ator(andando(HO, Pc, (-4.6, 9.2, 0.15), (0, 1, 0), tl, "neutro", mult=1.2), tl, desfoque=7)
+    sh = ator(andando(HO, Pc, (-5.9, 9.0, 0.15), (0, 1, 0), tl, "neutro", mult=1.2), tl, desfoque=7)
     c = cam(Pc, (pos[0], pos[1], 1.3), tl, d, 1.9, 2.15, yf=0.45)
     return dict(placa="CEN_medio", cam=c, atores=[st, sh], hora="manha")
 
@@ -331,7 +332,7 @@ def P20(tl, d):   # "Matheus ficou sem entender nada.": close "curioso", olha a 
     trj.faz(tipo="funcao", t0=0.25, fn=lambda v, t, tl_: olhar_relogio(MT, v, t, sv(tl_ / 0.4)), ease=0.05)
     trj.rosto(0.3, "curioso", (0.15, 0.6))
     st = ator(trj, tl)
-    c = cam(Pc, (pos[0], pos[1], 1.32), tl, d, 2.5, 2.9, yf=0.45)
+    c = cam(Pc, (pos[0], pos[1], AE.altura(MT) * 0.76), tl, d, 1.32, 1.48, xf=0.44, yf=0.42)
     return dict(placa="CEN_close", cam=c, atores=[st], hora="manha")
 
 
@@ -340,18 +341,19 @@ def P21(tl, d):   # "Achando que estava imaginando coisas…": balança a cabeç
     trj = tr(MT, Pc, pos, "tres_quartos", 1, "preocupacao")
     trj.rosto(0.9, "sorriso", (0.0, 0.0), extra={"sobr": (0.06, 0.04, 0.02)})
     st = ator(trj, tl)
-    st["pose"] = pose(MT, "tres_quartos", tl, cabeca=6 * math.sin(tl * 9) * janela(tl, 0.1, 0.8), braco_d=10, antebraco_d=25, braco_e=-10, antebraco_e=-25)
+    st["pose"] = pose(MT, "tres_quartos", tl, cabeca=6 * math.sin(tl * 6) * janela(tl, 0.1, 0.9), braco_d=10, antebraco_d=25, braco_e=-10, antebraco_e=-25)
     c = cam(Pc, (pos[0] + 0.3 * saida(tl / d), pos[1], 1.2), tl, d, 1.8, 2.0, yf=0.45)
     return dict(placa="CEN_medio", cam=c, atores=[st], hora="manha")
 
 
-def _ponto(tl, d, z0, z1, alvo, toque=None, rosto_mu="neutro", rosto_mt="curioso", relogio=None, mt_pos=(4.25, -1.25)):
-    """A mulher no ponto de ônibus; o Matheus chega por trás e toca no ombro dela (toque = instante)."""
+def _ponto(tl, d, z0, z1, alvo, toque=None, rosto_mu="neutro", rosto_mt="curioso", relogio=None, mt_pos=(4.95, 1.05)):
+    """A mulher no ponto de ônibus, de perfil olhando de onde vem o ônibus; o Matheus chega por trás e toca no ombro dela (toque = instante).
+    Câmera da calçada (junto às lojas) para a rua: o abrigo do ponto fica atrás dos dois; direita da tela = +y."""
     Pc = placa("CEN_ponto")
-    smu = ator(tr(MU, Pc, PONTO_MU, "tres_quartos", -1, rosto_mu), tl + 5)
-    trj = tr(MT, Pc, (mt_pos[0], mt_pos[1], 0.15), "perfil", 1, rosto_mt)
+    smu = ator(tr(MU, Pc, PONTO_MU, "perfil", -1, rosto_mu), tl + 5)
+    trj = tr(MT, Pc, (mt_pos[0], mt_pos[1], 0.15), "perfil", -1, rosto_mt)
     if toque is not None:
-        trj.faz(tipo="funcao", t0=max(0.0, toque - 0.45), fn=lambda v, t, tl_: alcancar(MT, v, t, "e", (0.66, -(MT.altura_H * 0.8)), k=sv(tl_ / 0.45)), ease=0.05)
+        trj.faz(tipo="funcao", t0=max(0.0, toque - 0.45), fn=lambda v, t, tl_: alcancar(MT, v, t, "e", (1.75, -(MT.altura_H * 0.7)), k=sv(tl_ / 0.45)), ease=0.05)
     st = ator(trj, tl)
     if relogio is not None:
         st["relogio"] = sv((tl - relogio) / 0.2)
@@ -359,18 +361,18 @@ def _ponto(tl, d, z0, z1, alvo, toque=None, rosto_mu="neutro", rosto_mt="curioso
     return dict(placa="CEN_ponto", cam=c, atores=[smu, st], hora="manha"), Pc
 
 
-def P22(tl, d):   # "…resolveu tocar em outra pessoa.": a mulher no ponto; ele se aproxima e toca no ombro dela
+def P22(tl, d):   # "…resolveu tocar em outra pessoa.": a mulher no ponto; ele chega andando de perfil por trás e toca no ombro dela
     Pc = placa("CEN_ponto")
-    ym = -1.25; x0 = 2.9
-    xm = min(4.25, x0 + AE.vel(MT, "caminhada") * tl)
-    est, _ = _ponto(tl, d, 1.4, 1.75, (4.6, -1.1, 1.2), toque=1.55, mt_pos=(xm, ym))
-    if xm < 4.25:
-        trj = andando(MT, Pc, (x0, ym, 0.15), (1, 0, 0), tl, "curioso"); est["atores"][1] = ator(trj, tl)
+    y0 = 1.62; yf_ = 1.05
+    ym = max(yf_, y0 - AE.vel(MT, "caminhada") * tl)
+    est, _ = _ponto(tl, d, 1.0, 1.12, (4.95, 0.8, 1.0), toque=1.55, mt_pos=(4.95, ym))
+    if ym > yf_:
+        trj = andando(MT, Pc, (4.95, y0, 0.15), (0, -1, 0), tl, "curioso"); est["atores"][1] = ator(trj, tl)
     return est
 
 
 def P23(tl, d):   # "Dessa vez…": o toque, anel ciano, o relógio acende
-    est, Pc = _ponto(tl + 1.0, d, 3.2, 4.2, (4.62, -1.15, 1.42), toque=0.6, relogio=1.05)
+    est, Pc = _ponto(tl + 1.0, d, 1.5, 1.68, (4.95, 0.78, 1.22), toque=0.6, relogio=1.05)
     fx(est, lambda cv, X: GM.anel_toque(cv, *X.mao(1, "e")[0], X.mao(1, "e")[1] * 1.1, tl, sv((tl - 0.05) / 0.7), cor=0xFFFFD27A))
     est["impacto"] = 0.1
     return est
@@ -406,13 +408,14 @@ def P25(tl, d):   # "…que a faria chorar de felicidade.": close com lágrimas 
 
 # ============================================================ SEQUÊNCIA 5: descoberta e desconhecidos
 def P26(tl, d):   # "Foi aí que percebeu:": de volta ao ponto, a mulher sorri educada; Matheus parado
-    est, Pc = _ponto(tl, d, 1.75, 1.95, (4.6, -1.1, 1.25), rosto_mu="sorriso", rosto_mt="surpresa")
+    est, Pc = _ponto(tl, d, 1.12, 1.24, (4.95, 0.84, 1.1), rosto_mu="sorriso", rosto_mt="surpresa")
     est["atores"][1]["pose"] = pose(MT, "perfil", tl, braco_d=4, braco_e=-4)
+    smu = est["atores"][0]; smu["vista"] = "tres_quartos"; smu["direcao"] = 1          # ela se vira para ele, sorrindo
     return est
 
 
 def P27(tl, d):   # "…ele conseguia enxergar…": close, a ficha cai ("curioso" e depois alegria); crash-zoom
-    est, Pc = _ponto(tl, d, 3.6, 4.0, (4.3, -1.25, 1.5), rosto_mt="curioso")
+    est, Pc = _ponto(tl, d, 1.9, 2.15, (4.95, 1.05, 1.4), rosto_mt="curioso")
     st = est["atores"][1]; st["vista"] = "tres_quartos"; st["direcao"] = -1
     st["rosto"] = MT.A.rosto_com_piscada("curioso" if tl < 0.7 else "alegria", tl)
     st["pose"] = pose(MT, "tres_quartos", tl, braco_d=6, braco_e=-6, cabeca=-4 * volta((tl - 0.7) / 0.3) if tl > 0.7 else 0.0)
@@ -421,14 +424,14 @@ def P27(tl, d):   # "…ele conseguia enxergar…": close, a ficha cai ("curioso
 
 
 def P28(tl, d):   # "…o futuro das pessoas!": um anel de luz sai do relógio e varre a calçada; pull-out forte
-    Pc = placa("CEN_rua"); pos = (4.35, 2.0, 0.15)
+    Pc = placa("CEN_geral"); pos = (-5.0, 5.2, 0.15)
     trj = tr(MT, Pc, pos, "frente", 1, "alegria")
     trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: bracos_abertos(MT, v, t, sv(tl_ / 0.4) * 0.6, ab=45, ante=30), ease=0.05)
     st = ator(trj, tl, relogio=0.9)
-    it = [(FIG[0], -4.9, 6.0, 1, 1.0, 0.0), (FIG[6], 5.4, 9.0, -1, 0.9, 0.4), (FIG[11], -5.3, 12.0, -1, 1.0, 0.2)]
+    it = [(FIG[0], -4.4, 2.0, 1, 1.0, 0.0), (FIG[6], -5.6, 9.0, -1, 0.9, 0.4), (FIG[11], -4.5, 12.0, -1, 1.0, 0.2), (FIG[2], -5.5, 14.5, -1, 1.0, 0.6), (FIG[4], -4.3, 7.5, 1, 1.0, 0.1)]
     at = [st] + passantes(Pc, tl, it)
-    c = cam(Pc, (pos[0], pos[1], 1.1), tl, d, 3.4, 1.15, yf=0.5)
-    est = dict(placa="CEN_rua", cam=c, atores=at, hora="manha")
+    c = cam(Pc, (pos[0], pos[1], 1.1), tl, d, 3.2, 1.25, yf=0.5)
+    est = dict(placa="CEN_geral", cam=c, atores=at, hora="manha")
 
     def onda(cv, X):
         k = (tl * 0.9) % 1.0
@@ -444,38 +447,38 @@ def P28(tl, d):   # "…o futuro das pessoas!": um anel de luz sai do relógio e
 
 
 def P29(tl, d):   # "No começo, achou aquilo incrível.": comemora, punho erguido (antebraço para cima) e um pulinho; câmera baixa
-    Pc = placa("CEN_ponto"); pos = (3.95, -2.4, 0.15)
+    Pc = placa("CEN_ponto"); pos = (4.95, 1.0, 0.15)
     trj = tr(MT, Pc, pos, "tres_quartos", -1, "grito_feliz")
     trj.faz(tipo="funcao", t0=0.1, fn=lambda v, t, tl_: punho_cima(MT, v, t, volta(tl_ / 0.35)), ease=0.05)
     trj.faz(tipo="pulo", t0=0.55, dur=0.42, altura=0.35, bracos=0)
     st = ator(trj, tl)
-    c = cam(Pc, (pos[0], pos[1], 1.1), tl, d, 1.9, 2.3, yf=0.5)
+    c = cam(Pc, (pos[0], pos[1], 1.2), tl, d, 1.08, 1.28, yf=0.5)
     return dict(placa="CEN_ponto", cam=c, atores=[st], hora="manha")
 
 
-def _rajada(tl, d, placa_, P, pos_f, vista_f, dir_f, pos_m, vista_m, dir_m, alvo_H, lado, zoom, sem=0):
+def _rajada(tl, d, placa_, P, pos_f, vista_f, dir_f, pos_m, vista_m, dir_m, alvo_H, lado, zoom, sem=0, az=1.2, yf=0.47):
     """Toque rápido num desconhecido + vislumbre borrado do futuro (nenhum acontecimento legível)."""
     Pc = placa(placa_)
     sf = ator(tr(P, Pc, pos_f, vista_f, dir_f, "neutro"), tl + 2)
     sm = ator(tr(MT, Pc, pos_m, vista_m, dir_m, "curioso"), tl)
     sm["pose"] = alcancar(MT, vista_m, tl, lado, alvo_H, k=sv(tl / 0.18), mao="aberta")
     sm["relogio"] = sv((tl - 0.2) / 0.1)
-    alvo = ((pos_f[0] + pos_m[0]) / 2, (pos_f[1] + pos_m[1]) / 2, 1.2)
-    est = dict(placa=placa_, cam=cam(Pc, alvo, tl, d, zoom, zoom * 1.12, yf=0.47), atores=[sf, sm], hora="manha")
+    alvo = ((pos_f[0] + pos_m[0]) / 2, (pos_f[1] + pos_m[1]) / 2, az)
+    est = dict(placa=placa_, cam=cam(Pc, alvo, tl, d, zoom, zoom * 1.12, yf=yf), atores=[sf, sm], hora="manha")
     est["vislumbre"] = (0.32, sem)
     return est
 
 
 def P30(tl, d):   # rajada 1: toca no ombro do rapaz da fila da padaria
-    return _rajada(tl, d, "CEN_medio", FIG[4], (-5.0, 7.05, 0.15), "tres_quartos", -1, (-5.15, 6.35, 0.15), "perfil", 1, (0.7, -5.0), "e", 2.4, 1)
+    return _rajada(tl, d, "CEN_medio", FIG[4], (-5.0, 7.05, 0.15), "tres_quartos", -1, (-5.15, 6.35, 0.15), "perfil", 1, (1.8, -4.0), "e", 1.6, 1)
 
 
 def P31(tl, d):   # rajada 2: aperto de mão com um senhor
-    return _rajada(tl, d, "CEN_calcada", FIG[8], (CAL_X - 0.05, 8.45, 0.15), "perfil", -1, (CAL_X, 7.75, 0.15), "perfil", 1, (0.66, -3.4), "d", 3.0, 2)
+    return _rajada(tl, d, "CEN_calcada", FIG[8], (CAL_X - 0.05, 8.32, 0.15), "perfil", -1, (CAL_X, 7.82, 0.15), "perfil", 1, (0.66, -3.4), "d", 1.9, 2)
 
 
 def P32(tl, d):   # rajada 3: toca a mão de um garoto
-    return _rajada(tl, d, "CEN_ots", FIG[9], (-5.1, 6.45, 0.15), "frente", 1, (-4.6, 5.6, 0.15), "tres_quartos", 1, (0.55, -3.3), "e", 2.0, 3)
+    return _rajada(tl, d, "CEN_ots", FIG[9], (-5.1, 6.45, 0.15), "frente", 1, (-4.6, 5.6, 0.15), "tres_quartos", 1, (0.55, -3.3), "e", 1.2, 3, az=1.45)
 
 
 def P33(tl, d):   # "…com eles.": Matheus anda pela rua enquanto o dia passa em time-lapse (o sol descendo)
@@ -485,7 +488,7 @@ def P33(tl, d):   # "…com eles.": Matheus anda pela rua enquanto o dia passa e
     return est
 
 
-def _anda_calcada(tl, d, placa_, hora, y0=4.8):
+def _anda_calcada(tl, d, placa_, hora, y0=7.65):
     Pc = placa(placa_)
     trj = andando(MT, Pc, (CAL_X, y0, 0.15), (0, 1, 0), tl, rosto="sorriso")
     st = ator(trj, tl)
@@ -502,11 +505,16 @@ def P34(tl, d):   # "Até que, no final da tarde…": o mesmo centro no fim da t
     return dict(placa="TAR_geral", cam=c, atores=at, hora="tarde")
 
 
-def _cruza(tl, d, z0, z1, alvo, foco_homem=True):
+def _cruza(tl, d, z0, z1, alvo, foco_homem=True, anda=None):
     """Por cima do ombro do Matheus (calçada da esquerda): o homem do outro lado da rua, na frente do banco."""
     Pc = placa("TAR_cruza")
-    sm = ator(tr(MT, Pc, (-4.55, 8.45, 0.15), "costas", 1, None), tl, desfoque=9 if foco_homem else 0)
-    sh = ator(tr(HO, Pc, (4.8, 12.3, 0.15), "tres_quartos", -1, "neutro"), tl)
+    sm = ator(tr(MT, Pc, (-4.0, 8.2, 0.15), "costas", 1, None), tl, desfoque=9 if foco_homem else 0)
+    if anda is not None:          # o homem chega andando pela calçada do banco e para
+        yh = 12.3 + max(0.0, anda - AE.vel(HO, "caminhada") * tl)
+        trj = andando(HO, Pc, (4.8, 12.3 + anda, 0.15), (0, -1, 0), tl, "neutro") if yh > 12.3 else tr(HO, Pc, (4.8, 12.3, 0.15), "tres_quartos", -1, "neutro")
+        sh = ator(trj, tl)
+    else:
+        sh = ator(tr(HO, Pc, (4.8, 12.3, 0.15), "tres_quartos", -1, "neutro"), tl)
     est = dict(placa="TAR_cruza", cam=cam(Pc, alvo, tl, d, z0, z1, yf=0.45), atores=[sm, sh], hora="tarde")
     if foco_homem:
         est["foco_ator"] = 1
@@ -514,7 +522,7 @@ def _cruza(tl, d, z0, z1, alvo, foco_homem=True):
 
 
 def P35(tl, d):   # "…encontrou novamente…": ele para; por cima do ombro, o homem do outro lado; a lente foca o homem
-    return _cruza(tl, d, 1.3, 1.75, (3.0, 11.6, 1.3))
+    return _cruza(tl, d, 1.3, 1.75, (3.0, 11.6, 1.3), anda=0.4)
 
 
 def P36(tl, d):   # "…aquele homem da primeira visão.": lupa com um relance da visão 1 sobre o homem real
@@ -532,8 +540,8 @@ def _encontro(tl, d, z0, z1, alvo, placa_="TAR_ots", hora="tarde", mt=(4.35, 12.
 
 
 def P37(tl, d):   # "Quando encostou nele…": a mão do Matheus encosta no braço do homem
-    est, Pc = _encontro(tl, d, 3.0, 3.5, (4.75, 12.05, 1.05))
-    sm = est["atores"][0]; sm["pose"] = alcancar(MT, "perfil", tl, "e", (0.66, -(MT.altura_H * 0.6)), k=sv(tl / 0.45))
+    est, Pc = _encontro(tl, d, 1.12, 1.24, (4.8, 12.02, 1.32), mt=(4.5, 12.0), ho=(5.12, 12.05))
+    sm = est["atores"][0]; sm["pose"] = alcancar(MT, "perfil", tl, "e", (1.8, -(MT.altura_H * 0.64)), k=sv(tl / 0.45))
     return est
 
 
@@ -613,7 +621,7 @@ def P43(tl, d):   # "Matheus ficou desesperado!": sai da visão com clarão; clo
     k = volta((tl - 0.05) / 0.3)
     st["pose"] = recuar(MT, "frente", tl, k * (1 - 0.3 * sv((tl - 0.8) / 0.5)))
     st["pos"] = V(pos) + [0, -0.15 * cl(tl / 0.35), 0]
-    c = cam(Pc, (pos[0], pos[1], 1.45), tl, d, 3.0, 3.4, yf=0.42)
+    c = cam(Pc, (pos[0], pos[1], 1.4), tl, d, 1.02, 1.18, yf=0.42)
     return dict(placa="TAR_ots", cam=c, atores=[st], hora="tarde", tremida=(0.0, 0.4), susto=True)
 
 
@@ -629,7 +637,7 @@ def P45(tl, d):   # "…naquela mesma noite.": close "determinado", o céu azul-
     trj = tr(MT, Pc, pos, "frente", 1, "preocupacao"); trj.rosto(0.6, "determinado", (0.0, 0.0))
     st = ator(trj, tl)
     st["pose"] = pose(MT, "frente", tl, braco_d=8, antebraco_d=20, braco_e=-8, antebraco_e=-20, tronco=2 * sv((tl - 0.6) / 0.3))
-    c = cam(Pc, (pos[0], pos[1], 1.45), tl, d, 2.6, 3.2, yf=0.42)
+    c = cam(Pc, (pos[0], pos[1], 1.4), tl, d, 1.0, 1.2, yf=0.42)
     return dict(placa="CRE_ots", cam=c, atores=[st], hora="crep")
 
 
@@ -643,22 +651,22 @@ def P46(tl, d):   # "Então correu até o homem…": correndo de perfil, com ras
 
 def P47(tl, d):   # "…e tentou avisá-lo para não fazer aquilo.": por cima do ombro do homem; Matheus fala, mãos abertas pedindo calma
     Pc = placa("CRE_ots")
-    sh = ator(tr(HO, Pc, (4.35, 10.55, 0.15), "costas", 1, None), tl, desfoque=10)
-    trj = tr(MT, Pc, (4.95, 12.35, 0.15), "frente", 1, "preocupacao")
+    sh = ator(tr(HO, Pc, (4.1, 11.2, 0.15), "costas", 1, None), tl, desfoque=10)
+    trj = tr(MT, Pc, (4.85, 12.4, 0.15), "frente", 1, "preocupacao")
     trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: maos_calma(MT, v, t, sv(tl_ / 0.35), tl_), ease=0.05)
     st = ator(trj, tl); st["fala"] = True
-    c = cam(Pc, (4.8, 12.0, 1.35), tl, d, 1.6, 2.0, yf=0.45)
+    c = cam(Pc, (4.75, 12.2, 1.3), tl, d, 1.3, 1.5, yf=0.45)
     return dict(placa="CRE_ots", cam=c, atores=[sh, st], hora="crep", foco_ator=1)
 
 
 def P48(tl, d):   # "Mas o homem ficou assustado…": contraplano: o homem recua, espantado; crash-zoom curto
     Pc = placa("CRE_ots")
-    sm = ator(tr(MT, Pc, (4.35, 10.55, 0.15), "costas", 1, None), tl, desfoque=10)
+    sm = ator(tr(MT, Pc, (4.1, 11.2, 0.15), "costas", 1, None), tl, desfoque=10)
     trj = tr(HO, Pc, (4.95, 12.35, 0.15), "frente", 1, "surpresa")
     st = ator(trj, tl)
     st["pose"] = recuar(HO, "frente", tl, volta((tl - 0.1) / 0.3))
     st["pos"] = V((4.95, 12.35 + 0.18 * cl(tl / 0.4), 0.15))
-    c = cam(Pc, (4.9, 12.4, 1.45), tl, d, 2.1, 2.5, yf=0.43)
+    c = cam(Pc, (4.9, 12.4, 1.45), tl, d, 1.5, 1.8, yf=0.43)
     return dict(placa="CRE_ots", cam=c, atores=[sm, st], hora="crep", foco_ator=1, susto=True)
 
 
@@ -668,7 +676,7 @@ def P49(tl, d):   # "…chamou Matheus de maluco…": close do homem gritando "M
     st = ator(trj, tl); st["fala"] = True
     st["pose"] = pose(HO, "frente", tl, tronco=4, cabeca=3, braco_d=24, antebraco_d=60, braco_e=-12, antebraco_e=-20)
     st["pose"]["dedos_d"] = HO.G.mao("apontar")
-    c = cam(Pc, (pos[0], pos[1], 1.6), tl, d, 3.4, 3.8, yf=0.42)
+    c = cam(Pc, (pos[0], pos[1], 1.55), tl, d, 1.9, 2.15, yf=0.42)
     est = dict(placa="CRE_ots", cam=c, atores=[st], hora="crep", tremida=(0.55, 0.9), leg_fixo=None)
     fx(est, lambda cv, X: GM.grito_ondas(cv, *X.cabeca(0, 0.0, 0.25)[:2], X.cabeca(0)[2], tl, sv((tl - 0.5) / 0.2)))
     return est
@@ -676,23 +684,23 @@ def P49(tl, d):   # "…chamou Matheus de maluco…": close do homem gritando "M
 
 def P50(tl, d):   # "…e foi embora.": o homem se afasta rápido; Matheus sozinho em primeiro plano, desfocado; pull-out
     Pc = placa("CRE_ots")
-    sm = ator(tr(MT, Pc, (4.2, 10.4, 0.15), "costas", 1, None), tl, desfoque=8)
+    sm = ator(tr(MT, Pc, (4.05, 11.0, 0.15), "costas", 1, None), tl, desfoque=8)
     trj = tr(HO, Pc, (4.95, 12.6, 0.15), "costas", 1, None)
     trj.faz(tipo="andar", t0=0.0, dur=99, eixo_vet=(0.0, 1.25, 0.0), sentido=1, vista="costas")
     st = ator(trj, tl)
-    c = cam(Pc, (4.7, 13.0, 1.2), tl, d, 1.9, 1.35, yf=0.45)
+    c = cam(Pc, (4.7, 13.0, 1.2), tl, d, 1.5, 1.05, yf=0.45)
     return dict(placa="CRE_ots", cam=c, atores=[sm, st], hora="crep", foco_ator=1)
 
 
 def P51(tl, d):   # "Matheus decidiu segui-lo.": olhar firme; ele começa a andar e a câmera vai atrás (de costas, braços soltos)
     Pc = placa("CRE_ots")
     if tl < 0.55:
-        st = ator(tr(MT, Pc, (4.45, 11.0, 0.15), "tres_quartos", -1, "determinado"), tl)
+        st = ator(tr(MT, Pc, (4.6, 11.9, 0.15), "tres_quartos", -1, "determinado"), tl)
     else:
-        trj = tr(MT, Pc, (4.45, 11.0, 0.15), "costas", 1, None)
+        trj = tr(MT, Pc, (4.6, 11.9, 0.15), "costas", 1, None)
         trj.faz(tipo="andar", t0=0.0, dur=99, eixo_vet=(0.0, 1.0, 0.0), sentido=1, vista="costas")
         st = ator(trj, tl - 0.55)
-    c = cam(Pc, (4.5, 11.3 + 0.9 * sv((tl - 0.55) / 1.0), 1.25), tl, d, 2.2, 1.9, yf=0.45)
+    c = cam(Pc, (4.6, 12.0 + 0.9 * sv((tl - 0.55) / 1.0), 1.2), tl, d, 1.2, 1.05, yf=0.45)
     return dict(placa="CRE_ots", cam=c, atores=[st], hora="crep")
 
 

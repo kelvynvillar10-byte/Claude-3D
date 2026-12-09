@@ -42,6 +42,9 @@ for _P in TODOS:
     if not getattr(_P.A, "_loc_natural", False):     # caminhada natural (atuacao_natural.locomocao)
         _P.A._loc_orig = _P.A.pose_locomocao; _P.A._loc_natural = True
         _P.A.pose_locomocao = (lambda P_: (lambda t, vista="perfil", tipo="caminhada": AN.locomocao(P_, P_.A._loc_orig, t, vista, tipo)))(_P)
+    _c = _P.H.C["camisa"]; _lum = (0.299 * ((_c >> 16) & 255) + 0.587 * ((_c >> 8) & 255) + 0.114 * (_c & 255)) / 255
+    if _lum > 0.62:      # ID-002: em camiseta clara as duas palavras da estampa vão em #1f2a44 (amarelo sobre amarelo some)
+        _P.H.C["estampa_modo"] = _P.H.C["estampa_curioso"] = 0xFF1F2A44
 _parado = AE.parado
 
 

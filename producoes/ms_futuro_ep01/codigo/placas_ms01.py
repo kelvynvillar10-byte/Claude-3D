@@ -98,20 +98,20 @@ CAMS = {   # nome: (horário, opções, câmera)
     "CEN_rua":     ("manha", {}, {"pos": [0.6, -6.5, 1.7], "alvo": [-0.6, 30.0, 2.6], "lente_mm": 20}),         # a rua de frente: ônibus, lojas
     "CEN_calcada": ("manha", {}, {"pos": [-1.2, 8.0, 1.25], "alvo": [-5.3, 8.6, 1.15], "lente_mm": 24}),        # de lado: andar de perfil
     "CEN_medio":   ("manha", {}, {"pos": [-3.55, 3.1, 1.15], "alvo": [-5.05, 6.6, 0.95], "lente_mm": 28}),      # médio 3/4
-    "CEN_close":   ("manha", {}, {"pos": [-4.95, 4.75, 0.95], "alvo": [-5.05, 6.2, 1.38], "lente_mm": 40}),     # close baixo
+    "CEN_close":   ("manha", {}, {"pos": [-4.85, 3.25, 0.9], "alvo": [-5.05, 6.3, 1.4], "lente_mm": 40}),     # close baixo
     "CEN_ots":     ("manha", {}, {"pos": [-4.55, 3.55, 1.5], "alvo": [-5.05, 6.2, 1.25], "lente_mm": 32}),      # por cima do ombro
-    "CEN_ponto":   ("manha", {}, {"pos": [2.9, -7.0, 1.45], "alvo": [4.7, -0.6, 1.25], "lente_mm": 26}),        # o ponto de ônibus
+    "CEN_ponto":   ("manha", {}, {"pos": [6.65, 1.0, 1.35], "alvo": [3.0, 0.4, 1.1], "lente_mm": 18}),        # o ponto: da calçada (junto às lojas) para a rua; o abrigo atrás
     # ---- fim de tarde (o reencontro)
     "TAR_geral":   ("tarde_dourada", {}, {"pos": [1.6, -5.5, 5.8], "alvo": [-4.4, 11.0, 0.8], "lente_mm": 20}),
     "TAR_calcada": ("tarde_dourada", {}, {"pos": [-1.2, 8.0, 1.25], "alvo": [-5.3, 8.6, 1.15], "lente_mm": 24}),
     "TAR_medio":   ("tarde_dourada", {}, {"pos": [-3.55, 3.1, 1.15], "alvo": [-5.05, 6.6, 0.95], "lente_mm": 28}),
-    "TAR_close":   ("tarde_dourada", {}, {"pos": [-4.95, 4.75, 0.95], "alvo": [-5.05, 6.2, 1.38], "lente_mm": 40}),
-    "TAR_cruza":   ("tarde_dourada", {}, {"pos": [-5.0, 7.5, 1.55], "alvo": [5.2, 12.5, 1.45], "lente_mm": 24}),     # do outro lado: o homem e o banco
+    "TAR_close":   ("tarde_dourada", {}, {"pos": [-4.85, 3.25, 0.9], "alvo": [-5.05, 6.3, 1.4], "lente_mm": 40}),
+    "TAR_cruza":   ("tarde_dourada", {}, {"pos": [-6.2, 6.9, 1.6], "alvo": [5.2, 12.5, 1.45], "lente_mm": 24}),     # do outro lado: o homem e o banco
     "TAR_ots":     ("tarde_dourada", {}, {"pos": [3.9, 9.6, 1.5], "alvo": [4.9, 12.4, 1.3], "lente_mm": 30}),        # calçada do banco: os dois de perto
     # ---- crepúsculo (a corrida, o aviso, "maluco")
     "CRE_calcada": ("crepusculo", {}, {"pos": [-1.2, 8.0, 1.25], "alvo": [-5.3, 8.6, 1.15], "lente_mm": 24}),
     "CRE_ots":     ("crepusculo", {}, {"pos": [3.9, 9.6, 1.5], "alvo": [4.9, 12.4, 1.3], "lente_mm": 30}),        # calçada do banco: o aviso
-    "CRE_close":   ("crepusculo", {}, {"pos": [-4.95, 4.75, 0.95], "alvo": [-5.05, 6.2, 1.38], "lente_mm": 40}),
+    "CRE_close":   ("crepusculo", {}, {"pos": [-4.85, 3.25, 0.9], "alvo": [-5.05, 6.3, 1.4], "lente_mm": 40}),
     # ---- noite (o banco)
     "BAN_geral":   ("noite", {"molhada": True}, {"pos": [-6.0, -1.0, 3.4], "alvo": [6.85, 11.5, 2.2], "lente_mm": 18}),   # a fachada de longe
     "BAN_fachada": ("noite", {"molhada": True}, {"pos": [-2.6, 4.0, 1.55], "alvo": [6.85, 11.5, 2.4], "lente_mm": 20}),
