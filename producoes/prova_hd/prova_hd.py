@@ -139,14 +139,14 @@ def quadros(ts=(0.6, 2.55, 4.6, 6.3)):
         print("quadro", t, flush=True)
 
 
-def video():
+def video(de=0, ate=None, suf=""):
     ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", "1080x960", "-r", str(FPS), "-i", "pipe:0",
                            "-c:v", "libx264", "-crf", "14", "-preset", "slow", "-tune", "animation", "-pix_fmt", "yuv420p",
-                           str(SAIDA / "prova_hd_B_x_C.mp4")], stdin=subprocess.PIPE)
+                           str(SAIDA / f"prova_hd_B_x_C{suf}.mp4")], stdin=subprocess.PIPE)
     ff2 = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", "1080x1920", "-r", str(FPS), "-i", "pipe:0",
                             "-c:v", "libx264", "-crf", "14", "-preset", "slow", "-tune", "animation", "-pix_fmt", "yuv420p",
-                            str(SAIDA / "prova_hd_C_tela_cheia.mp4")], stdin=subprocess.PIPE)
-    for n in range(int(DUR * FPS)):
+                            str(SAIDA / f"prova_hd_C_tela_cheia{suf}.mp4")], stdin=subprocess.PIPE)
+    for n in range(de, ate if ate is not None else int(DUR * FPS)):
         tl = n / FPS
         b = quadro("B", tl, n); c = quadro("C", tl, n, borrao=True)
         ff.stdin.write(np.ascontiguousarray(np.hstack([rot(b, "B aprovado"), rot(c, "C acabamento HD")])).tobytes())
@@ -162,4 +162,7 @@ if __name__ == "__main__":
     if "--quadros" in sys.argv or len(sys.argv) == 1:
         quadros()
     if "--video" in sys.argv:
-        video()
+        if "--de" in sys.argv:      # metade do vídeo (para 2 processos): --de N --ate M --suf _a
+            a = sys.argv; video(int(a[a.index("--de") + 1]), int(a[a.index("--ate") + 1]), a[a.index("--suf") + 1])
+        else:
+            video()
