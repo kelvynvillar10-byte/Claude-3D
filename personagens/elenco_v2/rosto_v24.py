@@ -21,12 +21,15 @@ import estilo_ref as ER
 _ORIGINAL = ER._olho
 EXTRAS = {"lagrima": 0.0, "rubor": 0.0, "esforco": 0.0, "suor": 0.0, "t": 0.0}
 ATIVO = False
+OLHO_CHAMATIVO = False     # 09/12/2026 (pedido do diretor: "os olhos da referência parecem ser mais chamativos"), PROPOSTA
 
 
-def ativar(on=True):
-    global ATIVO
+def ativar(on=True, chamativo=None):
+    global ATIVO, OLHO_CHAMATIVO
     ATIVO = bool(on)
-    ER._olho = _olho_v24 if on else _ORIGINAL
+    if chamativo is not None:
+        OLHO_CHAMATIVO = bool(chamativo)
+    ER._olho = (_olho_chamativo if OLHO_CHAMATIVO else _olho_v24) if on else _ORIGINAL
 
 
 def instalar(P):
@@ -115,3 +118,60 @@ def _extras(H, c, x, y, e, ex, lado):
         p.cubicTo(gx - 0.03, gy + 0.035, gx - 0.035, gy + 0.0, gx, gy - 0.05); p.close()
         c.drawPath(p, ER._pinta(0xFFBFE4FF, 0.9 * su)); c.drawPath(p, ER._traco(0xFF6FA8D8, 0.008, 0.8 * su))
         c.drawCircle(gx - 0.008, gy + 0.005, 0.008, ER._pinta(0xFFFFFFFF, 0.9 * su))
+
+
+# ====================================================================== olho "chamativo" (PROPOSTA, 09/12/2026)
+IRIS_PADRAO = 0xFF7A4A28
+
+
+def _olho_chamativo(H, c, x, y, e, ex, pele_lid, cor_ponto):
+    """Olho no estilo da v24 em close (visto em 35,4 s e 30,3 s, resolução cheia): branco oval grande SEMPRE; íris grande e
+    colorida (anel escuro por fora, tom claro perto da pupila), pupila escura, brilho branco grande em cima e um pequeno embaixo;
+    pálpebra superior em arco escuro e grosso, um pouco acima do branco, com as pontas arredondadas. No susto o branco cresce e a
+    íris encolhe. Fechado, esforço "> <", pálpebra pesada, lágrima: como no rosto v24."""
+    C = H.C; ox, oy = e["olhar"]; ps, pi = e["palp_sup"], e.get("palp_inf", 0.0)
+    escuro = ER.mistura(C["pupila"], 0xFF000000, 0.45)
+    lado = -1 if x < 0 else 1
+    if e.get("esforco", 0.0) > 0.5 or ps >= 0.99:
+        return _olho_v24(H, c, x, y, e, ex, pele_lid, cor_ponto)
+    susto = bool(e.get("branco"))
+    rx, ry = (0.088, 0.098) if susto else (0.078, 0.088)
+    ri = (0.028 + 0.013 * e.get("pupila", 0.5)) if susto else 0.051
+    c.save(); c.translate(x, y); c.scale(ex, 1.0)
+    olho = skia.Path(); olho.addOval(skia.Rect.MakeLTRB(-rx, -ry, rx, ry))
+    clip = skia.Path(olho)
+    if ps > 0.02:
+        cut = skia.Path(); cut.addRect(skia.Rect.MakeLTRB(-rx - 0.02, -ry - 0.03, rx + 0.02, -ry + 2 * ry * ps))
+        clip = ER._op(clip, cut, skia.PathOp.kDifference_PathOp)
+    if pi > 0:
+        cut = skia.Path(); cut.moveTo(-rx - 0.02, ry + 0.02); cut.lineTo(-rx - 0.02, ry - 2 * ry * pi * 0.5)
+        cut.quadTo(0, ry - 2 * ry * pi * 1.3, rx + 0.02, ry - 2 * ry * pi * 0.5); cut.lineTo(rx + 0.02, ry + 0.02); cut.close()
+        clip = ER._op(clip, cut, skia.PathOp.kDifference_PathOp)
+    c.save(); c.clipPath(clip, doAntiAlias=True)
+    c.drawPath(olho, ER._pinta(0xFFF7F6F2))
+    c.drawOval(skia.Rect.MakeLTRB(-rx * 1.1, ry * 0.25, rx * 1.1, ry * 1.25), ER._pinta(0xFFB9BCCB, 0.35, 0.02))   # sombra embaixo
+    c.drawOval(skia.Rect.MakeLTRB(-rx, -ry, rx, -ry * 0.25), ER._pinta(0xFF9A98AE, 0.22, 0.014))                # sombra da pálpebra
+    gx, gy = ox * rx * 0.36, oy * ry * 0.3 + (0.006 if not susto else 0.0)
+    iris = C.get("iris", ER.mistura(C.get("olho", IRIS_PADRAO), 0xFF8C5A2C, 0.7))    # a cor escura do "pontinho" vira íris castanha
+    anel = ER.mistura(iris, 0xFF000000, 0.5); claro = ER.mistura(iris, 0xFFE09A48, 0.45)
+    c.drawCircle(gx, gy, ri, ER._pinta(anel))
+    c.drawCircle(gx, gy, ri * 0.86, ER._pinta(iris))
+    c.drawCircle(gx, gy, ri * 0.62, ER._pinta(claro, 0.85, ri * 0.12))
+    c.drawCircle(gx, gy, ri * 0.46, ER._pinta(ER.mistura(C["pupila"], 0xFF000000, 0.6)))
+    c.drawCircle(gx - ri * 0.38, gy - ri * 0.42, ri * 0.34, ER._pinta(0xFFFFFFFF, 0.96))       # brilho grande
+    c.drawCircle(gx + ri * 0.42, gy + ri * 0.38, ri * 0.13, ER._pinta(0xFFFFFFFF, 0.8))        # brilho pequeno
+    if e.get("lagrima", 0) > 0.3:
+        c.drawOval(skia.Rect.MakeLTRB(-rx * 0.85, ry * 0.4, rx * 0.85, ry * 0.98), ER._pinta(0xFFE8F4FF, 0.55 * e["lagrima"], 0.006))
+    c.restore()
+    c.drawPath(olho, ER._traco(ER.mistura(H.C["pele_s"], 0xFF000000, 0.2), 0.006, 0.45))
+    if ps > 0.12:                                    # pálpebra baixada: a linha grossa desce com ela
+        yl = -ry + 2 * ry * ps; dx = rx * math.sqrt(max(0.0, 1 - (yl / ry) ** 2))
+        p = skia.Path(); p.moveTo(-dx * 1.12, yl + 0.004); p.quadTo(0, yl - 0.01, dx * 1.12, yl + 0.004)
+        c.drawPath(p, ER._traco(escuro, 0.022))
+    else:                                            # arco escuro e grosso acima do branco
+        p = skia.Path(); p.addArc(skia.Rect.MakeLTRB(-rx * 1.14, -ry * 1.16, rx * 1.14, ry * 1.06), 192, 156)
+        c.drawPath(p, ER._traco(escuro, 0.024))
+    q = skia.Path(); q.addArc(skia.Rect.MakeLTRB(-rx * 0.9, -ry * 0.95, rx * 0.9, ry * 1.04), 35, 110)   # linha fina de baixo
+    c.drawPath(q, ER._traco(ER.mistura(H.C["pele_s"], 0xFFD06A6A, 0.3), 0.006, 0.35))
+    c.restore()
+    _extras(H, c, x, y, e, ex, lado)

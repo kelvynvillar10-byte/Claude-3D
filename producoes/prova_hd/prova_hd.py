@@ -154,9 +154,128 @@ def video(de=0, ate=None, suf=""):
     print("video ok")
 
 
+
+# ================================================================ D (09/12/2026, retorno do diretor sobre o C)
+# "os olhos da referência parecem ser mais chamativos e a aproximação da câmera em diversos momentos dá um destaque, eles não
+#  usam esse tremor nos personagens, são movimentos mais naturais de acordo com a história"
+# D = C + olho chamativo (rosto_v24._olho_chamativo) + NENHUM tremor (câmera, olho, boca, corpo) + câmera que se aproxima
+#     suave nos momentos de destaque (ease-in-out; avanço rápido mas liso no susto e na decisão).
+def _sv(x):
+    x = max(0.0, min(1.0, x)); return x * x * (3 - 2 * x)
+
+
+def _ease_out(x):
+    x = max(0.0, min(1.0, x)); return 1 - (1 - x) ** 3
+
+
+def zoom_D(t):
+    z = 1.5 + 0.14 * _sv(t / 2.2)                                   # fala: aproxima devagar (plano médio)
+    z += 1.85 * _ease_out((t - 2.34) / 0.4)                         # "ELE VIU!": avanço rápido e liso até o rosto
+    z += 0.1 * _sv((t - 2.74) / 0.9)                                # assenta chegando mais um pouco
+    z += 1.0 * _sv((t - 3.6) / 1.9)                                # choro: chega devagar até o close (lágrimas)
+    z -= 2.0 * _sv((t - 5.6) / 0.6)                                 # esforço: abre para ver o corpo inteiro reagindo
+    z += 1.4 * _ease_out((t - 6.75) / 0.55)                        # "NÃO DESISTIU": avança no rosto decidido
+    return z
+
+
+def rosto_D(t):
+    e = PA.rosto_B(t)
+    if 2.2 <= t < 3.6:
+        e["olhar"] = (0.0, 0.0)                                      # olho firme (sem tremer)
+    elif 3.6 <= t < 5.6:
+        s = t - 3.6
+        e["abertura"] = 0.1; e["sorriso"] = -0.62 - 0.05 * math.sin(s * 2.2)   # boca triste parada, só um respiro lento
+    elif t >= 5.6:
+        s = t - 5.6
+        if 0.3 <= s < 1.25:
+            e["abertura"] = 0.32                                     # dentes cerrados sem vibrar
+    return e
+
+
+def corpo_D(v, t):
+    p, dz = corpo_C(v, t)
+    if t >= 5.6:                                                     # tira a vibração do esforço (40 Hz)
+        s = t - 5.6; esf = _sv((s - 0.3) / 0.15) * (1 - _sv((s - 1.25) / 0.3))
+        dz -= 0.004 * math.sin(s * 40) * esf
+    return p, dz
+
+
+def plano_D(tl):
+    Pc = C.placa("MUR_calcada")
+    trj = C.tr(DU, Pc, PA.POS, "tres_quartos", 1, "falando")
+    st = C.ator(trj, tl)
+    p, dz = corpo_D("tres_quartos", tl)
+    st["pose"] = p; st["pos"] = C.V((PA.POS[0], PA.POS[1], PA.POS[2] + dz)); st["rosto"] = rosto_D(tl); st["sem_sombra"] = True
+    z = zoom_D(tl)
+    alvo = (PA.POS[0], PA.POS[1], 1.2 + 0.5 * _sv((z - 1.55) / 2.0))      # quanto mais perto, mais o quadro sobe para o rosto
+    c = C.AT.seguir(Pc, lambda s_: C.V(alvo, float), tl, 0.5, 0.42, z)
+    est = dict(placa="MUR_calcada", cam=c, atores=[st], hora="tarde", id="PROVA_D", t=tl, tl=tl, entrada="corte", dur=DUR)
+    C._pos_estado(est, tl, DUR)
+    est["cam"] = c                                                   # câmera dirigida, sem flutuação nem tremor
+    est.setdefault("objs", []).insert(0, sombra_projetada(Pc, est, tl))
+    return est
+
+
+def _quadro_D(tl, n):
+    C.LUZ_MODO = "v22"; C.FLUIDO = True
+    PA.R24.ativar(True, chamativo=True); HD.ativar(True)
+    est = plano_D(tl)
+    C._tom = _tom_hd; C.luz = _luz_hd
+    try:
+        img, rosto_y = C.render_cena(est, n, tl, tl)
+    finally:
+        C._tom = _TOM; C.luz = _LUZ
+        HD.ativar(False); PA.R24.ativar(False, chamativo=False)
+    img = C.V22.acabamento(img, n, vinheta=1.05, papel=0.0, grao=0.0)
+    return img, rosto_y
+
+
+def quadro_D(tl, n=0, borrao=False):
+    img, rosto_y = _quadro_D(tl, n)
+    if borrao:
+        img1, _ = _quadro_D(tl + 1 / (2 * FPS), n); img = HD.desfoque_movimento(img, img1)
+    img = HD.final_hd(img)
+    s = skia.Surface(C.OW, C.OH); cv = s.getCanvas(); cv.drawImage(C.GF.skimg(img), 0, 0); C.GF.marca_dagua(cv)
+    txt = [x for x in PA.TEXTO if x[0] <= tl][-1][1]
+    leg = C.GF.Legendas([dict(ini=0.0, fim=99.0, txt=txt, dest=[w for w in txt.split() if w.strip("!") in ("RUA", "VIU", "PERDEU", "DESISTIU")])])
+    leg.desenhar(cv, 1.0, rosto_y)
+    return C.GF.snap(s)
+
+
+def quadros_D(ts=(0.6, 2.55, 4.6, 6.3, 7.4)):
+    for t in ts:
+        n = int(t * FPS); b = quadro("B", t, n); d = quadro_D(t, n)
+        cv2.imwrite(str(SAIDA / f"B_x_D_{t:.2f}s.jpg"), cv2.cvtColor(np.hstack([rot(b, "B aprovado"), rot(d, "D proposta")]), cv2.COLOR_RGB2BGR),
+                    [cv2.IMWRITE_JPEG_QUALITY, 93])
+        cv2.imwrite(str(SAIDA / f"D_{t:.2f}s.png"), cv2.cvtColor(d, cv2.COLOR_RGB2BGR))
+        print("quadro D", t, flush=True)
+
+
+def video_D(de=0, ate=None, suf=""):
+    ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", "1080x960", "-r", str(FPS), "-i", "pipe:0",
+                           "-c:v", "libx264", "-crf", "14", "-preset", "slow", "-tune", "animation", "-pix_fmt", "yuv420p",
+                           str(SAIDA / f"prova_hd_B_x_D{suf}.mp4")], stdin=subprocess.PIPE)
+    ff2 = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", "1080x1920", "-r", str(FPS), "-i", "pipe:0",
+                            "-c:v", "libx264", "-crf", "14", "-preset", "slow", "-tune", "animation", "-pix_fmt", "yuv420p",
+                            str(SAIDA / f"prova_hd_D_tela_cheia{suf}.mp4")], stdin=subprocess.PIPE)
+    for n in range(de, ate if ate is not None else int(DUR * FPS)):
+        tl = n / FPS
+        b = quadro("B", tl, n); d = quadro_D(tl, n, borrao=True)
+        ff.stdin.write(np.ascontiguousarray(np.hstack([rot(b, "B aprovado"), rot(d, "D proposta")])).tobytes())
+        ff2.stdin.write(np.ascontiguousarray(d).tobytes())
+        if n % 30 == 0:
+            print("video", n, flush=True)
+    for f in (ff, ff2):
+        f.stdin.close(); f.wait()
+    print("video ok")
+
 if __name__ == "__main__":
-    if "--quadros" in sys.argv or len(sys.argv) == 1:
+    if "--quadros" in sys.argv:
         quadros()
+    if "--quadros-d" in sys.argv:
+        quadros_D()
+    if "--video-d" in sys.argv:
+        a = sys.argv; video_D(int(a[a.index("--de") + 1]), int(a[a.index("--ate") + 1]), a[a.index("--suf") + 1])
     if "--video" in sys.argv:
         if "--de" in sys.argv:      # metade do vídeo (para 2 processos): --de N --ate M --suf _a
             a = sys.argv; video(int(a[a.index("--de") + 1]), int(a[a.index("--ate") + 1]), a[a.index("--suf") + 1])
