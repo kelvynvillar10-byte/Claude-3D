@@ -721,7 +721,7 @@ def _dentro_homem(tl, Pc, pos=(11.0, 11.6), gesto=True, protege=0.0, olhar_rua=F
     trj = tr(HO, Pc, (pos[0], pos[1], DENTRO), "frente", 1, "preocupacao")
     st = ator(trj, tl); st["fala"] = gesto
     if protege > 0:
-        st["pose"] = bracos_abertos(HO, "frente", tl, protege, ab=72, ante=18)
+        st["pose"] = bracos_abertos(HO, "frente", tl, protege, ab=34, ante=14)   # protege os clientes (72° virava um "T")
     elif gesto:
         st["pose"] = maos_calma(HO, "frente", tl, 0.8, tl)
     if olhar_rua and st["rosto"]:
