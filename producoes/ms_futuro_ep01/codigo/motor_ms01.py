@@ -1,0 +1,456 @@
+#!/usr/bin/env python3
+"""Minissérie "E se Matheus pudesse ver o futuro…", EP1 — MOTOR de composição (o motor do EP12 com todo o padrão aprovado em
+09/12/2026 ligado):
+  - ELENCO=v2 ATUACAO=natural (elenco v2.1, pose a pose, sem tremor, sem braço cruzando);
+  - rosto v24 com olho chamativo (R24.ativar(True, chamativo=True)), boca acompanhando a fala, piscadas, lágrima, "> <";
+  - acabamento HD (HD.ativar(True): tecido, cabelo, manga de 70 %, camiseta comprida, tênis de cada personagem) e a sombra
+    projetada da silhueta (HD.SombraSilhueta) no lugar da elipse;
+  - lente cinematográfica (cenografia/nucleo/lente_cine.py) no lugar do foco v22: o fundo desfoca conforme a câmera chega;
+  - câmera dirigida SEM flutuação nem sacudida automática (as aproximações vêm de cada plano); tremida só nos impactos;
+  - acabamento: grade v22 sem grão, `final_hd` (nitidez nas bordas) e desfoque de movimento vetorial nos planos rápidos.
+Os planos estão em cenas_ms01.py.
+"""
+import os
+os.environ.setdefault("ELENCO", "v2"); os.environ.setdefault("ATUACAO", "natural"); os.environ.setdefault("LUZ", "v22")
+import copy, json, math, re, subprocess, sys, time, zlib
+from pathlib import Path
+import numpy as np, cv2, skia
+
+AQUI = Path(__file__).resolve().parent; P_ = AQUI.parent; RAIZ = P_.parents[1]
+for sub in ("", "cenografia/testes", "cenografia/nucleo", "personagens/heitor/extensoes/x1_tom_de_luz", "producoes/ep02_presente_videogame/codigo",
+            "personagens/criancas", "personagens/elenco_v2", "producoes/ep08_clone/codigo", "producoes/ep09_dias_de_vida/codigo",
+            "producoes/ep10_muro/codigo", "producoes/ep12_muro_parte2/codigo", "producoes/ep06_superpoderes_parte2/codigo"):
+    sys.path.insert(0, str(RAIZ / sub))
+sys.path.insert(0, str(AQUI))
+import atores_ep02 as AE, graficos_ep02 as GF                                           # noqa: E402
+import graficos_ep08 as G8, graficos_ep12 as GX, estilo_v22 as V22                      # noqa: E402
+import placas_ms01 as PL, graficos_ms01 as GM                                           # noqa: E402
+import e10_testes as ET, tom_de_luz as X1                                               # noqa: E402
+import atuacao_natural as AN, elenco_ms_futuro as MS, elenco_ep12 as E12                # noqa: E402
+import rosto_v24 as R24, acabamento_hd as HD, lente_cine as LC                          # noqa: E402
+from cenografia.nucleo.compositor import Placa                                          # noqa: E402
+
+AT, PO = AE.AT, AE.PO
+MT, HO, MU, CR = (MS.carregar(n) for n in ("matheus", "homem", "mulher", "criminoso"))
+FIG = E12.moradores()
+for _P in FIG:
+    HD.instalar(_P)
+TODOS = (MT, HO, MU, CR, *FIG)
+AE.ALTURA.update({P.nome: P.altura_m for P in TODOS})
+for _P in TODOS:
+    AN.instalar_curioso(_P); R24.instalar(_P)
+    if not getattr(_P.A, "_loc_natural", False):     # caminhada natural (atuacao_natural.locomocao)
+        _P.A._loc_orig = _P.A.pose_locomocao; _P.A._loc_natural = True
+        _P.A.pose_locomocao = (lambda P_: (lambda t, vista="perfil", tipo="caminhada": AN.locomocao(P_, P_.A._loc_orig, t, vista, tipo)))(_P)
+_parado = AE.parado
+
+
+def _fase(P):
+    return (zlib.crc32(P.nome.encode()) % 1000) / 1000.0 * 2 * math.pi
+
+
+def _parado_natural(P, vista, t, extra=None, tremer=0.0, base=None):
+    """Corpo vivo e lento (v22/v24): tronco ±1,6°, peso trocando de pé, braços com atraso; a cabeça compensa (sem balanço)."""
+    p = _parado(P, vista, t, extra=extra, tremer=0.0, base=base)
+    ph = _fase(P); w = 2 * math.pi / 3.8
+    sw = math.sin(w * t + ph)
+    p["tronco"] = p.get("tronco", 0.0) + 1.6 * sw
+    p["cabeca"] = p.get("cabeca", 0.0) - 1.2 * sw
+    lag = math.sin(w * (t - 0.32) + ph)
+    for l in "de":
+        p[f"braco_{l}"] = p.get(f"braco_{l}", 0.0) + 2.0 * lag
+    if base is None:
+        r = list(p.get("raiz", [0.0, 0.0])); r[0] = r[0] + 0.015 * math.sin(w * 0.5 * t + ph); p["raiz"] = r
+    return p
+
+
+AE.parado = _parado_natural
+
+FPS = 30; OW, OH = 1080, 1920
+NARR = RAIZ / "narracao" / "edicoes" / "ms_futuro_ep01_narracao"
+PAL = json.loads((NARR / "voz_palavras.json").read_text()); PAL = PAL["palavras"] if isinstance(PAL, dict) else PAL; FIM_VOZ = PAL[-1]["fim"]
+S = PL.specs(); S.update(PL.specs_sala()); _PL = {}
+S_PREVIA = None
+if os.environ.get("PREVIA_PLACAS") == "1":
+    S_PREVIA = PL.specs(previa=True); S_PREVIA.update(PL.specs_sala(previa=True))
+V = np.asarray; suave, saida, lerp = AE.suave, AE.saida, AE.lerp
+
+
+def placa(nome):
+    if nome not in _PL:
+        if len(_PL) >= int(os.environ.get("MAX_PLACAS", "2")):
+            _PL.pop(next(iter(_PL)))
+        pasta = PL.pasta(nome, S)
+        if S_PREVIA is not None and not (pasta / "manifest.json").exists():
+            pasta = PL.pasta(nome, S_PREVIA)
+        _PL[nome] = Placa(pasta)
+    return _PL[nome]
+
+
+def cl(x):
+    return min(1.0, max(0.0, x))
+
+
+def sv(x):
+    x = cl(x); return x * x * (3 - 2 * x)
+
+
+def volta(x, s=1.7):
+    """Ease-out que passa do ponto e volta (overshoot)."""
+    x = cl(x); return 1 + (s + 1) * (x - 1) ** 3 + s * (x - 1) ** 2
+
+
+def janela(t, a, b, ra=0.15, rb=0.2):
+    return sv((t - a) / ra) * (1 - sv((t - b) / rb))
+
+
+# ======================================================================= luz
+REF = {"bloom": 0.7, "bloom_limiar": 0.7, "saturacao_fator": 0.86, "exposicao_extra": 0.5}
+HORAS = {   # exposição e pesos por hora (manhã dourada, fim de tarde, crepúsculo, noite molhada, meio-dia da avenida, sala)
+    "manha": dict(exp=-0.2, sol=1.35, ceu=0.75), "tarde": dict(exp=-0.25, sol=1.5, ceu=0.6), "crep": dict(exp=0.2),
+    "noite": dict(exp=0.35, artificial=1.25), "dia": dict(exp=-0.45, sol=1.1, ceu=0.8), "sala": dict(exp=0.1)}
+LUZ_DIR = {"manha": (0.7, -0.45), "tarde": (-0.75, -0.35), "crep": (0.75, -0.3), "noite": (0.3, -0.85), "dia": (0.2, -0.9), "sala": (-0.3, -0.9)}
+RIM = {"manha": (1.0, 0.86, 0.6), "tarde": (1.0, 0.8, 0.52), "crep": (1.0, 0.72, 0.5), "noite": (0.65, 0.78, 1.0), "dia": (1.0, 0.95, 0.85), "sala": (1.0, 0.86, 0.62)}
+
+
+def luz(est, Pc, t):
+    pesos = dict(Pc.m["pesos_padrao"]); h = est.get("hora", "manha"); H_ = HORAS.get(h, {})
+    grade = dict(ET.GRADE)
+    for k in ("sol", "ceu", "artificial"):
+        if k in H_:
+            pesos[k] = H_[k]
+    grade["exposicao"] = grade.get("exposicao", 0.0) + H_.get("exp", 0.0)
+    grade["bloom"] = REF["bloom"]; grade["bloom_limiar"] = REF["bloom_limiar"]
+    grade["saturacao"] = grade.get("saturacao", 1.0) * REF["saturacao_fator"]
+    grade["exposicao"] = grade["exposicao"] + REF["exposicao_extra"]
+    b = grade["bloom"]; grade = V22.grade(grade)
+    if h in ("tarde", "crep", "manha"):
+        grade["sombra_tinta"] = 0.1; grade["luz_quente"] = grade.get("luz_quente", 0.0) + 0.7
+    if h == "noite":
+        grade["bloom"] = max(grade.get("bloom", 0.38), 0.5)
+    grade["grao"] = 0.0                                          # imagem limpa (HD)
+    grade["exposicao"] = grade["exposicao"] + est.get("exp_extra", 0.0)
+    return pesos, grade
+
+
+# ======================================================================= atores
+_ROSTO_PARECIDO = {"aflito": "preocupado", "emocionado": "alegria", "pensativo2": "pensativo", "assustado": "medo", "feliz": "sorriso"}
+
+
+def rosto_de(P, r):
+    return r if r in P.A.H.EXPRESSOES else _ROSTO_PARECIDO.get(r, "neutro")
+
+
+def tr(P, Pc, pos, vista, direcao=1, rosto="neutro", base=None):
+    return AE.Trajeto(P, Pc, V(pos, float), vista, direcao, rosto=rosto_de(P, rosto), base=base)
+
+
+def ator(trj, t, **props):
+    """Estado do personagem, com a trava de cotovelo (nunca invertido)."""
+    st = trj.estado(t); st.update(props)
+    G = st["P"].G
+    for l in "de":
+        if G.cotovelo_invertido(st["pose"], st["vista"], l)[0]:
+            st["pose"] = dict(st["pose"]); st["pose"][f"antebraco_{l}"] = 0.0
+    return st
+
+
+def com_rastro(st, estado_em, tl, n=3, dt=0.045, alfa=0.32):
+    st["rastro"] = [(dict(estado_em(tl - k * dt), sem_sombra=True), alfa * (1 - (k - 1) / n)) for k in range(n, 0, -1) if tl - k * dt >= 0]
+    return st
+
+
+def pose(P, v, t, base=None, **k):
+    p = AE.parado(P, v, t, base=base); p.update(AE.espelhar_bracos({a: b for a, b in k.items() if a in AE.BRACOS}, v))
+    p.update({a: b for a, b in k.items() if a not in AE.BRACOS}); return p
+
+
+def cam(Pc, alvo, tl, d, z0, z1, xf=0.5, yf=0.45, atraso=0.0, curva=None):
+    k = (curva or saida)(min(1.0, max(0.0, tl / max(1e-3, d))))
+    f = alvo if callable(alvo) else (lambda s: V(alvo, float))
+    return AT.seguir(Pc, f, tl, xf, yf, lerp(z0, z1, k), atraso=atraso)
+
+
+def fx(est, f):
+    est.setdefault("fx", []).append(f); return est
+
+
+def obj(est, f, frente=False):
+    est.setdefault("objs_frente" if frente else "objs", []).append(f); return est
+
+
+# ---------------------------------------------------------------- poses
+def gesto_fala(P, v, t, tl, forca=1.0, lado="d", base=None):
+    b = math.sin(2 * math.pi * 0.8 * tl); s = 1 if lado == "d" else -1
+    k = {f"braco_{lado}": s * (22 + 9 * b) * forca, f"antebraco_{lado}": s * (55 + 18 * max(0.0, b)) * forca}
+    p = pose(P, v, t, base=base, **k); p[f"dedos_{lado}"] = P.G.mao("aberta"); p[f"mao_vista_{lado}"] = "palma"
+    return p
+
+
+def maos_calma(P, v, t, k=1.0, tl=0.0):
+    """As duas mãos abertas à frente, palmas para fora (pedindo calma), cotovelos junto do corpo."""
+    b = 4 * math.sin(2 * math.pi * 0.9 * tl)
+    p = pose(P, v, t, braco_d=(26 + b) * k, antebraco_d=(70 + b) * k, braco_e=-(26 - b) * k, antebraco_e=-(70 - b) * k)
+    for l in "de":
+        p[f"dedos_{l}"] = P.G.mao("aberta"); p[f"mao_vista_{l}"] = "palma"
+    return p
+
+
+def bracos_abertos(P, v, t, k=1.0, ab=70, ante=25, base=None):
+    p = pose(P, v, t, base=base, braco_d=ab * k, antebraco_d=ante * k, braco_e=-ab * k, antebraco_e=-ante * k)
+    p["dedos_d"] = P.G.mao("aberta"); p["dedos_e"] = P.G.mao("aberta"); return p
+
+
+def punho_cima(P, v, t, k=1.0):
+    """Comemora: punho direito erguido com o antebraço PARA CIMA (regra do rig)."""
+    p = pose(P, v, t, braco_d=128 * k, antebraco_d=38 * k, braco_e=-12 * k, antebraco_e=-20 * k)
+    p["dedos_d"] = P.G.mao("punho"); return p
+
+
+def alcancar(P, v, t, lado, alvo_H, k=1.0, base=None, mao="aberta"):
+    """Estende o braço até um ponto (em H, referencial do desenho: x para a frente/tela, y para baixo a partir dos pés)."""
+    p = pose(P, v, t, base=base)
+    if k <= 0:
+        return p
+    f = pose(P, v, t, base=base); P.G.ik_braco(f, v, lado, alvo_H, cotovelo=None)
+    for j in (f"braco_{lado}", f"antebraco_{lado}"):
+        p[j] = p.get(j, 0.0) + (f[j] - p.get(j, 0.0)) * k
+    p[f"dedos_{lado}"] = P.G.mao(mao); return p
+
+
+def olhar_relogio(P, v, t, k=1.0):
+    """Olha o pulso esquerdo: antebraço vindo para a câmera (escorço), cotovelo baixo junto do corpo, mão do próprio lado."""
+    p = pose(P, v, t, braco_e=-10 * k, antebraco_e=-112 * k, cabeca=8 * k)
+    p["dedos_e"] = P.G.mao("aberta"); return p
+
+
+def recuar(P, v, t, k=1.0):
+    """Susto: tronco para trás, braços sobem um pouco à frente do peito (mãos do próprio lado)."""
+    p = pose(P, v, t, tronco=-8 * k, cabeca=-6 * k, braco_d=30 * k, antebraco_d=75 * k, braco_e=-30 * k, antebraco_e=-75 * k)
+    p["dedos_d"] = P.G.mao("aberta"); p["dedos_e"] = P.G.mao("aberta"); return p
+
+
+def agachar_maos_chao(P, v, t, k):
+    """Agacha com os joelhos para fora e leva cada mão ao chão do próprio lado (EP07)."""
+    sj = -1 if v == "costas" else 1
+    p = pose(P, v, t, raiz=[0.0, 0.55 * k], coxa_d=22 * k * sj, canela_d=-44 * k * sj, coxa_e=-22 * k * sj, canela_e=44 * k * sj, tronco=0, cabeca=-8 * k)
+    if k > 0:
+        hH = P.altura_H
+        for l in "de":
+            sx = -P.G.lado_tela(v, l)
+            P.G.ik_braco(p, v, l, (sx * (0.3 + 0.25 * k), -(hH * 0.55) * (1 - k) - 0.25 * k), cotovelo=None); p[f"dedos_{l}"] = P.G.mao("aberta")
+    return p
+
+
+def deitar(st, giro):
+    """Deitado: o desenho gira em torno da pelve (+ = cai para trás) e desce até o chão (EP07)."""
+    P = st["P"]; u = AE.altura(P) / P.altura_H
+    st["incl"] = giro; k = abs(math.sin(math.radians(giro)))
+    st["pos"] = V(st["pos"], float) - [0, 0, (P.H.PROP["barra_camisa"] - st["pose"].get("raiz", [0, 0])[1] - 0.32) * u * k]
+    st["deitado"] = k; return st
+
+
+# ---------------------------------------------------------------- rosto: fala, extras
+def boca_fala(e, t, ritmo=5.2, forca=1.0):
+    """Sílabas (aprovado na atuação v24): a boca abre e fecha num ritmo irregular; 'o' de vez em quando."""
+    f = ritmo * t + 0.35 * math.sin(1.7 * t) + 0.2 * math.sin(4.1 * t)
+    ab = abs(math.sin(math.pi * f)) ** 0.8 * (0.62 if int(f) % 3 else 0.42) * forca
+    if ab < 0.12:
+        e.update(boca="linha", abertura=0.0)
+    elif int(f) % 4 == 2:
+        e.update(boca="o", abertura=ab * 0.9, largura=0.75)
+    else:
+        e.update(boca="aberta", abertura=ab, largura=0.95, dentes=ab > 0.45)
+    return e
+
+
+# ======================================================================= composição
+def proj_ator(Pc, st):
+    alt = AE.altura(st["P"]); pos = V(st["pos"], float)
+    return ET.projetar(Pc, tuple(pos)), ET.projetar(Pc, (pos[0], pos[1], pos[2] + alt))
+
+
+def _rig(cv, st, x, y, tam, pose_):
+    H = st["P"].H
+    for tent in range(4):
+        try:
+            cv.save(); M = H.desenhar(cv, x, y, tam, vista=st["vista"], direcao=st["direcao"], pose=pose_, rosto=st["rosto"]); cv.restore(); return M
+        except RuntimeError:
+            cv.restore(); pose_ = dict(pose_)
+            for k in AE.BRACOS:
+                pose_[k] = pose_.get(k, 0.0) + 0.3 * (tent + 1)
+    return None
+
+
+def pelve_px(st, x, y, tam):
+    P = st["P"]; u = tam / P.altura_H
+    return x, y - (P.H.PROP["barra_camisa"] - st["pose"].get("raiz", [0, 0])[1]) * u
+
+
+def mao_px(st, x, y, tam, lado):
+    """Posição da mão (px) do ator desenhado em (x, y) com altura tam."""
+    P = st["P"]; u = tam / P.altura_H
+    hx, hy = P.G.encaixe_mundo(st["pose"], st["vista"], lado)
+    return x + hx * u * st["direcao"], y + hy * u
+
+
+def desenhar_ator(cv, st, x, y, tam, t):
+    P = st["P"]; pose_ = dict(st["pose"]); dr = st["direcao"]
+    MS.relogio_aceso(st.get("relogio", 0.0) if P is MT else 0.0)
+    cv.save()
+    if st.get("clip_y") is not None:
+        cv.clipRect(skia.Rect.MakeLTRB(-9999, -9999, 9999, st["clip_y"]))
+    if st.get("incl"):
+        px, py = pelve_px(st, x, y, tam); cv.translate(px, py); cv.rotate(st["incl"] * dr); cv.translate(-px, -py)
+    alfa = st.get("alfa", 1.0)
+    camada = alfa < 0.999 or st.get("desfoque")
+    if camada:
+        pt_ = skia.Paint(Alphaf=alfa)
+        if st.get("desfoque"):
+            pt_.setImageFilter(skia.ImageFilters.Blur(st["desfoque"], st["desfoque"]))
+        cv.saveLayer(None, pt_)
+    _rig(cv, dict(st), x, y, tam, pose_)
+    if st.get("arma") and not st.get("incl"):
+        try:
+            mx, my = mao_px(st, x, y, tam, st["arma"])
+            u = tam / P.altura_H
+            GM.pistola(cv, mx, my - 0.03 * u, 0.62 * u, ang=st.get("arma_ang", -6.0), lado=st.get("arma_lado", dr))
+        except Exception:
+            pass
+    if st.get("celular"):
+        try:
+            mx, my = mao_px(st, x, y, tam, st["celular"]); u = tam / P.altura_H
+            w_, h_ = 0.2 * u, 0.36 * u
+            cv.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(mx - w_ / 2, my - h_ * 0.75, w_, h_), 0.03 * u, 0.03 * u), GF.pt(0xFF1A1B20))
+            g = GF.pt(0xFFE8F6FF, 0.95); cv.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(mx - w_ * 0.42, my - h_ * 0.7, w_ * 0.84, h_ * 0.88), 0.02 * u, 0.02 * u), g)
+            gl = GF.pt(0xFFFFF1C2, 0.5 * st.get("celular_luz", 1.0)); gl.setMaskFilter(skia.MaskFilter.MakeBlur(skia.kNormal_BlurStyle, 0.12 * u))
+            cv.drawCircle(mx, my - h_ * 0.3, 0.3 * u, gl)
+        except Exception:
+            pass
+    if camada:
+        cv.restore()
+    cv.restore()
+
+
+SS = HD.SombraSilhueta()
+
+
+def cena_canvas(Pc, est, t):
+    atores = [(st, *proj_ator(Pc, st)) for st in est.get("atores", [])]
+    ordem = sorted(atores, key=lambda r: -r[1][2])
+
+    def desenhar(cv, proj):
+        X = Ctx(Pc, None, est, proj=proj).em(cv)
+        sombra = [r for r in ordem if not r[0].get("sem_sombra_proj") and not r[0].get("incl")]
+        if sombra and est.get("sombra_silhueta", True):            # sombra projetada da silhueta (aplicada no fundo)
+            px = []
+            for st, pe, tp in sombra:
+                x, y, _ = proj(*pe); _, yt, _ = proj(*tp); px.append((st, x, y, y - yt))
+            SS.desenhar(Pc.W, Pc.H, px, lambda c_, st, x, y, tam: desenhar_ator(c_, dict(st, desfoque=None, alfa=1.0), x, y, tam, t),
+                        LUZ_DIR.get(est.get("hora", "manha"), (0.5, -0.5))[0])
+        for f in est.get("objs", []):
+            f(cv, X)
+        for st, pe, tp in ordem:
+            for s2, a2 in st.get("rastro", []):
+                pe2, tp2 = proj_ator(Pc, s2); x2, y2, _ = proj(*pe2); _, yt2, _ = proj(*tp2)
+                desenhar_ator(cv, dict(s2, alfa=a2 * s2.get("alfa", 1.0)), x2, y2, y2 - yt2, t)
+            x, y, _ = proj(*pe); _, yt, _ = proj(*tp)
+            if st.get("clip_mundo") is not None:
+                _, yc, _ = proj(*ET.projetar(Pc, tuple(st["clip_mundo"]))); st = dict(st, clip_y=yc)
+            desenhar_ator(cv, st, x, y, y - yt, t)
+        for f in est.get("objs_frente", []):
+            f(cv, X)
+    perto = min((r[1][2] for r in atores), default=None)
+    return desenhar, perto, atores
+
+
+class Ctx:
+    """Mundo → tela (ou → placa, dentro da camada dos personagens); mãos e cabeças dos atores."""
+
+    def __init__(self, Pc, camr, est, proj=None):
+        self.Pc, self.camr, self.est, self.proj, self.cv = Pc, camr, est, proj, None
+
+    def em(self, cv):
+        self.cv = cv; return self
+
+    def tela(self, p):
+        q = ET.projetar(self.Pc, tuple(p))
+        if self.proj is not None:
+            x, y, _ = self.proj(*q); return x, y
+        return AT.tela(self.Pc, self.camr, q, OW, OH)
+
+    def ator_px(self, i):
+        st = self.est["atores"][i]; pos = V(st["pos"], float); alt = AE.altura(st["P"])
+        x, y = self.tela(pos); _, yt = self.tela((pos[0], pos[1], pos[2] + alt)); return st, x, y, y - yt
+
+    def cabeca(self, i, dx=0.0, dy=0.0):
+        st, x, y, tam = self.ator_px(i); P = st["P"]; u = tam / P.altura_H
+        hx, hy = x, y - (P.altura_H - 0.5 - st["pose"].get("raiz", [0, 0])[1]) * u
+        return hx + dx * u, hy + dy * u, u
+
+    def mao(self, i, lado):
+        st, x, y, tam = self.ator_px(i); return mao_px(st, x, y, tam, lado), tam / st["P"].altura_H
+
+
+def cabeca_tela(Pc, camr, st):
+    alt = AE.altura(st["P"]); pos = V(st["pos"], float); Hh = st["P"].altura_H
+    dy = -st["pose"].get("raiz", [0, 0])[1] * alt / Hh
+    _, yt = AT.tela(Pc, camr, ET.projetar(Pc, (pos[0], pos[1], pos[2] + alt + dy - 0.5 / Hh * alt)))
+    x, yp = AT.tela(Pc, camr, ET.projetar(Pc, tuple(pos))); _, ytopo = AT.tela(Pc, camr, ET.projetar(Pc, (pos[0], pos[1], pos[2] + alt)))
+    return x, yt, (yp - ytopo) / Hh
+
+
+def _tom(st0, h):
+    """Tom de luz X1 (aprovado) + volume e contorno de luz por hora; a sombra da silhueta entra no fundo antes do personagem."""
+    t1 = X1.fazer_tom({"pe_mundo": list(map(float, st0["pos"])), "altura_m": AE.altura(st0["P"])})
+    ld = LUZ_DIR.get(h, LUZ_DIR["manha"]); rim = RIM.get(h, RIM["manha"])
+
+    def f(fig, d, P, cam_):
+        SS.aplicar(d)
+        return V22.volume(t1(fig, d, P, cam_), luz_dir=ld, forca=0.9, rim_cor=rim, rim=0.9 if h != "noite" else 1.1)
+    return f
+
+
+def render_cena(est, n, t, tl):
+    Pc = placa(est["placa"]); camr = est["cam"]
+    pesos, grade = luz(est, Pc, t)
+    des, perto, atores = cena_canvas(Pc, est, t)
+    kw = dict(pesos=pesos, grade=grade, semente_grao=n, efeitos=V22.EfVazio())
+    rosto_y = None
+    if perto is not None or est.get("objs"):
+        kw.update(personagem=des, profundidade_personagem=(perto * est.get("prof_fator", 1.0) if perto is not None else est.get("prof_objs", 0.05)))
+    if perto is not None:
+        st0 = min(atores, key=lambda r: r[1][2])[0]
+        kw["tom_personagem"] = _tom(st0, est.get("hora", "manha"))
+        foco_st = est.get("foco_ator")
+        st_r = atores[foco_st][0] if foco_st is not None else min([r for r in atores if not r[0].get("desfoque")] or atores, key=lambda r: r[1][2])[0]
+        _, rosto_y, _ = cabeca_tela(Pc, camr, st_r)
+    SS.mask = None
+    img = np.ascontiguousarray(AT.compor(Pc, camr, **kw))
+    SS.mask = None
+    # lente cinematográfica: foco no ator mais perto que esteja nítido (ou no ponto pedido pelo plano)
+    x0 = (Pc.W - OW) // 2; y0 = (Pc.H - OH) // 2
+    z = Pc.ultima_prof_frontal[y0:y0 + OH, x0:x0 + OW]
+    al = Pc.ultimo_alfa_personagem[y0:y0 + OH, x0:x0 + OW] if Pc.ultimo_alfa_personagem is not None else None
+    if z.shape[:2] != img.shape[:2]:
+        z = cv2.resize(Pc.ultima_prof_frontal, (img.shape[1], img.shape[0]), interpolation=cv2.INTER_NEAREST)
+        al = cv2.resize(Pc.ultimo_alfa_personagem, (img.shape[1], img.shape[0])) if Pc.ultimo_alfa_personagem is not None else None
+    nit = [r for r in atores if not r[0].get("desfoque")]
+    fm = est.get("foco_m") or (min(r[1][2] for r in nit) if nit else (est.get("prof_objs") or None))
+    if fm is None:
+        fm = float(np.percentile(z[z < 4e3], 30)) if (z < 4e3).any() else 30.0
+    if est.get("lente", True):
+        f_px = Pc.f * (img.shape[1] / OW) if z.shape[1] != Pc.W else Pc.f
+        img = LC.aplicar(img, z, al, fm, LC.px_por_m_placa(f_px, camr["zoom"], fm), forca=est.get("lente_forca", 1.0))
+    s = skia.Surface(OW, OH); cv = s.getCanvas(); cv.drawImage(GF.skimg(img), 0, 0)
+    X = Ctx(Pc, camr, est).em(cv)
+    for f in est.get("fx", []):
+        f(cv, X)
+    return GF.snap(s), rosto_y
+
+
+def ativar_padrao(on=True):
+    R24.ativar(on, chamativo=True if on else False); HD.ativar(on)
+
+
+ativar_padrao(True)

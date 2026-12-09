@@ -1,0 +1,387 @@
+[
+ {
+  "palavra": "imagina",
+  "t": 0.15,
+  "plano": "P01",
+  "plano_no_instante": "P01",
+  "acao": "a calçada lotada do alto"
+ },
+ {
+  "palavra": "pessoa",
+  "t": 4.05,
+  "plano": "P03",
+  "plano_no_instante": "P03",
+  "acao": "o rosto e a multidão"
+ },
+ {
+  "palavra": "tocando",
+  "t": 5.89,
+  "plano": "P05",
+  "plano_no_instante": "P05",
+  "acao": "o toque: anel ciano e relógio aceso"
+ },
+ {
+  "palavra": "matheus",
+  "t": 9.33,
+  "plano": "P07",
+  "plano_no_instante": "P07",
+  "acao": "apresentação com o rótulo MATHEUS"
+ },
+ {
+  "palavra": "manhã",
+  "t": 11.29,
+  "plano": "P08",
+  "plano_no_instante": "P08",
+  "acao": "o centro do bairro de manhã"
+ },
+ {
+  "palavra": "esbarrou",
+  "t": 12.63,
+  "plano": "P09",
+  "plano_no_instante": "P09",
+  "acao": "o homem vem no sentido contrário"
+ },
+ {
+  "palavra": "homem",
+  "t": 13.33,
+  "plano": "P10",
+  "plano_no_instante": "P10",
+  "acao": "o esbarrão"
+ },
+ {
+  "palavra": "mãos",
+  "t": 15.81,
+  "plano": "P11",
+  "plano_no_instante": "P11",
+  "acao": "as mãos se tocando"
+ },
+ {
+  "palavra": "visão",
+  "t": 17.87,
+  "plano": "P13",
+  "plano_no_instante": "P13",
+  "acao": "o olho arregalado e o mergulho"
+ },
+ {
+  "palavra": "correndo",
+  "t": 20.49,
+  "plano": "P14",
+  "plano_no_instante": "P14",
+  "acao": "o homem correndo"
+ },
+ {
+  "palavra": "rua",
+  "t": 22.55,
+  "plano": "P15",
+  "plano_no_instante": "P15",
+  "acao": "a avenida movimentada"
+ },
+ {
+  "palavra": "carro",
+  "t": 24.09,
+  "plano": "P16",
+  "plano_no_instante": "P16",
+  "acao": "o carro derrapando"
+ },
+ {
+  "palavra": "controle",
+  "t": 25.07,
+  "plano": "P17",
+  "plano_no_instante": "P17",
+  "acao": "o carro gira, faróis estouram"
+ },
+ {
+  "palavra": "desapareceu",
+  "t": 27.43,
+  "plano": "P19",
+  "plano_no_instante": "P19",
+  "acao": "a visão some; o relógio apaga"
+ },
+ {
+  "palavra": "nada",
+  "t": 29.89,
+  "plano": "P20",
+  "plano_no_instante": "P20",
+  "acao": "olha a mão e o relógio"
+ },
+ {
+  "palavra": "imaginando",
+  "t": 31.51,
+  "plano": "P21",
+  "plano_no_instante": "P21",
+  "acao": "balança a cabeça"
+ },
+ {
+  "palavra": "tocar",
+  "t": 33.07,
+  "plano": "P22",
+  "plano_no_instante": "P22",
+  "acao": "toca no ombro da mulher"
+ },
+ {
+  "palavra": "mulher",
+  "t": 35.99,
+  "plano": "P24",
+  "plano_no_instante": "P24",
+  "acao": "a mulher em casa com o celular"
+ },
+ {
+  "palavra": "notícia",
+  "t": 37.09,
+  "plano": "P24",
+  "plano_no_instante": "P24",
+  "acao": "a tela do celular brilha"
+ },
+ {
+  "palavra": "chorar",
+  "t": 38.07,
+  "plano": "P25",
+  "plano_no_instante": "P25",
+  "acao": "lágrimas de alegria"
+ },
+ {
+  "palavra": "percebeu",
+  "t": 40.41,
+  "plano": "P26",
+  "plano_no_instante": "P26",
+  "acao": "de volta ao ponto"
+ },
+ {
+  "palavra": "futuro",
+  "t": 42.92,
+  "plano": "P28",
+  "plano_no_instante": "P28",
+  "acao": "o anel de luz varre a calçada"
+ },
+ {
+  "palavra": "incrível",
+  "t": 45.98,
+  "plano": "P29",
+  "plano_no_instante": "P29",
+  "acao": "comemora"
+ },
+ {
+  "palavra": "desconhecidos",
+  "t": 47.61,
+  "plano": "P31",
+  "plano_no_instante": "P31",
+  "acao": "toques rápidos"
+ },
+ {
+  "palavra": "eles",
+  "t": 50.09,
+  "plano": "P33",
+  "plano_no_instante": "P33",
+  "acao": "time-lapse até a tarde"
+ },
+ {
+  "palavra": "tarde",
+  "t": 52.17,
+  "plano": "P34",
+  "plano_no_instante": "P34",
+  "acao": "o centro no fim da tarde"
+ },
+ {
+  "palavra": "homem",
+  "t": 54.09,
+  "plano": "P35",
+  "plano_no_instante": "P36",
+  "acao": "o homem do outro lado"
+ },
+ {
+  "palavra": "encostou",
+  "t": 55.95,
+  "plano": "P37",
+  "plano_no_instante": "P37",
+  "acao": "a mão no braço"
+ },
+ {
+  "palavra": "pior",
+  "t": 57.97,
+  "plano": "P38",
+  "plano_no_instante": "P38",
+  "acao": "relógio vermelho, o olho"
+ },
+ {
+  "palavra": "banco",
+  "t": 60.13,
+  "plano": "P39",
+  "plano_no_instante": "P39",
+  "acao": "o homem entra no banco"
+ },
+ {
+  "palavra": "arma",
+  "t": 61.23,
+  "plano": "P40",
+  "plano_no_instante": "P40",
+  "acao": "a mão tira a pistola genérica"
+ },
+ {
+  "palavra": "pessoas",
+  "t": 62.51,
+  "plano": "P41c",
+  "plano_no_instante": "P41c",
+  "acao": "rostos assustados"
+ },
+ {
+  "palavra": "chão",
+  "t": 64.26,
+  "plano": "P42",
+  "plano_no_instante": "P42",
+  "acao": "todos se jogam no chão"
+ },
+ {
+  "palavra": "desesperado",
+  "t": 65.01,
+  "plano": "P43",
+  "plano_no_instante": "P43",
+  "acao": "o desespero"
+ },
+ {
+  "palavra": "noite",
+  "t": 68.69,
+  "plano": "P44",
+  "plano_no_instante": "P45",
+  "acao": "os ponteiros giram até a noite"
+ },
+ {
+  "palavra": "correu",
+  "t": 69.77,
+  "plano": "P46",
+  "plano_no_instante": "P46",
+  "acao": "correndo"
+ },
+ {
+  "palavra": "avisá-lo",
+  "t": 71.41,
+  "plano": "P47",
+  "plano_no_instante": "P47",
+  "acao": "fala com as mãos pedindo calma"
+ },
+ {
+  "palavra": "assustado",
+  "t": 74.01,
+  "plano": "P48",
+  "plano_no_instante": "P48",
+  "acao": "o homem recua"
+ },
+ {
+  "palavra": "maluco",
+  "t": 75.75,
+  "plano": "P49",
+  "plano_no_instante": "P49",
+  "acao": "MALUCO!"
+ },
+ {
+  "palavra": "embora",
+  "t": 76.57,
+  "plano": "P50",
+  "plano_no_instante": "P50",
+  "acao": "ele vai embora"
+ },
+ {
+  "palavra": "segui-lo",
+  "t": 78.47,
+  "plano": "P51",
+  "plano_no_instante": "P51",
+  "acao": "vai atrás dele"
+ },
+ {
+  "palavra": "banco",
+  "t": 80.39,
+  "plano": "P52",
+  "plano_no_instante": "P52",
+  "acao": "a fachada do banco"
+ },
+ {
+  "palavra": "diferente",
+  "t": 82.77,
+  "plano": "P54",
+  "plano_no_instante": "P54",
+  "acao": "espia pelo vidro"
+ },
+ {
+  "palavra": "armado",
+  "t": 85.07,
+  "plano": "P55",
+  "plano_no_instante": "P55",
+  "acao": "pistola × mãos vazias"
+ },
+ {
+  "palavra": "assalto",
+  "t": 88.23,
+  "plano": "P56",
+  "plano_no_instante": "P56",
+  "acao": "protege os clientes"
+ },
+ {
+  "palavra": "errado",
+  "t": 91.67,
+  "plano": "P58",
+  "plano_no_instante": "P58",
+  "acao": "a visão rebobinando"
+ },
+ {
+  "palavra": "grito",
+  "t": 94.39,
+  "plano": "P60",
+  "plano_no_instante": "P60",
+  "acao": "o grito atrás dele"
+ },
+ {
+  "palavra": "virou",
+  "t": 95.93,
+  "plano": "P61",
+  "plano_no_instante": "P61",
+  "acao": "ele se vira"
+ },
+ {
+  "palavra": "criminoso",
+  "t": 96.79,
+  "plano": "P62",
+  "plano_no_instante": "P62",
+  "acao": "o criminoso de boné e balaclava"
+ },
+ {
+  "palavra": "direção",
+  "t": 98.49,
+  "plano": "P63",
+  "plano_no_instante": "P63",
+  "acao": "o olho arregalado"
+ },
+ {
+  "palavra": "instante",
+  "t": 99.83,
+  "plano": "P64",
+  "plano_no_instante": "P64",
+  "acao": "o relógio acende sozinho"
+ },
+ {
+  "palavra": "visão",
+  "t": 101.73,
+  "plano": "P65",
+  "plano_no_instante": "P65",
+  "acao": "o mergulho no olho"
+ },
+ {
+  "palavra": "caído",
+  "t": 105.85,
+  "plano": "P67",
+  "plano_no_instante": "P67",
+  "acao": "o homem caído no chão"
+ },
+ {
+  "palavra": "futuro",
+  "t": 109.21,
+  "plano": "P69",
+  "plano_no_instante": "P69",
+  "acao": "o olho com o reflexo"
+ },
+ {
+  "palavra": "continua",
+  "t": 110.39,
+  "plano": "P70",
+  "plano_no_instante": "P70",
+  "acao": "CONTINUA NO EPISÓDIO 2"
+ }
+]

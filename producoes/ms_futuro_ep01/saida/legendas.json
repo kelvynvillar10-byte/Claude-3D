@@ -1,0 +1,827 @@
+[
+ {
+  "ini": 0.15,
+  "fim": 0.95,
+  "txt": "IMAGINA SE TU",
+  "dest": []
+ },
+ {
+  "ini": 0.95,
+  "fim": 1.89,
+  "txt": "PUDESSE DESCOBRIR",
+  "dest": []
+ },
+ {
+  "ini": 1.89,
+  "fim": 2.29,
+  "txt": "TUDO O QUE",
+  "dest": []
+ },
+ {
+  "ini": 2.29,
+  "fim": 3.15,
+  "txt": "VAI ACONTECER NA",
+  "dest": []
+ },
+ {
+  "ini": 3.15,
+  "fim": 4.05,
+  "txt": "VIDA DE QUALQUER",
+  "dest": [
+   "QUALQUER"
+  ]
+ },
+ {
+  "ini": 4.05,
+  "fim": 5.22,
+  "txt": "PESSOA",
+  "dest": [
+   "PESSOA"
+  ]
+ },
+ {
+  "ini": 5.33,
+  "fim": 6.43,
+  "txt": "SIMPLESMENTE TOCANDO",
+  "dest": [
+   "TOCANDO"
+  ]
+ },
+ {
+  "ini": 6.43,
+  "fim": 7.26,
+  "txt": "NELA!",
+  "dest": [
+   "NELA"
+  ]
+ },
+ {
+  "ini": 7.26,
+  "fim": 8.55,
+  "txt": "FOI EXATAMENTE ISSO",
+  "dest": []
+ },
+ {
+  "ini": 8.55,
+  "fim": 9.33,
+  "txt": "QUE ACONTECEU COM",
+  "dest": []
+ },
+ {
+  "ini": 9.33,
+  "fim": 10.02,
+  "txt": "MATHEUS",
+  "dest": [
+   "MATHEUS"
+  ]
+ },
+ {
+  "ini": 10.02,
+  "fim": 11.29,
+  "txt": "TUDO COMEÇOU NUMA",
+  "dest": []
+ },
+ {
+  "ini": 11.29,
+  "fim": 12.19,
+  "txt": "MANHÃ COMUM",
+  "dest": []
+ },
+ {
+  "ini": 12.19,
+  "fim": 13.01,
+  "txt": "QUANDO ELE ESBARROU",
+  "dest": [
+   "ESBARROU"
+  ]
+ },
+ {
+  "ini": 13.01,
+  "fim": 13.51,
+  "txt": "EM UM HOMEM",
+  "dest": [
+   "HOMEM"
+  ]
+ },
+ {
+  "ini": 13.51,
+  "fim": 14.34,
+  "txt": "NA RUA",
+  "dest": []
+ },
+ {
+  "ini": 14.34,
+  "fim": 14.75,
+  "txt": "MAS",
+  "dest": []
+ },
+ {
+  "ini": 14.75,
+  "fim": 15.51,
+  "txt": "NO INSTANTE EM",
+  "dest": []
+ },
+ {
+  "ini": 15.51,
+  "fim": 16.03,
+  "txt": "QUE SUAS MÃOS",
+  "dest": [
+   "MÃOS"
+  ]
+ },
+ {
+  "ini": 16.03,
+  "fim": 17.17,
+  "txt": "SE TOCARAM",
+  "dest": []
+ },
+ {
+  "ini": 17.17,
+  "fim": 17.87,
+  "txt": "MATHEUS TEVE UMA",
+  "dest": [
+   "MATHEUS"
+  ]
+ },
+ {
+  "ini": 17.87,
+  "fim": 19.61,
+  "txt": "VISÃO ASSUSTADORA!",
+  "dest": [
+   "VISÃO",
+   "ASSUSTADORA"
+  ]
+ },
+ {
+  "ini": 19.61,
+  "fim": 20.21,
+  "txt": "ELE VIU AQUELE",
+  "dest": []
+ },
+ {
+  "ini": 20.21,
+  "fim": 22.39,
+  "txt": "HOMEM CORRENDO DESESPERADAMENTE",
+  "dest": [
+   "HOMEM",
+   "CORRENDO"
+  ]
+ },
+ {
+  "ini": 22.39,
+  "fim": 23.55,
+  "txt": "UMA RUA MOVIMENTADA",
+  "dest": []
+ },
+ {
+  "ini": 23.55,
+  "fim": 24.29,
+  "txt": "E UM CARRO",
+  "dest": [
+   "CARRO"
+  ]
+ },
+ {
+  "ini": 24.29,
+  "fim": 25.82,
+  "txt": "PERDENDO O CONTROLE",
+  "dest": [
+   "CONTROLE"
+  ]
+ },
+ {
+  "ini": 25.82,
+  "fim": 27.01,
+  "txt": "EM POUCOS SEGUNDOS",
+  "dest": []
+ },
+ {
+  "ini": 27.01,
+  "fim": 28.66,
+  "txt": "A VISÃO DESAPARECEU",
+  "dest": [
+   "VISÃO",
+   "DESAPARECEU"
+  ]
+ },
+ {
+  "ini": 28.66,
+  "fim": 29.49,
+  "txt": "MATHEUS FICOU SEM",
+  "dest": [
+   "MATHEUS"
+  ]
+ },
+ {
+  "ini": 29.49,
+  "fim": 30.49,
+  "txt": "ENTENDER NADA",
+  "dest": [
+   "NADA"
+  ]
+ },
+ {
+  "ini": 30.49,
+  "fim": 31.51,
+  "txt": "ACHANDO QUE ESTAVA",
+  "dest": []
+ },
+ {
+  "ini": 31.51,
+  "fim": 32.93,
+  "txt": "IMAGINANDO COISAS",
+  "dest": []
+ },
+ {
+  "ini": 32.93,
+  "fim": 33.63,
+  "txt": "RESOLVEU TOCAR EM",
+  "dest": [
+   "TOCAR"
+  ]
+ },
+ {
+  "ini": 33.63,
+  "fim": 34.82,
+  "txt": "OUTRA PESSOA",
+  "dest": [
+   "PESSOA"
+  ]
+ },
+ {
+  "ini": 34.87,
+  "fim": 35.57,
+  "txt": "DESSA VEZ",
+  "dest": []
+ },
+ {
+  "ini": 35.57,
+  "fim": 36.35,
+  "txt": "VIU UMA MULHER",
+  "dest": [
+   "MULHER"
+  ]
+ },
+ {
+  "ini": 36.35,
+  "fim": 37.49,
+  "txt": "RECEBENDO UMA NOTÍCIA",
+  "dest": [
+   "NOTÍCIA"
+  ]
+ },
+ {
+  "ini": 37.49,
+  "fim": 38.07,
+  "txt": "QUE A FARIA",
+  "dest": []
+ },
+ {
+  "ini": 38.07,
+  "fim": 39.73,
+  "txt": "CHORAR DE FELICIDADE",
+  "dest": [
+   "FELICIDADE"
+  ]
+ },
+ {
+  "ini": 39.73,
+  "fim": 40.41,
+  "txt": "FOI AÍ QUE",
+  "dest": []
+ },
+ {
+  "ini": 40.41,
+  "fim": 41.18,
+  "txt": "PERCEBEU",
+  "dest": [
+   "PERCEBEU"
+  ]
+ },
+ {
+  "ini": 41.18,
+  "fim": 42.53,
+  "txt": "ELE CONSEGUIA ENXERGAR",
+  "dest": []
+ },
+ {
+  "ini": 42.53,
+  "fim": 43.43,
+  "txt": "O FUTURO DAS",
+  "dest": [
+   "FUTURO"
+  ]
+ },
+ {
+  "ini": 43.43,
+  "fim": 44.58,
+  "txt": "PESSOAS!",
+  "dest": []
+ },
+ {
+  "ini": 44.59,
+  "fim": 45.41,
+  "txt": "NO COMEÇO",
+  "dest": []
+ },
+ {
+  "ini": 45.41,
+  "fim": 46.89,
+  "txt": "ACHOU AQUILO INCRÍVEL",
+  "dest": [
+   "INCRÍVEL"
+  ]
+ },
+ {
+  "ini": 46.89,
+  "fim": 47.45,
+  "txt": "COMEÇOU A TOCAR",
+  "dest": [
+   "TOCAR"
+  ]
+ },
+ {
+  "ini": 47.45,
+  "fim": 48.53,
+  "txt": "EM DESCONHECIDOS PARA",
+  "dest": [
+   "DESCONHECIDOS"
+  ]
+ },
+ {
+  "ini": 48.53,
+  "fim": 49.27,
+  "txt": "DESCOBRIR O QUE",
+  "dest": []
+ },
+ {
+  "ini": 49.27,
+  "fim": 50.93,
+  "txt": "ACONTECERIA COM ELES",
+  "dest": []
+ },
+ {
+  "ini": 50.93,
+  "fim": 51.59,
+  "txt": "ATÉ QUE",
+  "dest": []
+ },
+ {
+  "ini": 51.59,
+  "fim": 52.17,
+  "txt": "NO FINAL DA",
+  "dest": []
+ },
+ {
+  "ini": 52.17,
+  "fim": 52.91,
+  "txt": "TARDE",
+  "dest": [
+   "TARDE"
+  ]
+ },
+ {
+  "ini": 52.91,
+  "fim": 53.77,
+  "txt": "ENCONTROU NOVAMENTE",
+  "dest": []
+ },
+ {
+  "ini": 53.77,
+  "fim": 54.53,
+  "txt": "AQUELE HOMEM DA",
+  "dest": [
+   "HOMEM"
+  ]
+ },
+ {
+  "ini": 54.53,
+  "fim": 55.72,
+  "txt": "PRIMEIRA VISÃO",
+  "dest": [
+   "VISÃO"
+  ]
+ },
+ {
+  "ini": 55.72,
+  "fim": 57.13,
+  "txt": "QUANDO ENCOSTOU NELE",
+  "dest": []
+ },
+ {
+  "ini": 57.13,
+  "fim": 57.97,
+  "txt": "VIU ALGO AINDA",
+  "dest": []
+ },
+ {
+  "ini": 57.97,
+  "fim": 58.81,
+  "txt": "PIOR",
+  "dest": [
+   "PIOR"
+  ]
+ },
+ {
+  "ini": 58.81,
+  "fim": 59.49,
+  "txt": "O HOMEM ESTAVA",
+  "dest": [
+   "HOMEM"
+  ]
+ },
+ {
+  "ini": 59.49,
+  "fim": 60.13,
+  "txt": "ENTRANDO EM UM",
+  "dest": []
+ },
+ {
+  "ini": 60.13,
+  "fim": 60.69,
+  "txt": "BANCO",
+  "dest": [
+   "BANCO"
+  ]
+ },
+ {
+  "ini": 60.69,
+  "fim": 61.45,
+  "txt": "SACANDO UMA ARMA",
+  "dest": [
+   "ARMA"
+  ]
+ },
+ {
+  "ini": 61.45,
+  "fim": 62.51,
+  "txt": "E FAZENDO VÁRIAS",
+  "dest": []
+ },
+ {
+  "ini": 62.51,
+  "fim": 63.53,
+  "txt": "PESSOAS SE JOGAREM",
+  "dest": []
+ },
+ {
+  "ini": 63.53,
+  "fim": 64.26,
+  "txt": "NO",
+  "dest": []
+ },
+ {
+  "ini": 64.26,
+  "fim": 64.53,
+  "txt": "CHÃO",
+  "dest": [
+   "CHÃO"
+  ]
+ },
+ {
+  "ini": 64.53,
+  "fim": 66.41,
+  "txt": "MATHEUS FICOU DESESPERADO!",
+  "dest": [
+   "MATHEUS",
+   "DESESPERADO"
+  ]
+ },
+ {
+  "ini": 66.41,
+  "fim": 67.13,
+  "txt": "ELE SABIA QUE",
+  "dest": []
+ },
+ {
+  "ini": 67.13,
+  "fim": 67.97,
+  "txt": "AQUILO ACONTECERIA",
+  "dest": []
+ },
+ {
+  "ini": 67.97,
+  "fim": 69.57,
+  "txt": "NAQUELA MESMA NOITE",
+  "dest": [
+   "NOITE"
+  ]
+ },
+ {
+  "ini": 69.57,
+  "fim": 70.33,
+  "txt": "ENTÃO CORREU ATÉ",
+  "dest": []
+ },
+ {
+  "ini": 70.33,
+  "fim": 71.01,
+  "txt": "O HOMEM E",
+  "dest": [
+   "HOMEM"
+  ]
+ },
+ {
+  "ini": 71.01,
+  "fim": 72.05,
+  "txt": "TENTOU AVISÁ-LO PARA",
+  "dest": []
+ },
+ {
+  "ini": 72.05,
+  "fim": 73.26,
+  "txt": "NÃO FAZER AQUILO",
+  "dest": []
+ },
+ {
+  "ini": 73.26,
+  "fim": 73.77,
+  "txt": "MAS O HOMEM",
+  "dest": [
+   "HOMEM"
+  ]
+ },
+ {
+  "ini": 73.77,
+  "fim": 75.01,
+  "txt": "FICOU ASSUSTADO",
+  "dest": []
+ },
+ {
+  "ini": 75.01,
+  "fim": 75.75,
+  "txt": "CHAMOU MATHEUS DE",
+  "dest": [
+   "MATHEUS"
+  ]
+ },
+ {
+  "ini": 75.75,
+  "fim": 76.57,
+  "txt": "\"MALUCO!\" E FOI",
+  "dest": [
+   "MALUCO",
+   "\"MALUCO!\""
+  ]
+ },
+ {
+  "ini": 76.57,
+  "fim": 77.53,
+  "txt": "EMBORA",
+  "dest": []
+ },
+ {
+  "ini": 77.57,
+  "fim": 78.85,
+  "txt": "MATHEUS DECIDIU SEGUI-LO",
+  "dest": [
+   "MATHEUS"
+  ]
+ },
+ {
+  "ini": 78.85,
+  "fim": 79.67,
+  "txt": "SÓ QUE",
+  "dest": []
+ },
+ {
+  "ini": 79.67,
+  "fim": 80.39,
+  "txt": "QUANDO CHEGOU AO",
+  "dest": []
+ },
+ {
+  "ini": 80.39,
+  "fim": 80.97,
+  "txt": "BANCO",
+  "dest": [
+   "BANCO"
+  ]
+ },
+ {
+  "ini": 80.97,
+  "fim": 82.09,
+  "txt": "PERCEBEU QUE ALGUMA",
+  "dest": [
+   "PERCEBEU"
+  ]
+ },
+ {
+  "ini": 82.09,
+  "fim": 83.91,
+  "txt": "COISA ESTAVA DIFERENTE",
+  "dest": []
+ },
+ {
+  "ini": 83.91,
+  "fim": 84.81,
+  "txt": "O HOMEM NÃO",
+  "dest": [
+   "HOMEM"
+  ]
+ },
+ {
+  "ini": 84.81,
+  "fim": 85.89,
+  "txt": "ESTAVA ARMADO",
+  "dest": [
+   "ARMADO"
+  ]
+ },
+ {
+  "ini": 85.89,
+  "fim": 86.89,
+  "txt": "NA VERDADE",
+  "dest": []
+ },
+ {
+  "ini": 86.89,
+  "fim": 88.01,
+  "txt": "ESTAVA TENTANDO IMPEDIR",
+  "dest": []
+ },
+ {
+  "ini": 88.01,
+  "fim": 88.86,
+  "txt": "UM ASSALTO!",
+  "dest": [
+   "ASSALTO"
+  ]
+ },
+ {
+  "ini": 88.86,
+  "fim": 90.27,
+  "txt": "MATHEUS TINHA INTERPRETADO",
+  "dest": [
+   "MATHEUS"
+  ]
+ },
+ {
+  "ini": 90.27,
+  "fim": 91.67,
+  "txt": "A VISÃO COMPLETAMENTE",
+  "dest": [
+   "VISÃO"
+  ]
+ },
+ {
+  "ini": 91.67,
+  "fim": 92.74,
+  "txt": "ERRADO",
+  "dest": [
+   "ERRADO"
+  ]
+ },
+ {
+  "ini": 92.75,
+  "fim": 93.09,
+  "txt": "MAS",
+  "dest": []
+ },
+ {
+  "ini": 93.09,
+  "fim": 93.93,
+  "txt": "DE REPENTE",
+  "dest": []
+ },
+ {
+  "ini": 93.93,
+  "fim": 94.57,
+  "txt": "OUVIU UM GRITO",
+  "dest": [
+   "GRITO"
+  ]
+ },
+ {
+  "ini": 94.57,
+  "fim": 95.47,
+  "txt": "ATRÁS DELE",
+  "dest": []
+ },
+ {
+  "ini": 95.47,
+  "fim": 96.36,
+  "txt": "QUANDO SE VIROU",
+  "dest": []
+ },
+ {
+  "ini": 96.36,
+  "fim": 97.29,
+  "txt": "VIU UM CRIMINOSO",
+  "dest": [
+   "CRIMINOSO"
+  ]
+ },
+ {
+  "ini": 97.29,
+  "fim": 98.21,
+  "txt": "APONTANDO UMA ARMA",
+  "dest": [
+   "ARMA"
+  ]
+ },
+ {
+  "ini": 98.21,
+  "fim": 99.31,
+  "txt": "EM SUA DIREÇÃO",
+  "dest": []
+ },
+ {
+  "ini": 99.31,
+  "fim": 100.71,
+  "txt": "E NAQUELE INSTANTE",
+  "dest": []
+ },
+ {
+  "ini": 100.71,
+  "fim": 101.49,
+  "txt": "MATHEUS TEVE UMA",
+  "dest": [
+   "MATHEUS"
+  ]
+ },
+ {
+  "ini": 101.49,
+  "fim": 102.51,
+  "txt": "NOVA VISÃO",
+  "dest": [
+   "NOVA",
+   "VISÃO"
+  ]
+ },
+ {
+  "ini": 102.51,
+  "fim": 103.49,
+  "txt": "DESSA VEZ",
+  "dest": []
+ },
+ {
+  "ini": 103.49,
+  "fim": 104.03,
+  "txt": "ELE VIU O",
+  "dest": []
+ },
+ {
+  "ini": 104.03,
+  "fim": 104.79,
+  "txt": "PRÓPRIO HOMEM QUE",
+  "dest": [
+   "HOMEM"
+  ]
+ },
+ {
+  "ini": 104.79,
+  "fim": 105.85,
+  "txt": "HAVIA TENTADO AJUDAR",
+  "dest": []
+ },
+ {
+  "ini": 105.85,
+  "fim": 107.43,
+  "txt": "CAÍDO NO CHÃO",
+  "dest": [
+   "CAÍDO",
+   "CHÃO"
+  ]
+ },
+ {
+  "ini": 107.43,
+  "fim": 108.03,
+  "txt": "SERÁ QUE MATHEUS",
+  "dest": [
+   "MATHEUS"
+  ]
+ },
+ {
+  "ini": 108.03,
+  "fim": 108.97,
+  "txt": "CONSEGUIRIA MUDAR",
+  "dest": [
+   "MUDAR"
+  ]
+ },
+ {
+  "ini": 108.97,
+  "fim": 110.39,
+  "txt": "AQUELE FUTURO?",
+  "dest": [
+   "FUTURO"
+  ]
+ },
+ {
+  "ini": 110.39,
+  "fim": 111.19,
+  "txt": "CONTINUA NO EPISÓDIO",
+  "dest": [
+   "EPISÓDIO"
+  ]
+ },
+ {
+  "ini": 111.19,
+  "fim": 111.98,
+  "txt": "2",
+  "dest": [
+   "2"
+  ]
+ }
+]
