@@ -297,6 +297,11 @@ personagens, @ do criador, história e painéis com nomes são de outro criador 
   movimento vetorial); câmera que APROXIMA por ênfase sem corte (revelação ~×3,6, emoção ~×4,6, decisão ~×4,0; abre para o corpo na ação),
   sem flutuação nem sacudida, e nenhum tremor no rosto ou no corpo. Prova de referência: `producoes/prova_hd/`. O olho ARREGALADO continua
   só no susto.
+- **Lente cinematográfica (APROVADA 09/12/2026, "Aprovei assim")**: o fundo desfoca conforme a câmera se aproxima do personagem, como
+  nas referências (medido: close 4,9–5,5 px de gaussiano equivalente em 1080; plano geral ~1 px). Módulo `cenografia/nucleo/lente_cine.py`:
+  raio = 24 px × (px por m no foco ÷ 1650)² × |1 − foco/distância|, bokeh de disco em luz linear, sem halo, rampa contínua com o zoom,
+  primeiro plano desfocado por cima (OTS). No `render_cena`, no lugar de `V22.foco`:
+  `LC.aplicar(img, z, al, fm, LC.px_por_m_placa(Pc.f, camr["zoom"], fm))`.
 
 ## 15. Decupagem reversa das três referências (09/12/2026): MONTAGEM plano a plano
 

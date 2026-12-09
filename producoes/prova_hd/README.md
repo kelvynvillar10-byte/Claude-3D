@@ -158,7 +158,7 @@ Arquivos em `saida/`:
 Uso: `.venv/bin/python producoes/prova_hd/prova_roupa.py`.
 
 ## Lente cinematográfica (09/12/2026): fundo desfocado quando a câmera se aproxima
-Pedido do diretor: "fazer exatamente como os vídeos de referência quando tem uma certa aproximação dos personagens o desfoque do fundo, quero algo profissional e bem cinematográfico". PROPOSTA, aguardando aprovação.
+Pedido do diretor: "fazer exatamente como os vídeos de referência quando tem uma certa aproximação dos personagens o desfoque do fundo, quero algo profissional e bem cinematográfico". **APROVADA pelo diretor em 09/12/2026 ("Aprovei assim") como padrão dos próximos episódios.**
 
 **Medido nas referências.** Só recortes de fundo, sem personagem, cartão ou legenda. Desfoque em px de gaussiano equivalente, numa tela de 1080 de largura. Régua: razão de energia de gradiente, calibrada com um fundo nosso nítido borrado em valores conhecidos.
 

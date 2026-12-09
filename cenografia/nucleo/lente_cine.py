@@ -1,4 +1,5 @@
-"""Lente cinematográfica: profundidade de campo que cresce com a aproximação (PROPOSTA de 09/12/2026).
+"""Lente cinematográfica: profundidade de campo que cresce com a aproximação (APROVADA pelo diretor em 09/12/2026, "Aprovei assim":
+padrão dos próximos episódios).
 
 Pedido do diretor: "fazer exatamente como os vídeos de referência quando tem uma certa aproximação dos personagens o
 desfoque do fundo; quero algo profissional e bem cinematográfico".
