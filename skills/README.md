@@ -4,7 +4,15 @@
 
 O skill que o Claude usa vem da sua conta claude.ai (skills sincronizados). A edição feita na cópia local da sessão pode ser substituída na próxima sincronização. Para a mudança valer em todas as sessões, envie este `SKILL.md` como nova versão do skill `modo-curioso-padrao` nas configurações de skills da sua conta.
 
-**Versão na conta claude.ai: v6** (enviada pelo diretor em 27/11/2026, depois do EP02). É igual a este `SKILL.md` e a `modo-curioso-padrao.zip`.
+**Versão enviada ao diretor em 09/12/2026** (`SKILL.md` e `modo-curioso-padrao.zip`, iguais). A conta só muda quando ele sobe essa versão.
+
+Atualização de 09/12/2026:
+- Referências v22, v23 e v24 medidas, com decupagem reversa plano a plano (seções 12 a 15).
+- Aprovados como padrão dos próximos episódios:
+  - atuação v24 (olho com branco, lágrima, "> <", boca na fala) e olho chamativo;
+  - acabamento HD: tecido, manga até 70 % do braço com sombra, dobras e manchas; camiseta mais comprida; tênis por personagem com símbolos próprios;
+  - câmera que aproxima por ênfase sem corte e sem tremor;
+  - lente cinematográfica (fundo desfoca na aproximação).
 
 Atualização de 27/11/2026 (v6, depois do EP02):
 - Heitor rig **v2.2**: braço encaixado um pouco abaixo da linha do ombro (pedido do diretor; corpo igual ao v2.1).
