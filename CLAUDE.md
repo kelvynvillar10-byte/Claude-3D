@@ -65,6 +65,24 @@ Responda em português do Brasil. O usuário é o diretor do estúdio. Ele aprov
     - portal/efeito que deve ficar atrás do ator vai em `obj()`, não em `fx()`;
     - sprite 2D de lado (carroça) não serve em câmera quase de cima.
 - **Referência v22 (05/12/2026, enviada pelo diretor):** `snaptik_7714720660903316788_v3.mp4`, medida em `docs/dados/referencias/v22/` (`notes.md`). Pedido: "nos próximos vídeos seja exatamente parecido os detalhes do cenário, a aproximação da câmera nos personagens, os efeitos". Comparação com o nosso EP10 v2 na seção 12 da skill `modo-curioso-padrao`: estamos mais claros (luma 0,70 × 0,53), menos saturados (0,29 × 0,41), com vinheta fraca, menos cortes (25 × ~35/min), sem crash-zoom/chicote, poucos closes. PRÓXIMO PASSO PROPOSTO: cena de prova com os alvos da v22, lado a lado com o padrão atual, para o diretor aprovar; `LUZ=ref` segue o padrão até lá. Lição: o pulso de brilho de poder engana o detector de cortes (filtrar por estrutura).
+- **Referências v23 e v24 (06 e 09/12/2026, enviadas pelo diretor):** medidas em `docs/dados/referencias/v23/` e `v24/` (`notes.md`; skill seções 13 e 14). A v24 é a referência de ATUAÇÃO: olho com branco em quase todo close, choro com lágrima, esforço "> <", boca mexendo na fala, peso no corpo.
+  - **Decupagem reversa plano a plano das três (09/12/2026)**, pedido do diretor: "análise bem profunda… o máximo parecido possível".
+    - Documentos: `docs/dados/referencias/DECUPAGEM_REVERSA_REFERENCIAS.md` e `v24/DECUPAGEM_REVERSA.md`; skill seção 15.
+    - Ferramenta: `tools/analise/decupagem_reversa.py`.
+    - Achado principal: rajadas de cortes de 0,2–0,4 s (v22 27 % dos planos) alternadas com planos de respiro. O nosso EP10 v2 tem mediana de 2,2 s e só 1 plano curto.
+    - Faltam também: legenda no alto, por cima do ombro, lupa de mergulho, rótulo ancorado, quadro de impacto, transições com motivo.
+    - Aplicar no próximo episódio. Não mexe em personagem nem em rig.
+  - **Prova "3D cartoon cinematográfico" (`LUZ=cine`, `producoes/prova_cine/`) e demonstração de atuação A×B** (`producoes/prova_atuacao_v24/`, PROPOSTA: rosto v24 em `personagens/elenco_v2/rosto_v24.py`, lágrima, esforço, *lip flap*, antecipação e assentamento): **aguardando aprovação do diretor**. Até lá vale "olho branco arregalado só em susto".
+- **EP12 "o muro, parte 2" (09/12/2026), em produção:**
+  - narração tratada (138,9 s);
+  - 74 planos com subcortes, `LUZ=v22` (PROPOSTA);
+  - moradores novos (PROPOSTA);
+  - pré-QA 7/7.
+  - Lições:
+    - uma só fila de Blender por vez (falta de memória);
+    - corrida ×1,25 e escalada `h` 0,34/0,46 reprovam no tremor (usar ×1,0 e `h` 0,52);
+    - a placa MUR_base não mostra multidão;
+    - janela branca chapada: `ceu_janela` troca por céu com nuvens.
 - **EP03 (Brasil em 5 países): CANCELADO pelo diretor em 02/12/2026** (narração tratada, dados do IBGE, kit `cenografia/componentes/regioes_ep03.py`, 5 placas e o mapa 2.5D ficam no repositório para reaproveitar).
 - **EP04 (02/12/2026): "E se o Julius fosse presidente do Brasil?"** — narração do diretor recebida (`producoes/ep04_presidente_economico/`). Personagem **Julius** (decisão do diretor: esse nome, careca, negro, alto e forte, sem barba e sem óculos) em `personagens/adultos/` (chave `presidente`, terno com patch "Modo Curioso"). O nome vem de personagem de terceiros por decisão do diretor; o desenho é do canal, sem copiar a arte da série nem o rosto de ator. **EP04 PRODUZIDO** (02/12/2026): `producoes/ep04_presidente_economico/export/MC_ep04_presidente_economico_v1.mp4` (139,9 s, QA 15/16; única falha: duração acima de 120 s porque a narração tem 136,6 s), README com limitações, **aguardando avaliação do diretor**. Novidades reutilizáveis: `corte()` (corte de câmera dentro da cena), vida de atuação em `ator()` com trava de cotovelo, ministros sentados em camada por cima, kit `cenografia/componentes/governo_ep04.py`.
 - **EP05 (02/12/2026): "E se Heitor, Jubileu e Davi acordassem com superpoderes?" (Parte 1)** — roteiro e narração do diretor (`narracao/edicoes/ep05_narracao/`, 13/13). Pedidos do diretor: cabeça sem balanço contínuo (dinâmico com ações com intenção, tabela `MOV`), nenhum erro de camada, boas expressões, **braços e pernas mais fortes** (elenco novo, PROPOSTA, em `personagens/criancas/`: Heitor forte (cópia do v2.2, só membros), Jubileu (terra), Davi (voo), vilão de armadura com patch "Modo Curioso"). Efeitos 2D próprios dos poderes em `producoes/ep05_superpoderes/codigo/graficos_ep05.py`. **EP05 PRODUZIDO**: `producoes/ep05_superpoderes/export/MC_ep05_superpoderes_v1.mp4` (131,5 s; única falha do QA: duração acima de 120 s, narração de 129,2 s), README com limitações, **aguardando avaliação do diretor** (inclusive a aparência do Jubileu, do Davi e do vilão).

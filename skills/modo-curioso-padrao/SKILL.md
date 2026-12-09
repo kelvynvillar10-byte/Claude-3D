@@ -1,6 +1,6 @@
 ---
 name: "modo-curioso-padrao"
-description: "Padrão de produção dos vídeos \"E se…?\" do Modo Curioso, medido em 24 referências. Use ao roteirizar, animar, editar ou revisar qualquer vídeo do canal."
+description: "Padrão de produção dos vídeos \"E se…?\" do Modo Curioso, medido em 24 referências, com decupagem reversa plano a plano de 3. Use ao roteirizar, animar, editar ou revisar qualquer vídeo do canal."
 ---
 
 # Padrão Modo Curioso
@@ -293,6 +293,34 @@ personagens, @ do criador, história e painéis com nomes são de outro criador 
 - **Situação (09/12/2026):** rosto v24 (`personagens/elenco_v2/rosto_v24.py`) e a demonstração de atuação A × B
   (`producoes/prova_atuacao_v24/`) são PROPOSTA; só viram padrão depois da aprovação do diretor. A regra "olho branco ARREGALADO só em
   susto" continua valendo: o olho v24 normal é pequeno, o arregalado continua só no susto.
+
+## 15. Decupagem reversa das três referências (09/12/2026): MONTAGEM plano a plano
+
+Feita olhando todos os planos da v22 (95), da v23 (81) e da v24 (82). Documento: `docs/dados/referencias/DECUPAGEM_REVERSA_REFERENCIAS.md`. Ferramenta: `tools/analise/decupagem_reversa.py VIDEO SHOTS_JSON SAIDA`.
+
+| | duração mediana | planos ≤ 0,4 s | planos ≥ 2,5 s |
+|---|---|---|---|
+| v22 | 1,17 s | 27 % | 13 |
+| v23 | 1,33 s | 16 % | 9 |
+| v24 | 1,37 s | 5 % | 17 |
+| nosso EP10 v2 | 2,20 s | 1 plano | 16 |
+
+Escala na v24: close 27 %, plano médio 23 %, americano 23 %, geral 13 %, insert 13 %. O plano geral só situa.
+
+O que fazer (montagem, câmera e gráficos; não mexe em personagem nem em rig):
+- **Rajada de 3–5 cortes de 0,2–0,33 s**, câmera parada, pose mudando um pouco a cada corte, nas frases de ênfase (2 a 4 por vídeo). Alternar com planos de respiro de 2,5–4,8 s.
+- **Legenda no alto** quando o rosto ou a ação ocupa o meio e a parte de baixo do quadro.
+- **Por cima do ombro em todo diálogo**, com cabeça desfocada em primeiro plano; o personagem do fundo desfoca quando o da frente fala.
+- **Sequência de emoção em 3 planos:** close falando → close mais perto com a emoção → médio ou americano com o gesto do corpo.
+- **Mergulho com lupa circular** até o insert explicativo e saída fechando a lupa.
+- **Rótulo curto ancorado no ponto da ação** ("70 kg", força com comparação, um sentido).
+- **Quadro de impacto** de 2 quadros (silhueta com raios) ou estrela + anel + poeira, com a câmera parada no impacto.
+- **Transições com motivo:** clarão da cor do poder, íris para flashback, chicote com borrão, desfoque total, zoom para dentro da boca ou do olho.
+- **Personagem novo em um plano** de 0,9–1,3 s, com push-in e pose que o define. A mesma reação repetida em vários personagens, um plano curto para cada.
+- **Insert de mão em POV** para objeto com informação, com fundo desfocado.
+- **Plano final de respiro** de 2,5–4,8 s com o gancho da próxima parte.
+
+O rosto das três (olho com branco em quase todo close, lágrima, "> <", rubor) depende da decisão do diretor sobre a demonstração `producoes/prova_atuacao_v24/`. Até lá vale "olho branco arregalado só em susto".
 
 ## 11. Checklist antes de entregar
 1. Gancho dentro do 1º segundo, quebrado em 3–5 legendas.
