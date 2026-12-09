@@ -1,0 +1,3 @@
+# arquivos de trabalho (registros de render e mixagem provisória; o áudio final vai dentro do vídeo exportado)
+logs/
+saida/*.wav
