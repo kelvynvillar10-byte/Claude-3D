@@ -1,0 +1,165 @@
+#!/usr/bin/env python3
+"""PROVA DE ACABAMENTO HD (09/12/2026) — pedido do diretor: roupas detalhadas como na referência, imagem com cara de HD,
+cor, silhueta, cabelo encaixado, movimento fluido e sombra que acompanha o gesto ("se for necessário alterar pode alterar").
+
+Mesma cena e mesma atuação da demonstração aprovada (rosto v24, producoes/prova_atuacao_v24), lado a lado:
+  B = aprovado (rosto v24 + atuação), como está hoje;
+  C = B + acabamento HD: (1) tecido (malha na camiseta, sarja no jeans, lona no tênis), gola canelada, pespontos, costuras
+      de contraste, vincos (personagens/elenco_v2/acabamento_hd.py); (2) cabelo com cachos/mechas em dois tons;
+      (3) sombra PROJETADA da silhueta real (braço levanta → a sombra do braço levanta) + sombra de contato sob os pés,
+      atrás do personagem (hoje é uma elipse fixa por cima da imagem); (4) atraso das articulações (antebraço, mão e cabeça
+      seguem o movimento com 2–3 quadros de atraso: continuidade, sem estalo); (5) desfoque de movimento (3 subquadros);
+      (6) nitidez final (máscara de nitidez leve) e codificação de alta qualidade.
+Uso: prova_hd.py [--quadros] [--video]
+"""
+import os, sys, math, subprocess
+from pathlib import Path
+os.environ.setdefault("LUZ", "v22")
+AQUI = Path(__file__).resolve().parent; RAIZ = AQUI.parents[1]
+sys.path.insert(0, str(RAIZ / "producoes/prova_atuacao_v24"))
+import numpy as np, cv2, skia                      # noqa: E402
+import prova_atuacao as PA                         # noqa: E402
+import acabamento_hd as HD                         # noqa: E402
+C = PA.C; DU = PA.DU; HD.instalar(DU)
+SAIDA = AQUI / "saida"; SAIDA.mkdir(exist_ok=True)
+FPS = PA.FPS; DUR = PA.DUR
+_CORPO_B = PA.corpo_B
+
+
+SS = HD.SombraSilhueta()
+
+
+def sombra_projetada(Pc, est, t):
+    """Na camada dos personagens: não desenha nada nela; grava a máscara da sombra da silhueta (aplicada no fundo)."""
+    def f(cv, X):
+        px = []
+        for st in est["atores"]:
+            pe, tp = C.proj_ator(Pc, st); x, y, _ = X.proj(*pe); _, yt, _ = X.proj(*tp); px.append((st, x, y, y - yt))
+        SS.desenhar(Pc.W, Pc.H, px, lambda c_, st, x, y, tam: C.desenhar_ator(c_, dict(st), x, y, tam, t), C.LUZ_DIR["tarde"][0])
+    return f
+
+
+_TOM = C._tom
+_LUZ = C.luz
+
+
+def _luz_hd(est, Pc, t):
+    pesos, grade = _LUZ(est, Pc, t); grade = dict(grade); grade["grao"] = 0.0     # imagem limpa (a referência não tem grão)
+    return pesos, grade
+
+
+def _tom_hd(st0, h):
+    t = _TOM(st0, h)
+
+    def f(fig, d, P, cam):
+        SS.aplicar(d); return t(fig, d, P, cam)
+    return f
+
+
+def corpo_C(v, t):
+    """Pose do B com atraso das articulações (follow-through): o antebraço segue o braço 2 quadros depois, a mão 3, a cabeça 1,5."""
+    p, dz = _CORPO_B(v, t)
+    pa, _ = _CORPO_B(v, max(0.0, t - 0.066)); pm, _ = _CORPO_B(v, max(0.0, t - 0.1)); pc, _ = _CORPO_B(v, max(0.0, t - 0.05))
+    for l in "de":
+        p[f"antebraco_{l}"] = pa.get(f"antebraco_{l}", p.get(f"antebraco_{l}", 0.0))
+        if f"dedos_{l}" in pm:
+            p[f"dedos_{l}"] = pm[f"dedos_{l}"]
+    p["cabeca"] = 0.6 * pc.get("cabeca", 0.0) + 0.4 * p.get("cabeca", 0.0)
+    return p, dz
+
+
+def plano_C(tl):
+    _cb = PA.corpo_B
+    try:
+        PA.corpo_B = corpo_C
+        est = PA.plano_B(tl)
+    finally:
+        PA.corpo_B = _cb
+    Pc = C.placa("MUR_calcada")
+    for st in est["atores"]:
+        st["sem_sombra"] = True
+    est.setdefault("objs", []).insert(0, sombra_projetada(Pc, est, tl))
+    est["prof_objs"] = None
+    return est
+
+
+def nitidez(img, forca=0.45, sig=1.1):
+    f = img.astype(np.float32); b = cv2.GaussianBlur(f, (0, 0), sig)
+    return np.clip(f + forca * (f - b), 0, 255).astype(np.uint8)
+
+
+def _quadro_C(tl, n):
+    C.LUZ_MODO = "v22"; C.FLUIDO = True
+    PA.R24.ativar(True); HD.ativar(True)
+    est = plano_C(tl)
+    C._tom = _tom_hd; C.luz = _luz_hd
+    try:
+        img, rosto_y = C.render_cena(est, n, tl, tl)
+    finally:
+        C._tom = _TOM; C.luz = _LUZ
+    img = C.V22.acabamento(img, n, vinheta=1.05, papel=0.0, grao=0.0)
+    HD.ativar(False); PA.R24.ativar(False)
+    return img, rosto_y
+
+
+def quadro(modo, tl, n=0, borrao=False):
+    if modo == "B":
+        return PA.quadro("B", tl, n)
+    if borrao:      # desfoque de movimento: média de 3 subquadros dentro do obturador de 180°
+        acc = None
+        for d in (-1 / (4 * FPS), 0.0, 1 / (4 * FPS)):
+            im, ry = _quadro_C(max(0.0, tl + d), n); acc = im.astype(np.float32) if acc is None else acc + im
+            if d == 0.0:
+                rosto_y = ry
+        img = (acc / 3).astype(np.uint8)
+    else:
+        img, rosto_y = _quadro_C(tl, n)
+    img = HD.final_hd(img)
+    s = skia.Surface(C.OW, C.OH); cv = s.getCanvas(); cv.drawImage(C.GF.skimg(img), 0, 0); C.GF.marca_dagua(cv)
+    txt = [x for x in PA.TEXTO if x[0] <= tl][-1][1]
+    leg = C.GF.Legendas([dict(ini=0.0, fim=99.0, txt=txt, dest=[w for w in txt.split() if w.strip("!") in ("RUA", "VIU", "PERDEU", "DESISTIU")])])
+    leg.desenhar(cv, 1.0, rosto_y)
+    return C.GF.snap(s)
+
+
+def rot(img, txt, w=540, h=960):
+    t = cv2.resize(img, (w, h), interpolation=cv2.INTER_AREA).copy()
+    cv2.rectangle(t, (0, 0), (w, 40), (0, 0, 0), -1)
+    cv2.putText(t, txt, (10, 28), cv2.FONT_HERSHEY_SIMPLEX, 0.75, (255, 255, 255), 2, cv2.LINE_AA)
+    return t
+
+
+def quadros(ts=(0.6, 2.55, 4.6, 6.3)):
+    for t in ts:
+        n = int(t * FPS); b = quadro("B", t, n); c = quadro("C", t, n)
+        cv2.imwrite(str(SAIDA / f"B_x_C_{t:.2f}s.jpg"), cv2.cvtColor(np.hstack([rot(b, "B aprovado"), rot(c, "C acabamento HD")]), cv2.COLOR_RGB2BGR),
+                    [cv2.IMWRITE_JPEG_QUALITY, 93])
+        cv2.imwrite(str(SAIDA / f"C_{t:.2f}s.png"), cv2.cvtColor(c, cv2.COLOR_RGB2BGR))
+        cv2.imwrite(str(SAIDA / f"B_{t:.2f}s.png"), cv2.cvtColor(b, cv2.COLOR_RGB2BGR))
+        print("quadro", t, flush=True)
+
+
+def video():
+    ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", "1080x960", "-r", str(FPS), "-i", "pipe:0",
+                           "-c:v", "libx264", "-crf", "14", "-preset", "slow", "-tune", "animation", "-pix_fmt", "yuv420p",
+                           str(SAIDA / "prova_hd_B_x_C.mp4")], stdin=subprocess.PIPE)
+    ff2 = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", "1080x1920", "-r", str(FPS), "-i", "pipe:0",
+                            "-c:v", "libx264", "-crf", "14", "-preset", "slow", "-tune", "animation", "-pix_fmt", "yuv420p",
+                            str(SAIDA / "prova_hd_C_tela_cheia.mp4")], stdin=subprocess.PIPE)
+    for n in range(int(DUR * FPS)):
+        tl = n / FPS
+        b = quadro("B", tl, n); c = quadro("C", tl, n, borrao=True)
+        ff.stdin.write(np.ascontiguousarray(np.hstack([rot(b, "B aprovado"), rot(c, "C acabamento HD")])).tobytes())
+        ff2.stdin.write(np.ascontiguousarray(c).tobytes())
+        if n % 30 == 0:
+            print("video", n, flush=True)
+    for f in (ff, ff2):
+        f.stdin.close(); f.wait()
+    print("video ok")
+
+
+if __name__ == "__main__":
+    if "--quadros" in sys.argv or len(sys.argv) == 1:
+        quadros()
+    if "--video" in sys.argv:
+        video()
