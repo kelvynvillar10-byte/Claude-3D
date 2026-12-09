@@ -4,7 +4,7 @@
 
 O skill que o Claude usa vem da sua conta claude.ai (skills sincronizados). A edição feita na cópia local da sessão pode ser substituída na próxima sincronização. Para a mudança valer em todas as sessões, envie este `SKILL.md` como nova versão do skill `modo-curioso-padrao` nas configurações de skills da sua conta.
 
-**Versão enviada ao diretor em 09/12/2026** (`SKILL.md` e `modo-curioso-padrao.zip`, iguais). A conta só muda quando ele sobe essa versão.
+**Versão na conta claude.ai: a de 09/12/2026** (o diretor confirmou que subiu: "Atualizei a skill"). É igual a este `SKILL.md` e a `modo-curioso-padrao.zip`.
 
 Atualização de 09/12/2026:
 - Referências v22, v23 e v24 medidas, com decupagem reversa plano a plano (seções 12 a 15).
