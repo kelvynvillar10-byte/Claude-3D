@@ -1,0 +1,99 @@
+{
+ "dur": 138.93,
+ "fps": 30.0,
+ "resol": "1080x1920",
+ "shots": 82,
+ "cuts_per_min": 35.4,
+ "asl_mean": 1.69,
+ "asl_median": 1.37,
+ "asl_p10": 0.7,
+ "asl_p90": 2.96,
+ "cam_tags": {
+  "push-in": 61,
+  "pan esq": 9,
+  "tilt baixo": 7,
+  "parada": 7,
+  "tilt cima": 7,
+  "pull-out": 6,
+  "giro": 5,
+  "crash-zoom": 4,
+  "pull-out forte": 2,
+  "chicote": 2,
+  "pan dir": 1
+ },
+ "push_rate_med": 5.1,
+ "pull_rate_med": -14.6,
+ "ease": {
+  "linear": 19,
+  "ease-in-out": 34,
+  "n/a": 3,
+  "ease-out": 19,
+  "ease-in": 7
+ },
+ "fx": {
+  "flash": 3,
+  "punch": 12,
+  "whip": 22,
+  "shake": 86,
+  "hold": 1,
+  "fade": 0,
+  "dissolve": 6
+ },
+ "punch_med": 0.1,
+ "lum": 0.4916,
+ "sat": 0.4345,
+ "warm": 0.0134,
+ "con": 0.1781,
+ "vig": 0.6736,
+ "flat": 0.3264,
+ "ink": 0.0253,
+ "ncol": 566.0202,
+ "sharp": 878.5584,
+ "res": 1.035,
+ "mov": 0.0926,
+ "shadow": [
+  14.8,
+  9.2,
+  -19.0
+ ],
+ "highlight": [
+  73.5,
+  11.4,
+  19.0
+ ],
+ "caps": 189,
+ "cap_words_mean": 3.6,
+ "cap_dur_mean": 0.72,
+ "cap_y": 0.652,
+ "cap_h": 0.235,
+ "cap_w": 0.485,
+ "cap_col": 0.39,
+ "cap_hue": 40,
+ "cap_pop": [
+  0.966,
+  0.996,
+  1.0,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "hook": "AUTODESTRUIÇAO | e EM DEZ | o NOVE | CON ) id 0 N ”, é N A PEDRA SE FUNDIU *",
+ "tail": "E) UM FOLEGO | ado ra 4 ' \" ? / E O FOLEGO | — (eo O / * / A DELE E CURTO | SEGUE Al | NA PARTE TRES, | UM ECO CONTRA | É, O GRITO",
+ "audio": {
+  "I": -14.2,
+  "LRA": 4.8,
+  "TP": 0.0,
+  "bass": 25.5,
+  "voice": 45.0,
+  "onsets_per_s": 1.77
+ },
+ "detail_t": [
+  8.23,
+  32.53,
+  58.27,
+  83.68,
+  105.72,
+  129.21
+ ],
+ "analysis_s": 1118
+}

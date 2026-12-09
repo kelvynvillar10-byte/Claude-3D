@@ -1,6 +1,6 @@
 ---
 name: "modo-curioso-padrao"
-description: "Padrão de produção dos vídeos \"E se…?\" do Modo Curioso, medido em 22 referências. Use ao roteirizar, animar, editar ou revisar qualquer vídeo do canal."
+description: "Padrão de produção dos vídeos \"E se…?\" do Modo Curioso, medido em 24 referências. Use ao roteirizar, animar, editar ou revisar qualquer vídeo do canal."
 ---
 
 # Padrão Modo Curioso
@@ -269,6 +269,30 @@ Pedido do diretor: "analisar quadro por quadro e manter as edições exatamente 
 - **Legenda que se move**: sobe para o meio/alto quando o rosto ou a ação está no terço de baixo (nunca cobre o rosto).
 - **Final de série**: gancho de suspense com personagem misterioso ("segue aí pra ver… na parte N").
 - **Paralaxe de velocidade**: nuvens/objetos de primeiro plano passando rápido quando o personagem corre num cenário vazio (`graficos_ep12.nuvens_passando`).
+
+## 14. Referência v24 (09/12/2026): ATUAÇÃO — olhos, expressões, peso, boca na fala
+Arquivo `snaptik_7716399568790818055_v3.mp4`; medidas e notas em `docs/dados/referencias/v24/` (`notes.md`). Só o estilo:
+personagens, @ do criador, história e painéis com nomes são de outro criador e não se copiam.
+
+| | v24 | v23 | v22 |
+|---|---|---|---|
+| cortes/min · plano mediano | 35,4 · 1,37 s | 43,9 · 1,33 s | 46,3 · 1,17 s |
+| push-in | 74 % dos planos, +5,1 %/s | 48 % | 49 % |
+| crash-zoom · chicote | 4 · 2 | 12 · 8 | 14 · 9 |
+| tremida | 37/min | 42/min | 35/min |
+| luma · sat · vinheta | 0,49 · 0,43 · 0,67 | 0,42 · 0,49 · 0,47 | 0,53 · 0,41 · 0,60 |
+| movimento local | 1,03 | 2,35 | 1,29 |
+| legenda | y 0,65, 3,6 palavras, 0,72 s | y 0,74 | y 0,71 |
+
+- **Olho com branco visível sempre** (esclera pequena + pupila + brilho); no susto cresce; pálpebra corta o branco; "> <" no esforço;
+  fechado no pensar/doer. Choro: lágrimas escorrendo, olho marejado, bochecha e nariz corados, boca tremendo.
+- **Boca acompanha a fala** (troca de forma a cada 2–3 quadros), piscadas e olhar dirigidos; o rosto nunca fica congelado.
+- **Peso**: agachar, inclinar e tremer ao levantar; carga como contrapeso; preparação antes do susto, passa do ponto e acomoda.
+- Câmera chegando em quase todo plano; mergulho rápido só no susto/impacto; planos de emoção de 2–4 s.
+- Raio-X/rótulo no corpo quando a narração explica algo físico; POV e por cima do ombro nas conversas.
+- **Situação (09/12/2026):** rosto v24 (`personagens/elenco_v2/rosto_v24.py`) e a demonstração de atuação A × B
+  (`producoes/prova_atuacao_v24/`) são PROPOSTA; só viram padrão depois da aprovação do diretor. A regra "olho branco ARREGALADO só em
+  susto" continua valendo: o olho v24 normal é pequeno, o arregalado continua só no susto.
 
 ## 11. Checklist antes de entregar
 1. Gancho dentro do 1º segundo, quebrado em 3–5 legendas.

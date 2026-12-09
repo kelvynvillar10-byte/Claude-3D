@@ -28,7 +28,7 @@ DUR = 8.0; FPS = 30
 DU = C.DU; R24.instalar(DU)
 POS = (-5.1, 13.4, 0.15)
 BATIDAS = [(0.0, "fala"), (2.2, "susto"), (3.6, "choro"), (5.6, "esforco")]
-TEXTO = [(0.05, "DUDU OLHOU PRA RUA"), (1.1, "E FALOU BAIXINHO"), (2.25, "FOI AÍ QUE"), (2.9, "ELE VIU!"),
+TEXTO = [(0.0, "DUDU OLHOU PRA RUA"), (1.1, "E FALOU BAIXINHO"), (2.25, "FOI AÍ QUE"), (2.9, "ELE VIU!"),
          (3.7, "TUDO O QUE"), (4.6, "ELE PERDEU"), (5.65, "MAS ELE"), (6.6, "NÃO DESISTIU")]
 
 
