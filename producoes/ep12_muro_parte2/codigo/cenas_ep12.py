@@ -1143,7 +1143,7 @@ MAPA = [("janela", "A01", "o rosto do Dudu na janela, de dentro"), ("vendo", "A0
         ("chorar", "R39", "lágrimas"), ("furiosos", "R40", "punhos fechados e o vapor"), ("porta", "S41", "a porta abre e ele sai", 3),
         ("centenas", "S42", "a rua tomada de gente"), ("fugir", "T43", "o medo, a vertigem"), ("derrubar", "U44", "o muro racha"),
         ("cidade", "U46", "os dois lados se encontram"), ("uniram", "U47", "do alto, a festa e o confete"), ("dudu", "V48", "ele vira para nós", 9),
-        ("mentira", "V50", "o jornal do bairro"), ("tijolos", "W51", "o entulho"), ("mentiras", "W52", "os tijolos de MENTIRA caem"),
+        ("mentira", "V50", "o jornal do bairro"), ("tijolos", "W52", "os tijolos caem"), ("mentiras", "W52", "os tijolos de MENTIRA caem"),
         ("coragem", "X53", "o Dudu fala com a gente; balão e SEGUIR")]
 
 

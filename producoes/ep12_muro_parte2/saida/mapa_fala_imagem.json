@@ -324,9 +324,9 @@
  {
   "palavra": "tijolos",
   "t": 129.17,
-  "plano": "W51",
+  "plano": "W52",
   "plano_no_instante": "W52",
-  "acao": "o entulho"
+  "acao": "os tijolos caem"
  },
  {
   "palavra": "mentiras",
