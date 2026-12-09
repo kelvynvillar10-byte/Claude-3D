@@ -75,11 +75,12 @@ Responda em português do Brasil. O usuário é o diretor do estúdio. Ele aprov
   - **Prova "3D cartoon cinematográfico" (`LUZ=cine`, `producoes/prova_cine/`) e demonstração de atuação A×B** (`producoes/prova_atuacao_v24/`, PROPOSTA: rosto v24 em `personagens/elenco_v2/rosto_v24.py`, lágrima, esforço, *lip flap*, antecipação e assentamento).
     - **Atuação v24 APROVADA pelo diretor em 09/12/2026 ("Aprovo")**: rosto v24 (olho com branco, lágrima, rubor, esforço "> <", suor), boca mexendo na fala, piscadas, antecipação/passar do ponto/acomodar, câmera por emoção. Vale para os próximos episódios. A regra "olho branco arregalado só em susto" passa a valer só para o olho ARREGALADO; o branco pequeno do rosto v24 vale sempre. A prova `LUZ=cine` continua sem decisão.
     - **Pedido do diretor no mesmo dia: "acabamento HD"** (roupas detalhadas como na referência, imagem com cara de HD, cor, silhueta, cabelo bem encaixado, movimentos fluidos sem cortes grotescos, sombra de acordo com o gesto). **Autorização: "se for necessário alterar pode alterar, só quero que fique parecido"** (vale para personagens e acabamento; mesmo assim mudar na camada do elenco v2, ligável e comparável). Módulo `personagens/elenco_v2/acabamento_hd.py` (tecido, pespontos, gola canelada, cabelo, `SombraSilhueta`); prova B×C em `producoes/prova_hd/`.
-- **EP12 "o muro, parte 2" (09/12/2026), em produção:**
-  - narração tratada (138,9 s);
-  - 74 planos com subcortes, `LUZ=v22` (PROPOSTA);
-  - moradores novos (PROPOSTA);
-  - pré-QA 7/7.
+- **EP12 "o muro, parte 2" PRODUZIDO (09/12/2026), v1 aguardando avaliação:** `producoes/ep12_muro_parte2/export/MC_ep12_muro_parte2_v1.mp4` (141,2 s, 4.237 quadros; 227 MB, versionado em 3 partes em `export/partes/`).
+  - QA 22/25. Falhas: a duração (narração de 138,9 s), o 1º corte em 2,07 s e `movimento_personagens` 70 % (pose segurada da atuação natural).
+  - Master −15,9 LUFS sem limitador, expressividade 0,6 dB. **Áudio não ouvido.**
+  - `LUZ=v22` e os moradores novos são PROPOSTA.
+  - A v1 não tem o rosto v24 nem o acabamento HD: proposta de v2 depois da prova HD.
+  - README com limitações.
   - Lições:
     - uma só fila de Blender por vez (falta de memória);
     - corrida ×1,25 e escalada `h` 0,34/0,46 reprovam no tremor (usar ×1,0 e `h` 0,52);

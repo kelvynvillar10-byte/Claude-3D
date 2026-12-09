@@ -39,7 +39,7 @@ A continuação da Parte 1 (EP10):
 - 119 efeitos. **Áudio não ouvido por mim** (só medido).
 
 ## QA (`codigo/qa_ep12.py`)
-Resultado na 2ª rodada: ver `saida/qa_relatorio.json`. Falhas conhecidas:
+**22/25** na 2ª rodada (`saida/qa_relatorio.json`). As 3 falhas:
 - **duração**: 141,2 s, acima dos 120 s da diretriz, porque a narração tem 138,9 s;
 - **gancho**: o 1º corte cai em 2,07 s (limite 2,0 s);
 - **movimento_personagens**: 70 % dos quadros com ação visível, e o plano com menos ação tem 2 %. Só 29 % dos quadros trocam a pose do corpo: é a pose segurada da atuação natural aprovada. O diretor ainda não decidiu sobre isso.

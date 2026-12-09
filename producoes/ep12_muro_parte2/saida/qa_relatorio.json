@@ -1,0 +1,284 @@
+{
+ "video": "MC_ep12_muro_parte2_v1.mp4",
+ "verificacoes": [
+  {
+   "verificacao": "formato",
+   "ok": true,
+   "detalhe": "1080×1920 · 30 qps · h264 + aac"
+  },
+  {
+   "verificacao": "duracao",
+   "ok": false,
+   "detalhe": "141.23 s (narração 138.88 s + cartela final); diretriz 60–120 s"
+  },
+  {
+   "verificacao": "ritmo",
+   "ok": true,
+   "detalhe": "75 planos · mediana 1.89 s · 31 cortes/min · 17 planos entre 1,5 e 2 s · 7 acima de 3 s (referências: mediana 1,7 s, 31 cortes/min)"
+  },
+  {
+   "verificacao": "movimento_personagens",
+   "ok": false,
+   "detalhe": "quadros com AÇÃO visível (deslocamento, gesto, troca de pose/vista/expressão, efeito ou tela animando): 70 % · plano com menos ação: 2 % · só troca de pose do corpo: 29 % (atuação natural aprovada em 03/12: pose a pose, pose segurada entre as trocas)"
+  },
+  {
+   "verificacao": "camera_em_movimento",
+   "ok": true,
+   "detalhe": "câmera se move em 100 % dos quadros; planos com câmera parada: nenhum"
+  },
+  {
+   "verificacao": "mapa_fala_imagem",
+   "ok": true,
+   "detalhe": "49 palavras-chave, cada uma com a ação no plano certo (ou no sub-corte de câmera dele) no instante em que é dita"
+  },
+  {
+   "verificacao": "cotovelos",
+   "ok": true,
+   "detalhe": "37988 braços verificados (todas as poses de todos os quadros, elenco inteiro), 0 invertido(s)"
+  },
+  {
+   "verificacao": "rigs_intactos",
+   "ok": true,
+   "detalhe": "nenhuma alteração nos rigs aprovados (Heitor v2, adultos, elenco v2.1): o Dudu e o Sebastião (elenco_ep10.py) e os moradores (elenco_ep12.py) são especificações novas"
+  },
+  {
+   "verificacao": "pes_sem_deslizar",
+   "ok": true,
+   "detalhe": "pé de apoio no ciclo: variação máxima 0.00 mm (personagem avança à velocidade do ciclo: Dudu 0.50 m/s andando, Sebastião 0.51 m/s)"
+  },
+  {
+   "verificacao": "loudness",
+   "ok": true,
+   "detalhe": "-15.9 LUFS · pico -1.0 dBTP · sem limitador no master (padrão da narração expressiva: o limitador achatava o grito; ganho limitado pelo pico verdadeiro, por isso abaixo de −14 LUFS)"
+  },
+  {
+   "verificacao": "expressividade_no_master",
+   "ok": true,
+   "detalhe": "nível de cada frase relativo à mediana, voz × master: pior mudança +0.6 dB (frase 27; tolerância ±1 dB); falas com emoção no master: frase 16 +4.0 dB, frase 19 +5.3 dB, frase 21 +3.1 dB"
+  },
+  {
+   "verificacao": "rotulos_na_tela",
+   "ok": true,
+   "detalhe": "rótulos: SEU SEBASTIÃO (B04), LADO RICO / LADO POBRE (I15); jornal do bairro com cabeçalho MODO CURIOSO (V50); tijolos de MENTIRA (W52); sem número na tela neste episódio"
+  },
+  {
+   "verificacao": "legendas",
+   "ok": true,
+   "detalhe": "138 blocos · média 2.6 palavras · máx 3 · destaque amarelo em 54 % dos blocos"
+  },
+  {
+   "verificacao": "marca_dagua",
+   "ok": true,
+   "detalhe": "\"MODO CURIOSO\" (MODO branco 60 %, CURIOSO #ffc21f) no canto superior direito, em todos os quadros"
+  },
+  {
+   "verificacao": "estampas",
+   "ok": true,
+   "detalhe": "todo o elenco (Dudu, Sebastião, moradores do EP08/EP09 e os 12 moradores novos) com a estampa/patch exatamente \"Modo Curioso\""
+  },
+  {
+   "verificacao": "gancho",
+   "ok": false,
+   "detalhe": "a fala começa em 0.15 s com o rosto do Dudu na janela (continua a Parte 1); por cima do ombro em 3.7 s; 1º corte em 2.07 s"
+  },
+  {
+   "verificacao": "cabeca_sem_aceno_continuo",
+   "ok": true,
+   "detalhe": "sem a 'vida' de aceno do EP04 (pedido do diretor): ângulo médio da cabeça 1.5° (EP04 somava ±7,5° contínuos); a cabeça só mexe nas ações e na respiração"
+  },
+  {
+   "verificacao": "final",
+   "ok": true,
+   "detalhe": "o muro de MENTIRAS caindo + o Dudu pergunta para nós (balão e SEGUIR) + cartela E TU, TERIA CORAGEM DE ENFRENTAR SEU SEBASTIÃO? / SEGUE AÍ / MODO CURIOSO"
+  },
+  {
+   "verificacao": "padrao_elenco_v21",
+   "ok": true,
+   "detalhe": "ELENCO=v2 (elenco v2.1) · ATUACAO=natural (padrão aprovado em 03/12/2026) · LUZ=v22 (PROPOSTA de 05/12/2026, pedido do diretor: luz, foco e movimentos da referência v22)"
+  },
+  {
+   "verificacao": "atuacao_sem_tremor",
+   "ok": true,
+   "detalhe": "392 planos × personagem medidos; com tremor (≥ 5 trocas de sentido/s): nenhum"
+  },
+  {
+   "verificacao": "olho_branco_so_susto",
+   "ok": true,
+   "detalhe": "olho branco arregalado em 164 de 18580 rostos visíveis (1 %), só nos sustos: D07 (61), T43 (103)"
+  },
+  {
+   "verificacao": "bracos_sem_cruzar",
+   "ok": true,
+   "detalhe": "18994 poses de pé verificadas; 0 com braço/cotovelo cruzando ou mão no rosto"
+  },
+  {
+   "verificacao": "mao_no_apoio",
+   "ok": true,
+   "detalhe": "1316 verificações em 22 planos com apoio (A01, A01s1, A02, B03, B03s1, B04, D07, E08, E08s1, E09, F10, G11, G12, G12s1, H13, H14, J18, K19, L20, L20s1, M25, N29); mão e braço nunca atravessam o apoio"
+  },
+  {
+   "verificacao": "multidao",
+   "ok": true,
+   "detalhe": "até 40 moradores desenhados por quadro (+ silhuetas ao fundo) nos planos da multidão; 12 moradores com paletas novas (PROPOSTA)"
+  },
+  {
+   "verificacao": "estilo_v22",
+   "ok": true,
+   "detalhe": "luz v22 (fundo mais escuro e cheio, vinheta forte, volume e contorno de luz no personagem), foco pela profundidade, corpo vivo (tronco ±2°, peso, braços pendulares; cabeça estável), câmera com aproximação contínua e flutuação, crash/chicote com giro — PROPOSTA"
+  }
+ ],
+ "acao_por_plano": {
+  "A01": 0.111,
+  "A01s1": 0.104,
+  "A02": 0.069,
+  "B03": 0.275,
+  "B03s1": 0.512,
+  "B04": 1.0,
+  "C05": 1.0,
+  "C05s1": 1.0,
+  "C06": 0.46,
+  "D07": 0.148,
+  "E08": 0.151,
+  "E08s1": 0.045,
+  "E09": 0.089,
+  "F10": 0.073,
+  "G11": 0.231,
+  "G12": 0.895,
+  "G12s1": 0.837,
+  "H13": 1.0,
+  "H14": 0.154,
+  "I15": 1.0,
+  "I15s1": 1.0,
+  "J16": 1.0,
+  "J17": 1.0,
+  "J18": 0.026,
+  "K19": 0.21,
+  "L20": 0.185,
+  "L20s1": 0.05,
+  "L21": 0.043,
+  "L22": 1.0,
+  "L23": 1.0,
+  "L24": 1.0,
+  "L24s1": 1.0,
+  "M25": 1.0,
+  "M26": 0.786,
+  "N27": 1.0,
+  "N27s1": 1.0,
+  "N28": 1.0,
+  "N29": 1.0,
+  "O30": 1.0,
+  "O30s1": 1.0,
+  "O31": 1.0,
+  "O31s1": 1.0,
+  "P32": 1.0,
+  "P32s1": 1.0,
+  "Q33": 1.0,
+  "Q33s1": 1.0,
+  "Q34": 1.0,
+  "Q35": 0.143,
+  "Q36": 1.0,
+  "Q37": 1.0,
+  "Q37s1": 1.0,
+  "R38": 0.081,
+  "R38s1": 0.037,
+  "R39": 1.0,
+  "R40": 1.0,
+  "S41": 0.281,
+  "S42": 0.312,
+  "S42s1": 0.024,
+  "T43": 1.0,
+  "U44": 1.0,
+  "U45": 1.0,
+  "U46": 1.0,
+  "U46s1": 0.703,
+  "U47": 1.0,
+  "V48": 0.375,
+  "V49": 1.0,
+  "V49s1": 1.0,
+  "V50": 1.0,
+  "W51": 0.05,
+  "W51s1": 0.021,
+  "W52": 1.0,
+  "W52s1": 1.0,
+  "X53": 1.0,
+  "X53s1": 1.0,
+  "FIM": 1.0
+ },
+ "camera_por_plano": {
+  "A01": 1.0,
+  "A01s1": 1.0,
+  "A02": 1.0,
+  "B03": 1.0,
+  "B03s1": 1.0,
+  "B04": 1.0,
+  "C05": 1.0,
+  "C05s1": 1.0,
+  "C06": 1.0,
+  "D07": 1.0,
+  "E08": 1.0,
+  "E08s1": 1.0,
+  "E09": 1.0,
+  "F10": 1.0,
+  "G11": 1.0,
+  "G12": 1.0,
+  "G12s1": 1.0,
+  "H13": 1.0,
+  "H14": 1.0,
+  "I15": 1.0,
+  "I15s1": 1.0,
+  "J16": 1.0,
+  "J17": 1.0,
+  "J18": 1.0,
+  "K19": 1.0,
+  "L20": 1.0,
+  "L20s1": 1.0,
+  "L21": 1.0,
+  "L22": 1.0,
+  "L23": 1.0,
+  "L24": 1.0,
+  "L24s1": 1.0,
+  "M25": 1.0,
+  "M26": 1.0,
+  "N27": 1.0,
+  "N27s1": 1.0,
+  "N28": 1.0,
+  "N29": 1.0,
+  "O30": 1.0,
+  "O30s1": 1.0,
+  "O31": 1.0,
+  "O31s1": 1.0,
+  "P32": 1.0,
+  "P32s1": 1.0,
+  "Q33": 1.0,
+  "Q33s1": 1.0,
+  "Q34": 1.0,
+  "Q35": 1.0,
+  "Q36": 1.0,
+  "Q37": 1.0,
+  "Q37s1": 1.0,
+  "R38": 1.0,
+  "R38s1": 1.0,
+  "R39": 1.0,
+  "R40": 1.0,
+  "S41": 1.0,
+  "S42": 1.0,
+  "S42s1": 1.0,
+  "T43": 1.0,
+  "U44": 1.0,
+  "U45": 1.0,
+  "U46": 1.0,
+  "U46s1": 1.0,
+  "U47": 1.0,
+  "V48": 1.0,
+  "V49": 1.0,
+  "V49s1": 1.0,
+  "V50": 1.0,
+  "W51": 1.0,
+  "W51s1": 1.0,
+  "W52": 1.0,
+  "W52s1": 1.0,
+  "X53": 1.0,
+  "X53s1": 1.0,
+  "FIM": 1.0
+ }
+}
