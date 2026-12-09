@@ -618,11 +618,11 @@ def H14(tl, d):   # '"Claro que sabia!"': mais perto, falando
 # 5. a mentira
 def I15(tl, d):   # "Durante todos esses anos, fiz os moradores acreditarem que existia um lado rico e um lado pobre.": a cidade do alto
     Pc = placa("MUR_cidade"); tri, tpo = wl("I15", "rico"), wl("I15", "pobre")
-    est = dict(placa="MUR_cidade", cam=cam(Pc, (-1.0, 24.0, 4.0), tl, d, 1.0, 1.25, curva=suave), hora="tarde")
+    est = dict(placa="MUR_cidade", cam=cam(Pc, (-1.0, 24.0, 10.0), tl, d, 1.0, 1.2, curva=suave), hora="tarde")
 
-    def f(cv, X):
-        x, y = X.tela((-1.0, 40.0, 0.0)); GF.rotulo(cv, "LADO RICO", None, x, y, lado=1, k=k_(tl, tri - 0.1, 0.3), cor=GX.OURO)
-        x, y = X.tela((-1.0, 10.0, 0.0)); GF.rotulo(cv, "LADO POBRE", None, x, y, lado=-1, k=k_(tl, tpo - 0.1, 0.3), cor=0xFFB0B8C4)
+    def f(cv, X):      # o lado rico fica no alto, sobre as nuvens, atrás do muro; o pobre é a rua embaixo
+        x, y = X.tela((-1.0, 48.0, TZ + 0.5)); GF.rotulo(cv, "LADO RICO", None, x, max(150.0, y), lado=1, k=k_(tl, tri - 0.1, 0.3), cor=GX.OURO)
+        x, y = X.tela((-2.5, 21.0, 0.0)); GF.rotulo(cv, "LADO POBRE", None, x, min(OH * 0.64, y), lado=-1, k=k_(tl, tpo - 0.1, 0.3), cor=0xFFB0B8C4)
     return fx(est, f)
 
 
