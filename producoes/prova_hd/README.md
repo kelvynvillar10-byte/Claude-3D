@@ -91,6 +91,37 @@ Uso: `.venv/bin/python producoes/prova_hd/prova_hd.py --quadros-d` ou `--video-d
 
 Limitação: no close ×4–4,6 o fundo é a placa ampliada e fica desfocado. Funciona como profundidade de campo, mas não é uma câmera nova do Blender. Num episódio, closes assim podem pedir a placa renderizada mais perto.
 
+## Variante E (09/12/2026): manga comprida com sombra, dobras e manchas; tênis detalhado
+
+Pedido do diretor: "mangas da camiseta mais compridas com as sombras, dobras e algumas manchas; em futuros personagens pode fazer com acessórios também, tênis". PROPOSTA. É a D com estas mudanças no `acabamento_hd.py` (só com `HD.ativar(True)`; desligado, o personagem volta ao desenho aprovado):
+
+1. **Manga comprida** (`MANGA = {"frac": 0.46, "folga": 0.034}`):
+   - vai até 46 % do braço (a antiga ia a ~25 %), com a mesma cúpula de ombro da v2.1;
+   - fica um pouco solta na barra (a largura sai do próprio braço, então vale para qualquer personagem do elenco v2);
+   - personagem de manga longa (terno, jaleco) não muda.
+2. **Sombras**:
+   - a manga projeta uma sombra no braço logo abaixo da barra;
+   - há sombra de volume do lado de dentro da manga;
+   - a barra dobrada fica mais escura, com aresta clara e pesponto.
+3. **Dobras**: três rugas curtas saindo da axila e uma dobra de compressão acima da barra. Cada uma tem o vinco escuro e o fio de luz embaixo.
+4. **Manchas leves**, fixas no tecido (não piscam):
+   - na manga, um desbotado e uma sujeirinha;
+   - no tronco, longe da estampa, dois desbotados e uma sujeirinha perto da barra.
+   - Força ajustável: `FORCA["manchas"]` e `FORCA["dobras"]`.
+5. **Tênis**:
+   - 22 % mais largo e 12 % mais alto, crescendo a partir do chão (a sola continua apoiada), para aparecer embaixo da barra do jeans;
+   - colarinho acolchoado, lingueta no calcanhar, ilhoses, pesponto da biqueira e do contraforte;
+   - aresta clara e friso na sola, brilho e um arranhado leve.
+
+Arquivos em `saida/`:
+- `E_2.55s.png`, `E_4.60s.png`: manga;
+- `E_tenis_0.60s.png`: pés em close;
+- `E_tenis_antes_depois.jpg`: o tênis isolado (em cima o atual, embaixo o novo; a linha vermelha é o chão);
+- `prova_hd_E_tela_cheia.mp4`: o E em 1080×1920;
+- `prova_hd_D_x_E.mp4`: D e E lado a lado.
+
+Acessórios: o diretor liberou para personagens FUTUROS. Eles serão desenhados por nós, como figurino próprio de cada personagem (ex.: relógio, boné, mochila), sem copiar os da referência. Nenhum acessório nesta prova.
+
 ## Limitações e o que não foi feito
 - Acessórios (colar, fone, pulseira, chaveiro) existem na referência, mas são do figurino daquele criador: não copiei. Se o diretor quiser acessórios próprios para os nossos personagens, é uma decisão de figurino à parte.
 - A sombra projetada supõe o ator em pé no chão. Para sentado, deitado ou voando, ela precisa ser desligada ou adaptada na integração.

@@ -21,7 +21,12 @@ import skia
 import estilo_ref as ER
 
 ATIVO = False
-FORCA = {"malha": 0.55, "sarja": 0.6, "lona": 0.4, "pesponto": 0.55, "cabelo": 1.0}
+FORCA = {"malha": 0.55, "sarja": 0.6, "lona": 0.4, "pesponto": 0.55, "cabelo": 1.0, "manchas": 1.0, "dobras": 1.0}
+# manga da camiseta (pedido do diretor, 09/12/2026: "mangas mais compridas com as sombras, dobras e algumas manchas"):
+# comprimento em fração do osso do braço (a manga antiga ia a ~0,25) e folga sobre a largura do braço na barra
+MANGA = {"frac": 0.46, "folga": 0.034}
+# tênis um pouco maior e mais "robusto" (escala a partir do chão: o pé continua apoiado)
+TENIS = {"sx": 1.22, "sy": 1.12}
 
 
 def ativar(on=True):
@@ -116,6 +121,45 @@ def _escuro(cor, k):
     return ER.mistura(cor, 0xFF000000, k)
 
 
+def _cor_a(cor, a):
+    return (int(max(0, min(1, a)) * 255) << 24) | (cor & 0x00FFFFFF)
+
+
+def _meia_largura(forma, y):
+    r = skia.Path(); r.addRect(skia.Rect.MakeLTRB(-5, y, 5, y + 0.004))
+    q = ER._op(forma, r, skia.PathOp.kIntersect_PathOp)
+    if q is None or q.isEmpty():
+        return 0.18
+    b = q.getBounds()
+    return max(abs(b.left()), abs(b.right()))
+
+
+def mancha(c, x, y, rx, ry, cor, a, sigma, semente=0, giro=0.0):
+    """Mancha irregular e suave (desgaste, sujeira leve, tecido desbotado). Fixa no osso: não pisca de um quadro a outro."""
+    rng = np.random.default_rng(1000 + semente); n = 10
+    ang = np.linspace(0, 2 * math.pi, n, endpoint=False) + giro
+    rad = np.clip(1 + 0.3 * rng.standard_normal(n), 0.55, 1.45)
+    pts = [(x + rx * r_ * math.cos(t), y + ry * r_ * math.sin(t)) for t, r_ in zip(ang, rad)]
+    pth = skia.Path(); m0 = ((pts[-1][0] + pts[0][0]) / 2, (pts[-1][1] + pts[0][1]) / 2); pth.moveTo(*m0)
+    for i in range(n):
+        a0 = pts[i]; a1 = pts[(i + 1) % n]
+        pth.quadTo(a0[0], a0[1], (a0[0] + a1[0]) / 2, (a0[1] + a1[1]) / 2)
+    pth.close()
+    pt = skia.Paint(AntiAlias=True, Color=cor); pt.setAlphaf(a * FORCA["manchas"])
+    if sigma > 0:
+        pt.setMaskFilter(ER._blur(sigma))
+    c.drawPath(pth, pt)
+
+
+def dobra(c, path, cor, cor_luz, w=0.018, a=0.5):
+    """Dobra de tecido: vinco escuro desfocado com um fio de luz logo abaixo (o lado da dobra que pega luz)."""
+    k = FORCA["dobras"]
+    c.drawPath(path, ER._traco(cor, w, a * k, w * 0.35))
+    c.save(); c.translate(0.0, w * 0.75)
+    c.drawPath(path, ER._traco(cor_luz, w * 0.55, a * 0.55 * k, w * 0.25))
+    c.restore()
+
+
 # ---------------------------------------------------------------------------------------------- instalação na cópia
 def instalar(P):
     H = P.H
@@ -203,16 +247,65 @@ def instalar(P):
                 x0 = s * (b.width() * 0.4)
                 q = _linha(x0, -0.42, x0 - s * 0.05, -0.18, x0 - s * 0.07, -0.3)
                 c.drawPath(q, ER._traco(C["camisa_s"], 0.016, 0.45, 0.008))
+        if vista != "perfil":                # manchas leves longe da estampa: desbotado e sujeirinha na barra
+            mancha(c, b.left() + 0.24 * b.width(), -0.5, 0.1, 0.07, _claro(C["camisa"], 0.35), 0.2, 0.028, semente=3)
+            mancha(c, b.left() + 0.72 * b.width(), -0.3, 0.045, 0.03, _escuro(C["camisa_s"], 0.4), 0.24, 0.009, semente=4)
+            mancha(c, b.left() + 0.8 * b.width(), -0.85, 0.07, 0.05, _claro(C["camisa"], 0.3), 0.16, 0.028, semente=5)
+        else:
+            mancha(c, b.centerX(), -0.45, 0.06, 0.05, _claro(C["camisa"], 0.3), 0.12, 0.025, semente=6)
         c.restore()
     H.desenhar_tronco = desenhar_tronco
 
     # 4. manga: pesponto da barra da manga (a manga já ganha a malha pelo preenche)
     _mg = H.desenhar_manga
+    longa = P.esp.get("manga_longa", False)
 
     def desenhar_manga(c, lado_luz, distante=False):
-        _mg(c, lado_luz, distante)
-        if ATIVO and not distante and C["camisa"] in malha:
-            pesponto(c, _linha(-0.13, 0.205, 0.13, 0.205), _escuro(C["camisa_s"], 0.15), a=0.55)
+        if not ATIVO or longa or C["camisa"] not in malha or MANGA["frac"] <= 0:
+            _mg(c, lado_luz, distante)
+            if ATIVO and not distante and C["camisa"] in malha:
+                pesponto(c, _linha(-0.13, 0.205, 0.13, 0.205), _escuro(C["camisa_s"], 0.15), a=0.55)
+            return
+        # manga comprida (até ~46 % do braço), mesma cúpula do ombro da v2.1, um pouco solta na barra
+        braco = H.forma_braco()
+        L = H.OSS["braco"] * MANGA["frac"]
+        r = _meia_largura(braco, 0.2) + 0.014
+        wb = max(_meia_largura(braco, L) + MANGA["folga"], r * 0.98)
+        mr = skia.Path(); mr.moveTo(-wb, L); mr.lineTo(-r, 0.04)
+        mr.cubicTo(-r, -0.03, -0.09, -0.075, 0.0, -0.075); mr.cubicTo(0.09, -0.075, r, -0.03, r, 0.04)
+        mr.lineTo(wb, L); mr.quadTo(0.0, L + 0.032, -wb, L); mr.close()
+        if not distante:                     # sombra que a manga projeta no braço, logo abaixo da barra
+            ps = C.get("pele_s", 0xFF985B38)
+            c.save(); c.clipPath(braco, doAntiAlias=True)
+            g = skia.Paint(AntiAlias=True, Shader=skia.GradientShader.MakeLinear(
+                [(0.0, L - 0.01), (0.0, L + 0.12)], [_cor_a(_escuro(ps, 0.25), 0.6), _cor_a(ps, 0.0)]))
+            c.drawRect(skia.Rect.MakeLTRB(-1, L - 0.01, 1, L + 0.12), g)
+            c.restore()
+        cam, cam_s = (C["camisa_s"], C["camisa_s"]) if distante else (C["camisa"], C["camisa_s"])
+        H.preenche(c, mr, cam, cam_s, lado_luz, 0.3)
+        if distante:
+            return
+        esc = _escuro(cam_s, 0.22); luz = _claro(cam, 0.22)
+        c.save(); c.clipPath(mr, doAntiAlias=True)
+        # barra dobrada: faixa um pouco mais escura, aresta clara e pesponto duplo
+        faixa = skia.Path(); faixa.addRect(skia.Rect.MakeLTRB(-1, L - 0.06, 1, L + 0.1))
+        c.drawPath(ER._op(mr, faixa, skia.PathOp.kIntersect_PathOp) or faixa, H.tinta(_cor_a(cam_s, 0.32)))
+        c.drawPath(_linha(-wb, L - 0.06, wb, L - 0.06, 0.0, L - 0.05), ER._traco(luz, 0.008, 0.35, 0.002))
+        pesponto(c, _linha(-wb, L - 0.032, wb, L - 0.032, 0.0, L - 0.012), _escuro(cam_s, 0.15), a=0.55)
+        # dobras: duas diagonais saindo da axila/ombro e uma ondulada de compressão acima da barra
+        for (x0, y0, x1, y1, w_, a_) in ((-r * 0.95, 0.15, -r * 0.25, 0.25, 0.024, 0.46),     # rugas curtas saindo da axila
+                                         (-r * 0.95, 0.25, -r * 0.3, 0.31, 0.02, 0.38),
+                                         (r * 0.95, 0.22, r * 0.4, 0.29, 0.018, 0.3)):
+            dobra(c, _linha(x0, y0, x1, y1, (x0 + x1) / 2, (y0 + y1) / 2 + 0.02), esc, luz, w_, a_)
+        dobra(c, _linha(-wb * 0.7, L - 0.12, wb * 0.55, L - 0.13, 0.0, L - 0.09), esc, luz, 0.016, 0.26)
+        # sombra de volume embaixo da cúpula (onde a manga encosta no corpo)
+        g = skia.Paint(AntiAlias=True, Shader=skia.GradientShader.MakeLinear(
+            [(-wb, 0.0), (wb, 0.0)], [_cor_a(esc, 0.0), _cor_a(esc, 0.0), _cor_a(esc, 0.22)], [0.0, 0.55, 1.0]))
+        c.drawPath(mr, g)
+        # manchas leves: tecido desbotado e uma sujeirinha
+        mancha(c, -0.05, L * 0.42, 0.07, 0.045, _claro(cam, 0.4), 0.24, 0.018, semente=1)
+        mancha(c, 0.07, L * 0.66, 0.032, 0.024, _escuro(cam_s, 0.4), 0.26, 0.007, semente=2)
+        c.restore()
     H.desenhar_manga = desenhar_manga
 
     # 5. quadril do jeans: bolsos, braguilha e passadores com linha de contraste
@@ -252,6 +345,62 @@ def instalar(P):
         if estilo == "crespo_alto":
             cachos_borda(c, cb, C, ll)
     H.desenhar_cabeca = desenhar_cabeca
+
+    # 7. tênis: biqueira com pesponto, ilhoses, colarinho acolchoado, sola com friso, brilho e um arranhado leve
+    _pe = H.desenhar_pe
+    if "tenis" in C:
+        def desenhar_pe(c, vista, lado_luz, distante=False):
+            if not ATIVO:
+                _pe(c, vista, lado_luz, distante); return
+            ep = P.esp.get("larguras_H", {}).get("escala_pe", 1.0)      # o elenco v2 já escala o pé a partir da origem
+            y0 = 0.22 * ep                                                # sola no chão
+            c.save(); c.translate(0.0, y0); c.scale(TENIS["sx"], TENIS["sy"]); c.translate(0.0, -y0)
+            try:
+                _pe(c, vista, lado_luz, distante)
+                if not distante:
+                    c.save(); c.scale(ep, ep); _detalhe_pe(c, vista); c.restore()
+            finally:
+                c.restore()
+
+        def _detalhe_pe(c, vista):
+            t, ts = C["tenis"], C["tenis_s"]; sola = C.get("sola", ts); fx = C.get("tenis_faixa", ts)
+            esc = _escuro(ts, 0.3)
+            if vista in ("frente", "costas"):
+                f = H.rrect(-0.19, -0.02, 0.19, 0.22, 0.1)
+                c.save(); c.clipPath(f, doAntiAlias=True)
+                if vista == "frente":
+                    for k in range(3):       # ilhoses nas pontas dos cadarços
+                        for sx in (-1, 1):
+                            c.drawCircle(sx * 0.07, 0.01 + k * 0.03, 0.009, H.tinta(esc))
+                    pesponto(c, _linha(-0.16, 0.115, 0.16, 0.115, 0.0, 0.085), esc, a=0.5)      # biqueira
+                else:
+                    c.drawPath(H.rrect(-0.04, -0.03, 0.04, 0.06, 0.015), H.tinta(fx))            # lingueta do calcanhar
+                pesponto(c, _linha(-0.18, 0.16, 0.18, 0.16), _escuro(fx, 0.25), a=0.45)
+                c.drawLine(-0.18, 0.187, 0.18, 0.187, ER._traco(_claro(sola, 0.5), 0.006, 0.6))  # aresta clara da sola
+                c.drawLine(-0.18, 0.205, 0.18, 0.205, ER._traco(_escuro(sola, 0.3), 0.005, 0.6))  # friso
+                mancha(c, -0.08, 0.03, 0.07, 0.035, _claro(t, 0.6), 0.35, 0.02, semente=7)       # brilho
+                mancha(c, 0.1, 0.19, 0.03, 0.012, _escuro(sola, 0.35), 0.25, 0.006, semente=8)   # arranhado
+                c.restore()
+            else:
+                if vista == "tres_quartos":
+                    c.save(); c.scale(0.78, 1.0)
+                f = skia.Path(); f.moveTo(-0.12, -0.02); f.lineTo(0.08, -0.02); f.quadTo(0.3, 0.04, 0.33, 0.16)
+                f.lineTo(0.33, 0.22); f.lineTo(-0.14, 0.22); f.quadTo(-0.17, 0.1, -0.12, -0.02); f.close()
+                c.save(); c.clipPath(f, doAntiAlias=True)
+                c.drawPath(_linha(-0.13, -0.012, 0.08, -0.012), ER._traco(ts, 0.026, 0.8))                 # colarinho
+                c.drawPath(H.rrect(-0.16, -0.03, -0.1, 0.06, 0.015), H.tinta(fx))                         # lingueta
+                pesponto(c, _linha(0.215, 0.183, 0.295, 0.06, 0.205, 0.09), esc, a=0.5)                  # biqueira
+                pesponto(c, _linha(-0.14, 0.16, -0.06, 0.0, -0.05, 0.12), esc, a=0.45)                 # contraforte
+                for k in range(3):
+                    c.drawCircle(0.0 + k * 0.05, 0.0 + k * 0.02, 0.008, H.tinta(esc))                    # ilhoses
+                c.drawLine(-0.15, 0.187, 0.335, 0.187, ER._traco(_claro(sola, 0.5), 0.006, 0.6))
+                c.drawLine(-0.15, 0.205, 0.335, 0.205, ER._traco(_escuro(sola, 0.3), 0.005, 0.6))
+                mancha(c, 0.22, 0.07, 0.06, 0.03, _claro(t, 0.6), 0.35, 0.02, semente=9)
+                mancha(c, -0.02, 0.15, 0.035, 0.014, _escuro(ts, 0.3), 0.22, 0.008, semente=10)
+                c.restore()
+                if vista == "tres_quartos":
+                    c.restore()
+        H.desenhar_pe = desenhar_pe
     return P
 
 
