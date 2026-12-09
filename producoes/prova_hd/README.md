@@ -118,7 +118,8 @@ Arquivos em `saida/`:
 - `E_tenis_0.60s.png`: pés em close;
 - `E_tenis_antes_depois.jpg`: o tênis isolado (em cima o atual, embaixo o novo; a linha vermelha é o chão);
 - `prova_hd_E_tela_cheia.mp4`: o E em 1080×1920;
-- `prova_hd_D_x_E.mp4`: D e E lado a lado.
+- `prova_hd_D_x_E.mp4`: D e E lado a lado (manga de 46 %);
+- `prova_hd_manga_antes_x_nova.mp4`: manga de 46 % × manga de 70 %.
 
 Acessórios: o diretor liberou para personagens FUTUROS. Eles serão desenhados por nós, como figurino próprio de cada personagem (ex.: relógio, boné, mochila), sem copiar os da referência. Nenhum acessório nesta prova.
 
