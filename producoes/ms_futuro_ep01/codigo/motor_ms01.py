@@ -193,7 +193,8 @@ def gesto_fala(P, v, t, tl, forca=1.0, lado="d", base=None):
 def maos_calma(P, v, t, k=1.0, tl=0.0):
     """As duas mãos abertas à frente, palmas para fora (pedindo calma), cotovelos junto do corpo."""
     b = 4 * math.sin(2 * math.pi * 0.9 * tl)
-    p = pose(P, v, t, braco_d=(26 + b) * k, antebraco_d=(70 + b) * k, braco_e=-(26 - b) * k, antebraco_e=-(70 - b) * k)
+    sd, se = (-1, -1) if v == "perfil" else (1, -1)          # no perfil o sinal NEGATIVO leva os dois braços para a frente
+    p = pose(P, v, t, braco_d=sd * (26 + b) * k, antebraco_d=sd * (70 + b) * k, braco_e=se * (22 - b) * k, antebraco_e=se * (64 - b) * k)
     for l in "de":
         p[f"dedos_{l}"] = P.G.mao("aberta"); p[f"mao_vista_{l}"] = "palma"
     return p
@@ -229,7 +230,8 @@ def olhar_relogio(P, v, t, k=1.0):
 
 def recuar(P, v, t, k=1.0):
     """Susto: tronco para trás, braços sobem um pouco à frente do peito (mãos do próprio lado)."""
-    p = pose(P, v, t, tronco=-8 * k, cabeca=-6 * k, braco_d=30 * k, antebraco_d=75 * k, braco_e=-30 * k, antebraco_e=-75 * k)
+    sd, se = (-1, -1) if v == "perfil" else (1, -1)          # no perfil o sinal NEGATIVO leva os dois braços para a frente
+    p = pose(P, v, t, tronco=-8 * k, cabeca=-6 * k, braco_d=sd * 30 * k, antebraco_d=sd * 75 * k, braco_e=se * 26 * k, antebraco_e=se * 68 * k)
     p["dedos_d"] = P.G.mao("aberta"); p["dedos_e"] = P.G.mao("aberta"); return p
 
 
@@ -273,8 +275,24 @@ def proj_ator(Pc, st):
     return ET.projetar(Pc, tuple(pos)), ET.projetar(Pc, (pos[0], pos[1], pos[2] + alt))
 
 
+def mao_anatomica(vista, pose_):
+    """Mão na orientação anatômica no perfil e no 3/4 (regra de 09/12/2026, o diretor viu mãos invertidas no toque):
+    o rig desenha o dorso da mão ESQUERDA espelhado nessas vistas; com o braço à frente o polegar ficava para baixo.
+    Esquerda: vista da palma (polegar para cima, palma voltada para o corpo); direita: vista do dorso (pedir "palma"
+    na direita também virava o polegar para baixo). Fora do rig, só na pose enviada a ele."""
+    if vista not in ("perfil", "tres_quartos"):
+        return pose_
+    p = dict(pose_)
+    if p.get("mao_vista_e") in (None, "dorso"):
+        p["mao_vista_e"] = "palma"
+    if p.get("mao_vista_d") == "palma":
+        p["mao_vista_d"] = "dorso"
+    return p
+
+
 def _rig(cv, st, x, y, tam, pose_):
     H = st["P"].H
+    pose_ = mao_anatomica(st["vista"], pose_)
     for tent in range(4):
         try:
             cv.save(); M = H.desenhar(cv, x, y, tam, vista=st["vista"], direcao=st["direcao"], pose=pose_, rosto=st["rosto"]); cv.restore(); return M
@@ -293,7 +311,7 @@ def pelve_px(st, x, y, tam):
 def mao_px(st, x, y, tam, lado):
     """Posição da mão (px) do ator desenhado em (x, y) com altura tam."""
     P = st["P"]; u = tam / P.altura_H
-    hx, hy = P.G.encaixe_mundo(st["pose"], st["vista"], lado)
+    hx, hy = P.G.encaixe_mundo(mao_anatomica(st["vista"], st["pose"]), st["vista"], lado)
     return x + hx * u * st["direcao"], y + hy * u
 
 

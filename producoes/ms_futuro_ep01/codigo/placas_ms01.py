@@ -67,8 +67,16 @@ def rua(hora="manha", molhada=False, transito=False):
             p["evitar"] = [[3.5, 18.5], [17.5, 21.0]]
     comp = r["componentes"]
     comp.append({"tipo": "detalhe_urbano", "camada": "meio", "params": {
-        "p_pichacao": 0.55, "cartazes": 16, "estandartes": True, "sujeira": 60, "area": [-26, -8, 26, 74],
+        "p_pichacao": 0.7, "cartazes": 26, "estandartes": True, "sujeira": 70, "area": [-26, -8, 26, 74],
         "faixas_sujeira": [[-6.6, -5.0, -3.9, 20.0], [3.9, -5.0, 6.6, 3.5], [-3.2, -5.0, 3.2, 20.0]]}})
+    # pátina de fachada e chão (pedido do diretor de 09/12/2026: "mais texturas… detalhes igual às referências")
+    comp.append({"tipo": "patina", "camada": "meio", "params": {
+        "faces": [["x", 1, 6.2, -8, 74, 12], ["x", -1, -6.2, -8, 74, 12],
+                  ["y", -1, 23.85, -24.4, -17.0, 10], ["y", -1, 23.85, 17.0, 24.4, 10], ["y", 1, 36.15, -24.4, -17.0, 10],
+                  ["y", 1, 36.15, 17.0, 24.4, 10], ["x", -1, -23.8, 17, 43, 10], ["x", 1, 23.8, 17, 43, 10], ["y", 1, 71.3, -16, 18, 10]],
+        "chao": [[3.9, -6, 6.8, 23, "calcada"], [-6.8, -6, -3.9, 23, "calcada"], [3.9, 37, 6.8, 72, "calcada"], [-6.8, 37, -3.9, 72, "calcada"],
+                 [-3.5, -6, 3.5, 72, "rua"], [-24, 26.5, 24, 33.5, "rua"]],
+        "n_chao": 320}})
     if transito:       # avenida da visão: o cruzamento cheio de carros parados no sinal e ônibus
         for k, (tp, x, y, rot, cor) in enumerate((("hatch", 1.75, 22.0, 90, "#2f6fb0"), ("suv", -1.75, 37.5, -90, "#d8d8d4"),
                                                   ("seda", -6.0, 28.25, 0, "#3a3a3e"), ("hatch", 9.5, 31.75, 180, "#d9a93c"),
