@@ -24,7 +24,7 @@ ATIVO = False
 FORCA = {"malha": 0.55, "sarja": 0.6, "lona": 0.4, "pesponto": 0.55, "cabelo": 1.0, "manchas": 1.0, "dobras": 1.0}
 # manga da camiseta (pedido do diretor, 09/12/2026: "mangas mais compridas com as sombras, dobras e algumas manchas"):
 # comprimento em fração do osso do braço (a manga antiga ia a ~0,25) e folga sobre a largura do braço na barra
-MANGA = {"frac": 0.46, "folga": 0.034}
+MANGA = {"frac": 0.70, "folga": 0.036}     # 09/12: 0,46 → 0,70 (diretor: "mangas mais compridas")
 # tênis um pouco maior e mais "robusto" (escala a partir do chão: o pé continua apoiado)
 TENIS = {"sx": 1.22, "sy": 1.12}
 
@@ -298,6 +298,9 @@ def instalar(P):
                                          (r * 0.95, 0.22, r * 0.4, 0.29, 0.018, 0.3)):
             dobra(c, _linha(x0, y0, x1, y1, (x0 + x1) / 2, (y0 + y1) / 2 + 0.02), esc, luz, w_, a_)
         dobra(c, _linha(-wb * 0.7, L - 0.12, wb * 0.55, L - 0.13, 0.0, L - 0.09), esc, luz, 0.016, 0.26)
+        if L > 0.6:                          # manga comprida: mais uma ruga diagonal no meio e uma dobra caída perto da barra
+            dobra(c, _linha(-wb * 0.85, L * 0.5, wb * 0.2, L * 0.62, -wb * 0.2, L * 0.6), esc, luz, 0.02, 0.32)
+            dobra(c, _linha(wb * 0.8, L * 0.66, wb * 0.05, L * 0.76, wb * 0.4, L * 0.74), esc, luz, 0.016, 0.26)
         # sombra de volume embaixo da cúpula (onde a manga encosta no corpo)
         g = skia.Paint(AntiAlias=True, Shader=skia.GradientShader.MakeLinear(
             [(-wb, 0.0), (wb, 0.0)], [_cor_a(esc, 0.0), _cor_a(esc, 0.0), _cor_a(esc, 0.22)], [0.0, 0.55, 1.0]))

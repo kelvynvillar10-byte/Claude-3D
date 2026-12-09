@@ -95,15 +95,15 @@ Limitação: no close ×4–4,6 o fundo é a placa ampliada e fica desfocado. Fu
 
 Pedido do diretor: "mangas da camiseta mais compridas com as sombras, dobras e algumas manchas; em futuros personagens pode fazer com acessórios também, tênis". PROPOSTA. É a D com estas mudanças no `acabamento_hd.py` (só com `HD.ativar(True)`; desligado, o personagem volta ao desenho aprovado):
 
-1. **Manga comprida** (`MANGA = {"frac": 0.46, "folga": 0.034}`):
-   - vai até 46 % do braço (a antiga ia a ~25 %), com a mesma cúpula de ombro da v2.1;
+1. **Manga comprida** (`MANGA = {"frac": 0.70, "folga": 0.036}`; 1ª versão 0,46, alongada a pedido do diretor: "mangas mais compridas"):
+   - vai até 70 % do braço, quase no cotovelo (a antiga ia a ~25 %), com a mesma cúpula de ombro da v2.1;
    - fica um pouco solta na barra (a largura sai do próprio braço, então vale para qualquer personagem do elenco v2);
    - personagem de manga longa (terno, jaleco) não muda.
 2. **Sombras**:
    - a manga projeta uma sombra no braço logo abaixo da barra;
    - há sombra de volume do lado de dentro da manga;
    - a barra dobrada fica mais escura, com aresta clara e pesponto.
-3. **Dobras**: três rugas curtas saindo da axila e uma dobra de compressão acima da barra. Cada uma tem o vinco escuro e o fio de luz embaixo.
+3. **Dobras**: três rugas curtas saindo da axila, duas diagonais no meio da manga e uma dobra de compressão acima da barra. Cada uma tem o vinco escuro e o fio de luz embaixo.
 4. **Manchas leves**, fixas no tecido (não piscam):
    - na manga, um desbotado e uma sujeirinha;
    - no tronco, longe da estampa, dois desbotados e uma sujeirinha perto da barra.
