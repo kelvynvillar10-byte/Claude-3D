@@ -734,11 +734,11 @@ def M26(tl, d):   # "Dudu deu meia-volta e saiu correndo.": do lado de fora, ele
 
 
 def N27(tl, d):   # "Desceu aquela escadaria dourada o mais rápido que conseguiu,": descendo a escada correndo, de perfil
-    Pc = placa("ESC_lado"); y0 = 48.0; vel_ = AE.vel(DU, "corrida") * 1.25
+    Pc = placa("ESC_lado"); y0 = 48.0; vel_ = AE.vel(DU, "corrida") * 1.0      # ×1,25 reprovou no QA de tremor
 
     def du(s):
         y = y0 - vel_ * s * INC[1]; st = ator(tr(DU, Pc, (ESC["x"], y, z_escada(y)), "perfil", -1, "determinado"), s)
-        st["pose"], _ = DU.A.pose_locomocao(s * 1.25, vista="perfil", tipo="corrida"); st["pos"] = V((ESC["x"], y, z_escada(y))); st["sem_sombra"] = True
+        st["pose"], _ = DU.A.pose_locomocao(s, vista="perfil", tipo="corrida"); st["pos"] = V((ESC["x"], y, z_escada(y))); st["sem_sombra"] = True
         return st
     st = com_rastro(du(tl), du, tl)
     alvo = lambda s: V((ESC["x"], y0 - vel_ * s * INC[1], z_escada(y0 - vel_ * s * INC[1]) + 1.0))
@@ -801,7 +801,7 @@ def _escalada_cena(est, E, st, x0, z0, tl, desde, pelo_menos=-99):
 
 def N29(tl, d):   # "e escalou novamente o muro usando suas duas cenouras.": a escalada rápida, de lado
     Pc = placa("MUR_esc_lado"); x0, z0 = -3.2, 5.0
-    E = Escalada(DU, "perfil", t0=0.1, h=0.34, passo=0.16)
+    E = Escalada(DU, "perfil", t0=0.1, h=0.46, passo=0.2)     # h 0,34 reprovou no QA de tremor
     trj = tr(DU, Pc, (x0, MY - 0.33, z0), "perfil", 1, "determinado")
     st = ator(trj, tl, item=("cenouras", 1.0)); st["pose"] = E.pose(tl); st["sem_sombra"] = True
     st["pos"] = V((x0, MY - 0.33, z0 + E.dz(tl)))
@@ -833,7 +833,7 @@ def P32(tl, d):   # "Os moradores saíram de suas casas, sem entender nada.": as
         trj = tr(P, Pc, (x, y, 0.15), "perfil", 1, "curioso")
         trj.faz(tipo="andar", t0=0.15 * i, dur=1.1, vista="perfil", eixo_vet=V((1.0, 0.0, 0.0)), sentido=1)
         trj.faz(tipo="virar", t0=0.15 * i + 1.1, vistas=["perfil", "tres_quartos", "frente"], passo=0.1)
-        trj.faz(tipo="funcao", t0=te - 0.2, fn=(lambda P_: lambda v, t, tl_: mao_cabeca(P_, v, t, suave(tl_ / 0.35)))(P), ease=0.2)
+        trj.faz(tipo="funcao", t0=max(te - 0.2, 0.15 * i + 1.1 + 0.4), fn=(lambda P_: lambda v, t, tl_: mao_cabeca(P_, v, t, suave(tl_ / 0.35)))(P), ease=0.2)   # só depois de virar (sem tremor)
         sts.append(ator(trj, tl))
     est = dict(placa="POB_casas", cam=cam(Pc, (-5.8, 7.6, 1.0), tl, d, 1.3, 1.45, curva=suave), atores=sts, hora="tarde")
     return fx(est, lambda cv, X: [G9.interrogacoes(cv, *X.cabeca(i), tl, k_(tl, te + 0.1 * i, 0.3), n=2) for i in range(4)])
