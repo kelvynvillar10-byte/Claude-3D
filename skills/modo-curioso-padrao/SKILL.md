@@ -297,6 +297,9 @@ personagens, @ do criador, história e painéis com nomes são de outro criador 
   movimento vetorial); câmera que APROXIMA por ênfase sem corte (revelação ~×3,6, emoção ~×4,6, decisão ~×4,0; abre para o corpo na ação),
   sem flutuação nem sacudida, e nenhum tremor no rosto ou no corpo. Prova de referência: `producoes/prova_hd/`. O olho ARREGALADO continua
   só no susto.
+- **Camiseta comprida e tênis por personagem (variante F, APROVADA 09/12/2026, "Aprovo também")**: a camiseta desce 0,17 H abaixo da
+  cintura (`CAMISA` no `acabamento_hd.py`); tênis em 4 modelos nossos (corrida, cano alto, skate, robusto) por personagem (`TENIS_ELENCO`
+  ou `esp["tenis_modelo"]`), com marca só em símbolo próprio (raio, lupa, seta dupla, hexágono). Nunca marca de terceiros.
 - **Lente cinematográfica (APROVADA 09/12/2026, "Aprovei assim")**: o fundo desfoca conforme a câmera se aproxima do personagem, como
   nas referências (medido: close 4,9–5,5 px de gaussiano equivalente em 1080; plano geral ~1 px). Módulo `cenografia/nucleo/lente_cine.py`:
   raio = 24 px × (px por m no foco ÷ 1650)² × |1 − foco/distância|, bokeh de disco em luz linear, sem halo, rampa contínua com o zoom,

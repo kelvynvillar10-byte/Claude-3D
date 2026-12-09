@@ -1,4 +1,4 @@
-# Prova de acabamento HD (09/12/2026), PROPOSTA aguardando aprovação do diretor
+# Prova de acabamento HD (09/12/2026), APROVADA pelo diretor (variantes D, E, F e a lente cinematográfica)
 
 Pedido do diretor ao aprovar a atuação v24:
 - roupas mais detalhadas como na referência;
@@ -126,6 +126,8 @@ Arquivos em `saida/`:
 Acessórios: o diretor liberou para personagens FUTUROS. Eles serão desenhados por nós, como figurino próprio de cada personagem (ex.: relógio, boné, mochila), sem copiar os da referência. Nenhum acessório nesta prova.
 
 ## Variante F (09/12/2026): camiseta mais comprida e tênis diferentes por personagem, com marcas próprias
+**APROVADA pelo diretor em 09/12/2026 ("Aprovo também") como padrão dos próximos episódios.**
+
 
 Pedido do diretor: "pode fazer a camiseta maior também, dá impressão que a camiseta é curta para o personagem; pode pôr alguns tênis diferentes nos personagens com marcas neles". PROPOSTA, no `acabamento_hd.py` (só com `HD.ativar(True)`):
 
