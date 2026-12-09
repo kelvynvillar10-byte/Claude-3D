@@ -643,9 +643,9 @@ def P45(tl, d):   # "…naquela mesma noite.": close "determinado", o céu azul-
 
 def P46(tl, d):   # "Então correu até o homem…": correndo de perfil, com rastro de movimento
     Pc = placa("CRE_calcada")
-    trj = andando(MT, Pc, (CAL_X, 3.8, 0.15), (0, 1, 0), tl, "determinado", tipo="correr")
+    trj = andando(MT, Pc, (CAL_X, 7.6, 0.15), (0, 1, 0), tl, "determinado", tipo="correr")
     st = com_rastro(ator(trj, tl), lambda s: ator(trj, s), tl)
-    c = cam(Pc, lambda s: V(trj.estado(s)["pos"], float) + [0.4, 0.6, 1.0], tl, d, 1.6, 1.75, yf=0.5)
+    c = cam(Pc, lambda s: V(trj.estado(s)["pos"], float) + [0.35, 0.3, 1.0], tl, d, 1.3, 1.42, yf=0.5)
     return dict(placa="CRE_calcada", cam=c, atores=[st], hora="crep", borrao=True)
 
 
