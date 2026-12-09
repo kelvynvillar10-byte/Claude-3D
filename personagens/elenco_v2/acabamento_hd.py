@@ -371,3 +371,25 @@ def final_hd(img, sat=1.22, gama=0.94, nitidez=0.7, sig=1.0, limiar=0.035):
     m = np.clip(g / limiar, 0, 1)[..., None]
     f = f + nitidez * m * (f - b)
     return (np.clip(f, 0, 1) * 255 + 0.5).astype(np.uint8)
+
+
+def desfoque_movimento(img0, img1, amostras=9, escala=0.6, teto_px=8.0):
+    """Desfoque de movimento VETORIAL (obturador de 180°): mede o fluxo óptico entre o quadro em t e em t + 1/60 s e borra
+    cada pixel ao longo do seu próprio movimento (rastro contínuo, sem cópias fantasma). Parado = imagem intacta."""
+    import cv2
+    H, W = img0.shape[:2]
+    a = cv2.cvtColor(cv2.resize(img0, (W // 2, H // 2), interpolation=cv2.INTER_AREA), cv2.COLOR_RGB2GRAY)
+    b = cv2.cvtColor(cv2.resize(img1, (W // 2, H // 2), interpolation=cv2.INTER_AREA), cv2.COLOR_RGB2GRAY)
+    fl = cv2.calcOpticalFlowFarneback(a, b, None, 0.5, 4, 21, 3, 5, 1.1, 0)
+    fl = cv2.resize(fl, (W, H), interpolation=cv2.INTER_LINEAR) * 2.0 * escala
+    mag = np.hypot(fl[..., 0], fl[..., 1])
+    k = np.minimum(1.0, teto_px / np.maximum(mag, 1e-6))[..., None]      # rastro limitado: sugere o movimento sem apagar o rosto
+    fl = fl * k; mag = np.minimum(mag, teto_px)
+    if float(np.percentile(mag, 99.5)) < 0.8:
+        return img0
+    yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+    acc = np.zeros((H, W, 3), np.float32)
+    for k in range(amostras):
+        s = (k / (amostras - 1)) - 0.5
+        acc += cv2.remap(img0, xx + s * fl[..., 0], yy + s * fl[..., 1], cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT).astype(np.float32)
+    return (acc / amostras + 0.5).astype(np.uint8)

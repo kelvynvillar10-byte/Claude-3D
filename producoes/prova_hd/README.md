@@ -44,7 +44,7 @@ Autorização: "se for necessário alterar pode alterar, só quero que fique par
      - é aplicada no fundo, antes do personagem;
      - hoje a sombra é uma elipse fixa desenhada por cima da imagem.
   5. **Atraso das articulações**: antebraço +2 quadros, mão +3 e cabeça +1,5 em relação ao braço e ao tronco. É a continuidade do movimento, sem estalo de pose.
-  6. **Desfoque de movimento**: média de 3 subquadros dentro do obturador de 180° (no vídeo).
+  6. **Desfoque de movimento vetorial** (no vídeo): fluxo óptico entre t e t + 1/60 s, cada pixel borrado ao longo do próprio movimento, rastro limitado a 8 px. A 1ª tentativa, média de 3 subquadros, criou cópias fantasma (estampa triplicada) e foi descartada.
   7. **Imagem final**:
      - sem grão nem papel;
      - saturação +22 % e meios-tons mais claros;

@@ -105,13 +105,9 @@ def _quadro_C(tl, n):
 def quadro(modo, tl, n=0, borrao=False):
     if modo == "B":
         return PA.quadro("B", tl, n)
-    if borrao:      # desfoque de movimento: média de 3 subquadros dentro do obturador de 180°
-        acc = None
-        for d in (-1 / (4 * FPS), 0.0, 1 / (4 * FPS)):
-            im, ry = _quadro_C(max(0.0, tl + d), n); acc = im.astype(np.float32) if acc is None else acc + im
-            if d == 0.0:
-                rosto_y = ry
-        img = (acc / 3).astype(np.uint8)
+    if borrao:      # desfoque de movimento vetorial: fluxo entre t e t + 1/60 s (obturador de 180°), sem cópias fantasma
+        img, rosto_y = _quadro_C(tl, n); img1, _ = _quadro_C(tl + 1 / (2 * FPS), n)
+        img = HD.desfoque_movimento(img, img1)
     else:
         img, rosto_y = _quadro_C(tl, n)
     img = HD.final_hd(img)
