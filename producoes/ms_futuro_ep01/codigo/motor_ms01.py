@@ -111,7 +111,7 @@ def janela(t, a, b, ra=0.15, rb=0.2):
 REF = {"bloom": 0.7, "bloom_limiar": 0.7, "saturacao_fator": 0.86, "exposicao_extra": 0.5}
 HORAS = {   # exposição e pesos por hora (manhã dourada, fim de tarde, crepúsculo, noite molhada, meio-dia da avenida, sala)
     "manha": dict(exp=-0.2, sol=1.35, ceu=0.75), "tarde": dict(exp=-0.25, sol=1.5, ceu=0.6), "crep": dict(exp=0.2),
-    "noite": dict(exp=0.35, artificial=1.25), "dia": dict(exp=-0.45, sol=1.1, ceu=0.8), "sala": dict(exp=0.1)}
+    "noite": dict(exp=-0.2, artificial=1.15), "dia": dict(exp=-0.45, sol=1.1, ceu=0.8), "sala": dict(exp=0.1)}
 LUZ_DIR = {"manha": (0.7, -0.45), "tarde": (-0.75, -0.35), "crep": (0.75, -0.3), "noite": (0.3, -0.85), "dia": (0.2, -0.9), "sala": (-0.3, -0.9)}
 RIM = {"manha": (1.0, 0.86, 0.6), "tarde": (1.0, 0.8, 0.52), "crep": (1.0, 0.72, 0.5), "noite": (0.65, 0.78, 1.0), "dia": (1.0, 0.95, 0.85), "sala": (1.0, 0.86, 0.62)}
 
@@ -129,8 +129,8 @@ def luz(est, Pc, t):
     b = grade["bloom"]; grade = V22.grade(grade)
     if h in ("tarde", "crep", "manha"):
         grade["sombra_tinta"] = 0.1; grade["luz_quente"] = grade.get("luz_quente", 0.0) + 0.7
-    if h == "noite":
-        grade["bloom"] = max(grade.get("bloom", 0.38), 0.5)
+    if h == "noite":   # vitrine clara + bloom forte virava névoa amarela (teste de 09/12/2026): bloom só nas luzes fortes
+        grade["bloom"] = 0.3; grade["bloom_limiar"] = 0.92; grade["sombra_tinta"] = 0.04   # 0,16–0,28 lavava a noite de lilás
     grade["grao"] = 0.0                                          # imagem limpa (HD)
     grade["exposicao"] = grade["exposicao"] + est.get("exp_extra", 0.0)
     return pesos, grade

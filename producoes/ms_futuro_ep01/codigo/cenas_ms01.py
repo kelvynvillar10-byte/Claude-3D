@@ -707,9 +707,9 @@ def P51(tl, d):   # "Matheus decidiu segui-lo.": olhar firme; ele começa a anda
 # ============================================================ SEQUÊNCIA 8: no banco, a verdade
 def P52(tl, d):   # "Só que, quando chegou ao banco…": a fachada à noite, asfalto molhado; Matheus chegando atrás de um poste
     Pc = placa("BAN_fachada")
-    trj = andando(MT, Pc, (4.5, 6.2, 0.15), (0, 1, 0), tl, "determinado")
+    trj = andando(MT, Pc, (4.5, 8.4, 0.15), (0, 1, 0), tl, "determinado")
     st = ator(trj, tl)
-    c = cam(Pc, (5.0, 10.0, 2.2 - 0.6 * saida(tl / d)), tl, d, 1.05, 1.2, yf=0.45)
+    c = cam(Pc, lambda s: V(trj.estado(s)["pos"], float) + [0.3, 0.6, 1.9 - 0.5 * saida(s / d)], tl, d, 1.05, 1.25, yf=0.47)
     return dict(placa="BAN_fachada", cam=c, atores=[st], hora="noite")
 
 
