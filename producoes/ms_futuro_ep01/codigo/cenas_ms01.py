@@ -833,7 +833,7 @@ def P62(tl, d):   # "…viu um criminoso apontando uma arma…": boné e balacla
     st = ator(trj, tl)
     p = pose(CR, "tres_quartos", tl)
     M_ = CR.H.esqueleto(p, "tres_quartos"); o = M_["braco_d"].mapXY(0, 0); Lb = CR.H.OSS["braco"] + CR.H.OSS["antebraco"]
-    CR.G.ik_braco(p, "tres_quartos", "d", (o.x() + Lb * 0.86, o.y() - 0.12 * volta(tl / 0.3)), cotovelo=None)
+    CR.G.ik_braco(p, "tres_quartos", "d", (o.x() - Lb * 0.9, o.y() - 0.06 - 0.06 * volta(tl / 0.3)), cotovelo=None)
     p["dedos_d"] = CR.G.mao("punho"); st["pose"] = p; st["arma"] = "d"; st["arma_lado"] = st["direcao"]
     c = cam(Pc, (4.5, 9.4, 1.35), tl, d, 1.9, 2.4, yf=0.45)
     return dict(placa="BAN_rua", cam=c, atores=[st], hora="noite", exp_extra=-0.15)
