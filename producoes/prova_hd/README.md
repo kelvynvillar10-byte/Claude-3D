@@ -59,6 +59,38 @@ Arquivos em `saida/`:
 
 Uso: `.venv/bin/python producoes/prova_hd/prova_hd.py [--quadros] [--video]` (precisa da placa MUR_calcada do EP12 no cache).
 
+## Variante D (09/12/2026): olho chamativo, câmera que destaca e nenhum tremor
+
+Pedido do diretor depois da prova C: "os olhos da referência parecem ser mais chamativos e a aproximação da câmera em diversos momentos dá um destaque; eles não usam esse tremor nos personagens, são movimentos mais naturais de acordo com a história". PROPOSTA, comparada lado a lado com o B aprovado.
+
+1. **Olho chamativo** (`rosto_v24.ativar(True, chamativo=True)`; sem o parâmetro, o olho v24 aprovado continua igual):
+   - olho maior (0,078 × 0,088 H) com branco quente e sombra suave;
+   - íris grande castanho-mel com anel escuro, anel claro e pupila;
+   - dois brilhos (um grande, um pequeno);
+   - pálpebra superior grossa e escura, linha inferior fina;
+   - no susto o branco cresce e a íris diminui; no esforço e de olho fechado vale o desenho v24 ("> <").
+2. **Aproximação de câmera por ênfase** (`zoom_D`), sem corte e sem tranco:
+   - fala: plano médio aproximando devagar (×1,5 → ×1,64);
+   - "ELE VIU!": avanço rápido com freio suave (0,4 s) até o rosto (×3,3, assentando em ×3,6);
+   - choro: chega devagar até o close das lágrimas (×4,6);
+   - esforço: abre em 0,6 s para mostrar o corpo reagindo (×2,6);
+   - "NÃO DESISTIU": avança de novo no rosto decidido (×4,0);
+   - quanto mais perto, mais o enquadramento sobe para o rosto, que fica no terço de cima.
+3. **Nenhum tremor**:
+   - câmera dirigida só pelo zoom acima (sem flutuação de câmera na mão nem sacudida);
+   - no susto o olhar fica parado; no choro a boca fica fixa, só com a respiração lenta; no esforço a vibração do corpo saiu e a boca não pulsa;
+   - o corpo só se move pela atuação (antecipação, passar do ponto e acomodar) com o atraso das articulações do C.
+4. Acabamento HD do C mantido (tecido, cabelo, sombra da silhueta, cor, desfoque de movimento vetorial).
+
+Arquivos em `saida/`:
+- `B_x_D_*.jpg` e `D_*.png`: quadros em 0,6 / 2,55 / 4,6 / 6,3 / 7,4 s;
+- `prova_hd_B_x_D.mp4`: 8 s lado a lado;
+- `prova_hd_D_tela_cheia.mp4`: o D em 1080×1920.
+
+Uso: `.venv/bin/python producoes/prova_hd/prova_hd.py --quadros-d` ou `--video-d --de 0 --ate 240 --suf ""`.
+
+Limitação: no close ×4–4,6 o fundo é a placa ampliada e fica desfocado. Funciona como profundidade de campo, mas não é uma câmera nova do Blender. Num episódio, closes assim podem pedir a placa renderizada mais perto.
+
 ## Limitações e o que não foi feito
 - Acessórios (colar, fone, pulseira, chaveiro) existem na referência, mas são do figurino daquele criador: não copiei. Se o diretor quiser acessórios próprios para os nossos personagens, é uma decisão de figurino à parte.
 - A sombra projetada supõe o ator em pé no chão. Para sentado, deitado ou voando, ela precisa ser desligada ou adaptada na integração.
