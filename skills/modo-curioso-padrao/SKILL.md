@@ -73,6 +73,16 @@ Base: 23 vídeos de referência medidos quadro a quadro (o v22, enviado pelo dir
   - **Seguir alguém = às escondidas** (diretor, 10/12/2026): espiar pelo canto do vidro ou da parede, meio corpo atrás da coluna, recuar quando o outro olha, avançar em trechos curtos.
   - **Ir ao chão de PERFIL** (diretor, 10/12/2026): de 3/4 o agachamento só abre as pernas. Ajoelhar (canela para trás) e se jogar de bruços girando nos joelhos.
   - **Vista de quem anda = direção do passo na tela** (diretor, 10/12/2026): passo de lado = perfil; para a câmera = frente; para longe = costas. De perfil indo em profundidade parece andar de lado.
+  - **Mãos naturais e braço vivo** (pedido do diretor, 10/12/2026; PROPOSTA em `producoes/prova_maos/`, aguardando aprovação). Módulo `personagens/elenco_v2/maos_naturais.py`, fora do rig: `MN.instalar(P); MN.ativar(True)`.
+    - **Unha** em todo dedo: placa clara e rosada na ponta, com borda fina; no dorso e de lado, nunca na palma (referência v24).
+    - **Pega correta:** cada objeto diz o que fica atrás e o que fica na frente dele. No celular (`MN.Celular`), a palma fica atrás, as pontas dos dedos aparecem na borda de trás e o polegar fica na frente, sobre a tela, rolando a tela. O aparelho fica em pé na tela. Nunca um objeto colado por cima da mão aberta.
+    - **Dedos vivos sem ruído:**
+      - leque de repouso: o indicador menos dobrado, o mínimo mais;
+      - na troca de gesto, os dedos chegam em sequência (indicador 0,03 s, mínimo 0,09 s);
+      - os dedos relaxam no ritmo da respiração;
+      - no gesto segurado, eles relaxam aos poucos.
+    - **Braço vivo** (`MN.vivo(P, fpose, t)`): cada articulação tem um atraso (braço 0,05 s, antebraço 0,08 s, punho 0,11 s, com acomodação). Na pose segurada, o braço afunda devagar com o peso e acompanha a respiração, com os dois lados fora de sincronia.
+    - Medido na v24 (braços e mãos, `tools/analise/movimento_personagem.py --pele`): o braço fica parado em 12 % dos quadros, a maior parada é de 0,63 s e o movimento é pequeno e contínuo (continuidade +0,47). No nosso EP1 da minissérie foi 22 %, 0,73 s e +0,28. Alvo: no máximo ~15 % de braço parado e nenhuma parada acima de 0,7 s.
   - Olho branco arregalado (surpresa/medo): SÓ em susto ou espanto de verdade (pedido do diretor, 03/12/2026). Descoberta, dúvida, poder que falha e coisa aparecendo usam "curioso": sobrancelha erguida, boca em "o", olho normal. Tensão usa "preocupacao". Cada episódio lista os planos de susto e o QA reprova olho branco fora deles.
   - O QA (`braco_cruzando`, com a mão nas costas, e `tremor`) roda no vídeo inteiro antes da entrega.
 - Nível acima (referência v21, a mais animada: movimento local 3× a mediana, 19 % da tela em movimento): bonecos 2D recortados com membros girando nas juntas e interpolação suave com easing, animados NO 1 (todo quadro muda, nada de quadro repetido).
