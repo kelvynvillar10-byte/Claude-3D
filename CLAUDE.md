@@ -128,10 +128,11 @@ Responda em português do Brasil. O usuário é o diretor do estúdio. Ele aprov
     - `MN.Celular` com o polegar na frente da tela;
     - dedos em leque e em sequência;
     - `MN.vivo` (braço com atraso por articulação e pose segurada viva).
-  - Medida nova: `tools/analise/movimento_personagem.py --pele`.
-    - v24: braço parado em 12 % dos quadros, maior parada 0,63 s.
-    - Nosso EP1: 22 %, 0,73 s.
-    - Na prova: A 57 % e 2,63 s; B 21 % e 0,53 s.
+  - Medida nova: `tools/analise/movimento_personagem.py --pele --ref` (só a pele com a cor do rosto; sem `--ref` o fundo laranja/bege parado entrava na conta).
+    - v24: braço parado em 20 % dos quadros, maior parada 0,67 s.
+    - Nosso EP1: 15 %, 0,63 s, mas com o dobro de movimento por quadro e menos continuidade ("pose e para").
+    - No vídeo da prova: A 47 % e 1,63 s; B 20 % e 0,50 s (calibração 2; a 1ª calibração, de ±1,5–3°, não aparecia na tela).
+    - QA da prova: 0 braço cruzando, 0 cotovelo invertido, sem tremor.
   - Skill atualizada como PROPOSTA.
   - Depois da aprovação:
     - ligar no `ator()` do motor dos próximos episódios;

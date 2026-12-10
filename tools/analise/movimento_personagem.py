@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """Mede, em janelas de tempo de um vídeo, quanto o PERSONAGEM se mexe depois de descontar a câmera (fluxo óptico).
-Uso: movimento_personagem.py [--pele] VIDEO t0-t1 [t0-t1 ...]  → por janela e no total:
+Uso: movimento_personagem.py [--pele [--ref]] VIDEO t0-t1 [t0-t1 ...]  → por janela e no total:
   parado %      quadros em que nada (nem mão nem braço) se mexe: p95 do movimento local < 0,25 px (quadro de 270×480);
   maior parada  maior sequência de quadros parados (s);
   p95 médio     movimento local das partes que mais se mexem (px/quadro);
   --pele        mede só os BRAÇOS E MÃOS: pixels de pele abaixo de 42 % da altura (mediana do movimento local neles);
                 parado = < 0,12 px/quadro;
+  --ref         (com --pele) só a pele com a cor da pele do rosto do quadro (tira fundo laranja/bege parado da conta);
   continuidade  autocorrelação do movimento local com 3 quadros de atraso (alto = movimento longo e contínuo;
                 baixo = "pose e para", estalos).
 """
@@ -29,7 +30,14 @@ def janela(cap, fps, t0, t1):
             if PELE:
                 hsv = cv2.cvtColor(cv2.resize(fr, (270, 480), interpolation=cv2.INTER_AREA), cv2.COLOR_BGR2HSV)[::4, ::4].reshape(-1, 3)
                 yy = ys.ravel()
-                m = (hsv[:, 0] >= 4) & (hsv[:, 0] <= 22) & (hsv[:, 1] > 45) & (hsv[:, 1] < 170) & (hsv[:, 2] > 120) & (yy > 480 * 0.42)
+                pele = (hsv[:, 0] >= 4) & (hsv[:, 0] <= 22) & (hsv[:, 1] > 45) & (hsv[:, 1] < 170) & (hsv[:, 2] > 120)
+                m = pele & (yy > 480 * 0.42)
+                rosto = pele & (yy <= 480 * 0.42)
+                if REF and rosto.sum() >= 30:
+                    # só a pele do PRÓPRIO personagem: cor perto da mediana da pele do rosto (exclui fundo laranja/bege,
+                    # chão e caixas, que ficam parados e puxavam a mediana para zero)
+                    hr = np.median(hsv[rosto].astype(np.int16), 0); d = hsv.astype(np.int16) - hr
+                    m = m & (np.abs(d[:, 0]) <= 3) & (np.abs(d[:, 1]) <= 28) & (np.abs(d[:, 2]) <= 45)
                 serie.append(float(np.median(r[m])) if m.sum() >= 12 else np.nan)
             else:
                 serie.append(float(np.percentile(r, 95)))
@@ -52,6 +60,8 @@ def stats(s, fps, thr=None):
 
 PELE = "--pele" in sys.argv
 if PELE: sys.argv.remove("--pele")
+REF = "--ref" in sys.argv
+if REF: sys.argv.remove("--ref")
 if __name__ == "__main__":
     v = sys.argv[1]; cap = cv2.VideoCapture(v); fps = cap.get(cv2.CAP_PROP_FPS); tudo = []
     for w in sys.argv[2:]:

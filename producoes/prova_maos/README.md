@@ -32,20 +32,22 @@ O que se vê neles:
   - durante a fala, a mão escorrega devagar pelo peito. A pose não congela.
 - **Troca de gesto:** a mão sai e chega em vários quadros intermediários, sem estalo.
 
-### Medido com `tools/analise/movimento_personagem.py --pele` (ferramenta nova)
+### Medido com `tools/analise/movimento_personagem.py --pele --ref` (ferramenta nova)
 
 O que a ferramenta mede:
 - o fluxo óptico só nos pixels de pele abaixo de 42 % da altura (braços e mãos), descontada a câmera;
+- `--ref`: só a pele com a cor da pele do rosto do mesmo quadro. Sem isso, a caixa laranja, o chão bege e os livros do fundo (parados, com cor de pele) entravam na conta e davam o braço como "parado" mesmo se mexendo; com isso, a máscara pega o antebraço e a mão;
 - "parado" = menos de 0,12 px por quadro, num quadro de 270×480;
 - "continuidade" = autocorrelação do movimento com 3 quadros de atraso: valor alto quer dizer movimento longo e contínuo, valor baixo quer dizer "pose e para".
 
 | Planos com gesto | braço/mão parado | maior parada | movimento médio | continuidade |
 |---|---|---|---|---|
-| v24 (10 planos com gesto) | 12 % | 0,63 s | 0,42 px/q | +0,47 |
-| nosso MS01 EP1 v2 (8 closes) | 22 % | 0,73 s | 0,83 px/q | +0,28 |
-| prova HD F (aprovada) | 29 % | 0,53 s | 1,76 px/q | +0,13 |
+| v24 (10 planos com gesto) | 20 % | 0,67 s | 0,41 px/q | +0,45 |
+| nosso MS01 EP1 v2 (8 closes) | 15 % | 0,63 s | 0,98 px/q | +0,33 |
 
-Leitura: na referência o braço quase nunca para e se mexe POUCO e de forma contínua. O nosso se mexe MUITO de uma vez e depois para.
+(Sem `--ref`: v24 12 %, 0,63 s; EP1 22 %, 0,73 s; prova HD F 29 %, 0,53 s, 1,76 px/q, +0,13.)
+
+Leitura: na referência o braço quase nunca para e se mexe POUCO e de forma contínua (movimento médio 0,41 px/q). O nosso EP1 se mexe muito de uma vez (o dobro) e a continuidade é menor: mais "pose e para".
 
 ## A × B (mesma cena e mesma coreografia; Matheus no cenário do EP1, de manhã)
 
@@ -63,19 +65,28 @@ Leitura: na referência o braço quase nunca para e se mexe POUCO e de forma con
   3. **Dedos vivos, sempre motivados** (sem ruído aleatório):
      - leque de repouso;
      - na troca de gesto, os dedos chegam em sequência: o indicador primeiro (0,03 s) e o mínimo por último (0,09 s), passando um pouco do ponto e assentando;
-     - os dedos relaxam ±1,5° no ritmo da respiração;
+     - os dedos relaxam até 3° no ritmo da respiração;
      - no gesto segurado, os dedos relaxam aos poucos.
   4. **Braço vivo** (`MN.vivo`):
      - cada articulação tem um atraso: braço 0,05 s, antebraço 0,08 s e punho 0,11 s, com acomodação no punho;
-     - na pose segurada, o braço afunda devagar com o peso (até 3°) e acompanha a respiração com atraso (braço ±1,4°, antebraço ±2,2°, punho ±3°);
+     - na pose segurada, o braço afunda devagar com o peso (até 5° no braço e 7° no antebraço) e acompanha a respiração (3,1 s) e a troca de peso (3,8 s) com atraso de uma articulação para a outra (braço ±4,6°, antebraço até ±11°, punho até ±16°, somando as duas ondas);
      - os dois lados ficam fora de sincronia.
 
-### Medido nas poses da prova (9 s, 270 quadros)
+### Medido no vídeo da prova (9 s, 270 quadros, mesma ferramenta e mesmos critérios da referência)
 
-| | braço parado (< 0,15°/quadro) | maior parada | dedos mudando |
-|---|---|---|---|
-| A | 57 % | 2,63 s | 2 % dos quadros |
-| B | 21 % | 0,53 s | 39 % dos quadros |
+| | braço/mão parado | maior parada | movimento médio | continuidade |
+|---|---|---|---|---|
+| A (hoje) | 47 % | 1,63 s | 0,44 px/q | +0,55 |
+| **B (mãos naturais)** | **20 %** | **0,50 s** | **0,59 px/q** | **+0,63** |
+| v24 (alvo) | 20 % | 0,67 s | 0,41 px/q | +0,45 |
+
+Por trecho, no B: fala 15 % (A 28 %), celular 14 % (A 49 %), virar a tela e sorrir 30 % (A 62 %).
+
+Nas poses (270 quadros): B com braço parado (< 0,15°/quadro) em 2 % dos quadros, maior parada de 0,13 s e dedos mudando em 54 % dos quadros. A: 57 %, 2,63 s e 2 %.
+
+QA nos 270 quadros de A e de B: 0 braço cruzando, 0 cotovelo invertido, nenhum tremor (no máximo 3 trocas de sentido por segundo; o limite é 5).
+
+**Calibração.** A 1ª versão (movimento de respiração de ±1,4° a ±3°) mexia as poses, mas na tela quase não aparecia. Medida antiga do vídeo: B 59 % parado, igual ao A. Subi a amplitude e somei a troca de peso, já na 2ª versão (a deste vídeo).
 
 Coreografia:
 
