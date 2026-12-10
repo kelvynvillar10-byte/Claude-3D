@@ -73,7 +73,7 @@ Base: 23 vídeos de referência medidos quadro a quadro (o v22, enviado pelo dir
   - **Seguir alguém = às escondidas** (diretor, 10/12/2026): espiar pelo canto do vidro ou da parede, meio corpo atrás da coluna, recuar quando o outro olha, avançar em trechos curtos.
   - **Ir ao chão de PERFIL** (diretor, 10/12/2026): de 3/4 o agachamento só abre as pernas. Ajoelhar (canela para trás) e se jogar de bruços girando nos joelhos.
   - **Vista de quem anda = direção do passo na tela** (diretor, 10/12/2026): passo de lado = perfil; para a câmera = frente; para longe = costas. De perfil indo em profundidade parece andar de lado.
-  - **Mãos naturais e braço vivo** (pedido do diretor, 10/12/2026; PROPOSTA em `producoes/prova_maos/`, aguardando aprovação). Módulo `personagens/elenco_v2/maos_naturais.py`, fora do rig: `MN.instalar(P); MN.ativar(True)`.
+  - **Mãos naturais e braço vivo** (pedido do diretor, 10/12/2026; APROVADO pelo diretor em 10/12/2026, "Ficou bom assim, pode aprovar": padrão dos próximos episódios; prova em `producoes/prova_maos/`, versão B). Módulo `personagens/elenco_v2/maos_naturais.py`, fora do rig: `MN.instalar(P); MN.ativar(True)`.
     - **Unha** em todo dedo: placa clara e rosada na ponta, com borda fina; no dorso e de lado, nunca na palma (referência v24).
     - **Pega correta:** cada objeto diz o que fica atrás e o que fica na frente dele. No celular (`MN.Celular`), a palma fica atrás, as pontas dos dedos aparecem na borda de trás e o polegar fica na frente, sobre a tela, rolando a tela. O aparelho fica em pé na tela. Nunca um objeto colado por cima da mão aberta.
     - **Dedos vivos sem ruído:**

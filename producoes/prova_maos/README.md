@@ -1,4 +1,4 @@
-# Prova "mãos naturais" (10/12/2026) — PROPOSTA, aguardando o diretor
+# Prova "mãos naturais" (10/12/2026) — APROVADA pelo diretor ("Ficou bom assim, pode aprovar"), versão B, padrão dos próximos episódios
 
 Pedidos do diretor:
 - "coloque unhas nas mãos e que segure objetos de forma correta, os personagens podem ter movimentos mais naturais também sem parecer robô, se possível os dedos podem se mexer também durante as cenas sem fazer movimentos aleatórios";

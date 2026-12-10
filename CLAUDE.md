@@ -119,7 +119,7 @@ Responda em português do Brasil. O usuário é o diretor do estúdio. Ele aprov
       - sprite 2D e boneco deitado não leem em câmera quase de cima: câmera baixa;
       - objeto que vem para a câmera não pode crescer além da resolução do sprite (deforma);
       - celular "diante do peito" em 3/4 não existe no 2D (o cotovelo sai para fora ou cruza o corpo): celular erguido ao lado do rosto, por IK com o cotovelo baixo, testado com `cotovelo_invertido` e `braco_cruzando` (`celular_peito` em `motor_ms01.py`).
-- **Prova "mãos naturais" (10/12/2026), PROPOSTA aguardando o diretor.** Pedido: unhas, pegar objetos do jeito certo, dedos que se mexem sem aleatoriedade, braços suavizados e personagem nunca estático, tudo com base nas referências quadro a quadro.
+- **Mãos naturais (10/12/2026): APROVADAS pelo diretor ("Ficou bom assim, pode aprovar") como padrão dos PRÓXIMOS episódios** (versão B da prova, calibração 2). Pedido: unhas, pegar objetos do jeito certo, dedos que se mexem sem aleatoriedade, braços suavizados e personagem nunca estático, tudo com base nas referências quadro a quadro.
   - Prova em `producoes/prova_maos/` (README com as medidas): A × B com o Matheus, mais o vídeo `saida/prova_maos_A_x_B.mp4`.
   - Módulo `personagens/elenco_v2/maos_naturais.py`, fora do rig: `MN.instalar(P); MN.ativar(True)`. Ele troca só a mão base dentro da cadeia de embrulhos da cópia.
   - O que o módulo traz:
@@ -133,10 +133,11 @@ Responda em português do Brasil. O usuário é o diretor do estúdio. Ele aprov
     - Nosso EP1: 15 %, 0,63 s, mas com o dobro de movimento por quadro e menos continuidade ("pose e para").
     - No vídeo da prova: A 47 % e 1,63 s; B 20 % e 0,50 s (calibração 2; a 1ª calibração, de ±1,5–3°, não aparecia na tela).
     - QA da prova: 0 braço cruzando, 0 cotovelo invertido, sem tremor.
-  - Skill atualizada como PROPOSTA.
-  - Depois da aprovação:
-    - ligar no `ator()` do motor dos próximos episódios;
-    - fazer a pistola com a pega e a regra `arma_aponta_alvo`.
+  - Skill atualizada (aprovado).
+  - No próximo episódio:
+    - ligar `MN.instalar(P); MN.ativar(True)` em todo personagem e `MN.vivo` no `ator()` do motor (a pose bruta passa por ele);
+    - objeto na mão com pega própria (`MN.Celular`; a pistola nova com a pega e a regra `arma_aponta_alvo`);
+    - medir no vídeo com `movimento_personagem.py --pele --ref`: braço parado ≤ ~20 %, nenhuma parada > 0,7 s.
 - **EP03 (Brasil em 5 países): CANCELADO pelo diretor em 02/12/2026** (narração tratada, dados do IBGE, kit `cenografia/componentes/regioes_ep03.py`, 5 placas e o mapa 2.5D ficam no repositório para reaproveitar).
 - **EP04 (02/12/2026): "E se o Julius fosse presidente do Brasil?"** — narração do diretor recebida (`producoes/ep04_presidente_economico/`). Personagem **Julius** (decisão do diretor: esse nome, careca, negro, alto e forte, sem barba e sem óculos) em `personagens/adultos/` (chave `presidente`, terno com patch "Modo Curioso"). O nome vem de personagem de terceiros por decisão do diretor; o desenho é do canal, sem copiar a arte da série nem o rosto de ator. **EP04 PRODUZIDO** (02/12/2026): `producoes/ep04_presidente_economico/export/MC_ep04_presidente_economico_v1.mp4` (139,9 s, QA 15/16; única falha: duração acima de 120 s porque a narração tem 136,6 s), README com limitações, **aguardando avaliação do diretor**. Novidades reutilizáveis: `corte()` (corte de câmera dentro da cena), vida de atuação em `ator()` com trava de cotovelo, ministros sentados em camada por cima, kit `cenografia/componentes/governo_ep04.py`.
 - **EP05 (02/12/2026): "E se Heitor, Jubileu e Davi acordassem com superpoderes?" (Parte 1)** — roteiro e narração do diretor (`narracao/edicoes/ep05_narracao/`, 13/13). Pedidos do diretor: cabeça sem balanço contínuo (dinâmico com ações com intenção, tabela `MOV`), nenhum erro de camada, boas expressões, **braços e pernas mais fortes** (elenco novo, PROPOSTA, em `personagens/criancas/`: Heitor forte (cópia do v2.2, só membros), Jubileu (terra), Davi (voo), vilão de armadura com patch "Modo Curioso"). Efeitos 2D próprios dos poderes em `producoes/ep05_superpoderes/codigo/graficos_ep05.py`. **EP05 PRODUZIDO**: `producoes/ep05_superpoderes/export/MC_ep05_superpoderes_v1.mp4` (131,5 s; única falha do QA: duração acima de 120 s, narração de 129,2 s), README com limitações, **aguardando avaliação do diretor** (inclusive a aparência do Jubileu, do Davi e do vilão).
