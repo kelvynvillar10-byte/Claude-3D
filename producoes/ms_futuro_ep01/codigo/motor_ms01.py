@@ -228,6 +228,18 @@ def olhar_relogio(P, v, t, k=1.0):
     p["dedos_e"] = P.G.mao("aberta"); return p
 
 
+def celular_peito(P, v, t, k=1.0, cabeca=6.0, aperta=0.0):
+    """Celular na mão esquerda, erguido ao lado do rosto, com o cotovelo baixo, abaixo da mão (no 2D, o celular "diante do peito"
+    obriga o cotovelo para fora ou cruzando o corpo). 'aperta' traz o celular para junto do ombro e do peito (alegria).
+    A outra mão fica solta, do próprio lado. Ensaiado no P24/P25 do MS01 em 10/12/2026."""
+    p = pose(P, v, t, cabeca=cabeca * (1 - aperta), braco_d=8 * k, antebraco_d=-12 * k)
+    if k > 0:
+        f = dict(p); P.G.ik_braco(f, v, "e", (0.85 - 0.3 * aperta, -P.altura_H * (0.76 - 0.06 * aperta)), cotovelo=None)
+        for j in ("braco_e", "antebraco_e"):
+            p[j] = p.get(j, 0.0) + (f[j] - p.get(j, 0.0)) * k
+    p["dedos_e"] = P.G.mao("aberta"); return p
+
+
 def recuar(P, v, t, k=1.0):
     """Susto: tronco para trás, braços sobem um pouco à frente do peito (mãos do próprio lado)."""
     sd, se = (-1, -1) if v == "perfil" else (1, -1)          # no perfil o sinal NEGATIVO leva os dois braços para a frente

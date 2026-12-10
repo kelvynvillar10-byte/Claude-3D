@@ -389,23 +389,22 @@ def _sala(tl, d, z0, z1, placa_="C2_sofa", foco=None):
 def P24(tl, d):   # visão DOURADA: a mulher em casa lê o celular (tela sem conteúdo legível)
     Pc = placa("C3_lado"); vt = visao_t(tl); pos = (0.0, -1.45, 0.0)
     trj = tr(MU, Pc, pos, "tres_quartos", -1, "curioso")
-    trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(MU, v, t, braco_d=22, antebraco_d=118, braco_e=-12, antebraco_e=-25, cabeca=10), ease=0.05)
-    trj.rosto(1.0, "surpresa" if False else "curioso", (0.0, 0.5))
-    st = ator(trj, vt, celular="d", celular_luz=1.0)
-    c = cam(Pc, (pos[0], pos[1], 1.2), tl, d, 1.5, 1.85, yf=0.45)
+    trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: celular_peito(MU, v, t, 1.0), ease=0.05)   # antebraço vindo para a câmera, mão do próprio lado
+    trj.rosto(1.0, "curioso", (0.0, 0.5))
+    st = ator(trj, vt, celular="e", celular_luz=1.0)
+    c = cam(Pc, (pos[0], pos[1], 1.15), tl, d, 1.35, 1.6, xf=0.62, yf=0.45)   # ela de 3/4 para a esquerda: espaço na frente para a mão com o celular
     return dict(placa="C3_lado", cam=c, atores=[st], hora="sala", visao="alegria")
 
 
 def P25(tl, d):   # "…que a faria chorar de felicidade.": close com lágrimas de alegria, o celular apertado no peito (×4,6)
     Pc = placa("C3_lado"); vt = visao_t(tl); pos = (0.0, -1.45, 0.0)
     trj = tr(MU, Pc, pos, "tres_quartos", -1, "alegria")
-    trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: pose(MU, v, t, braco_d=25 + 8 * sv(tl_ / 0.6), antebraco_d=125 + 10 * sv(tl_ / 0.6), braco_e=-12,
-                                                            antebraco_e=-25, cabeca=4 - 6 * sv(tl_ / 0.6)), ease=0.05)
-    st = ator(trj, vt, celular="d", celular_luz=0.6)
+    trj.faz(tipo="funcao", t0=0.0, fn=lambda v, t, tl_: celular_peito(MU, v, t, 1.0, cabeca=-4 * sv(tl_ / 0.6), aperta=sv(tl_ / 0.6)), ease=0.05)
+    st = ator(trj, vt, celular="e", celular_luz=0.6)
     kk = sv(tl / 0.7)
     st["rosto"] = dict(st["rosto"] or {}, lagrima=kk, rubor=0.8 * kk, t=tl)
-    z = 1.9 + 2.7 * sv(tl / (d * 0.9))
-    c = cam(Pc, (pos[0], pos[1], 1.25 + 0.2 * sv(tl / d)), tl, d, z, z, yf=0.42)
+    z = 1.9 + 1.7 * sv(tl / (d * 0.9))   # ×3,6 no fim: o rosto inteiro com as lágrimas, sem cortar a testa
+    c = cam(Pc, (pos[0], pos[1], 1.25 + 0.27 * sv(tl / d)), tl, d, z, z, yf=0.46)
     return dict(placa="C3_lado", cam=c, atores=[st], hora="sala", visao="alegria")
 
 
