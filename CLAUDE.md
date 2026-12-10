@@ -86,13 +86,16 @@ Responda em português do Brasil. O usuário é o diretor do estúdio. Ele aprov
     - corrida ×1,25 e escalada `h` 0,34/0,46 reprovam no tremor (usar ×1,0 e `h` 0,52);
     - a placa MUR_base não mostra multidão;
     - janela branca chapada: `ceu_janela` troca por céu com nuvens.
-- **Minissérie "E se Matheus pudesse ver o futuro de qualquer pessoa?" (4 episódios), EP1 PRODUZIDO (10/12/2026), v1 aguardando avaliação:** `producoes/ms_futuro_ep01/export/MC_ms_futuro_ep01_v1.mp4` (113,6 s, 3.409 quadros, 74 planos; 286 MB, versionado em 4 partes em `export/partes/`).
+- **Minissérie "E se Matheus pudesse ver o futuro de qualquer pessoa?" (4 episódios), EP1 PRODUZIDO (10/12/2026), v1 entregue; v2 aguardando avaliação:** `producoes/ms_futuro_ep01/export/MC_ms_futuro_ep01_v1.mp4` (113,6 s, 3.409 quadros, 74 planos; 286 MB, versionado em 4 partes em `export/partes/`).
   - **QA 24/25.** Única falha: `movimento_personagens` 84 % (mínimo 85 %; pose segurada da atuação natural, sem decisão do diretor).
   - Master −15,6 LUFS sem limitador, expressividade 0,2 dB. **Áudio não ouvido.**
   - README com limitações. Em aberto com o diretor: o criminoso veste "Modo Curioso" (posso tirar).
   - Lições:
     - plano que adianta o tempo (`tl + offset`) para continuar a ação do anterior deixa a câmera parada se ela recebe o mesmo tempo: a câmera usa o `tl` do próprio plano;
     - corrigir poucos planos sem refazer o episódio: renderizar só os quadros com `--seg --de --ate` e encaixar com `codigo/remendo_ms01.py`.
+  - **v2 (10/12/2026), pedido do diretor: "quando mandam todos para o chão eles só abrem as pernas" e "os personagens estão andando de lado na calçada":** `export/MC_ms_futuro_ep01_v2.mp4` (QA 24/25, mesma falha), aguardando avaliação.
+    - **Regra para as próximas produções:** agachar/ir ao chão sempre de PERFIL (de 3/4 o 2D só abre as pernas): `ajoelhar` (canela POSITIVA = para trás) e `jogar_no_chao` (cai de bruços girando nos joelhos, `pivo_H`, mãos na nuca) em `codigo/motor_ms01.py`.
+    - **Regra para as próximas produções:** a vista de quem anda segue a direção do passo NA TELA (`vista_do_passo` em `cenas_ms01.py`: perfil se o passo é mais de lado; frente/costas se vai em profundidade). De perfil indo em profundidade parece andar de lado.
   - Histórico: planejamento entregue em 09/12/2026 (regra do diretor: apresentar o planejamento antes de renderizar).
   - Narração do diretor (ElevenLabs) tratada em `narracao/edicoes/ms_futuro_ep01_narracao/` (112,13 s, QA 14/14); roteiro exato em `producoes/ms_futuro_ep01/narracao_texto.txt` (seguir sem resumir, remover nem inventar acontecimentos).
   - Planejamento: `producoes/ms_futuro_ep01/planejamento/PLANEJAMENTO.md` (70 planos, ~113,6 s, visão do futuro com toque → relógio aceso → mergulho no olho → moldura oval).

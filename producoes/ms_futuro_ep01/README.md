@@ -1,8 +1,17 @@
 # Minissérie "E se Matheus pudesse ver o futuro de qualquer pessoa?", EPISÓDIO 1
 
-**Status:** v1 produzida em 10/12/2026, a partir do planejamento aprovado pelo diretor ("Aprovado", "Ok, pode continuar"), com o roteiro e a narração dele (ElevenLabs). **Aguardando avaliação.**
+**Status:** v2 produzida em 10/12/2026 (correções pedidas pelo diretor sobre a v1, abaixo); v1 produzida no mesmo dia, a partir do planejamento aprovado pelo diretor ("Aprovado", "Ok, pode continuar"), com o roteiro e a narração dele (ElevenLabs). **Aguardando avaliação.**
 
-## Vídeo
+## v2 (10/12/2026): pedidos do diretor sobre a v1
+- `export/MC_ms_futuro_ep01_v2.mp4` (113,6 s, 280 MB, fora do git; 4 partes em `export/partes/*_v2_*`). **QA 24/25**, a mesma única falha da v1 (`movimento_personagens` 84 %).
+- **"Quando mandam todos para o chão, eles só abrem as pernas":** o agachamento era desenhado de 3/4, e nessa vista o 2D só afasta os joelhos para os lados.
+  - P42 (visão): agora de PERFIL, os clientes ajoelham, põem as mãos na nuca e se jogam de bruços, girando em torno dos joelhos, que ficam no chão (`ajoelhar` e `jogar_no_chao` em `codigo/motor_ms01.py`). A câmera abre e desce com a queda.
+  - P56: os clientes ficam ajoelhados de perfil, com as mãos na nuca.
+- **"Os personagens estão andando de lado na calçada":** todo pedestre era desenhado de perfil, mesmo indo em profundidade. Agora a vista segue a direção do passo na tela (`vista_do_passo` em `codigo/cenas_ms01.py`): de lado = perfil; para a câmera = de frente; para longe = de costas. Mudou em P01, P03, P08, P14, P15, P19, P28, P34, P39 e P53.
+  - Limitação: de frente, o ciclo do rig mexe pouco as pernas (já visto no EP07); o passo de frente é mais discreto que o de perfil.
+- Só os 12 planos alterados (693 quadros) foram renderizados de novo e encaixados (`codigo/remendo_ms01.py`).
+
+## Vídeo (v1)
 - `export/MC_ms_futuro_ep01_v1.mp4`: 113,6 s, 1080×1920, 30 qps, 3.409 quadros, h264 + aac.
 - Ele tem 286 MB e fica fora do git: está versionado em 4 partes em `export/partes/` (corte sem recodificar).
 - Folha de contato: `saida/folha_contato_1qps.jpg`. Mapa fala → imagem: `saida/mapa_fala_imagem.json`. Planos: `saida/planos.json`.

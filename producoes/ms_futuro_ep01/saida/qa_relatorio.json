@@ -1,5 +1,5 @@
 {
- "video": "MC_ms_futuro_ep01_v1.mp4",
+ "video": "MC_ms_futuro_ep01_v2.mp4",
  "verificacoes": [
   {
    "verificacao": "formato",
@@ -104,17 +104,17 @@
   {
    "verificacao": "olho_branco_so_susto",
    "ok": true,
-   "detalhe": "olho branco arregalado em 961 de 5922 rostos visíveis (16 %), só nos sustos: P10 (66), P11 (170), P14 (84), P41 (54), P41b (42), P41c (39), P42 (235), P48 (52), P60 (46), P61 (27), P68 (36), P70 (110)"
+   "detalhe": "olho branco arregalado em 877 de 4871 rostos visíveis (18 %), só nos sustos: P10 (66), P11 (170), P41 (54), P41b (42), P41c (39), P42 (235), P48 (52), P60 (46), P61 (27), P68 (36), P70 (110)"
   },
   {
    "verificacao": "bracos_sem_cruzar",
    "ok": true,
-   "detalhe": "6126 poses de pé verificadas; 0 com braço/cotovelo cruzando ou mão no rosto"
+   "detalhe": "5977 poses de pé verificadas; 0 com braço/cotovelo cruzando ou mão no rosto"
   },
   {
    "verificacao": "mao_no_apoio",
    "ok": true,
-   "detalhe": "6266 mãos verificadas (todos os atores, 1 quadro a cada 2); deitados em 2 planos (P66, P67); mão e braço nunca atravessam o chão"
+   "detalhe": "6266 mãos verificadas (todos os atores, 1 quadro a cada 2); deitados em 3 planos (P42, P66, P67); mão e braço nunca atravessam o chão"
   },
   {
    "verificacao": "criminoso_sem_rosto",
