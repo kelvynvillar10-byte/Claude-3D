@@ -17,12 +17,14 @@ exatamente ao desenho de antes).
    - repouso em leque: o indicador menos dobrado, o mínimo mais (cascata da referência);
    - troca de mão em sequência: o indicador chega primeiro, o mínimo por último (0,03–0,09 s), com acomodação;
    - os dedos seguem o pulso com atraso (follow-through): mão que sobe rápido deixa os dedos para trás e eles assentam;
-   - respiração: os dedos relaxam e fecham ±1,5° no ritmo do peito; no gesto segurado eles relaxam aos poucos (3°).
+   - respiração: os dedos relaxam e fecham até 3° no ritmo do peito; no gesto segurado eles relaxam aos poucos (5°).
 4. BRAÇO VIVO (medido nas referências: braços e mãos quase nunca param — v24: 12 % dos quadros parados, maior parada 0,63 s,
    continuidade +0,47; o nosso EP1 da minissérie: 22 %, 0,73 s, +0,28; a prova HD: 29 %, +0,13):
    - suavização com atraso por articulação (braço 0,05 s, antebraço 0,08 s, punho 0,11 s): sem estalo de pose;
-   - "pose segurada que se mexe": o braço afunda devagar com o peso (até 3°) e acompanha a respiração com atraso
-     (braço ±1,4°, antebraço ±2,2°, punho ±3°), em fase com o peito, nunca em sincronia entre os dois lados.
+   - "pose segurada que se mexe": o braço afunda devagar com o peso (até 5°, antebraço até 7°) e acompanha a respiração
+     (3,1 s) e a troca de peso (3,8 s) com atraso (braço ±2,6°+±2°, antebraço até ±11°, punho até ±17° no pico somado),
+     nunca em sincronia entre os dois lados. 1ª calibração (±1,4°/±2,2°/±3°) ficou abaixo do que a tela mostra:
+     medida no vídeo igual ao A (0,18 × 0,15 px/quadro; referência 0,42).
 """
 import math
 import skia
@@ -414,23 +416,26 @@ def vivo(P, fpose, t, forca=1.0, fase=0.0):
                 if abs(ang(q, "braco") + ang(q, "antebraco") - a0) > 2.5 or abs(ang(q, "braco") - ang(q0, "braco")) > 2.5:
                     return 0.15 * (k - 1)
             return 2.1
-        sink = sum(1 - math.exp(-segurado(t - 0.06 * k) / 1.1) for k in range(5)) / 5 * forca
-        sb = -math.copysign(min(3.0, abs(ang(p0, "braco")) * 0.08), ang(p0, "braco")) * sink
-        sa = -math.copysign(min(4.0, abs(ang(p0, "antebraco")) * 0.07), ang(p0, "antebraco")) * sink
+        sink = sum(1 - math.exp(-segurado(t - 0.06 * k) / 0.9) for k in range(5)) / 5 * forca
+        sb = -math.copysign(min(5.0, abs(ang(p0, "braco")) * 0.14), ang(p0, "braco")) * sink
+        sa = -math.copysign(min(7.0, abs(ang(p0, "antebraco")) * 0.12), ang(p0, "antebraco")) * sink
         s1 = math.sin(2 * math.pi * (t - 0.12 - 0.1 * ph) / RESP + fase + ph)
         s2 = math.sin(2 * math.pi * (t - 0.3 - 0.1 * ph) / RESP + fase + ph)
         s3 = math.sin(2 * math.pi * (t - 0.45 - 0.1 * ph) / RESP + fase + ph)
         amp = forca * (1.0 if l == "d" else 0.8)
         sg = 1.0 if l == "d" else -1.0          # espelhado: o mesmo gesto de respiração nos dois braços
-        b2 = b + sb + 1.4 * amp * s1 * sg
-        ab2 = ab + sb + sa + (1.4 * s1 + 2.2 * s2) * amp * sg
-        m2 = m + sb + sa + (1.4 * s1 + 2.2 * s2 + 3.0 * s3) * amp * sg
+        # peso trocando de pé (3,8 s, como o corpo vivo do motor) somado à respiração; o antebraço e o punho chegam depois
+        w1 = math.sin(2 * math.pi * (t - 0.2 - 0.15 * ph) / 3.8 + fase + 2 * ph)
+        w2 = math.sin(2 * math.pi * (t - 0.45 - 0.15 * ph) / 3.8 + fase + 2 * ph)
+        b2 = b + sb + (2.6 * s1 + 2.0 * w1) * amp * sg
+        ab2 = ab + sb + sa + (2.6 * s1 + 4.0 * s2 + 2.0 * w1 + 3.0 * w2) * amp * sg
+        m2 = m + sb + sa + (2.6 * s1 + 4.0 * s2 + 5.0 * s3 + 2.0 * w1 + 3.0 * w2) * amp * sg
         p[f"braco_{l}"] = b2; p[f"antebraco_{l}"] = ab2 - b2; p[f"mao_{l}"] = m2 - ab2
         # dedos
         dd = p0.get(f"dedos_{l}")
         if isinstance(dd, dict):
             nd = {"abertura": sum(w * q.get(f"dedos_{l}", dd).get("abertura", 0.0) for w, q in zip(W_DEDO["medio"], amostras))}
-            relax = 1.5 * (0.5 + 0.5 * math.sin(2 * math.pi * (t - 0.5) / RESP + fase + ph)) + 3.0 * sink
+            relax = 3.0 * (0.5 + 0.5 * math.sin(2 * math.pi * (t - 0.5) / RESP + fase + ph)) + 5.0 * sink
             for n, nf in _FALANGES.items():
                 ws = W_DEDO[n]; base = []
                 for j in range(nf):
