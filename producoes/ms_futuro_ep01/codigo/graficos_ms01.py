@@ -458,9 +458,9 @@ def fumaca(cv, x, y, u, t, k=1.0, semente=1):
     if k <= 0:
         return
     for i in range(14):
-        f = (t * 1.6 + _hash(i, semente)) % 1.0; r = u * (0.2 + 0.9 * f)
-        px = x + (_hash(i, semente + 1) - 0.5) * u * 2.4 - f * u * 0.8; py = y - f * u * 0.9
-        p = pt(0xFFEDEDEA, 0.33 * (1 - f) * k); p.setMaskFilter(_blur(r * 0.45)); cv.drawCircle(px, py, r, p)
+        f = (t * 1.6 + _hash(i, semente)) % 1.0; r = u * (0.12 + 0.5 * f)          # (0,33 e 0,2–1,1 u cobriam o carro inteiro)
+        px = x + (_hash(i, semente + 1) - 0.5) * u * 2.0 - f * u * 0.9; py = y - f * u * 0.45
+        p = pt(0xFFE6E6E2, 0.13 * (1 - f) * k); p.setMaskFilter(_blur(r * 0.5)); cv.drawCircle(px, py, r, p)
 
 
 def farois(cv, pts, k=1.0):

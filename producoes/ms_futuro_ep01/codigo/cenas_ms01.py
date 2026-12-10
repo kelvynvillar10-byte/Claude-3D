@@ -265,7 +265,7 @@ def sprite_carro(ang):
     a = min(PL.ANGULOS, key=lambda x: min(abs(x - ang % 360), 360 - abs(x - ang % 360)))
     if a not in _SPR:
         nome = f"CARRO_{a:03d}"; Pc = placa(nome)
-        img = np.asarray(Pc.compor(pesos=Pc.m["pesos_padrao"]))[..., :3]
+        img = np.asarray(Pc.compor(pesos=Pc.m["pesos_padrao"], saida=(Pc.W, Pc.H)))[..., :3]   # placa 900×900 (o recorte padrão é 1080×1920)
         alfa = (np.clip(Pc.camadas["meio"]["alfa"], 0, 1) * 255).astype(np.uint8)
         if alfa.shape[:2] != img.shape[:2]:
             alfa = cv2.resize(alfa, (img.shape[1], img.shape[0]))
@@ -281,9 +281,11 @@ def carro_cena(est, Pc, pos, yaw, t, fumaca=0.0, farol=0.0, borrao=0.0):
         x0, y0 = X.tela((pos[0], pos[1], 0.15)); _, yt = X.tela((pos[0], pos[1], 1.55))
         cp = PL.CAMS[est["placa"]][2]["pos"]; phi = math.degrees(math.atan2(cp[1] - pos[1], cp[0] - pos[0]))
         spr = sprite_carro(phi - yaw)
+        if fumaca > 0:   # fumaça dos pneus atrás e em volta das rodas; o carro por cima
+            GM.fumaca(cv, x0, y0 - (y0 - yt) * 0.05, (y0 - yt) * 0.8, t, fumaca)
         GM.carro_sprite(cv, spr, x0, y0, (y0 - yt) * 1.05, borrao=borrao)
         if fumaca > 0:
-            GM.fumaca(cv, x0, y0 - (y0 - yt) * 0.1, (y0 - yt) * 0.8, t, fumaca)
+            GM.fumaca(cv, x0, y0, (y0 - yt) * 0.5, t + 0.37, fumaca * 0.6, semente=5)
         if farol > 0:
             h = y0 - yt; GM.farois(cv, [(x0 - h * 0.45, y0 - h * 0.45, h * 0.08), (x0 + h * 0.45, y0 - h * 0.45, h * 0.08)], farol)
     obj(est, f)
@@ -299,11 +301,12 @@ def P16(tl, d):   # visão: um carro genérico derrapa, com fumaça nos pneus; c
     return est
 
 
-def P17(tl, d):   # visão: o carro gira na direção da câmera e os faróis estouram em branco; CORTE antes de qualquer impacto
-    Pc = placa("AVE_rua"); vt = visao_t(tl)
-    y = 34.0 + 9.0 * vt; yaw = 90 + 210 * sv(vt / 1.0)
-    est = dict(placa="AVE_rua", cam=cam(Pc, (0.8, y, 0.8), tl, d, 1.3, 2.0, yf=0.55, curva=suave), atores=[], hora="dia", visao="medo", borrao=True)
-    carro_cena(est, Pc, (0.9, y, 0.15), yaw, tl, fumaca=0.8, farol=sv((tl - 0.7) / 0.5), borrao=4)
+def P17(tl, d):   # visão: o carro continua girando, desliza na direção da câmera e os faróis estouram em branco; CORTE antes de qualquer impacto
+    Pc = placa("AVE_geral"); vt = visao_t(tl); u = saida(min(1.0, tl / d))
+    x = -1.5 - 2.2 * u; y = 28.4 - 0.4 * u
+    yaw = 235 + 321 * u   # termina de frente para a câmera (faróis para a lente)
+    est = dict(placa="AVE_geral", cam=cam(Pc, (x, y, 0.7), tl, d, 1.25, 1.55, yf=0.55), atores=[], hora="dia", visao="medo", borrao=True)
+    carro_cena(est, Pc, (x, y, 0.15), yaw, tl, fumaca=0.7, farol=sv((tl - 0.65) / 0.35), borrao=5)
     est["clarao"] = (0.95, 0.25)
     return est
 
