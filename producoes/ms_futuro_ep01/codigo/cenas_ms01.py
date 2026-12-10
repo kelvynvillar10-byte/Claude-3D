@@ -30,9 +30,20 @@ def direcao_tela(Pc, vet):
     dx, _ = AT.eixo_tela(Pc); return 1 if float(np.dot(dx[:2], np.asarray(vet, float)[:2])) >= 0 else -1
 
 
-def andando(P, Pc, p0, vet, tl, rosto="neutro", tipo="andar", mult=1.0, fase0=0.0, vista="perfil"):
-    """Anda (ou corre) ao longo de um vetor do mundo, de perfil, com o pé plantado (Trajeto do EP02)."""
+def vista_do_passo(Pc, vet):
+    """A vista que corresponde à direção do passo NA TELA (diretor, 10/12/2026: de perfil indo em profundidade parecia andar de lado):
+    passo mais de lado que em profundidade = perfil; mais em profundidade = de frente (vindo para a câmera) ou de costas (indo embora)."""
+    v = np.asarray(vet, float)[:2]; v = v / np.linalg.norm(v); dx, dz = AT.eixo_tela(Pc)
+    if abs(float(np.dot(dx[:2], v))) >= 0.6:
+        return "perfil"
+    return "costas" if float(np.dot(dz[:2], v)) > 0 else "frente"
+
+
+def andando(P, Pc, p0, vet, tl, rosto="neutro", tipo="andar", mult=1.0, fase0=0.0, vista="auto"):
+    """Anda (ou corre) ao longo de um vetor do mundo, com o pé plantado (Trajeto do EP02); a vista segue a direção do passo na tela."""
     v = np.asarray(vet, float); v = v / np.linalg.norm(v); d = direcao_tela(Pc, v)
+    if vista == "auto":
+        vista = vista_do_passo(Pc, v)
     trj = tr(P, Pc, p0, vista, d, rosto)
     trj.faz(tipo=tipo, t0=0.0, dur=99.0, eixo_vet=tuple(v * mult), sentido=1, vista=vista, direcao=d, fase0=fase0)
     return trj
@@ -613,11 +624,15 @@ def P42(tl, d):   # visão: as pessoas se jogam no piso; câmera baixa de dentro
     Pc = placa("BAN_interior"); vt = visao_t(tl)
     at = []
     for j, (P, (x, y)) in enumerate(_CLIENTES + [(FIG[5], (13.8, 12.3)), (FIG[11], (14.4, 13.4))]):
-        k = sv((vt - 0.1 * j) / 0.35)
-        s = ator(tr(P, Pc, (x + 0.3, y, DENTRO), "tres_quartos", -1 if j % 2 == 0 else 1, "medo"), vt + j)
-        s["pose"] = agachar_maos_chao(P, "tres_quartos", vt, k)
+        # de PERFIL: ajoelha e se joga de bruços com as mãos na cabeça (de 3/4 o agachamento só abria as pernas)
+        t0 = 0.05 * j; k1 = sv((vt - t0) / 0.3); k2 = sv((vt - t0 - 0.3) / 0.35)
+        s = ator(tr(P, Pc, (x + 0.3, y, DENTRO), "perfil", -1 if j % 2 == 0 else 1, "medo"), vt + j)
+        if k2 > 0:
+            jogar_no_chao(s, vt, k2)       # gira nos joelhos até ficar de bruços, mãos na nuca
+        else:
+            s["pose"] = ajoelhar(P, vt, k1)
         at.append(s)
-    c = cam(Pc, (12.9, 12.6, 1.25 - 0.45 * sv(tl / d)), tl, d, 1.35, 1.6, yf=0.5)
+    c = cam(Pc, (12.9, 12.6, 1.2 - 0.55 * sv(tl / d)), tl, d, 1.3, 1.12, yf=0.52)   # abre e desce com a queda: os corpos inteiros no piso
     return dict(placa="BAN_interior", cam=c, atores=at, hora="noite", visao="medo", susto=True)
 
 
@@ -768,8 +783,8 @@ def P56(tl, d):   # "Na verdade, estava tentando impedir um assalto!": o homem n
     sh = _dentro_homem(tl, Pc, (11.0, 11.6), gesto=True, protege=volta((tl - 0.2) / 0.4), olhar_rua=True)
     at = [sh]
     for j, (P, (x, y)) in enumerate(_CLIENTES + [(FIG[5], (13.8, 12.3))]):
-        s = ator(tr(P, Pc, (x + 0.3, y, DENTRO), "tres_quartos", -1, "preocupado"), tl + j)
-        s["pose"] = agachar_maos_chao(P, "tres_quartos", tl, 0.6 * sv((tl - 0.9 - 0.15 * j) / 0.5))
+        s = ator(tr(P, Pc, (x + 0.3, y, DENTRO), "perfil", -1 if j % 2 == 0 else 1, "preocupado"), tl + j)
+        s["pose"] = ajoelhar(P, tl, sv((tl - 0.9 - 0.15 * j) / 0.5))   # de PERFIL, ajoelhados com as mãos na nuca
         at.append(s)
     c = cam(Pc, (11.6, 12.2, 1.1), tl, d, 1.35, 1.6, yf=0.47, curva=suave)
     return dict(placa="BAN_interior", cam=c, atores=at, hora="noite", foco_ator=0)

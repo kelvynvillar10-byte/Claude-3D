@@ -260,6 +260,39 @@ def agachar_maos_chao(P, v, t, k):
     return p
 
 
+def ajoelhar(P, t, k, maos=1.0):
+    """De PERFIL: ajoelha (coxa em pé, canela deitada no piso para trás), tronco à frente e as duas mãos na nuca.
+    Substitui o agachar_maos_chao de 3/4, que só abria as pernas (diretor, 10/12/2026)."""
+    ca = P.H.OSS["canela"]
+    p = pose(P, "perfil", t, raiz=[0.0, ca * 0.92 * k], coxa_d=-6 * k, canela_d=86 * k, pe_d=8 * k, coxa_e=-2 * k, canela_e=88 * k, pe_e=8 * k,
+             tronco=16 * k, cabeca=10 * k)
+    if maos > 0:
+        for l in "de":
+            f = dict(p); P.G.ik_braco(f, "perfil", l, (-0.05, -(P.altura_H - 0.55) + ca * 0.92 * k), cotovelo=None)
+            for j in (f"braco_{l}", f"antebraco_{l}"):
+                p[j] = p.get(j, 0.0) + (f[j] - p.get(j, 0.0)) * maos * k
+            p[f"dedos_{l}"] = P.G.mao("aberta")
+    return p
+
+
+def jogar_no_chao(st, t, g):
+    """De PERFIL, ajoelhado (ajoelhar k=1), cai para a frente até ficar de bruços, girando em torno dos JOELHOS no chão
+    (girar em torno da pelve levantava as pernas para trás). g: 0 = ajoelhado, 1 = deitado de bruços, mãos sobre a cabeça."""
+    P = st["P"]; base = ajoelhar(P, t, 1.0); p = dict(base)
+    if g <= 0:
+        st["pose"] = p; return st
+    for j, alvo in (("tronco", 0.0), ("cabeca", -10.0)):     # as mãos continuam na nuca; o tronco endireita no piso
+        p[j] = base.get(j, 0.0) + (alvo - base.get(j, 0.0)) * g
+    for l in "de":    # a canela fica deitada no chão enquanto o corpo gira (ângulo relativo diminui com o giro)
+        p[f"coxa_{l}"] = base[f"coxa_{l}"] * (1 - g); p[f"canela_{l}"] = base[f"canela_{l}"] * (1 - g); p[f"pe_{l}"] = base.get(f"pe_{l}", 0.0) * (1 - g) + 30 * g
+    st["pose"] = p; st["incl"] = 90 * g * QUEDA; st["pivo_H"] = (0.0, P.H.OSS["coxa"]); st["deitado"] = g
+    st["ergue_H"] = 0.42 * g * g     # deitado, o peito fica por cima do piso (girar só no joelho afundava o corpo)
+    return st
+
+
+QUEDA = 1     # sentido do giro que leva a cabeça para a frente (de bruços); conferido na folha de teste
+
+
 def deitar(st, giro):
     """Deitado: o desenho gira em torno da pelve (+ = cai para trás) e desce até o chão (EP07)."""
     P = st["P"]; u = AE.altura(P) / P.altura_H
@@ -335,7 +368,11 @@ def desenhar_ator(cv, st, x, y, tam, t):
     if st.get("clip_y") is not None:
         cv.clipRect(skia.Rect.MakeLTRB(-9999, -9999, 9999, st["clip_y"]))
     if st.get("incl"):
-        px, py = pelve_px(st, x, y, tam); cv.translate(px, py); cv.rotate(st["incl"] * dr); cv.translate(-px, -py)
+        px, py = pelve_px(st, x, y, tam)
+        if st.get("pivo_H"):      # gira em torno de outro ponto do corpo (ex.: o joelho no chão), em H a partir da pelve
+            u = tam / P.altura_H; kx, ky = st["pivo_H"][0] * u * dr, st["pivo_H"][1] * u; th = math.radians(st["incl"] * dr)
+            cv.translate(kx - (kx * math.cos(th) - ky * math.sin(th)), ky - (kx * math.sin(th) + ky * math.cos(th)) - st.get("ergue_H", 0.0) * u)
+        cv.translate(px, py); cv.rotate(st["incl"] * dr); cv.translate(-px, -py)
     alfa = st.get("alfa", 1.0)
     camada = alfa < 0.999 or st.get("desfoque")
     if camada:
