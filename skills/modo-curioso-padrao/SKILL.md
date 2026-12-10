@@ -68,6 +68,11 @@ Base: 23 vídeos de referência medidos quadro a quadro (o v22, enviado pelo dir
     - de costas, mão ou antebraço por cima das costas (parece a mão dobrada para trás): de costas a reação é ombros subindo e braços soltos um pouco abertos, nunca mão à frente do peito.
   - Olhar a mão ou segurar um objeto de frente/3/4: antebraço vindo para a câmera (escorço), cotovelo baixo junto do corpo, mão do próprio lado.
   - Caminhada que precisa se ler como passo: de PERFIL (pé plantado, braço oposto à perna), depois parar e virar. De frente, o ciclo quase não mexe as pernas: use só para poucos passos.
+  - **Natural, nunca robótico (diretor, 10/12/2026):** olhar antes de mover, peso trocando de pé, tempos e velocidades desencontrados entre figurantes, assimetria nas poses, reação antes da ação; nenhum gesto igual em sincronia.
+  - **Arma aponta para o alvo** (diretor, 10/12/2026): a pistola segue o antebraço (cotovelo → mão) na tela, nunca o lado do corpo; o cano nunca volta para quem segura. Em ponto de vista ("em sua direção"), braço em escorço para a câmera. Pré-QA `arma_aponta_alvo`.
+  - **Seguir alguém = às escondidas** (diretor, 10/12/2026): espiar pelo canto do vidro ou da parede, meio corpo atrás da coluna, recuar quando o outro olha, avançar em trechos curtos.
+  - **Ir ao chão de PERFIL** (diretor, 10/12/2026): de 3/4 o agachamento só abre as pernas. Ajoelhar (canela para trás) e se jogar de bruços girando nos joelhos.
+  - **Vista de quem anda = direção do passo na tela** (diretor, 10/12/2026): passo de lado = perfil; para a câmera = frente; para longe = costas. De perfil indo em profundidade parece andar de lado.
   - Olho branco arregalado (surpresa/medo): SÓ em susto ou espanto de verdade (pedido do diretor, 03/12/2026). Descoberta, dúvida, poder que falha e coisa aparecendo usam "curioso": sobrancelha erguida, boca em "o", olho normal. Tensão usa "preocupacao". Cada episódio lista os planos de susto e o QA reprova olho branco fora deles.
   - O QA (`braco_cruzando`, com a mão nas costas, e `tremor`) roda no vídeo inteiro antes da entrega.
 - Nível acima (referência v21, a mais animada: movimento local 3× a mediana, 19 % da tela em movimento): bonecos 2D recortados com membros girando nas juntas e interpolação suave com easing, animados NO 1 (todo quadro muda, nada de quadro repetido).
