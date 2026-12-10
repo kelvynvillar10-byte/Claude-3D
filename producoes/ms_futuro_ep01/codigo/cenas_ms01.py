@@ -410,7 +410,7 @@ def P25(tl, d):   # "…que a faria chorar de felicidade.": close com lágrimas 
 
 # ============================================================ SEQUÊNCIA 5: descoberta e desconhecidos
 def P26(tl, d):   # "Foi aí que percebeu:": de volta ao ponto, a mulher sorri educada; Matheus parado
-    est, Pc = _ponto(tl, d, 1.12, 1.24, (4.95, 0.84, 1.1), rosto_mu="sorriso", rosto_mt="surpresa")
+    est, Pc = _ponto(tl, d, 1.12, 1.24, (4.95, 0.84, 1.1), rosto_mu="sorriso", rosto_mt="curioso")
     est["atores"][1]["pose"] = pose(MT, "perfil", tl, braco_d=4, braco_e=-4)
     smu = est["atores"][0]; smu["vista"] = "tres_quartos"; smu["direcao"] = 1          # ela se vira para ele, sorrindo
     return est
@@ -864,7 +864,7 @@ def P65(tl, d):   # "…Matheus teve uma nova visão…": mergulho no olho (a vi
 def P66(tl, d):   # visão (vermelha, escura): a câmera corre baixa até a manga cinza-azulada e a mão parada do homem
     Pc = placa("BAN_interior"); vt = visao_t(tl)
     st = ator(tr(HO, Pc, (11.3, 12.4, DENTRO), "perfil", 1, "dormindo"), 1.0)
-    st["pose"] = pose(HO, "perfil", 1.0, braco_d=-150, antebraco_d=-20, braco_e=160, antebraco_e=10, coxa_d=-15, canela_d=20)
+    st["pose"] = pose(HO, "perfil", 1.0, braco_d=-150, antebraco_d=-20, braco_e=160, antebraco_e=-10, coxa_d=-15, canela_d=20)
     deitar(st, -90)
     c = cam(Pc, (11.6, 12.4, 0.35), tl, d, 1.8, 3.2, yf=0.6, curva=suave)
     return dict(placa="BAN_interior", cam=c, atores=[st], hora="noite", visao="medo", exp_extra=-0.35)

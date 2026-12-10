@@ -234,7 +234,8 @@ def celular_peito(P, v, t, k=1.0, cabeca=6.0, aperta=0.0):
     A outra mão fica solta, do próprio lado. Ensaiado no P24/P25 do MS01 em 10/12/2026."""
     p = pose(P, v, t, cabeca=cabeca * (1 - aperta), braco_d=8 * k, antebraco_d=-12 * k)
     if k > 0:
-        f = dict(p); P.G.ik_braco(f, v, "e", (0.85 - 0.3 * aperta, -P.altura_H * (0.76 - 0.06 * aperta)), cotovelo=None)
+        # alvo e cotovelo testados com cotovelo_invertido e braco_cruzando (o automático cruzava o cotovelo pelo corpo)
+        f = dict(p); P.G.ik_braco(f, v, "e", (1.2 - 0.1 * aperta, -4.5 - 0.1 * aperta), cotovelo=-1)
         for j in ("braco_e", "antebraco_e"):
             p[j] = p.get(j, 0.0) + (f[j] - p.get(j, 0.0)) * k
     p["dedos_e"] = P.G.mao("aberta"); return p
