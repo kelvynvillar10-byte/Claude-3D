@@ -71,7 +71,7 @@
 - **O QA não contava a lupa do P36**, que mostra o P14 animado (o homem correndo), como ação. Passou a contar, como já contava o vislumbre.
 
 ## Limitações
-- **Em aberto com o diretor:** o criminoso veste a camiseta "Modo Curioso", como todo o elenco (regra ID-002). Posso tirar a estampa dele se o diretor preferir.
+- **Decidido pelo diretor (10/12/2026):** o criminoso continua com a camiseta "Modo Curioso", como todo o elenco (regra ID-002); não precisa tirar.
 - O carro da visão 1 é um sprite 2D: ele gira e desliza, mas não pode chegar perto demais da câmera, senão deforma. O plano corta antes de qualquer impacto.
 - Celular "diante do peito" em 3/4 não funciona no 2D, porque o cotovelo sai do corpo ou o cruza. A mulher segura o celular ao lado do rosto.
 - Um render foi interrompido pelo reinício do container; refiz o vídeo inteiro em 16 segmentos (3.409/3.409 quadros conferidos).

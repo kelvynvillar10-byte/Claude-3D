@@ -89,7 +89,7 @@ Responda em português do Brasil. O usuário é o diretor do estúdio. Ele aprov
 - **Minissérie "E se Matheus pudesse ver o futuro de qualquer pessoa?" (4 episódios), EP1 PRODUZIDO (10/12/2026), v2 APROVADA pelo diretor ("ficou bom, não precisa refazer"):** `producoes/ms_futuro_ep01/export/MC_ms_futuro_ep01_v1.mp4` (113,6 s, 3.409 quadros, 74 planos; 286 MB, versionado em 4 partes em `export/partes/`).
   - **QA 24/25.** Única falha: `movimento_personagens` 84 % (mínimo 85 %; pose segurada da atuação natural, sem decisão do diretor).
   - Master −15,6 LUFS sem limitador, expressividade 0,2 dB. **Áudio não ouvido.**
-  - README com limitações. Em aberto com o diretor: o criminoso veste "Modo Curioso" (posso tirar).
+  - README com limitações. Decidido (10/12/2026): o criminoso continua com a camiseta "Modo Curioso" ("Não precisa" tirar).
   - Lições:
     - plano que adianta o tempo (`tl + offset`) para continuar a ação do anterior deixa a câmera parada se ela recebe o mesmo tempo: a câmera usa o `tl` do próprio plano;
     - corrigir poucos planos sem refazer o episódio: renderizar só os quadros com `--seg --de --ate` e encaixar com `codigo/remendo_ms01.py`.
