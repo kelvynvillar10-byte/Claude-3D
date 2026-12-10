@@ -1,0 +1,282 @@
+{
+ "video": "MC_ms_futuro_ep01_v1.mp4",
+ "verificacoes": [
+  {
+   "verificacao": "formato",
+   "ok": true,
+   "detalhe": "1080×1920 · 30 qps · h264 + aac"
+  },
+  {
+   "verificacao": "duracao",
+   "ok": true,
+   "detalhe": "113.63 s (narração 111.63 s + cartela final); diretriz 60–120 s"
+  },
+  {
+   "verificacao": "ritmo",
+   "ok": true,
+   "detalhe": "74 planos · mediana 1.43 s · 39 cortes/min · 10 planos de rajada (≤ 0,7 s) · 6 de respiro (> 2,5 s) (referências: mediana 1,17–1,7 s)"
+  },
+  {
+   "verificacao": "movimento_personagens",
+   "ok": false,
+   "detalhe": "quadros com AÇÃO visível: 84 % · plano com menos ação: 10 % · só troca de pose do corpo: 36 %"
+  },
+  {
+   "verificacao": "camera_em_movimento",
+   "ok": true,
+   "detalhe": "câmera se move em 96 % dos quadros; planos com câmera parada: nenhum"
+  },
+  {
+   "verificacao": "mapa_fala_imagem",
+   "ok": true,
+   "detalhe": "55 palavras-chave, cada uma com a ação no plano certo no instante em que é dita"
+  },
+  {
+   "verificacao": "estado_sem_erro",
+   "ok": true,
+   "detalhe": "3409 quadros"
+  },
+  {
+   "verificacao": "cotovelos",
+   "ok": true,
+   "detalhe": "12548 braços verificados (todas as poses de todos os quadros), 0 invertido(s)"
+  },
+  {
+   "verificacao": "rigs_intactos",
+   "ok": true,
+   "detalhe": "nenhuma alteração nos rigs e módulos aprovados: Matheus, o homem, a mulher e o criminoso (elenco_ms_futuro.py) são especificações novas"
+  },
+  {
+   "verificacao": "pes_sem_deslizar",
+   "ok": true,
+   "detalhe": "pé de apoio no ciclo: variação máxima 0.00 mm"
+  },
+  {
+   "verificacao": "loudness",
+   "ok": true,
+   "detalhe": "-15.6 LUFS · pico -1.1 dBTP · sem limitador (padrão da narração expressiva)"
+  },
+  {
+   "verificacao": "expressividade_no_master",
+   "ok": true,
+   "detalhe": "pior mudança +0.2 dB (frase 3; tolerância ±1 dB)"
+  },
+  {
+   "verificacao": "trilha_abaixo_da_voz",
+   "ok": true,
+   "detalhe": "voz acima da trilha onde soa: mediana 27.1 dB, mínimo 11.3 dB (mínimo exigido 10 dB)"
+  },
+  {
+   "verificacao": "legendas",
+   "ok": true,
+   "detalhe": "116 blocos · média 2.5 palavras · máx 3 · destaque amarelo em 53 % dos blocos"
+  },
+  {
+   "verificacao": "marca_dagua",
+   "ok": true,
+   "detalhe": "\"MODO CURIOSO\" (MODO branco 60 %, CURIOSO #ffc21f) no canto superior direito, em todos os quadros"
+  },
+  {
+   "verificacao": "estampas",
+   "ok": true,
+   "detalhe": "todo o elenco com estampa exatamente \"Modo Curioso\" (Matheus, o homem, a mulher, o criminoso e os figurantes)"
+  },
+  {
+   "verificacao": "gancho",
+   "ok": true,
+   "detalhe": "a fala começa em 0.15 s; 1º corte em 1.19 s"
+  },
+  {
+   "verificacao": "final",
+   "ok": true,
+   "detalhe": "pull-out no banco + cartela CONTINUA NO EPISÓDIO 2 / MODO CURIOSO; nada resolvido da visão 1, do homem caído nem da notícia da mulher"
+  },
+  {
+   "verificacao": "padrao_elenco_v21",
+   "ok": true,
+   "detalhe": "elenco v2.1 + atuação natural (03/12/2026) + rosto v24 chamativo, acabamento HD e lente cinematográfica (09/12/2026)"
+  },
+  {
+   "verificacao": "atuacao_sem_tremor",
+   "ok": true,
+   "detalhe": "129 planos × personagem medidos; com tremor (≥ 5 trocas de sentido/s): nenhum"
+  },
+  {
+   "verificacao": "olho_branco_so_susto",
+   "ok": true,
+   "detalhe": "olho branco arregalado em 961 de 5922 rostos visíveis (16 %), só nos sustos: P10 (66), P11 (170), P14 (84), P41 (54), P41b (42), P41c (39), P42 (235), P48 (52), P60 (46), P61 (27), P68 (36), P70 (110)"
+  },
+  {
+   "verificacao": "bracos_sem_cruzar",
+   "ok": true,
+   "detalhe": "6126 poses de pé verificadas; 0 com braço/cotovelo cruzando ou mão no rosto"
+  },
+  {
+   "verificacao": "mao_no_apoio",
+   "ok": true,
+   "detalhe": "6266 mãos verificadas (todos os atores, 1 quadro a cada 2); deitados em 2 planos (P66, P67); mão e braço nunca atravessam o chão"
+  },
+  {
+   "verificacao": "criminoso_sem_rosto",
+   "ok": true,
+   "detalhe": "criminoso visível em 83 quadros amostrados, com balaclava preta em todos (boné preto + balaclava; rosto nunca desenhado)"
+  },
+  {
+   "verificacao": "arma_sem_disparo",
+   "ok": true,
+   "detalhe": "pistola genérica só apontada: nenhum efeito de disparo, nenhum sangue (pedido do planejamento aprovado)"
+  }
+ ],
+ "acao_por_plano": {
+  "P01": 1.0,
+  "P02": 1.0,
+  "P02b": 1.0,
+  "P02c": 1.0,
+  "P03": 1.0,
+  "P04": 0.824,
+  "P05": 1.0,
+  "P06": 1.0,
+  "P07": 1.0,
+  "P08": 1.0,
+  "P09": 1.0,
+  "P10": 0.875,
+  "P11": 1.0,
+  "P12": 1.0,
+  "P13": 1.0,
+  "P14": 1.0,
+  "P15": 1.0,
+  "P16": 1.0,
+  "P17": 1.0,
+  "P18": 1.0,
+  "P19": 1.0,
+  "P20": 0.309,
+  "P21": 0.288,
+  "P22": 0.81,
+  "P23": 1.0,
+  "P24": 1.0,
+  "P25": 1.0,
+  "P26": 0.14,
+  "P27": 0.098,
+  "P28": 1.0,
+  "P29": 0.217,
+  "P30": 1.0,
+  "P31": 1.0,
+  "P32": 1.0,
+  "P33": 1.0,
+  "P34": 1.0,
+  "P35": 0.962,
+  "P36": 1.0,
+  "P37": 0.31,
+  "P38": 1.0,
+  "P39": 1.0,
+  "P40": 1.0,
+  "P41": 1.0,
+  "P41b": 1.0,
+  "P41c": 1.0,
+  "P42": 1.0,
+  "P43": 0.411,
+  "P44": 1.0,
+  "P45": 0.146,
+  "P46": 1.0,
+  "P47": 1.0,
+  "P48": 0.25,
+  "P49": 1.0,
+  "P50": 1.0,
+  "P51": 0.59,
+  "P52": 1.0,
+  "P53": 1.0,
+  "P54": 1.0,
+  "P55": 1.0,
+  "P56": 1.0,
+  "P57": 0.238,
+  "P58": 1.0,
+  "P59": 0.143,
+  "P60": 0.283,
+  "P61": 0.296,
+  "P62": 0.109,
+  "P63": 1.0,
+  "P64": 1.0,
+  "P65": 1.0,
+  "P66": 1.0,
+  "P67": 1.0,
+  "P68": 1.0,
+  "P69": 1.0,
+  "P70": 1.0
+ },
+ "camera_por_plano": {
+  "P01": 1.0,
+  "P02": 0.75,
+  "P02b": 0.778,
+  "P02c": 1.0,
+  "P03": 0.972,
+  "P04": 1.0,
+  "P05": 0.951,
+  "P06": 1.0,
+  "P07": 0.955,
+  "P08": 0.938,
+  "P09": 1.0,
+  "P10": 0.95,
+  "P11": 1.0,
+  "P12": 1.0,
+  "P13": 1.0,
+  "P14": 1.0,
+  "P15": 0.914,
+  "P16": 1.0,
+  "P17": 0.938,
+  "P18": 1.0,
+  "P19": 0.929,
+  "P20": 0.891,
+  "P21": 0.904,
+  "P22": 0.879,
+  "P23": 0.952,
+  "P24": 0.914,
+  "P25": 1.0,
+  "P26": 0.907,
+  "P27": 0.951,
+  "P28": 0.968,
+  "P29": 0.899,
+  "P30": 1.0,
+  "P31": 0.952,
+  "P32": 0.95,
+  "P33": 1.0,
+  "P34": 0.932,
+  "P35": 1.0,
+  "P36": 0.898,
+  "P37": 0.905,
+  "P38": 1.0,
+  "P39": 0.912,
+  "P40": 1.0,
+  "P41": 0.833,
+  "P41b": 1.0,
+  "P41c": 1.0,
+  "P42": 1.0,
+  "P43": 0.911,
+  "P44": 1.0,
+  "P45": 0.917,
+  "P46": 1.0,
+  "P47": 0.896,
+  "P48": 0.942,
+  "P49": 0.946,
+  "P50": 0.975,
+  "P51": 1.0,
+  "P52": 1.0,
+  "P53": 0.87,
+  "P54": 1.0,
+  "P55": 1.0,
+  "P56": 1.0,
+  "P57": 0.952,
+  "P58": 1.0,
+  "P59": 0.943,
+  "P60": 0.935,
+  "P61": 0.963,
+  "P62": 0.964,
+  "P63": 1.0,
+  "P64": 1.0,
+  "P65": 1.0,
+  "P66": 1.0,
+  "P67": 1.0,
+  "P68": 0.944,
+  "P69": 1.0,
+  "P70": 1.0
+ }
+}
