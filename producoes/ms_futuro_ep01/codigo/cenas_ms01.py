@@ -119,6 +119,7 @@ def P04(tl, d):   # "simplesmente…": a mão do Matheus, com o relógio, indo a
 
 def P05(tl, d):   # "…tocando nela!": o toque: anel ciano, o relógio acende, quadro de impacto
     est, Pc = _toque_rua(tl + 0.7, d, 2.5, 2.9, acende_t=0.75)
+    est["cam"] = cam(Pc, (CAL_X, 8.12, 1.25), tl, d, 2.5, 2.9, yf=0.5)   # câmera no tempo do próprio plano (o tempo adiantado deixava a curva já no fim)
     k = sv((tl - 0.05) / 0.9)
     fx(est, lambda cv, X: GM.anel_toque(cv, *X.mao(1, "e")[0], X.mao(1, "e")[1] * 1.1, tl, k))
     est["impacto"] = 0.12; est["relogio_fx"] = 1
@@ -184,6 +185,7 @@ def P09(tl, d):   # "…quando ele esbarrou…": câmera baixa; o homem vem apre
 
 def P10(tl, d):   # "…em um homem na rua.": o esbarrão, ombro com ombro (antecipação, impacto, acomodação)
     est = _esbarrao(tl + INI["P10"] - INI["P09"], d, 1.55, 1.75)
+    est["cam"] = cam(placa("CEN_calcada"), (CAL_X, 8.1, 1.05), tl, d, 1.55, 1.75, yf=0.5)   # câmera no tempo do próprio plano
     TB = 1.05 - (INI["P10"] - INI["P09"])
     est["tremida"] = (TB, TB + 0.35)
     return est
@@ -376,6 +378,7 @@ def P22(tl, d):   # "…resolveu tocar em outra pessoa.": a mulher no ponto; ele
 
 def P23(tl, d):   # "Dessa vez…": o toque, anel ciano, o relógio acende
     est, Pc = _ponto(tl + 1.0, d, 1.5, 1.68, (4.95, 0.78, 1.22), toque=0.6, relogio=1.05)
+    est["cam"] = cam(Pc, (4.95, 0.78, 1.22), tl, d, 1.5, 1.68, yf=0.47)   # câmera no tempo do próprio plano
     fx(est, lambda cv, X: GM.anel_toque(cv, *X.mao(1, "e")[0], X.mao(1, "e")[1] * 1.1, tl, sv((tl - 0.05) / 0.7), cor=0xFFFFD27A))
     est["impacto"] = 0.1
     return est
@@ -529,6 +532,7 @@ def P35(tl, d):   # "…encontrou novamente…": ele para; por cima do ombro, o 
 
 def P36(tl, d):   # "…aquele homem da primeira visão.": lupa com um relance da visão 1 sobre o homem real
     est = _cruza(tl + 1.0, d, 1.9, 2.1, (4.6, 12.2, 1.2))
+    est["cam"] = cam(placa("TAR_cruza"), (4.6, 12.2, 1.2), tl, d, 1.9, 2.1, yf=0.45)   # câmera no tempo do próprio plano
     est["lupa_visao"] = (sv(tl / 0.3) * (1 - sv((tl - d + 0.3) / 0.3)))
     return est
 
@@ -970,10 +974,10 @@ MAPA = [("imagina", "P01", "a calçada lotada do alto"), ("pessoa", "P03", "o ro
         ("imaginando", "P21", "balança a cabeça"), ("tocar", "P22", "toca no ombro da mulher"), ("mulher", "P24", "a mulher em casa com o celular"),
         ("notícia", "P24", "a tela do celular brilha"), ("chorar", "P25", "lágrimas de alegria"), ("percebeu", "P26", "de volta ao ponto"),
         ("futuro", "P28", "o anel de luz varre a calçada", 1), ("incrível", "P29", "comemora"), ("desconhecidos", "P31", "toques rápidos"),
-        ("eles", "P33", "time-lapse até a tarde"), ("tarde", "P34", "o centro no fim da tarde"), ("homem", "P35", "o homem do outro lado", 3),
+        ("eles", "P33", "time-lapse até a tarde"), ("tarde", "P34", "o centro no fim da tarde"), ("homem", "P36", "a lupa sobre o homem real (aquele homem da primeira visão)", 3),
         ("encostou", "P37", "a mão no braço"), ("pior", "P38", "relógio vermelho, o olho"), ("banco", "P39", "o homem entra no banco", 1),
         ("arma", "P40", "a mão tira a pistola genérica", 1), ("pessoas", "P41c", "rostos assustados", 2), ("chão", "P42", "todos se jogam no chão", 1),
-        ("desesperado", "P43", "o desespero"), ("noite", "P44", "os ponteiros giram até a noite"), ("correu", "P46", "correndo"),
+        ("desesperado", "P43", "o desespero"), ("noite", "P45", "naquela mesma noite: o céu azul-roxo atrás dele"), ("correu", "P46", "correndo"),
         ("avisá-lo", "P47", "fala com as mãos pedindo calma"), ("assustado", "P48", "o homem recua"), ("maluco", "P49", "MALUCO!"),
         ("embora", "P50", "ele vai embora"), ("segui-lo", "P51", "vai atrás dele"), ("banco", "P52", "a fachada do banco", 2),
         ("diferente", "P54", "espia pelo vidro"), ("armado", "P55", "pistola × mãos vazias"), ("assalto", "P56", "protege os clientes"),

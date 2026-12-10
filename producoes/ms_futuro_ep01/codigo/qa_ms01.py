@@ -54,7 +54,7 @@ def movimento():
                     r["acao"] = True; r["pose"] = True
                 elif rostos.get(i) != ant["rostos"].get(i):
                     r["acao"] = True
-            if st.get("fx") or st.get("visao") or st.get("vislumbre") or st.get("cartela") is not None:
+            if st.get("fx") or st.get("visao") or st.get("vislumbre") or st.get("lupa_visao") or st.get("cartela") is not None:   # a lupa mostra o P14 animado
                 r["acao"] = True
             c0, c1 = ant["cam"], st.get("cam") or {}
             if c1 and (abs(c1.get("zoom", 1) - c0.get("zoom", 1)) > 1e-4 or any(abs(a - b) > 0.05 for a, b in zip(c1.get("pan", (0, 0)), c0.get("pan", (0, 0))))):
@@ -209,7 +209,7 @@ def main(video):
     src = inspect.getsource(GF.marca_dagua)
     ok("marca_dagua", '"MODO"' in src and '"CURIOSO"' in src, "\"MODO CURIOSO\" (MODO branco 60 %, CURIOSO #ffc21f) no canto superior direito, em todos os quadros")
     ok("estampas", all(Pp.H.MOD["estampa"]["texto"] == "Modo Curioso" for Pp in CE.TODOS if Pp.H.MOD.get("estampa")),
-       "todo o elenco com estampa/patch exatamente \"Modo Curioso\" (o criminoso de moletom preto sem estampa)")
+       "todo o elenco com estampa exatamente \"Modo Curioso\" (Matheus, o homem, a mulher, o criminoso e os figurantes)")
     ok("gancho", CE.PLANOS[0][2] <= 2.0 and CE.LEG.b[0]["ini"] < 0.3, f"a fala começa em {CE.LEG.b[0]['ini']:.2f} s; 1º corte em {CE.PLANOS[0][2]:.2f} s")
     ok("final", CE.PLANOS[-1][0] == "P70", "pull-out no banco + cartela CONTINUA NO EPISÓDIO 2 / MODO CURIOSO; nada resolvido da visão 1, do homem caído nem da notícia da mulher")
     atuacao(); mao_no_apoio(); criminoso()
