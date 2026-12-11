@@ -71,6 +71,39 @@ ESPECS = {
                       apetrechos=("balaclava", "bone"),
                       descricao="~35 anos, 1,82 m, roupa toda escura, boné preto e balaclava preta (só os olhos à mostra)"),
 }
+# ---------------------------------------------------------------------------------------------- EP2 (PROPOSTA, 11/12/2026)
+# Rafael, o melhor amigo do Matheus (cabelo crespo alto preto; volta nos EPs 3 e 4: visual fixo), e os figurantes que têm papel no EP2.
+RAFAEL_PAL = {"pele": "#7c4a2d", "pele_s": "#5f3620", "cabelo": "#120c0a", "cabelo_s": "#080505", "cabelo_b": "#33241e",
+              "olho": "#24140b", "pupila": "#0c0603", "boca": "#5a2a22", "boca_interna": "#240b08", "barba": "#120c0a",
+              "camisa": "#2f7f86", "camisa_s": "#226167", "gola": "#18494e", "jeans": "#5c6650", "jeans_s": "#454d3c", "barra": "#6a7560",
+              "tenis": "#f2f0ea", "tenis_s": "#d4d0c6", "tenis_faixa": "#2f7f86", "sola": "#2a2a2e"}
+APRESSADO_PAL = {"pele": "#e8a878", "pele_s": "#cc8a5a", "cabelo": "#3b2a22", "cabelo_s": "#261a14", "cabelo_b": "#5c463b",
+                 "olho": "#3a2214", "pupila": "#140a05", "boca": "#8a4235", "boca_interna": "#2a0e0a", "barba": "#3b2a22",
+                 "camisa": "#8fb3d6", "camisa_s": "#6f93b6", "gola": "#5a7c9e", "jeans": "#3a3f4a", "jeans_s": "#2a2e37", "barra": "#3a3f4a",
+                 "tenis": "#2a1e18", "tenis_s": "#1a120e", "tenis_faixa": "#2a1e18", "sola": "#141010"}
+NAMORADA_PAL = {"pele": "#a8693f", "pele_s": "#8a5130", "cabelo": "#1a1210", "cabelo_s": "#0e0a08", "cabelo_b": "#3a2a24",
+                "olho": "#2a170d", "pupila": "#100703", "boca": "#8e3c3a", "boca_interna": "#300e0c",
+                "camisa": "#e0745e", "camisa_s": "#bd5a46", "gola": "#9a4434", "jeans": "#2f3f66", "jeans_s": "#212d4c", "barra": "#43588a",
+                "tenis": "#f6f4f0", "tenis_s": "#d9d4ca", "tenis_faixa": "#e0745e", "sola": "#ece8df"}
+NAMORADO_PAL = {"pele": "#d9a074", "pele_s": "#bb8156", "cabelo": "#5a3a24", "cabelo_s": "#3c2616", "cabelo_b": "#80583c",
+                "olho": "#3a2214", "pupila": "#140a05", "boca": "#7a3a2c", "boca_interna": "#2a0e0a", "barba": "#5a3a24",
+                "camisa": "#6a5a9c", "camisa_s": "#524478", "gola": "#3c3260", "jeans": "#7a6a55", "jeans_s": "#5c4f3e", "barra": "#7a6a55",
+                "tenis": "#3a3f4a", "tenis_s": "#2a2e37", "tenis_faixa": "#c9c2b0", "sola": "#ece8df"}
+L_RAFAEL = dict(E8.L_JOSE, ombro=0.78, cintura=0.6, barra=0.6, braco_x=0.7)
+ESPECS.update({
+    "rafael": _esp("Rafael", 6.2, 1.74, RAFAEL_PAL, copy.deepcopy(L_RAFAEL), cabelo="crespo_alto", crianca=True, queixo=0.1,
+                   manga_barra=dict(E8.MB_JOSE), tenis_modelo=("skate", "#f2f0ea", "#d4d0c6", "#2f7f86", "#2a2a2e", "lupa"),
+                   descricao="~17 anos, 1,74 m, melhor amigo do Matheus: cabelo crespo alto preto, camiseta azul-petróleo, calça verde-oliva, tênis branco"),
+    "apressado": _esp("Apressado", 6.3, 1.76, APRESSADO_PAL, copy.deepcopy(L_HOMEM), cabelo="social", crianca=True, queixo=0.12,
+                      manga_barra=dict(E8.MB_JOSE), tenis_modelo=("robusto", "#2a1e18", "#1a120e", "#2a1e18", "#141010", "hexagono"),
+                      descricao="~30 anos, camisa azul-clara, calça grafite, sapato escuro, pasta na mão (o homem do acidente)"),
+    "namorada": _esp("Namorada", 6.1, 1.66, NAMORADA_PAL, copy.deepcopy(E8.L_ESPOSA), cabelo="longo", cilios=True, queixo=0.05, crianca=True,
+                     manga_barra=dict(E8.MB_JOSE), tenis_modelo=("corrida", "#f6f4f0", "#d9d4ca", "#e0745e", "#ece8df", "seta"),
+                     descricao="~25 anos, cabelo longo preto, camiseta coral (a mulher avisada da traição)"),
+    "namorado": _esp("Namorado", 6.2, 1.78, NAMORADO_PAL, copy.deepcopy(L_HOMEM), cabelo="social", crianca=True, queixo=0.11,
+                     manga_barra=dict(E8.MB_JOSE), tenis_modelo=("corrida", "#3a3f4a", "#2a2e37", "#c9c2b0", "#ece8df", "raio"),
+                     descricao="~27 anos, cabelo castanho, camiseta roxa (o namorado)"),
+})
 RA.ESPECS.update(ESPECS)
 for _k in ESPECS:
     EL.NOMES.setdefault(_k, _k)
