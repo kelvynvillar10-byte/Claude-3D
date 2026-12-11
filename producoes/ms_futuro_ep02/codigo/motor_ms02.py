@@ -77,7 +77,7 @@ NARR = RAIZ / "narracao" / "edicoes" / "ms_futuro_ep02_narracao"
 PAL = json.loads((NARR / "voz_palavras.json").read_text()); PAL = PAL["palavras"] if isinstance(PAL, dict) else PAL; FIM_VOZ = PAL[-1]["fim"]
 S = PL.specs(); _PL = {}
 S_PREVIA = None
-if os.environ.get("PREVIA_PLACAS") == "1":
+if os.environ.get("PREVIA_PLACAS") in ("1", "2"):      # 2 = prévia SEMPRE que existir (pré-QA durante o render das placas: memória)
     S_PREVIA = PL.specs(previa=True)
 V = np.asarray; suave, saida, lerp = AE.suave, AE.saida, AE.lerp
 
@@ -88,6 +88,8 @@ def placa(nome):
             _PL.pop(next(iter(_PL)))
         pasta = PL.pasta(nome, S)
         if S_PREVIA is not None and not (pasta / "manifest.json").exists():
+            pasta = PL.pasta(nome, S_PREVIA)
+        elif os.environ.get("PREVIA_PLACAS") == "2" and (PL.pasta(nome, S_PREVIA) / "manifest.json").exists():
             pasta = PL.pasta(nome, S_PREVIA)
         _PL[nome] = Placa(pasta)
     return _PL[nome]
