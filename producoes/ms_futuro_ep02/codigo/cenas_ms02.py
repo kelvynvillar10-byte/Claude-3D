@@ -231,7 +231,7 @@ def P02(tl, d):   # "…um criminoso armado…": de perfil, braço estendido par
     st = ator(trj, tl)
     st["fpose"] = lambda s: braco_arma(CR, "perfil", s, (3.2, -(CR.altura_H * 0.79) - 0.05 * math.sin(s * 2.2)))
     st["arma"] = "d"; st["alvo_mundo"] = (MT_BAN[0], MT_BAN[1], 1.5)
-    c = cam(Pc, (CR_BAN[0], CR_BAN[1] - 0.25, 1.35), tl, d, 1.7, 2.0, yf=0.45)
+    c = cam(Pc, (CR_BAN[0], CR_BAN[1] - 1.0, 1.35), tl, d, 1.35, 1.55, yf=0.45)
     return dict(placa="BAN_perfil", cam=c, atores=[st], hora="noite", exp_extra=-0.15)
 
 
@@ -460,7 +460,7 @@ def P16(tl, d):   # "…tinha visto na visão…": lupa com o homem caído da vi
 def P17(tl, d):   # "…conseguiu escapar sem se machucar.": o homem sai do banco e corre de perfil; para e põe a mão no peito
     Pc = placa("BAN_perfil"); TS = 0.95       # a corrida para no ponto do ciclo em que os braços já vão na direção da parada
     vh = AE.vel(HO, "corrida") if hasattr(AE, "vel") else 3.0
-    trj = andando(HO, Pc, (5.9, 11.2, 0.15), (0, 1, 0), 0.0, "medo", tipo="correr", mult=0.75)
+    trj = andando(HO, Pc, (5.9, 11.85, 0.15), (0, -1, 0), 0.0, "medo", tipo="correr", mult=0.75)   # sai da porta do banco para o meio do quadro
     p_run = trj.estado(TS)["pose"]                   # a pose em que a corrida para
 
     def _curva(s):
@@ -476,12 +476,12 @@ def P17(tl, d):   # "…conseguiu escapar sem se machucar.": o homem sai do banc
         yh = trj.estado(tl)["pos"][1]
     else:
         yh = trj.estado(TS)["pos"][1]
-        sh = ator(tr(HO, Pc, (5.9, yh, 0.15), "perfil", direcao_tela(Pc, (0, 1, 0)), "aflito"), tl)
+        sh = ator(tr(HO, Pc, (5.9, yh, 0.15), "perfil", direcao_tela(Pc, (0, -1, 0)), "aflito"), tl)
     sh["fpose"] = _curva
     sc, sv_, sp = _contido(tl + 2.0)[1][:3]
     for s in (sc, sv_, sp):
         s["desfoque"] = 5
-    c = cam(Pc, (5.9, min(yh, 14.2) - 0.3, 1.1), tl, d, 1.35, 1.45, yf=0.47)
+    c = cam(Pc, (5.9, max(yh, 9.6) - 0.3, 1.1), tl, d, 1.35, 1.45, yf=0.47)
     return dict(placa="BAN_perfil", cam=c, atores=[sh, sc, sv_, sp], hora="noite", foco_ator=0, borrao=tl < TS)
 
 
