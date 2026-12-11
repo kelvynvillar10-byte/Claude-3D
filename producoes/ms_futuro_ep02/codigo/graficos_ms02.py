@@ -64,7 +64,15 @@ def mascara_fogo(img):
 def visao(img, t, k=1.0, tom="medo", moldura=True, semente=4, fogo=None):
     """A visão do EP1 (azul, moldura oval, aberração, grão, vidros) com o fogo mantido laranja (cor seletiva).
     fogo: máscara 0–1 (None = achada na imagem)."""
-    out = GM.visao(img, t, k, tom, moldura=moldura, semente=semente)
+    out = GM.visao(img, t, k, "neutro" if tom == "medo" else tom, moldura=moldura, semente=semente)
+    if tom == "medo" and k > 0:                                                         # EP2: borda AZUL profunda (pedido do diretor)
+        H, W = img.shape[:2]; yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+        rr = np.sqrt(((xx - W / 2) / (W * 0.47)) ** 2 + ((yy - H * 0.47) / (H * 0.4)) ** 2)
+        e = (np.clip((rr - 0.5) / 0.45, 0, 1) ** 1.4)[..., None] * k * (0.5 + 0.08 * math.sin(t * 6))
+        if moldura:
+            e = e * np.clip((0.93 - rr) / 0.04, 0, 1)[..., None]                       # não pinta o preto fora da moldura
+        azul = np.array([20, 70, 200], np.float32)
+        out = (out.astype(np.float32) * (1 - e) + azul * e).astype(np.uint8)
     m = mascara_fogo(img) if fogo is None else fogo
     if m.max() <= 0.01:
         return out
@@ -218,9 +226,12 @@ def fachada_desaba(img, ret, t, poeira=True):
     x0, y0, x1, y1 = [int(v) for v in ret]; w, h = x1 - x0, y1 - y0
     pedaco = img[y0:y1, x0:x1].copy()
     s, cv = _surf(img)
-    buraco = skia.Path(); buraco.addRect(skia.Rect.MakeLTRB(x0, y0, x1, y1))
-    cv.drawPath(buraco, pt(0xFF1E1714, _cl(t / 0.15)))
-    g = pt(0xFFFF7A2A, 0.45); g.setMaskFilter(_blur(w * 0.15)); cv.drawRect(skia.Rect.MakeLTRB(x0 + w * 0.15, y0 + h * 0.4, x1 - w * 0.15, y1), g)
+    # atrás da fachada: fumaça escura de bordas irregulares (nada de retângulo chapado) com o brilho do fogo
+    kk_ = _cl(t / 0.25)
+    for i in range(14):
+        cx_ = x0 + w * (0.1 + 0.8 * _hash(i, 31)); cy_ = y0 + h * (0.15 + 0.8 * _hash(i, 32)); r_ = w * (0.22 + 0.2 * _hash(i, 33))
+        p = pt(0xFF2A2320, 0.55 * kk_); p.setMaskFilter(_blur(r_ * 0.5)); cv.drawCircle(cx_, cy_, r_, p)
+    g = pt(0xFFFF7A2A, 0.5 * kk_); g.setMaskFilter(_blur(w * 0.2)); cv.drawOval(skia.Rect.MakeLTRB(x0 + w * 0.2, y0 + h * 0.45, x1 - w * 0.2, y1), g)
     dy = 0.5 * 2.6 * (h * 1.6) * t * t                     # aceleração em px (≈ g na escala da fachada)
     ang = 9 * t * t
     sk = skia.Image.fromarray(np.ascontiguousarray(np.dstack([pedaco, np.full(pedaco.shape[:2], 255, np.uint8)])), colorType=skia.kRGBA_8888_ColorType)
@@ -251,10 +262,10 @@ def dominos(t, cam_x=0.0, zoom=1.0, segura=1.0, queda_vermelha=0.0, dedo=1.0):
     """Dominós em perspectiva: fileira ciano em pé (o dedo do Matheus segura a peça que ia cair) e, na outra ponta,
     uma fileira vermelha que cai sozinha (queda_vermelha 0–1 = quantas já caíram). cam_x: travelling (unidades de peça)."""
     s, cv = _fundo_azul(t)
-    hz = OH * 0.42; f = 900.0 * zoom
+    hz = OH * 0.36; f = 2300.0 * zoom
 
     def proj(X, Z, Y):           # X lateral, Z profundidade, Y altura (unidades de peça)
-        z = Z + 6.0; return OW / 2 + (X - cam_x) * f / z, hz + (1.6 - Y) * f / z, f / z
+        z = Z + 3.2; return OW / 2 + (X - cam_x) * f / z, hz + (1.2 - Y) * f / z, f / z
     pecas = []
     for i in range(14):          # fileira ciano (diagonal, vindo para a câmera)
         pecas.append(("c", -3.0 + i * 0.55, 6.0 - i * 0.35, 0.0))
@@ -302,14 +313,16 @@ def mapa_luzes(t, k, semente=6):
         x = cx + i * passo; cv.drawLine(x, 0, x, OH, rua)
     for j in range(-min(ny, 240) // 2, min(ny, 240) // 2 + 1):
         y = cy + j * passo * 1.3; cv.drawLine(0, y, OW, y, rua)
-    n = 1800
-    for i in range(n):
-        x = cx + (_hash(i, semente) - 0.5) * OW * 1.2 / max(esc, 0.05) * esc * 8
-        y = cy + (_hash(i, semente + 1) - 0.5) * OH * 1.2 / max(esc, 0.05) * esc * 8
-        if not (-20 < x < OW + 20 and -20 < y < OH + 20):
-            continue
-        r = max(1.2, 9 * esc ** 0.5) * (0.6 + 0.4 * math.sin(t * 3 + i))
-        g = pt(CIANO, 0.75); g.setMaskFilter(_blur(r)); cv.drawCircle(x, y, r * 1.6, g); cv.drawCircle(x, y, r * 0.5, pt(0xFFE8FFFF))
+    # pontos em oitavas: cada oitava cobre uma área 4× maior do mundo (a rua, o quarteirão, o bairro, a cidade)
+    for j in range(6):
+        ext = 1.3 * (4.0 ** j)                      # meia-largura do mundo coberta (em larguras de tela com esc = 1)
+        for i in range(420):
+            wx = (_hash(i, semente + 3 * j) - 0.5) * 2 * ext * OW; wy = (_hash(i, semente + 3 * j + 1) - 0.5) * 2 * ext * OH * 0.6
+            x = cx + wx * esc; y = cy + wy * esc
+            if not (-20 < x < OW + 20 and -20 < y < OH + 20):
+                continue
+            r = max(1.3, 10 * esc ** 0.5) * (0.6 + 0.4 * math.sin(t * 3 + i + j))
+            g = pt(CIANO, 0.75); g.setMaskFilter(_blur(r)); cv.drawCircle(x, y, r * 1.6, g); cv.drawCircle(x, y, r * 0.5, pt(0xFFE8FFFF))
     return GF.snap(s)
 
 

@@ -402,17 +402,30 @@ def desenhar_ator(cv, st, x, y, tam, t):
             cv.translate(kx - (kx * math.cos(th) - ky * math.sin(th)), ky - (kx * math.sin(th) + ky * math.cos(th)) - st.get("ergue_H", 0.0) * u)
         cv.translate(px, py); cv.rotate(st["incl"] * dr); cv.translate(-px, -py)
     alfa = st.get("alfa", 1.0)
-    camada = alfa < 0.999 or st.get("desfoque")
+    camada = alfa < 0.999 or st.get("desfoque") or st.get("silhueta") or st.get("sujo")
     if camada:
         pt_ = skia.Paint(Alphaf=alfa)
+        flt = []
         if st.get("desfoque"):
             pt_.setImageFilter(skia.ImageFilters.Blur(st["desfoque"], st["desfoque"]))
+        if st.get("silhueta"):        # contraluz: o corpo vira uma silhueta escura (só a borda pega a luz do fogo)
+            pt_.setColorFilter(skia.ColorFilters.Blend(st.get("silhueta_cor", 0xFF16151A), skia.BlendMode.kSrcIn))
         cv.saveLayer(None, pt_)
     _rig(cv, dict(st), x, y, tam, pose_)
+    if st.get("sujo"):                # poeira e fuligem por cima da roupa e da pele (só onde o corpo foi desenhado)
+        u = tam / P.altura_H; k = st["sujo"]
+        for i in range(70):
+            hx = GM._hash(i, 31) - 0.5; hy = GM._hash(i, 32)
+            pp = GF.pt(0xFF3A332E if i % 3 else 0xFFB9A994, 0.33 * k); pp.setBlendMode(skia.BlendMode.kSrcATop)
+            pp.setMaskFilter(skia.MaskFilter.MakeBlur(skia.kNormal_BlurStyle, 0.05 * u))
+            cv.drawCircle(x + hx * 1.6 * u, y - hy * P.altura_H * u, (0.06 + 0.16 * GM._hash(i, 33)) * u, pp)
+        pp = GF.pt(0xFF8C7F70, 0.18 * k); pp.setBlendMode(skia.BlendMode.kSrcATop); cv.drawRect(skia.Rect.MakeXYWH(x - 3 * u, y - P.altura_H * u, 6 * u, P.altura_H * u), pp)
     if st.get("arma") and not st.get("incl"):
         ang, lado_ = arma_direcao(st, x, y, tam)
         mx, my = mao_px(st, x, y, tam, st["arma"]); u = tam / P.altura_H
         G2.pistola_na_mao(cv, mx, my, 0.6 * u, ang, lado_, a=st.get("arma_alfa", 1.0))
+    if st.get("objeto_mao"):         # objeto preso à mão: (lado, f(cv, mx, my, u, direcao))
+        lado_o, fo = st["objeto_mao"]; mx, my = mao_px(st, x, y, tam, lado_o); fo(cv, mx, my, tam / P.altura_H, dr)
     if st.get("celular"):
         try:
             mx, my = mao_px(st, x, y, tam, st["celular"]); u = tam / P.altura_H
@@ -524,6 +537,8 @@ def render_cena(est, n, t, tl):
     SS.mask = None
     img = np.ascontiguousarray(AT.compor(Pc, camr, **kw))
     SS.mask = None
+    if img.shape[:2] != (OH, OW):          # placa de prévia (resolução menor): só para testes de enquadramento
+        img = cv2.resize(img, (OW, OH), interpolation=cv2.INTER_LINEAR)
     # lente cinematográfica: foco no ator mais perto que esteja nítido (ou no ponto pedido pelo plano)
     x0 = (Pc.W - OW) // 2; y0 = (Pc.H - OH) // 2
     z = Pc.ultima_prof_frontal[y0:y0 + OH, x0:x0 + OW]
@@ -557,9 +572,9 @@ def camadas_prof(img, est, Pc, camr, z):
     for fn, dist in est.get("camada_prof", []):
         s = skia.Surface(OW, OH); cv = s.getCanvas(); cv.clear(0x00000000)
         fn(cv, Ctx(Pc, camr, est).em(cv))
-        rgba = s.makeImageSnapshot().toarray()                 # BGRA não pré-multiplicado? (skia N32 = BGRA pré-multiplicado)
+        rgba = s.makeImageSnapshot().toarray(colorType=skia.kRGBA_8888_ColorType, alphaType=skia.kUnpremul_AlphaType)
         a = rgba[..., 3:4].astype(np.float32) / 255.0
-        cor = rgba[..., [2, 1, 0]].astype(np.float32)          # pré-multiplicado
+        cor = rgba[..., :3].astype(np.float32) * a             # não pré-multiplicado → multiplica pelo alfa
         zz = z if z.shape[:2] == img.shape[:2] else cv2.resize(z, (img.shape[1], img.shape[0]), interpolation=cv2.INTER_NEAREST)
         m = np.clip((zz - dist) / max(0.5, dist * 0.04), 0, 1)[..., None]
         img = np.clip(img.astype(np.float32) * (1 - a * m) + cor * m, 0, 255).astype(np.uint8)

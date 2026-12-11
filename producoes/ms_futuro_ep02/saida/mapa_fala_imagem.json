@@ -1,0 +1,436 @@
+[
+ {
+  "palavra": "criminoso",
+  "t": 1.58,
+  "plano": "P02",
+  "plano_no_instante": "P02",
+  "acao": "o criminoso com a pistola apontada"
+ },
+ {
+  "palavra": "fazer",
+  "t": 3.62,
+  "plano": "P03",
+  "plano_no_instante": "P03",
+  "acao": "as mãos pedindo calma"
+ },
+ {
+  "palavra": "instante",
+  "t": 5.32,
+  "plano": "P04",
+  "plano_no_instante": "P04",
+  "acao": "o relógio pisca"
+ },
+ {
+  "palavra": "visão",
+  "t": 6.48,
+  "plano": "P05",
+  "plano_no_instante": "P05",
+  "acao": "o olho e o mergulho"
+ },
+ {
+  "palavra": "caído",
+  "t": 9.82,
+  "plano": "P06",
+  "plano_no_instante": "P06",
+  "acao": "o homem caído (visão)"
+ },
+ {
+  "palavra": "decidiu",
+  "t": 12.42,
+  "plano": "P08",
+  "plano_no_instante": "P08",
+  "acao": "a mão fecha em punho"
+ },
+ {
+  "palavra": "gritou",
+  "t": 15.18,
+  "plano": "P09",
+  "plano_no_instante": "P09",
+  "acao": "o grito"
+ },
+ {
+  "palavra": "atenção",
+  "t": 17.48,
+  "plano": "P10",
+  "plano_no_instante": "P10",
+  "acao": "os passantes viram a cabeça"
+ },
+ {
+  "palavra": "pessoas",
+  "t": 17.98,
+  "plano": "P11",
+  "plano_no_instante": "P11",
+  "acao": "rostos virando"
+ },
+ {
+  "palavra": "confusão",
+  "t": 20.0,
+  "plano": "P12",
+  "plano_no_instante": "P12",
+  "acao": "gente correndo"
+ },
+ {
+  "palavra": "criminoso",
+  "t": 21.76,
+  "plano": "P13",
+  "plano_no_instante": "P13",
+  "acao": "o criminoso agarrado"
+ },
+ {
+  "palavra": "contido",
+  "t": 22.76,
+  "plano": "P14",
+  "plano_no_instante": "P14",
+  "acao": "a pistola cai e desliza"
+ },
+ {
+  "palavra": "homem",
+  "t": 23.8,
+  "plano": "P15",
+  "plano_no_instante": "P15",
+  "acao": "o homem pelo vidro"
+ },
+ {
+  "palavra": "visão",
+  "t": 25.3,
+  "plano": "P16",
+  "plano_no_instante": "P16",
+  "acao": "a lupa com o homem caído"
+ },
+ {
+  "palavra": "escapar",
+  "t": 26.36,
+  "plano": "P17",
+  "plano_no_instante": "P17",
+  "acao": "o homem foge correndo"
+ },
+ {
+  "palavra": "primeira",
+  "t": 28.66,
+  "plano": "P18",
+  "plano_no_instante": "P18",
+  "acao": "olha as mãos sob a sirene"
+ },
+ {
+  "palavra": "futuro",
+  "t": 31.85,
+  "plano": "P19",
+  "plano_no_instante": "P19",
+  "acao": "o anel ciano; a visão se estilhaça"
+ },
+ {
+  "palavra": "poder",
+  "t": 34.56,
+  "plano": "P20",
+  "plano_no_instante": "P20",
+  "acao": "sorriso incrédulo"
+ },
+ {
+  "palavra": "tragédia",
+  "t": 37.4,
+  "plano": "P21",
+  "plano_no_instante": "P21",
+  "acao": "anda pensando"
+ },
+ {
+  "palavra": "ajudar",
+  "t": 39.3,
+  "plano": "P22",
+  "plano_no_instante": "P22",
+  "acao": "pontos ciano sobre cada pessoa"
+ },
+ {
+  "palavra": "milhares",
+  "t": 39.58,
+  "plano": "P23",
+  "plano_no_instante": "P23",
+  "acao": "o mapa de luzes"
+ },
+ {
+  "palavra": "dias",
+  "t": 41.58,
+  "plano": "P24",
+  "plano_no_instante": "P24",
+  "acao": "time-lapse"
+ },
+ {
+  "palavra": "tocar",
+  "t": 43.04,
+  "plano": "P25",
+  "plano_no_instante": "P25",
+  "acao": "toca uma senhora"
+ },
+ {
+  "palavra": "desconhecidos",
+  "t": 43.5,
+  "plano": "P26",
+  "plano_no_instante": "P26",
+  "acao": "aperto de mão"
+ },
+ {
+  "palavra": "avisar",
+  "t": 44.4,
+  "plano": "P27",
+  "plano_no_instante": "P27",
+  "acao": "fala de mãos abertas"
+ },
+ {
+  "palavra": "estranho",
+  "t": 47.94,
+  "plano": "P29",
+  "plano_no_instante": "P29",
+  "acao": "a imagem falha; relógio vermelho"
+ },
+ {
+  "palavra": "futuro",
+  "t": 51.88,
+  "plano": "P30",
+  "plano_no_instante": "P30",
+  "acao": "o dedo segura o dominó"
+ },
+ {
+  "palavra": "inesperada",
+  "t": 53.62,
+  "plano": "P31",
+  "plano_no_instante": "P31",
+  "acao": "os dominós vermelhos caem"
+ },
+ {
+  "palavra": "homem",
+  "t": 55.66,
+  "plano": "P32",
+  "plano_no_instante": "P32",
+  "acao": "o apressado na faixa"
+ },
+ {
+  "palavra": "acidente",
+  "t": 56.9,
+  "plano": "P33",
+  "plano_no_instante": "P33",
+  "acao": "o carro passa raspando"
+ },
+ {
+  "palavra": "oportunidade",
+  "t": 57.84,
+  "plano": "P34",
+  "plano_no_instante": "P34",
+  "acao": "a porta de vidro fecha"
+ },
+ {
+  "palavra": "traição",
+  "t": 61.18,
+  "plano": "P35",
+  "plano_no_instante": "P35",
+  "acao": "a lupa com as silhuetas"
+ },
+ {
+  "palavra": "relacionamento",
+  "t": 62.88,
+  "plano": "P36",
+  "plano_no_instante": "P36",
+  "acao": "devolve o chaveiro e vai embora"
+ },
+ {
+  "palavra": "verdade",
+  "t": 65.34,
+  "plano": "P37",
+  "plano_no_instante": "P37",
+  "acao": "ele sem entender"
+ },
+ {
+  "palavra": "perceber",
+  "t": 67.46,
+  "plano": "P38",
+  "plano_no_instante": "P38",
+  "acao": "no quarto, olha o relógio"
+ },
+ {
+  "palavra": "consequências",
+  "t": 68.96,
+  "plano": "P39",
+  "plano_no_instante": "P39",
+  "acao": "os cacos com os desfechos"
+ },
+ {
+  "palavra": "dia",
+  "t": 71.44,
+  "plano": "P40",
+  "plano_no_instante": "P41",
+  "acao": "uma nova manhã"
+ },
+ {
+  "palavra": "amigo",
+  "t": 73.14,
+  "plano": "P41",
+  "plano_no_instante": "P41",
+  "acao": "alguém acena"
+ },
+ {
+  "palavra": "rafael",
+  "t": 73.96,
+  "plano": "P42",
+  "plano_no_instante": "P42",
+  "acao": "RAFAEL"
+ },
+ {
+  "palavra": "cumprimentaram",
+  "t": 75.4,
+  "plano": "P43",
+  "plano_no_instante": "P43",
+  "acao": "aperto de mão e tapinha"
+ },
+ {
+  "palavra": "braço",
+  "t": 78.76,
+  "plano": "P45",
+  "plano_no_instante": "P45",
+  "acao": "a mão no braço; anel; relógio vermelho"
+ },
+ {
+  "palavra": "visão",
+  "t": 80.12,
+  "plano": "P46",
+  "plano_no_instante": "P46",
+  "acao": "o olho arregalado"
+ },
+ {
+  "palavra": "explosão",
+  "t": 84.0,
+  "plano": "P49",
+  "plano_no_instante": "P49",
+  "acao": "a explosão"
+ },
+ {
+  "palavra": "correndo",
+  "t": 85.22,
+  "plano": "P50",
+  "plano_no_instante": "P50",
+  "acao": "gente correndo"
+ },
+ {
+  "palavra": "destruídos",
+  "t": 87.6,
+  "plano": "P51",
+  "plano_no_instante": "P51",
+  "acao": "a fachada desaba"
+ },
+ {
+  "palavra": "confusão",
+  "t": 89.82,
+  "plano": "P53",
+  "plano_no_instante": "P53",
+  "acao": "Rafael no meio da destruição"
+ },
+ {
+  "palavra": "pior",
+  "t": 92.4,
+  "plano": "P54",
+  "plano_no_instante": "P54",
+  "acao": "cinzas em câmera lenta"
+ },
+ {
+  "palavra": "lado",
+  "t": 96.44,
+  "plano": "P55",
+  "plano_no_instante": "P56",
+  "acao": "vira a cabeça"
+ },
+ {
+  "palavra": "pessoa",
+  "t": 97.16,
+  "plano": "P56",
+  "plano_no_instante": "P56",
+  "acao": "a silhueta"
+ },
+ {
+  "palavra": "objeto",
+  "t": 98.22,
+  "plano": "P57",
+  "plano_no_instante": "P57",
+  "acao": "a mão com o objeto"
+ },
+ {
+  "palavra": "gelar",
+  "t": 99.62,
+  "plano": "P58",
+  "plano_no_instante": "P58",
+  "acao": "o tempo congela"
+ },
+ {
+  "palavra": "ele",
+  "t": 100.9,
+  "plano": "P59",
+  "plano_no_instante": "P59",
+  "acao": "era ele mesmo"
+ },
+ {
+  "palavra": "soltou",
+  "t": 102.48,
+  "plano": "P60",
+  "plano_no_instante": "P60",
+  "acao": "solta o braço"
+ },
+ {
+  "palavra": "perguntou",
+  "t": 105.38,
+  "plano": "P62",
+  "plano_no_instante": "P62",
+  "acao": "Rafael pergunta"
+ },
+ {
+  "palavra": "responder",
+  "t": 108.48,
+  "plano": "P63",
+  "plano_no_instante": "P63",
+  "acao": "a boca abre sem som"
+ },
+ {
+  "palavra": "amigo",
+  "t": 110.56,
+  "plano": "P64",
+  "plano_no_instante": "P64",
+  "acao": "Rafael sorrindo"
+ },
+ {
+  "palavra": "tragédia",
+  "t": 112.4,
+  "plano": "P65",
+  "plano_no_instante": "P65",
+  "acao": "a lupa com o Rafael da visão"
+ },
+ {
+  "palavra": "próprio",
+  "t": 114.21,
+  "plano": "P66",
+  "plano_no_instante": "P66",
+  "acao": "olha as mãos"
+ },
+ {
+  "palavra": "destruição",
+  "t": 115.92,
+  "plano": "P67",
+  "plano_no_instante": "P67",
+  "acao": "o reflexo vira o Matheus da visão"
+ },
+ {
+  "palavra": "tragédia",
+  "t": 119.36,
+  "plano": "P68",
+  "plano_no_instante": "P69",
+  "acao": "o olho com a explosão"
+ },
+ {
+  "palavra": "provocaria",
+  "t": 120.88,
+  "plano": "P69",
+  "plano_no_instante": "P69",
+  "acao": "Matheus sozinho; Rafael acena"
+ },
+ {
+  "palavra": "continua",
+  "t": 122.27,
+  "plano": "P70",
+  "plano_no_instante": "P70",
+  "acao": "CONTINUA NO EPISÓDIO 3"
+ }
+]

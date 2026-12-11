@@ -75,7 +75,7 @@ CAMS = {   # nome: (receita, câmera)
     "DES_alto":     ("des", {"pos": [2.5, -16.0, 15.5], "alvo": [0.0, 31.0, 4.0], "lente_mm": 22}),
     "DES_rua":      ("des", {"pos": [0.4, 3.5, 0.95], "alvo": [0.0, 30.0, 3.2], "lente_mm": 20}),         # a rua de frente, baixa
     "DES_geral":    ("des", {"pos": [-2.8, 1.0, 5.2], "alvo": [3.0, 30.0, 5.5], "lente_mm": 20}),         # aberto: as fachadas
-    "DES_meio":     ("des", {"pos": [-2.2, 13.5, 1.45], "alvo": [1.2, 24.0, 1.35], "lente_mm": 28}),      # dentro da fumaça
+    "DES_meio":     ("des", {"pos": [1.25, 13.6, 1.5], "alvo": [1.1, 24.0, 1.35], "lente_mm": 28}),      # dentro da fumaça
     "DES_lado":     ("des", {"pos": [-1.2, 19.5, 1.55], "alvo": [4.6, 23.2, 1.45], "lente_mm": 30}),      # o ponto de vista do Matheus
 }
 _BASES = {}
