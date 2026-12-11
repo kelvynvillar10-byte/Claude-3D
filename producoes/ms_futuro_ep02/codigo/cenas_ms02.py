@@ -390,20 +390,99 @@ def P12(tl, d):   # "A confusão foi enorme!": gente correndo para longe e se ab
 
 
 # ============================================================ SEQUÊNCIA 3: o criminoso contido, o homem escapa
-def P13(tl, d):   # "O criminoso acabou…": o vigia e um passante agarram o criminoso por trás; o braço armado aponta para o chão
+# v2 (11/12/2026, pedido do diretor: "mais cinematográfico, mostrar os outros segurando no braço dele e ele se rendendo").
+# Todos de PERFIL virados para +y (o lado do Matheus; dl = -1 na BAN_perfil): um ponto local (hx, hy) em H de um ator vira
+# y_mundo = y_pos + hx * u (u = metros por H), e a altura é -hy * u. Assim a mão de quem segura vai ao braço de quem é seguro.
+CB = (CR_BAN[0], CR_BAN[1] + 0.3, CR_BAN[2])           # o criminoso nesta sequência (um pouco à esquerda: cabe com quem o segura)
+
+
+def _u(P):
+    return AE.altura(P) / P.altura_H
+
+
+def _ponto_de(PA, poseA, yA, alvo):
+    """Ponto do corpo de A no mundo (y, altura): alvo = ('mao'|'cotovelo'|'ombro'|'meio'|'biceps', lado)."""
+    M_ = PA.H.esqueleto(mao_anatomica("perfil", poseA, PA), "perfil"); tipo, l = alvo
+    if tipo == "mao":
+        hx, hy = PA.G.encaixe_mundo(mao_anatomica("perfil", poseA, PA), "perfil", l)
+    else:
+        o = M_[f"antebraco_{l}" if tipo in ("cotovelo", "meio") else f"braco_{l}"].mapXY(0, 0); hx, hy = o.x(), o.y()
+        if tipo == "biceps":          # meio do braço (entre o ombro e o cotovelo)
+            c_ = M_[f"antebraco_{l}"].mapXY(0, 0); hx, hy = (hx + c_.x()) / 2, (hy + c_.y()) / 2
+        if tipo == "meio":            # meio do antebraço (entre o cotovelo e a mão)
+            mx, my = PA.G.encaixe_mundo(mao_anatomica("perfil", poseA, PA), "perfil", l); hx, hy = (hx + mx) / 2, (hy + my) / 2
+    return yA + hx * _u(PA), -hy * _u(PA)
+
+
+def _segura(PB, poseB, yB, lado, ponto, k=1.0, mao="punho", frente=1):
+    """B (de perfil, em yB, virado para +y com frente=1 ou para -y com frente=-1) leva a mão 'lado' até o ponto (y, altura)
+    do mundo, com a IK estável."""
+    alvo = (frente * (ponto[0] - yB) / _u(PB), -ponto[1] / _u(PB))
+    if k <= 0:
+        return poseB
+    f = ik_estavel(PB, "perfil", poseB, lado, alvo); p = dict(poseB)
+    for j in (f"braco_{lado}", f"antebraco_{lado}"):
+        p[j] = poseB.get(j, 0.0) + (f[j] - poseB.get(j, 0.0)) * k
+    p[f"dedos_{lado}"] = PB.G.mao(mao if k > 0.6 else "aberta"); return p
+
+
+def _crim_agarrado(tl):
+    """Pose do criminoso no agarrão: mira o Matheus; no contato (0,22 s) o braço armado é forçado para baixo (cano para o chão),
+    o tronco dá um tranco para trás e depois curva; a mão abre e solta a pistola em 1,0 s."""
+    kb = sv((tl - 0.25) / 0.45)                                   # o braço vai descendo à força
+    alvo = (1.25 - 0.35 * kb, -(CR.altura_H * (0.74 - 0.33 * kb)))
+    p = braco_arma(CR, "perfil", tl, alvo)
+    tranco = janela(tl, 0.22, 0.5, 0.06, 0.25)
+    p["tronco"] = -9 * tranco + 12 * sv((tl - 0.5) / 0.4); p["cabeca"] = -8 * tranco + 10 * sv((tl - 0.55) / 0.4)
+    if tl > 0.95:
+        p["dedos_d"] = CR.G.mao("aberta")
+    return p
+
+
+def _suaviza_bracos(p, vizinhos):
+    """Média dos ângulos dos braços com as poses de instantes vizinhos (janela centrada de 0,2 s): a IK que persegue um
+    ponto em movimento troca de sentido muitas vezes por segundo (tremor no QA); a média tira isso sem atrasar a mão."""
+    for j in ("braco_d", "antebraco_d", "braco_e", "antebraco_e"):
+        vals = [p.get(j, 0.0)] + [q.get(j, 0.0) for q in vizinhos]
+        p[j] = sum(vals) / len(vals)
+    return p
+
+
+def P13(tl, d):   # "O criminoso acabou…": o vigia avança e agarra com as duas mãos o braço armado e o força para baixo; o passante segura o outro braço
     Pc = placa("BAN_perfil"); dl = direcao_tela(Pc, (0, 1, 0))
-    k = volta((tl - 0.15) / 0.35)
-    cb = (CR_BAN[0], CR_BAN[1] + 0.35, CR_BAN[2])     # o grupo um pouco à esquerda: o vigia cabe no quadro (a borda da placa trava o pan)
-    sc = ator(tr(CR, Pc, cb, "perfil", dl, "bravo"), tl)
-    sc["pose"] = braco_arma(CR, "perfil", tl, (1.25 - 0.5 * k, -(CR.altura_H * (0.74 - 0.3 * k))))
-    sc["pose"]["tronco"] = -8 * k
-    sc["arma"] = "d"; sc["alvo_mundo"] = None
-    sv_ = ator(tr(VG, Pc, (cb[0], cb[1] - 0.48, 0.15), "perfil", dl, "determinado"), tl)
-    sv_["pose"] = alcancar(VG, "perfil", tl, "e", (0.95, -(VG.altura_H * 0.62)), k=sv(tl / 0.25))
-    sp = ator(tr(FIG[4], Pc, (cb[0] + 0.25, cb[1] - 0.45, 0.15), "perfil", dl, "determinado"), tl + 0.4)
-    sp["pose"] = alcancar(FIG[4], "perfil", tl, "e", (0.8, -(FIG[4].altura_H * 0.7)), k=sv((tl - 0.08) / 0.25))
-    c = cam(Pc, (cb[0], cb[1] - 0.3, 1.2), tl, d, 1.45, 1.6, yf=0.47)       # o vigia dentro do quadro
-    return dict(placa="BAN_perfil", cam=c, atores=[sp, sc, sv_], hora="noite", tremida=(0.15, 0.5), foco_ator=1)
+    pc = _crim_agarrado(tl)
+    sc = ator(tr(CR, Pc, CB, "perfil", dl, "bravo"), tl); sc["pose"] = pc; sc["sem_vivo"] = True
+    sc["arma"] = "d" if tl <= 1.0 else None; sc["alvo_mundo"] = None
+    # o vigia entra pela frente, do lado da arma (vindo da porta do banco), virado para o criminoso: crava as duas mãos no
+    # pulso armado e força o braço para baixo; mais perto da câmera, as mãos dele ficam por cima do antebraço
+    def _vig(s):
+        kv = sv(s / 0.24); yv = CB[1] + 1.2 - 0.45 * kv; pcs = _crim_agarrado(s)
+        pv = pose(VG, "perfil", tl, tronco=8 * kv + 5 * janela(s, 0.22, 0.7), cabeca=6 * kv)
+        pv = _segura(VG, pv, yv, "d", _ponto_de(CR, pcs, CB[1], ("mao", "d")), k=sv((s - 0.04) / 0.2), frente=-1)
+        pv = _segura(VG, pv, yv, "e", _ponto_de(CR, pcs, CB[1], ("meio", "d")), k=sv((s - 0.1) / 0.2), frente=-1)
+        return pv, yv
+    pv, yv = _vig(tl); _suaviza_bracos(pv, [_vig(tl + dt)[0] for dt in (-0.1, -0.05, 0.05, 0.1)])   # a mão segue o pulso sem tremer
+    sv_ = ator(tr(VG, Pc, (CB[0] - 0.18, yv, 0.15), "perfil", -dl, "determinado"), tl); sv_["pose"] = pv; sv_["sem_vivo"] = True
+    # o passante chega um instante depois, por trás, e segura o outro braço e o ombro
+    def _pas(s):
+        kp = sv((s - 0.12) / 0.28); yp = CB[1] - 0.95 + 0.42 * kp; pcs = _crim_agarrado(s)
+        pp = pose(FIG[4], "perfil", tl + 0.4, tronco=6 * kp, cabeca=6 * kp)
+        pp = _segura(FIG[4], pp, yp, "d", _ponto_de(CR, pcs, CB[1], ("cotovelo", "e")), k=sv((s - 0.3) / 0.2))
+        pp = _segura(FIG[4], pp, yp, "e", _ponto_de(CR, pcs, CB[1], ("biceps", "e")), k=sv((s - 0.36) / 0.2))
+        return pp, yp
+    pp, yp = _pas(tl); _suaviza_bracos(pp, [_pas(tl + dt)[0] for dt in (-0.1, -0.05, 0.05, 0.1)])
+    sp = ator(tr(FIG[4], Pc, (CB[0] - 0.12, yp, 0.15), "perfil", dl, "determinado"), tl + 0.4); sp["pose"] = pp; sp["sem_vivo"] = True
+    z = 1.15 + 0.3 * volta((tl - 0.16) / 0.3) + 0.06 * sv(tl / d)        # crash-zoom no agarrão e um push-in curto
+    c = cam(Pc, (CB[0], CB[1] + 0.16, 1.32 - 0.12 * sv((tl - 0.3) / 0.5)), tl, d, z, z, yf=0.47)
+    est = dict(placa="BAN_perfil", cam=c, atores=[sp, sc, sv_], hora="noite", tremida=(0.2, 0.55), foco_ator=1, clarao=(0.2, 0.03), clarao_saida=0.12)
+
+    def cai(cv, X):                 # a pistola escapa da mão aberta e cai (continua no P14)
+        if tl <= 1.0:
+            return
+        (mx, my), u = X.mao(1, "d"); g = (tl - 1.0) / 0.29
+        pistola_chao(cv, mx + 0.4 * u * g, my + 6.0 * u * g * g, 0.6 * u, 25 + 160 * g)
+    obj(est, cai, frente=True)
+    return est
 
 
 def P14(tl, d):   # "…sendo contido…": rente ao chão molhado: a pistola cai, desliza para longe e espirra água
@@ -426,24 +505,41 @@ def P14(tl, d):   # "…sendo contido…": rente ao chão molhado: a pistola cai
     return est
 
 
-def _contido(tl, foco_homem=0.0, homem_fala=False, vg=(0.0, -0.45)):
+def _contido(tl, foco_homem=0.0, homem_fala=False, vg=None):
+    """O criminoso RENDIDO (v2): de joelhos, de perfil, ergue as duas mãos abertas (rendição); o vigia, na frente e virado
+    para ele, segura os dois pulsos erguidos; o passante, atrás, segura o outro braço. tl = 0 é o começo do P15."""
     Pc = placa("BAN_perfil"); dl = direcao_tela(Pc, (0, 1, 0))
-    sc = ator(tr(CR, Pc, (CR_BAN[0], CR_BAN[1] + 0.2, 0.15), "perfil", dl, None), 2.0)
-    jogar_no_chao(sc, 2.0, 1.0); sc["sem_vivo"] = True
-    sv_ = ator(tr(VG, Pc, (CR_BAN[0] + vg[0], CR_BAN[1] + vg[1], 0.15), "perfil", dl, "determinado"), tl)
-    sv_["fpose"] = lambda s: (lambda p: p)(ajoelhar(VG, s, 1.0, maos=0.0))
-    sp = ator(tr(FIG[4], Pc, (CR_BAN[0] + 0.4, CR_BAN[1] + 1.0, 0.15), "perfil", -dl, "preocupacao"), tl + 0.6)
-    sp["fpose"] = lambda s: ajoelhar(FIG[4], s, 1.0, maos=0.0)
-    sh = ator(tr(HO, Pc, (8.0, 10.6, DENTRO), "frente", 1, "preocupacao"), tl, alfa=0.72)
+    kj = 0.85 + 0.15 * sv(tl / 0.25)                   # já vem descendo do agarrão (P13/P14) e assenta nos joelhos
+    pc = ajoelhar(CR, tl, kj, maos=0.0)
+    km = sv((tl - 0.05) / 0.4)                          # as mãos sobem, abertas: ele se rende
+    # mãos ao alto por FORMA (a IK dobrava o cotovelo até a mão ir para trás da cabeça): braço sobe pela frente até a
+    # vertical (por cima do ombro, atrás do rosto), antebraço quase reto (dobra anatômica pequena); o rosto fica livre; os dois lados com ângulos diferentes
+    for l, ab, aa in (("d", -174.0, -10.0), ("e", -181.0, -6.0)):
+        pc[f"braco_{l}"] = pc.get(f"braco_{l}", 0.0) + (ab - pc.get(f"braco_{l}", 0.0)) * km
+        pc[f"antebraco_{l}"] = pc.get(f"antebraco_{l}", 0.0) + (aa - pc.get(f"antebraco_{l}", 0.0)) * km
+        pc[f"dedos_{l}"] = CR.G.mao("aberta")
+    pc["tronco"] = 4 + 1.2 * math.sin(tl * 3.1)        # tronco ereto, respirando ofegante
+    pc["cabeca"] = 1 + 3 * sv((tl - 0.3) / 0.4)        # a cabeça desce um pouco: rendido (o rosto continua à vista)
+    sc = ator(tr(CR, Pc, CB, "perfil", dl, None), tl); sc["pose"] = pc; sc["sem_vivo"] = True
+    yv = CB[1] + 0.75                                  # o vigia na frente, virado para ele: os dois pulsos erguidos
+    pv = pose(VG, "perfil", tl, tronco=6, cabeca=10)
+    pv = _segura(VG, pv, yv, "d", _ponto_de(CR, pc, CB[1], ("mao", "d")), k=sv((tl - 0.25) / 0.25), frente=-1)
+    pv = _segura(VG, pv, yv, "e", _ponto_de(CR, pc, CB[1], ("mao", "e")), k=sv((tl - 0.32) / 0.25), frente=-1)   # os dois pulsos erguidos: nada por cima do rosto
+    sv_ = ator(tr(VG, Pc, (CB[0] - 0.18, yv, 0.15), "perfil", -dl, "determinado"), tl); sv_["pose"] = pv; sv_["sem_vivo"] = True
+    yp = CB[1] - 0.6                                   # o passante atrás (mais longe da câmera) segura o outro braço
+    pp = pose(FIG[4], "perfil", tl + 0.6, tronco=6, cabeca=8)
+    pp = _segura(FIG[4], pp, yp, "d", _ponto_de(CR, pc, CB[1], ("biceps", "e")))
+    pp = _segura(FIG[4], pp, yp, "e", _ponto_de(CR, pc, CB[1], ("ombro", "e")), mao="aberta")
+    sp = ator(tr(FIG[4], Pc, (CB[0] + 0.22, yp, 0.15), "perfil", dl, "preocupacao"), tl + 0.6); sp["pose"] = pp; sp["sem_vivo"] = True
+    sh = ator(tr(HO, Pc, (8.0, 11.0, DENTRO), "frente", 1, "preocupacao"), tl, alfa=0.72)
     sh["fpose"] = lambda s: recuar(HO, "frente", s, 0.35)
     return Pc, [sc, sv_, sp, sh]
 
 
-def P15(tl, d):   # "…e o homem que Matheus…": o criminoso de bruços, seguro pelos dois; ao fundo, pelo vidro, o homem olha; o foco vai para ele
+def P15(tl, d):   # "…e o homem que Matheus…": o criminoso de joelhos se rende, mãos para o alto, seguro pelos dois; ao fundo, pelo vidro, o homem olha; o foco vai para ele
     Pc, at = _contido(tl)
-    at[1]["fora_de_quadro"] = True     # o vigia fica fora, à direita: o plano é do homem atrás do vidro (testado com ele dentro: tapava o homem)
-    k = sv((tl - 0.35) / 0.45)
-    c = cam(Pc, (6.0, 10.2, 0.95), tl, d, 1.45, 1.6, yf=0.5)
+    k = sv((tl - 0.45) / 0.4)                  # primeiro ele se rende (0–0,45 s), depois o foco vai para o homem
+    c = cam(Pc, lambda s: (5.6, 9.98 + 0.7 * sv((s - 0.35) / 0.6), 1.05 + 0.15 * sv((s - 0.35) / 0.6)), tl, d, 1.32, 1.45, yf=0.5)   # pan do rendido para o homem atrás do vidro
     est = dict(placa="BAN_perfil", cam=c, atores=at, hora="noite", foco_ator=3 if k > 0.5 else 1)
     at[0]["desfoque"] = 7 * k; at[1]["desfoque"] = 7 * k; at[2]["desfoque"] = 7 * k
     return est
@@ -453,7 +549,7 @@ def P16(tl, d):   # "…tinha visto na visão…": lupa com o homem caído da vi
     Pc, at = _contido(tl + 1.1)
     for s in at[:3]:
         s["desfoque"] = 7
-    c = cam(Pc, (7.2, 10.5, 1.3), tl, d, 1.9, 2.1, yf=0.45)
+    c = cam(Pc, (7.2, 10.9, 1.3), tl, d, 1.9, 2.1, yf=0.45)
     est = dict(placa="BAN_perfil", cam=c, atores=at, hora="noite", foco_ator=3)
     est["lupa"] = (sv(tl / 0.3) * (1 - sv((tl - d + 0.35) / 0.3)), "P06", 1.0, "cabeca3")
     return est
