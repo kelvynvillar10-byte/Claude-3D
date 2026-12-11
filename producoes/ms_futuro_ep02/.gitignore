@@ -3,3 +3,4 @@ logs/
 saida/*.wav
 # vídeo inteiro acima do limite do GitHub: versionado em partes em export/partes/ (corte sem recodificar)
 export/MC_ms_futuro_ep02_v1.mp4
+export/MC_ms_futuro_ep02_v2.mp4
