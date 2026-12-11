@@ -117,7 +117,7 @@ REF = {"bloom": 0.7, "bloom_limiar": 0.7, "saturacao_fator": 0.86, "exposicao_ex
 HORAS = {   # exposição e pesos por hora (manhã dourada, fim de tarde, crepúsculo, noite molhada, meio-dia da avenida, sala)
     "manha": dict(exp=-0.2, sol=1.35, ceu=0.75), "tarde": dict(exp=-0.25, sol=1.5, ceu=0.6), "crep": dict(exp=0.2),
     "noite": dict(exp=-0.2, artificial=1.15), "dia": dict(exp=-0.45, sol=1.1, ceu=0.8), "sala": dict(exp=0.1),
-    "quarto": dict(exp=0.25, artificial=1.3), "des": dict(exp=-0.15, artificial=1.6)}
+    "quarto": dict(exp=0.25, artificial=1.3), "des": dict(exp=-1.0, sol=0.55, ceu=0.35, artificial=1.6)}   # céu fechado de fumaça: o fogo é a luz
 LUZ_DIR = {"manha": (0.7, -0.45), "tarde": (-0.75, -0.35), "crep": (0.75, -0.3), "noite": (0.3, -0.85), "dia": (0.2, -0.9), "sala": (-0.3, -0.9),
            "quarto": (-0.6, -0.5), "des": (0.6, -0.4)}
 RIM = {"manha": (1.0, 0.86, 0.6), "tarde": (1.0, 0.8, 0.52), "crep": (1.0, 0.72, 0.5), "noite": (0.65, 0.78, 1.0), "dia": (1.0, 0.95, 0.85), "sala": (1.0, 0.86, 0.62),
@@ -137,6 +137,8 @@ def luz(est, Pc, t):
     b = grade["bloom"]; grade = V22.grade(grade)
     if h in ("tarde", "crep", "manha", "des"):
         grade["sombra_tinta"] = 0.1; grade["luz_quente"] = grade.get("luz_quente", 0.0) + 0.7
+    if h == "des":                 # cidade destruída (visão): sem névoa clara; contraste e fogo (o branco estourado lia como dia lavado)
+        grade["bloom"] = 0.35; grade["bloom_limiar"] = 0.88; grade["sombra_tinta"] = 0.04; grade["luz_quente"] = grade.get("luz_quente", 0.0) - 0.4
     if h in ("noite", "quarto"):   # vitrine clara + bloom forte virava névoa amarela (teste de 09/12/2026): bloom só nas luzes fortes
         grade["bloom"] = 0.3; grade["bloom_limiar"] = 0.92; grade["sombra_tinta"] = 0.04   # 0,16–0,28 lavava a noite de lilás
     grade["grao"] = 0.0                                          # imagem limpa (HD)
@@ -568,7 +570,10 @@ def render_cena(est, n, t, tl):
         z = cv2.resize(Pc.ultima_prof_frontal, (img.shape[1], img.shape[0]), interpolation=cv2.INTER_NEAREST)
         al = cv2.resize(Pc.ultimo_alfa_personagem, (img.shape[1], img.shape[0])) if Pc.ultimo_alfa_personagem is not None else None
     if est.get("camada_prof") or est.get("pos_img"):
-        img = camadas_prof(img, est, Pc, camr, z)
+        zc = z
+        if al is not None:            # o personagem conta como PERTO: fogo das janelas e camadas de fundo nunca pegam na pele/roupa
+            zc = np.where((al if al.shape[:2] == z.shape[:2] else cv2.resize(al, (z.shape[1], z.shape[0]))) > 0.05, np.minimum(z, 0.5), z)
+        img = camadas_prof(img, est, Pc, camr, zc)
     nit = [r for r in atores if not r[0].get("desfoque")]
     fm = est.get("foco_m") or (min(r[1][2] for r in nit) if nit else (est.get("prof_objs") or None))
     if fm is None:

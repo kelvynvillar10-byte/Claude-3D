@@ -227,10 +227,10 @@ def fachada_desaba(img, ret, t, poeira=True):
     pedaco = img[y0:y1, x0:x1].copy()
     s, cv = _surf(img)
     # atrás da fachada: fumaça escura de bordas irregulares (nada de retângulo chapado) com o brilho do fogo
-    kk_ = _cl(t / 0.25)
-    for i in range(14):
-        cx_ = x0 + w * (0.1 + 0.8 * _hash(i, 31)); cy_ = y0 + h * (0.15 + 0.8 * _hash(i, 32)); r_ = w * (0.22 + 0.2 * _hash(i, 33))
-        p = pt(0xFF2A2320, 0.55 * kk_); p.setMaskFilter(_blur(r_ * 0.5)); cv.drawCircle(cx_, cy_, r_, p)
+    kk_ = _cl(t / 0.12)
+    for i in range(18):
+        cx_ = x0 + w * (0.05 + 0.9 * _hash(i, 31)); cy_ = y0 + h * (0.0 + 0.95 * _hash(i, 32)); r_ = w * (0.25 + 0.2 * _hash(i, 33))
+        p = pt(0xFF2A2320, 0.72 * kk_); p.setMaskFilter(_blur(r_ * 0.5)); cv.drawCircle(cx_, cy_, r_, p)
     g = pt(0xFFFF7A2A, 0.5 * kk_); g.setMaskFilter(_blur(w * 0.2)); cv.drawOval(skia.Rect.MakeLTRB(x0 + w * 0.2, y0 + h * 0.45, x1 - w * 0.2, y1), g)
     dy = 0.5 * 2.6 * (h * 1.6) * t * t                     # aceleração em px (≈ g na escala da fachada)
     ang = 9 * t * t

@@ -993,7 +993,7 @@ def P50(tl, d):   # "…pessoas correndo pelas ruas…": na rua, de frente, gent
     return est
 
 
-DES_FACHADA = (650, 470, 960, 980)      # ajustada na prévia da placa DES_geral
+DES_FACHADA = (600, 530, 910, 960)      # só a parede do prédio da frente (abaixo do telhado), medida no quadro em resolução cheia da DES_geral
 
 
 def P51(tl, d):   # "…e vários prédios destruídos.": plano aberto; uma fachada desaba; fogo nas janelas; pessoas pequenas
@@ -1061,7 +1061,7 @@ def P55(tl, d):   # "Na visão, Matheus olhou para o lado…": Matheus dentro da
     st = ator(trj, tl)
     if st["rosto"]:
         st["rosto"] = dict(st["rosto"], olhar=(0.6 * sv((tl - 0.3) / 0.4), 0.0))
-    c = cam(Pc, (MT_DES[0], MT_DES[1], 1.4), tl, d, 1.75, 2.05, yf=0.43)
+    c = cam(Pc, (MT_DES[0], MT_DES[1], 1.5), tl, d, 1.6, 1.85, yf=0.5)        # cabeça inteira dentro da moldura oval
     est = dict(placa="DES_lado", cam=c, atores=[st], hora="des", visao="medo")
     _des_fx(est, tl)
     return est
@@ -1100,7 +1100,7 @@ def P58(tl, d):   # "…que fez seu coração gelar.": close (susto); o tempo co
     Pc = placa("DES_lado")
     st = ator(tr(MT, Pc, MT_DES, "tres_quartos", direcao_tela(Pc, (1, 0.4, 0)), "medo"), tl)
     st["fpose"] = lambda s: recuar(MT, "tres_quartos", s, 0.35 * volta(s / 0.3))
-    c = cam(Pc, (MT_DES[0], MT_DES[1], 1.45), tl, d, 2.6, 2.95, yf=0.42)
+    c = cam(Pc, (MT_DES[0], MT_DES[1], 1.62), tl, d, 2.1, 2.4, yf=0.5)        # close do rosto inteiro (o topo da cabeça cortava na moldura)
     est = dict(placa="DES_lado", cam=c, atores=[st], hora="des", visao="medo", susto=True)
     _des_fx(est, tl, parado=0.35)
     est["frio"] = sv((tl - 0.35) / 0.4)
