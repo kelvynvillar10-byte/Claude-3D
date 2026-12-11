@@ -108,7 +108,7 @@ def specs(previa=False):
         S[nome] = dict(receita=r)
     import placas_ep04 as P4
     S["ESC_dentro"] = dict(receita=copy.deepcopy(P4.receitas()["GAB_a"]))
-    for k in ("CARRO_090", "CARRO_270", "CARRO_068", "CARRO_112", "CARRO_248", "CARRO_292"):
+    for k in [f"CARRO_{a:03d}" for a in P1.ANGULOS]:          # os 16 ângulos do sprite do carro (já renderizados no EP1)
         S[k] = s1[k]
     if previa:
         for sp in S.values():
