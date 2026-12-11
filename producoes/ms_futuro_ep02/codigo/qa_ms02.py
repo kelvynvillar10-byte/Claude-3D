@@ -211,8 +211,28 @@ def rafael_igual():
        + (f"; cópia diferente em {sorted(outros)}" if outros else ""))
 
 
+def ator_no_quadro():
+    """Personagem com nome (não figurante) dentro do quadro: a cabeça projetada fica entre 4 % e 96 % da largura em pelo menos
+    80 % dos quadros do plano (entrar ou sair de quadro é permitido; ficar fora o plano inteiro, não). Achado no EP2: no P21 o
+    Matheus andava para fora da placa e o pan trava na borda; o plano ficou vazio."""
+    import motor_ms02 as M
+    figs = {id(x) for x in CE.FIG}; cont = {}
+    for k in range(0, N, 3):
+        st = est(k)
+        if st.get("insert") or "placa" not in st:
+            continue
+        Pc = M.placa(st["placa"])
+        for i, a in enumerate(st.get("atores", [])):
+            if id(a["P"]) in figs or a.get("alfa", 1) < 0.5 or a.get("desfoque") or a.get("silhueta") or a.get("fora_de_quadro"):
+                continue
+            x, _, _ = M.cabeca_tela(Pc, st["cam"], a)
+            c = cont.setdefault((st["id"], a["P"].nome), [0, 0]); c[1] += 1; c[0] += not (0.04 * M.OW < x < 0.96 * M.OW)
+    ruins = [f"{p} {n} ({f}/{t})" for (p, n), (f, t) in sorted(cont.items()) if f > 0.2 * t]
+    ok("ator_no_quadro", not ruins, f"{len(cont)} personagens × plano: cabeça dentro do quadro em ≥ 80 % dos quadros" if not ruins else "fora do quadro: " + "; ".join(ruins))
+
+
 def pre():
-    estado_e_cotovelos(); atuacao(); mao_no_apoio(); criminoso(); arma_aponta_alvo(); rafael_igual()
+    estado_e_cotovelos(); atuacao(); mao_no_apoio(); criminoso(); arma_aponta_alvo(); rafael_igual(); ator_no_quadro()
     print(f"\npré-QA: {sum(r['ok'] for r in R)}/{len(R)}")
 
 
@@ -278,7 +298,7 @@ def main(video):
        "todo o elenco com estampa exatamente \"Modo Curioso\" (Matheus, Rafael, o criminoso e os figurantes)")
     ok("gancho", CE.PLANOS[0][2] <= 2.0 and CE.LEG.b[0]["ini"] < 0.3, f"a fala começa em {CE.LEG.b[0]['ini']:.2f} s; 1º corte em {CE.PLANOS[0][2]:.2f} s")
     ok("final", CE.PLANOS[-1][0] == "P70", "o relógio entre ciano e vermelho + cartela CONTINUA NO EPISÓDIO 3 / MODO CURIOSO; o motivo da explosão NÃO é revelado (mistério para o EP3)")
-    atuacao(); mao_no_apoio(); criminoso(); arma_aponta_alvo(); rafael_igual()
+    atuacao(); mao_no_apoio(); criminoso(); arma_aponta_alvo(); rafael_igual(); ator_no_quadro()
     mp = subprocess.run([sys.executable, str(RAIZ / "tools/analise/movimento_personagem.py"), "--pele", "--ref", str(video), f"0-{dur - 0.1:.1f}"],
                         capture_output=True, text=True).stdout
     mm = re.search(r"parado (\d+) % \| maior parada ([\d.]+) s", mp.splitlines()[-1] if mp.strip() else "")

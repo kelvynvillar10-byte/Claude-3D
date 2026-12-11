@@ -354,7 +354,7 @@ def P11(tl, d, i=0):   # rajada de 3 rostos virando (0,5 s cada): o vigia, uma s
     trj.faz(tipo="virar", t0=0.06, vistas=["perfil", "tres_quartos"], passo=0.08, direcao=-1)
     trj.rosto(0.12, "preocupacao", (-0.4, 0.0))
     st = ator(trj, tl + 0.0 * i)
-    c = cam(Pc, (x, y, AE.altura(P) * 0.9), tl, 0.5, 3.2, 3.35, yf=0.42)
+    c = cam(Pc, (x, y, AE.altura(P) * 0.9), tl, 0.5, 3.05, 3.5, yf=0.42)       # punch-in curto em cada rosto
     return dict(placa="BAN_porta", cam=c, atores=[st], hora="noite")
 
 
@@ -393,15 +393,16 @@ def P12(tl, d):   # "A confusão foi enorme!": gente correndo para longe e se ab
 def P13(tl, d):   # "O criminoso acabou…": o vigia e um passante agarram o criminoso por trás; o braço armado aponta para o chão
     Pc = placa("BAN_perfil"); dl = direcao_tela(Pc, (0, 1, 0))
     k = volta((tl - 0.15) / 0.35)
-    sc = ator(tr(CR, Pc, CR_BAN, "perfil", dl, "bravo"), tl)
+    cb = (CR_BAN[0], CR_BAN[1] + 0.35, CR_BAN[2])     # o grupo um pouco à esquerda: o vigia cabe no quadro (a borda da placa trava o pan)
+    sc = ator(tr(CR, Pc, cb, "perfil", dl, "bravo"), tl)
     sc["pose"] = braco_arma(CR, "perfil", tl, (1.25 - 0.5 * k, -(CR.altura_H * (0.74 - 0.3 * k))))
     sc["pose"]["tronco"] = -8 * k
     sc["arma"] = "d"; sc["alvo_mundo"] = None
-    sv_ = ator(tr(VG, Pc, (CR_BAN[0], CR_BAN[1] - 0.55, 0.15), "perfil", dl, "determinado"), tl)
+    sv_ = ator(tr(VG, Pc, (cb[0], cb[1] - 0.48, 0.15), "perfil", dl, "determinado"), tl)
     sv_["pose"] = alcancar(VG, "perfil", tl, "e", (0.95, -(VG.altura_H * 0.62)), k=sv(tl / 0.25))
-    sp = ator(tr(FIG[4], Pc, (CR_BAN[0] + 0.25, CR_BAN[1] - 0.45, 0.15), "perfil", dl, "determinado"), tl + 0.4)
+    sp = ator(tr(FIG[4], Pc, (cb[0] + 0.25, cb[1] - 0.45, 0.15), "perfil", dl, "determinado"), tl + 0.4)
     sp["pose"] = alcancar(FIG[4], "perfil", tl, "e", (0.8, -(FIG[4].altura_H * 0.7)), k=sv((tl - 0.08) / 0.25))
-    c = cam(Pc, (CR_BAN[0], CR_BAN[1] - 0.2, 1.2), tl, d, 1.8, 2.0, yf=0.47)
+    c = cam(Pc, (cb[0], cb[1] - 0.3, 1.2), tl, d, 1.45, 1.6, yf=0.47)       # o vigia dentro do quadro
     return dict(placa="BAN_perfil", cam=c, atores=[sp, sc, sv_], hora="noite", tremida=(0.15, 0.5), foco_ator=1)
 
 
@@ -425,11 +426,11 @@ def P14(tl, d):   # "…sendo contido…": rente ao chão molhado: a pistola cai
     return est
 
 
-def _contido(tl, foco_homem=0.0, homem_fala=False):
+def _contido(tl, foco_homem=0.0, homem_fala=False, vg=(0.0, -0.45)):
     Pc = placa("BAN_perfil"); dl = direcao_tela(Pc, (0, 1, 0))
     sc = ator(tr(CR, Pc, (CR_BAN[0], CR_BAN[1] + 0.2, 0.15), "perfil", dl, None), 2.0)
     jogar_no_chao(sc, 2.0, 1.0); sc["sem_vivo"] = True
-    sv_ = ator(tr(VG, Pc, (CR_BAN[0], CR_BAN[1] - 0.45, 0.15), "perfil", dl, "determinado"), tl)
+    sv_ = ator(tr(VG, Pc, (CR_BAN[0] + vg[0], CR_BAN[1] + vg[1], 0.15), "perfil", dl, "determinado"), tl)
     sv_["fpose"] = lambda s: (lambda p: p)(ajoelhar(VG, s, 1.0, maos=0.0))
     sp = ator(tr(FIG[4], Pc, (CR_BAN[0] + 0.4, CR_BAN[1] + 1.0, 0.15), "perfil", -dl, "preocupacao"), tl + 0.6)
     sp["fpose"] = lambda s: ajoelhar(FIG[4], s, 1.0, maos=0.0)
@@ -440,6 +441,7 @@ def _contido(tl, foco_homem=0.0, homem_fala=False):
 
 def P15(tl, d):   # "…e o homem que Matheus…": o criminoso de bruços, seguro pelos dois; ao fundo, pelo vidro, o homem olha; o foco vai para ele
     Pc, at = _contido(tl)
+    at[1]["fora_de_quadro"] = True     # o vigia fica fora, à direita: o plano é do homem atrás do vidro (testado com ele dentro: tapava o homem)
     k = sv((tl - 0.35) / 0.45)
     c = cam(Pc, (6.0, 10.2, 0.95), tl, d, 1.45, 1.6, yf=0.5)
     est = dict(placa="BAN_perfil", cam=c, atores=at, hora="noite", foco_ator=3 if k > 0.5 else 1)
@@ -546,7 +548,7 @@ def P20(tl, d):   # "Ele ficou impressionado com o próprio poder.": close, sorr
 
 def P21(tl, d):   # "Afinal, se conseguia impedir uma tragédia…": anda de perfil pela calçada molhada; vitrines refletindo
     Pc = placa("BAN_perfil")
-    trj = andando(MT, Pc, (5.4, 12.6, 0.15), (0, 1, 0), tl, rosto="pensativo")
+    trj = andando(MT, Pc, (5.4, 11.9, 0.15), (0, -1, 0), tl, rosto="pensativo")   # passa pelo centro da placa (o pan não chega à borda)
     st = ator(trj, tl)
     c = cam(Pc, lambda s: V(trj.estado(s)["pos"], float) + [0.0, 0.25, 1.0], tl, d, 1.5, 1.62, yf=0.5)
     return dict(placa="BAN_perfil", cam=c, atores=[st], hora="noite")
@@ -869,12 +871,12 @@ def P40(tl, d):   # "Até que, certo dia…": uma nova manhã no centro, plano g
 
 def P41(tl, d):   # "…encontrou seu melhor amigo…": anda de perfil; à frente alguém acena e ele sorri
     Pc = placa("CEN_calcada")
-    trj = andando(MT, Pc, (CAL_X, 6.6, 0.15), (0, 1, 0), tl, rosto="neutro")
+    trj = andando(MT, Pc, (CAL_X, 8.1, 0.15), (0, 1, 0), tl, rosto="neutro", mult=0.8)    # começa dentro do quadro (o pan não passa de y ≈ 8)
     trj.rosto(1.2, "sorriso", (0.3, 0.0))
     st = ator(trj, tl)
-    sr = ator(tr(RF, Pc, (CAL_X - 0.15, 10.2, 0.15), "tres_quartos", -1, "sorriso"), tl, desfoque=5 * (1 - sv((tl - 1.0) / 0.6)))
+    sr = ator(tr(RF, Pc, (CAL_X - 0.15, 9.7, 0.15), "tres_quartos", -1, "sorriso"), tl, desfoque=5 * (1 - sv((tl - 1.0) / 0.6)))
     sr["fpose"] = lambda s: aceno(RF, "tres_quartos", s, s, sv((s - 0.9) / 0.3))
-    c = cam(Pc, lambda s: V(trj.estado(s)["pos"], float) + [0.3, 0.45, 1.0], tl, d, 1.3, 1.4, yf=0.5)
+    c = cam(Pc, lambda s: V(trj.estado(s)["pos"], float) + [0.3, 1.0, 1.0], tl, d, 1.15, 1.25, yf=0.5)
     return dict(placa="CEN_calcada", cam=c, atores=[st, sr], hora="manha", foco_ator=0)
 
 
@@ -937,9 +939,9 @@ def P47(tl, d):   # "…mais assustadora de sua vida.": mergulho na pupila (sai 
 EXP = (0.0, 30.0, 0.15)
 
 
-def _explosao_est(tl, placa_, z0, z1, t_det):
+def _explosao_est(tl, placa_, z0, z1, t_det, dc=1.0):
     Pc = placa(placa_)
-    c = cam(Pc, (0.0, 31.0, 6.0), tl, 1.0, z0, z1, yf=0.48)
+    c = cam(Pc, (0.0, 31.0, 6.0), tl, dc, z0, z1, yf=0.48)
     est = dict(placa=placa_, cam=c, atores=[], hora="crep", visao="medo", prof_objs=40.0)
     te = tl - t_det
     if te >= 0:
@@ -954,7 +956,7 @@ def _explosao_est(tl, placa_, z0, z1, t_det):
 
 
 def P48(tl, d):   # "Ele viu uma enorme…": o centro de cima dos telhados, ainda inteiro, em silêncio
-    est = _explosao_est(tl, "INT_alto", 1.12, 1.16, 99.0)
+    est = _explosao_est(tl, "INT_alto", 1.1, 1.26, 99.0, dc=d)       # push-in lento sobre os telhados
     return est
 
 
@@ -1112,8 +1114,8 @@ def P59(tl, d):   # "Era ele mesmo!": a silhueta vira o rosto; a luz do fogo rev
     Pc, st = _silhueta(tl, revela=1.0)
     st["rosto"] = dict(st["rosto"] or {}); st["rosto"].update(MT.A.rosto_com_piscada("determinado", tl) or {})
     ss = dict(st, silhueta=True, alfa=1 - k); st["alfa"] = max(0.02, k)
-    z = 1.6 + 1.3 * volta(tl / 0.3)
-    c = cam(Pc, (SIL[0], SIL[1], 1.42), tl, d, z, z, yf=0.42)
+    z = 1.6 + 1.3 * volta(tl / 0.3) + 0.35 * sv(tl / d)            # o crash e, depois, um push-in lento (a câmera nunca para)
+    c = cam(Pc, (SIL[0], SIL[1], 1.42 + 0.05 * sv(tl / d)), tl, d, z, z, yf=0.42)
     est = dict(placa="DES_lado", cam=c, atores=[st, ss], hora="des", visao="medo", foco_ator=0, exp_extra=-0.15)
 
     ss["alfa"] = 1 - 0.55 * k            # metade na sombra: a silhueta escura fica por cima, mais fraca
@@ -1134,7 +1136,7 @@ def P60(tl, d):   # "Matheus soltou…": clarão de saída; ele puxa a mão (ant
     sm["pos"] = V(sm["pos"]) + [0, -0.22 * sv((tl - 0.2) / 0.35), 0]
     sm["pose"]["tronco"] = -7 * sv((tl - 0.15) / 0.3)
     sr["fpose"] = lambda s: alcancar(RF, "perfil", s, "d", (0.9, -(RF.altura_H * 0.55)), k=0.8)
-    c = cam(Pc, (CAL_X, 8.1, 1.15), tl, d, 1.9, 2.05, yf=0.48)
+    c = cam(Pc, (CAL_X, 8.0, 1.15), tl, d, 1.65, 1.78, yf=0.48)
     return dict(placa="CEN_calcada", cam=c, atores=[sm, sr], hora="manha", susto=True, clarao=(0.0, 0.08), clarao_saida=0.3)
 
 
@@ -1142,7 +1144,7 @@ def P61(tl, d):   # "…o braço do amigo imediatamente.": os dois de perfil; Ra
     Pc, sm, sr = _dupla(tl + 1.2, "medo", "curioso", ym=7.6)
     sm["fpose"] = lambda s: pose(MT, "perfil", s, tronco=5 + 2.5 * math.sin(s * 7), cabeca=3, braco_d=-6, braco_e=-12, antebraco_e=-40)
     sr["fpose"] = lambda s: alcancar(RF, "perfil", s, "d", (0.85, -(RF.altura_H * 0.6)), k=0.75 - 0.3 * sv((s - 2.2) / 0.5))
-    c = cam(Pc, (CAL_X, 8.0, 1.15), tl, d, 1.6, 1.62, yf=0.48)
+    c = cam(Pc, (CAL_X, 8.0, 1.15), tl, d, 1.55, 1.78, yf=0.48)       # aproxima devagar na respiração ofegante
     return dict(placa="CEN_calcada", cam=c, atores=[sm, sr], hora="manha", tremida=(0.0, 0.25), tremida_forca=0.4, susto=True)
 
 
@@ -1223,15 +1225,15 @@ def P68(tl, d):   # "Será que Matheus estava tentando impedir uma tragédia…"
 
 def P69(tl, d):   # "…que ele mesmo provocaria?": pull-out lento: Matheus pequeno; Rafael indo embora e acenando; a sombra comprida
     Pc = placa("CEN_calcada")
-    st = ator(tr(MT, Pc, (CAL_X, 7.6, 0.15), "perfil", 1, "preocupacao"), tl)
+    st = ator(tr(MT, Pc, (CAL_X, 8.3, 0.15), "perfil", 1, "preocupacao"), tl)       # dentro do quadro (antes em 7,6: cortado na borda)
     st["fpose"] = lambda s: pose(MT, "perfil", s, cabeca=-5, braco_d=-4, braco_e=-4)
     if tl < 1.4:
-        trj = andando(RF, Pc, (CAL_X - 0.1, 8.6, 0.15), (0, 1, 0), tl, "sorriso"); sr = ator(trj, tl)
+        trj = andando(RF, Pc, (CAL_X - 0.1, 8.9, 0.15), (0, 1, 0), tl, "sorriso", mult=0.6); sr = ator(trj, tl)
     else:
-        y_ = andando(RF, Pc, (CAL_X - 0.1, 8.6, 0.15), (0, 1, 0), 1.4, "sorriso").estado(1.4)["pos"][1]
+        y_ = andando(RF, Pc, (CAL_X - 0.1, 8.9, 0.15), (0, 1, 0), 1.4, "sorriso", mult=0.6).estado(1.4)["pos"][1]
         sr = ator(tr(RF, Pc, (CAL_X - 0.1, y_, 0.15), "tres_quartos", -1, "sorriso"), tl)
         sr["fpose"] = lambda s: aceno(RF, "tres_quartos", s, s, sv((s - 1.5) / 0.3))
-    c = cam(Pc, (CAL_X, 8.6, 1.3), tl, d, 1.7, 1.02, yf=0.47, curva=suave)
+    c = cam(Pc, lambda s: (CAL_X, 8.75 + 0.4 * sv(s / d), 1.3), tl, d, 1.7, 1.02, yf=0.47, curva=suave)
     return dict(placa="CEN_calcada", cam=c, atores=[st, sr], hora="manha", foco_ator=0)
 
 
@@ -1327,14 +1329,14 @@ MAPA = [("criminoso", "P02", "o criminoso com a pistola apontada"), ("fazer", "P
         ("estranho", "P29", "a imagem falha; relógio vermelho"), ("futuro", "P30", "o dedo segura o dominó", 3), ("inesperada", "P31", "os dominós vermelhos caem"),
         ("homem", "P32", "o apressado na faixa", 3), ("acidente", "P33", "o carro passa raspando"), ("oportunidade", "P34", "a porta de vidro fecha"),
         ("traição", "P35", "a lupa com as silhuetas"), ("relacionamento", "P36", "devolve o chaveiro e vai embora"), ("verdade", "P37", "ele sem entender"),
-        ("perceber", "P38", "no quarto, olha o relógio"), ("consequências", "P39", "os cacos com os desfechos"), ("dia", "P40", "uma nova manhã"),
+        ("perceber", "P38", "no quarto, olha o relógio"), ("consequências", "P39", "os cacos com os desfechos"), ("certo", "P40", "uma nova manhã"),
         ("amigo", "P41", "alguém acena"), ("rafael", "P42", "RAFAEL"), ("cumprimentaram", "P43", "aperto de mão e tapinha"),
         ("braço", "P45", "a mão no braço; anel; relógio vermelho"), ("visão", "P46", "o olho arregalado", 4), ("explosão", "P49", "a explosão"),
         ("correndo", "P50", "gente correndo"), ("destruídos", "P51", "a fachada desaba"), ("confusão", "P53", "Rafael no meio da destruição", 3),
-        ("pior", "P54", "cinzas em câmera lenta"), ("lado", "P55", "vira a cabeça"), ("pessoa", "P56", "a silhueta"), ("objeto", "P57", "a mão com o objeto"),
+        ("pior", "P54", "cinzas em câmera lenta"), ("olhou", "P55", "vira a cabeça"), ("pessoa", "P56", "a silhueta"), ("objeto", "P57", "a mão com o objeto"),
         ("gelar", "P58", "o tempo congela"), ("ele", "P59", "era ele mesmo", 12), ("soltou", "P60", "solta o braço"), ("perguntou", "P62", "Rafael pergunta"),
         ("responder", "P63", "a boca abre sem som"), ("amigo", "P64", "Rafael sorrindo", 4), ("tragédia", "P65", "a lupa com o Rafael da visão", 3),
-        ("próprio", "P66", "olha as mãos"), ("destruição", "P67", "o reflexo vira o Matheus da visão"), ("tragédia", "P68", "o olho com a explosão", 4),
+        ("próprio", "P66", "olha as mãos"), ("destruição", "P67", "o reflexo vira o Matheus da visão"), ("impedir", "P68", "o olho com a explosão", 2),
         ("provocaria", "P69", "Matheus sozinho; Rafael acena"), ("continua", "P70", "CONTINUA NO EPISÓDIO 3")]
 
 
