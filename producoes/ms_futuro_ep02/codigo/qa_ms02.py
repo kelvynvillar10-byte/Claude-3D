@@ -14,7 +14,8 @@ import numpy as np
 
 P = Path(__file__).resolve().parents[1]; RAIZ = P.parents[1]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-if "--pre" in sys.argv and os.environ.get("PLACA_LEVE", "1") == "1":
+if ("--pre" in sys.argv or os.environ.get("QA_PLACA_LEVE") == "1") and os.environ.get("PLACA_LEVE", "1") == "1":
+    # QA_PLACA_LEVE=1 no QA do vídeo: as verificações só usam a geometria da câmera (o QA completo com as placas cheias passou de 14 GB)
     # pré-QA: só a geometria da câmera de cada placa (manifest), sem as camadas EXR (as placas do EP1 têm ~1,5 GB cada)
     import json as _json, motor_ms02 as _M
 

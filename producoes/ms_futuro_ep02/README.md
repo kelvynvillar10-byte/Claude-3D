@@ -1,8 +1,34 @@
 # Minissérie "E se Matheus pudesse ver o futuro de qualquer pessoa?", EPISÓDIO 2
 
-**Status:** v1 produzida em 11/12/2026, a partir do planejamento aprovado pelo diretor ("Aprovado, quando quiser pode alterar os cabelos também para não ficar muito parecido, colocar barba e óculos em alguns… pode continuar"), com o roteiro e a narração dele (ElevenLabs). **Aguardando avaliação.**
+**Status:** v2 (contenção cinematográfica, pedido do diretor) entregue em 11/12/2026, **aguardando avaliação**. v1 produzida em 11/12/2026, a partir do planejamento aprovado pelo diretor ("Aprovado, quando quiser pode alterar os cabelos também para não ficar muito parecido, colocar barba e óculos em alguns… pode continuar"), com o roteiro e a narração dele (ElevenLabs). **Aguardando avaliação.**
 
-## Vídeo
+## v2 (11/12/2026): contenção do criminoso cinematográfica
+Pedido do diretor sobre a v1: "A parte em que o bandido é contido poderia ser mais cinematográfico e mostrar os outros segurando no braço dele e ele se rendendo".
+- Vídeo: `export/MC_ms_futuro_ep02_v2.mp4` (126,2 s, 3.786 quadros; ~239 MB, fora do git, versionado em 8 partes de 16 s em `export/partes/*_v2_parte*.mp4`). **Aguardando avaliação.**
+- **P13 "O criminoso acabou…" (o agarrão):**
+  - o vigia entra pela frente, do lado da arma, crava as duas mãos no pulso armado e força o braço para baixo, com o cano para o chão;
+  - um instante depois, o passante chega por trás e agarra o cotovelo e o braço do outro lado;
+  - o criminoso dá um tranco para trás e curva o corpo; a mão abre e a pistola cai (continua no P14, rente ao chão);
+  - crash-zoom e tremida no contato, clarão curto.
+- **P15 "…e o homem que Matheus…" (a rendição):**
+  - de perfil e de joelhos, ele ergue as duas mãos abertas;
+  - o vigia, de frente para ele, segura os dois pulsos no alto; o passante, atrás, segura o braço e o ombro;
+  - depois a câmera vai para o homem atrás do vidro e o foco passa para ele.
+- P16, P17 e P19 mostram ao fundo a mesma rendição (continuidade).
+- Ninguém fica fora do quadro: o vigia, que na v1 ficava fora no P15, agora segura o criminoso dentro do quadro sem tapar o homem.
+- Como foi feito (`codigo/cenas_ms02.py`):
+  - `_ponto_de` dá o ponto do corpo do criminoso (pulso, antebraço, cotovelo, braço, ombro) no mundo;
+  - `_segura` leva a mão de quem segura até esse ponto com a `ik_estavel`;
+  - `_suaviza_bracos` tira o tremor da mão que persegue um pulso em movimento (média numa janela de 0,2 s, sem atraso);
+  - as mãos ao alto são desenhadas por FORMA: a IK dobrava o cotovelo até a mão ir para trás da cabeça.
+- Testes descartados (folhas de teste):
+  - o vigia mais perto da câmera e atrás do criminoso o tapava inteiro;
+  - mãos na nuca sumiam na roupa preta e a cabeça baixa parecia "sem cabeça";
+  - quem segura perto do rosto o cobria; agora segura os pulsos, acima da cabeça.
+- Só os trechos P13–P17 e P19 (280 quadros) foram renderizados de novo e encaixados (`codigo/remendo_ms02.py`); o áudio é o mesmo da v1 (não acrescentei som de agarrão).
+- Limitação: com as mãos ao alto, o braço erguido cobre o rosto (balaclava) dele no meio do P15; a silhueta de rendição fica clara.
+
+## Vídeo (v1)
 - `export/MC_ms_futuro_ep02_v1.mp4`: 126,2 s, 1080×1920, 30 qps, 3.786 quadros, h264 + aac.
 - Ele tem ~250 MB e fica fora do git: está versionado em 8 partes de 16 s em `export/partes/` (corte sem recodificar; cada parte abaixo de 100 MB).
 - Folha de contato: `saida/folha_contato_1qps.jpg`. Mapa fala → imagem: `saida/mapa_fala_imagem.json`. Planos: `saida/planos.json`.
@@ -45,7 +71,7 @@
     - P60: o Matheus ficava meio cortado;
     - P13: o vigia ficava fora.
     - Corrigido mudando os atores de lugar.
-    - No P15 o vigia continua fora, à direita, de propósito: o plano é do homem atrás do vidro. Testei com o vigia dentro do quadro, e ele tapava o homem. O QA ganhou a verificação `ator_no_quadro`.
+    - No P15 da v1 o vigia continuava fora, à direita, de propósito (dentro do quadro ele tapava o homem). Na v2 a contenção foi refeita e ele fica dentro do quadro. O QA ganhou a verificação `ator_no_quadro`.
   - Câmera parada no P59: agora ele tem um push-in lento depois do crash.
   - Três palavras-chave do mapa fala → imagem estavam anotadas na palavra em que o corte já acontece ("dia", "lado", "tragédia"). Passaram para a palavra anterior, dentro do plano ("certo", "olhou", "impedir"). A imagem não mudou.
   - Só esses planos foram renderizados de novo e encaixados (`codigo/remendo_ms02.py`).
@@ -84,4 +110,4 @@
   - uma barra de estabelecimento do centro flutua 0,13 m (a mesma do EP1);
   - um livro do quarto flutua 0,02 m.
 - Sprite 2D de carro: ele gira e desliza, mas não chega perto demais da câmera.
-- Dois figurantes seguram o criminoso no chão de perfil (P15); o roteiro não diz quem o contém (decisão 2 do planejamento).
+- O vigia e um passante contêm o criminoso (P13–P15); o roteiro não diz quem o contém (decisão 2 do planejamento).
