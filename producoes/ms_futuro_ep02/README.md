@@ -26,6 +26,7 @@ Pedido do diretor sobre a v1: "A parte em que o bandido é contido poderia ser m
   - mãos na nuca sumiam na roupa preta e a cabeça baixa parecia "sem cabeça";
   - quem segura perto do rosto o cobria; agora segura os pulsos, acima da cabeça.
 - Só os trechos P13–P17 e P19 (280 quadros) foram renderizados de novo e encaixados (`codigo/remendo_ms02.py`); o áudio é o mesmo da v1 (não acrescentei som de agarrão).
+- **QA da v2: 26/29** (log em `logs/qa_v2.log`). `movimento_personagens` passou a passar (86 %, troca de pose do corpo 37 %, contra 85 % e 33 % na v1). Continuam as mesmas 3 falhas da v1: duração (126,2 s), câmera em movimento em 95 % dos quadros (logo abaixo do mínimo; nenhum plano parado) e `maos_naturais_braco_vivo` (32 % parados, maior parada 2,13 s no close do olho, sem braço em quadro). Tudo o mais OK: 0 cotovelos invertidos em 12.866 braços, 0 braços cruzando em 6.353 poses, sem tremor, pistola apontando para o alvo em 76 quadros, criminoso sem rosto, ator no quadro em 68 personagem × plano. O QA do vídeo roda com `QA_PLACA_LEVE=1` (só a geometria das placas; com as placas cheias passou de 14 GB e foi morto por falta de memória).
 - Limitação: com as mãos ao alto, o braço erguido cobre o rosto (balaclava) dele no meio do P15; a silhueta de rendição fica clara.
 
 ## Vídeo (v1)
