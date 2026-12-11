@@ -150,6 +150,8 @@ def aceno(P, v, t, tl, k=1.0, lado="d"):
 
 def lado_arma(P, v, alvo_H):
     """O braço da pistola é o do lado do alvo (ombro do mesmo lado no esqueleto): o braço nunca cruza o peito para mirar."""
+    if v == "perfil":                 # de perfil os dois ombros estão no mesmo lugar: a pistola fica na mão direita
+        return "d"
     M_ = P.H.esqueleto(pose(P, v, 0.0), v)
     return min("de", key=lambda l: abs(M_[f"braco_{l}"].mapXY(0, 0).x() - alvo_H[0]))
 
@@ -157,7 +159,7 @@ def lado_arma(P, v, alvo_H):
 def braco_arma(P, v, t, alvo_H, mao="punho", base=None, lado=None):
     """Braço da pistola por IK até um ponto (H, referencial do desenho); punho fechado; braço do lado do alvo."""
     l = lado or lado_arma(P, v, alvo_H)
-    p = pose(P, v, t, base=base); P.G.ik_braco(p, v, l, alvo_H, cotovelo=None); p[f"dedos_{l}"] = P.G.mao(mao); return p
+    p = ik_estavel(P, v, pose(P, v, t, base=base), l, alvo_H); p[f"dedos_{l}"] = P.G.mao(mao); return p
 
 
 # ---------------------------------------------------------------- objetos desenhados
@@ -227,9 +229,9 @@ def P02(tl, d):   # "…um criminoso armado…": de perfil, braço estendido par
     Pc = placa("BAN_perfil")
     trj = tr(CR, Pc, CR_BAN, "perfil", direcao_tela(Pc, (0, 1, 0)), "bravo")
     st = ator(trj, tl)
-    st["fpose"] = lambda s: braco_arma(CR, "perfil", s, (2.05, -(CR.altura_H * 0.78) - 0.05 * math.sin(s * 2.2)))
+    st["fpose"] = lambda s: braco_arma(CR, "perfil", s, (3.2, -(CR.altura_H * 0.79) - 0.05 * math.sin(s * 2.2)))
     st["arma"] = "d"; st["alvo_mundo"] = (MT_BAN[0], MT_BAN[1], 1.5)
-    c = cam(Pc, (CR_BAN[0], CR_BAN[1] + 0.5, 1.35), tl, d, 1.7, 2.0, yf=0.45)
+    c = cam(Pc, (CR_BAN[0], CR_BAN[1] - 0.25, 1.35), tl, d, 1.7, 2.0, yf=0.45)
     return dict(placa="BAN_perfil", cam=c, atores=[st], hora="noite", exp_extra=-0.15)
 
 
@@ -368,9 +370,9 @@ def P12(tl, d):   # "A confusão foi enorme!": gente correndo para longe e se ab
     Pc = placa("BAN_calcada")
     it = [(FIG[1], 4.9, 13.5, 1, 1.0, 0.0), (FIG[3], 5.6, 12.0, 1, 1.1, 0.35), (FIG[8], 4.3, 14.8, 1, 0.92, 0.6), (FIG[6], 6.0, 15.5, 1, 1.05, 0.2)]
     at = passantes(Pc, tl, it, rosto="preocupacao", tipo="correr")
-    sc = ator(tr(CR, Pc, CR_BAN, "tres_quartos", 1, "bravo"), tl)
-    sc["fpose"] = lambda s: braco_arma(CR, "tres_quartos", s, (1.6 + 0.2 * math.sin(s * 3), -(CR.altura_H * 0.72)), base=None)
-    sc["arma"] = lado_arma(CR, "tres_quartos", (1.6, 0)); sc["alvo_mundo"] = (5.0, 15.0, 1.3)
+    sc = ator(tr(CR, Pc, CR_BAN, "tres_quartos", -1, "bravo"), tl)
+    sc["fpose"] = lambda s: braco_arma(CR, "tres_quartos", s, (2.6 + 0.15 * math.sin(s * 2.1), -(CR.altura_H * 0.66)), base=None)
+    sc["arma"] = lado_arma(CR, "tres_quartos", (2.6, 0)); sc["alvo_mundo"] = (5.0, 15.0, 1.3)
     s5 = ator(tr(FIG[4], Pc, (5.3, 11.2, 0.15), "perfil", 1, "preocupacao"), tl)       # um passante se abaixa, de perfil
     s5["pose"] = ajoelhar(FIG[4], tl, sv((tl - 0.3) / 0.45))
     at += [sc, s5, ator(tr(MT, Pc, MT_BAN, "frente", 1, "determinado"), tl)]
@@ -456,19 +458,26 @@ def P16(tl, d):   # "…tinha visto na visão…": lupa com o homem caído da vi
 
 
 def P17(tl, d):   # "…conseguiu escapar sem se machucar.": o homem sai do banco e corre de perfil; para e põe a mão no peito
-    Pc = placa("BAN_perfil"); TS = 1.15
+    Pc = placa("BAN_perfil"); TS = 0.95       # a corrida para no ponto do ciclo em que os braços já vão na direção da parada
     vh = AE.vel(HO, "corrida") if hasattr(AE, "vel") else 3.0
+    trj = andando(HO, Pc, (5.9, 11.2, 0.15), (0, 1, 0), 0.0, "medo", tipo="correr", mult=0.75)
+    p_run = trj.estado(TS)["pose"]                   # a pose em que a corrida para
+
+    def _curva(s):
+        """Uma só curva de pose para o plano inteiro: corrida → assenta direto na mão no peito (sem salto na troca)."""
+        if s < TS:
+            return trj.estado(s)["pose"]
+        p = alcancar(HO, "perfil", s, "d", (0.25, -(HO.altura_H * 0.68)), k=1.0, base=None)
+        k = sv((s - TS) / 0.45)
+        p = {j: (p_run[j] + (v - p_run[j]) * k) if isinstance(v, (int, float)) and isinstance(p_run.get(j), (int, float)) else v for j, v in p.items()}
+        p["tronco"] = p.get("tronco", 0) + (6 + 2 * math.sin(s * 6)) * k; p["dedos_d"] = HO.G.mao("aberta"); return p
     if tl < TS:
-        trj = andando(HO, Pc, (5.9, 11.2, 0.15), (0, 1, 0), tl, "medo", tipo="correr", mult=0.85)
         sh = com_rastro(ator(trj, tl), lambda s: ator(trj, s), tl)
         yh = trj.estado(tl)["pos"][1]
     else:
-        y_ = andando(HO, Pc, (5.9, 11.2, 0.15), (0, 1, 0), TS, "medo", tipo="correr", mult=0.85).estado(TS)["pos"][1]
-        sh = ator(tr(HO, Pc, (5.9, y_, 0.15), "perfil", direcao_tela(Pc, (0, 1, 0)), "aflito"), tl)
-        sh["fpose"] = lambda s: (lambda p: (p.update(dedos_d=HO.G.mao("aberta")), p)[1])(
-            alcancar(HO, "perfil", s, "d", (0.25, -(HO.altura_H * 0.68)), k=sv((s - TS) / 0.35), base=None) if s > TS else pose(HO, "perfil", s))
-        sh["pose"]["tronco"] = sh["pose"].get("tronco", 0) + 6 + 2 * math.sin(tl * 6)
-        yh = y_
+        yh = trj.estado(TS)["pos"][1]
+        sh = ator(tr(HO, Pc, (5.9, yh, 0.15), "perfil", direcao_tela(Pc, (0, 1, 0)), "aflito"), tl)
+    sh["fpose"] = _curva
     sc, sv_, sp = _contido(tl + 2.0)[1][:3]
     for s in (sc, sv_, sp):
         s["desfoque"] = 5

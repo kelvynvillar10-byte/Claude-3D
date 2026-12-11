@@ -220,12 +220,24 @@ def punho_cima(P, v, t, k=1.0):
     p["dedos_d"] = P.G.mao("punho"); return p
 
 
+def ik_estavel(P, v, base, lado, alvo_H):
+    """IK do braço com escolha ESTÁVEL do cotovelo: das duas soluções, a não invertida e mais perto da pose de base
+    (a escolha automática do rig alterna de solução entre quadros vizinhos e faz o braço tremer ou cruzar)."""
+    sols = []
+    for cvb in (1, -1):
+        f = dict(base); P.G.ik_braco(f, v, lado, alvo_H, cotovelo=cvb)
+        inv = bool(P.G.cotovelo_invertido(f, v, lado)[0])
+        dist = abs(f[f"braco_{lado}"] - base.get(f"braco_{lado}", 0.0)) + 0.5 * abs(f[f"antebraco_{lado}"] - base.get(f"antebraco_{lado}", 0.0))
+        sols.append((inv, dist, cvb, f))
+    return sorted(sols, key=lambda s_: s_[:3])[0][3]
+
+
 def alcancar(P, v, t, lado, alvo_H, k=1.0, base=None, mao="aberta"):
     """Estende o braço até um ponto (em H, referencial do desenho: x para a frente/tela, y para baixo a partir dos pés)."""
     p = pose(P, v, t, base=base)
     if k <= 0:
         return p
-    f = pose(P, v, t, base=base); P.G.ik_braco(f, v, lado, alvo_H, cotovelo=None)
+    f = ik_estavel(P, v, pose(P, v, t, base=base), lado, alvo_H)
     for j in (f"braco_{lado}", f"antebraco_{lado}"):
         p[j] = p.get(j, 0.0) + (f[j] - p.get(j, 0.0)) * k
     p[f"dedos_{lado}"] = P.G.mao(mao); return p
