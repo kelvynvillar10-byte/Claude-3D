@@ -23,15 +23,27 @@ def folha():
         F1._txt(c, vista.replace("_", " "), x - 60, chao + 70, 36)
     F1._txt(c, "Rafael (PROPOSTA): melhor amigo do Matheus, visual fixo nos EPs 2 a 4", 40, 70, 44)
     _salvar(sup, "elenco_rafael_vistas.jpg")
-    nomes = ["matheus", "rafael", "criminoso", "homem", "apressado", "namorada", "namorado"]
-    W2 = 2700; sup = skia.Surface(W2, H); c = sup.getCanvas(); F1._fundo(c, W2, H)
+    nomes = ["matheus", "rafael", "criminoso", "homem", "apressado", "namorada", "namorado", "vigia"]
+    W2 = 3080; sup = skia.Surface(W2, H); c = sup.getCanvas(); F1._fundo(c, W2, H)
     for i, n in enumerate(nomes):
         x = 210 + i * 380; P = MS.carregar(n)
         F1.boneco(c, n, x, chao, 1.05 * H * P.esp["altura_m"] / 1.8 * 0.9, "tres_quartos",
                   rosto={"criminoso": "bravo"}.get(n, "sorriso"))
         F1._txt(c, P.esp["nome"], x - 80, chao + 70, 36)
-    F1._txt(c, "Elenco do EP2: Matheus, criminoso e o homem iguais ao EP1; novos (PROPOSTA): Rafael, apressado, namorada, namorado", 40, 70, 38)
+    F1._txt(c, "Elenco do EP2: Matheus, criminoso e o homem iguais ao EP1; novos: Rafael (aprovado), apressado, namorada, namorado, vigia", 40, 70, 38)
     _salvar(sup, "elenco_ep02.jpg")
+    # closes de rosto dos figurantes novos (óculos, barba), de frente e de 3/4
+    sup = skia.Surface(2400, 900); c = sup.getCanvas(); F1._fundo(c, 2400, 900)
+    for i, (n, v) in enumerate((("apressado", "frente"), ("apressado", "tres_quartos"), ("namorado", "frente"), ("namorado", "tres_quartos"),
+                                ("vigia", "frente"), ("vigia", "perfil"))):
+        F1.boneco(c, n, 200 + i * 400, 2500, 3000, v, rosto="neutro")
+    _salvar(sup, "elenco_ep02_rostos.jpg")
+    figs = MS.figurantes(); W3 = 220 * len(figs) + 200
+    sup = skia.Surface(W3, 1100); c = sup.getCanvas(); F1._fundo(c, W3, 1100)
+    for i, P in enumerate(figs):
+        F1.boneco(c, f"fig2_{i + 1}", 180 + i * 220, 1000, 700 * P.esp["altura_m"] / 1.8, "tres_quartos", rosto="sorriso")
+    F1._txt(c, "Figurantes do EP2: cabelo, barba e óculos variados (moradores do EP12)", 40, 60, 36)
+    _salvar(sup, "elenco_ep02_figurantes.jpg")
 
 
 if __name__ == "__main__":

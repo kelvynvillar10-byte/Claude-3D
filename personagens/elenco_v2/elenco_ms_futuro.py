@@ -85,6 +85,10 @@ NAMORADA_PAL = {"pele": "#a8693f", "pele_s": "#8a5130", "cabelo": "#1a1210", "ca
                 "olho": "#2a170d", "pupila": "#100703", "boca": "#8e3c3a", "boca_interna": "#300e0c",
                 "camisa": "#e0745e", "camisa_s": "#bd5a46", "gola": "#9a4434", "jeans": "#2f3f66", "jeans_s": "#212d4c", "barra": "#43588a",
                 "tenis": "#f6f4f0", "tenis_s": "#d9d4ca", "tenis_faixa": "#e0745e", "sola": "#ece8df"}
+VIGIA_PAL = {"pele": "#8a5536", "pele_s": "#6c3f25", "cabelo": "#1a1210", "cabelo_s": "#0e0907", "cabelo_b": "#3a2a24",
+             "olho": "#2a170d", "pupila": "#100703", "boca": "#6e3427", "boca_interna": "#2a0e0a", "barba": "#1a1210",
+             "camisa": "#26324a", "camisa_s": "#1a2336", "gola": "#121a29", "jeans": "#1f2433", "jeans_s": "#151925", "barra": "#1f2433",
+             "tenis": "#151517", "tenis_s": "#0c0c0e", "tenis_faixa": "#151517", "sola": "#222226"}
 NAMORADO_PAL = {"pele": "#d9a074", "pele_s": "#bb8156", "cabelo": "#5a3a24", "cabelo_s": "#3c2616", "cabelo_b": "#80583c",
                 "olho": "#3a2214", "pupila": "#140a05", "boca": "#7a3a2c", "boca_interna": "#2a0e0a", "barba": "#5a3a24",
                 "camisa": "#6a5a9c", "camisa_s": "#524478", "gola": "#3c3260", "jeans": "#7a6a55", "jeans_s": "#5c4f3e", "barra": "#7a6a55",
@@ -94,15 +98,20 @@ ESPECS.update({
     "rafael": _esp("Rafael", 6.2, 1.74, RAFAEL_PAL, copy.deepcopy(L_RAFAEL), cabelo="crespo_alto", crianca=True, queixo=0.1,
                    manga_barra=dict(E8.MB_JOSE), tenis_modelo=("skate", "#f2f0ea", "#d4d0c6", "#2f7f86", "#2a2a2e", "lupa"),
                    descricao="~17 anos, 1,74 m, melhor amigo do Matheus: cabelo crespo alto preto, camiseta azul-petróleo, calça verde-oliva, tênis branco"),
-    "apressado": _esp("Apressado", 6.3, 1.76, APRESSADO_PAL, copy.deepcopy(L_HOMEM), cabelo="social", crianca=True, queixo=0.12,
+    "apressado": _esp("Apressado", 6.3, 1.76, APRESSADO_PAL, copy.deepcopy(L_HOMEM), cabelo="social_grisalho", crianca=True, queixo=0.12, oculos=True,
                       manga_barra=dict(E8.MB_JOSE), tenis_modelo=("robusto", "#2a1e18", "#1a120e", "#2a1e18", "#141010", "hexagono"),
-                      descricao="~30 anos, camisa azul-clara, calça grafite, sapato escuro, pasta na mão (o homem do acidente)"),
+                      descricao="~30 anos, camisa azul-clara, calça grafite, sapato escuro, cabelo com entradas, óculos, pasta na mão (o homem do acidente)"),
     "namorada": _esp("Namorada", 6.1, 1.66, NAMORADA_PAL, copy.deepcopy(E8.L_ESPOSA), cabelo="longo", cilios=True, queixo=0.05, crianca=True,
                      manga_barra=dict(E8.MB_JOSE), tenis_modelo=("corrida", "#f6f4f0", "#d9d4ca", "#e0745e", "#ece8df", "seta"),
                      descricao="~25 anos, cabelo longo preto, camiseta coral (a mulher avisada da traição)"),
-    "namorado": _esp("Namorado", 6.2, 1.78, NAMORADO_PAL, copy.deepcopy(L_HOMEM), cabelo="social", crianca=True, queixo=0.11,
+    "namorado": _esp("Namorado", 6.2, 1.78, NAMORADO_PAL, copy.deepcopy(L_HOMEM), cabelo="heitor", crianca=True, queixo=0.11,
+                     barba_base=1.0, barba_alpha=0.85, barba_forma="curta",
                      manga_barra=dict(E8.MB_JOSE), tenis_modelo=("corrida", "#3a3f4a", "#2a2e37", "#c9c2b0", "#ece8df", "raio"),
-                     descricao="~27 anos, cabelo castanho, camiseta roxa (o namorado)"),
+                     descricao="~27 anos, cabelo castanho com franja, barba curta, camiseta roxa (o namorado)"),
+    "vigia": _esp("Vigia", 6.5, 1.84, VIGIA_PAL, copy.deepcopy(L_CRIM), cabelo="social", crianca=True, queixo=0.14,
+                  barba_base=1.0, barba_alpha=0.9, barba_forma="curta",
+                  manga_barra=dict(E8.MB_JOSE), tenis_modelo=("robusto", "#151517", "#0c0c0e", "#151517", "#222226", "hexagono"),
+                  descricao="~45 anos, vigia do banco: uniforme azul-marinho com a estampa \"Modo Curioso\" e nenhuma outra escrita; cabelo curto, barba cheia curta"),
 })
 RA.ESPECS.update(ESPECS)
 for _k in ESPECS:
@@ -338,6 +347,63 @@ def _instalar_cabeca(P):
     H.desenhar_cabeca = desenhar_cabeca
 
 
+def _instalar_rosto_extra(P):
+    """Óculos e barba no rosto do estilo das referências (o rosto v24 não desenha os do rig adulto; pedido do diretor de
+    11/12/2026: variar os figurantes com barba e óculos). Fora do rig: embrulha desenhar_cabeca, como o bigode do EP08."""
+    esp = P.esp; oc = esp.get("oculos"); bb = esp.get("barba_forma") == "curta" and esp.get("barba_base", 0) > 0.5
+    if not (oc or bb):
+        return
+    import estilo_ref as ER
+    H = P.H; _cab = H.desenhar_cabeca
+
+    def desenhar_cabeca(c, vista, e, ll):
+        _cab(c, vista, e, ll)
+        if vista == "costas":
+            return
+        hy = -0.58; rw = H.PROP["largura_cabeca"] / 2; rh = 0.5; sh = ER._SH[vista]
+        if vista == "perfil":
+            cab = ER._uniao(H.oval(0, hy, rw * 1.03, rh), H.oval(rw * 0.22, hy + 0.14, rw * 0.82, 0.36))
+        else:
+            cab = ER._uniao(H.oval(0, hy, rw, rh), H.oval(sh * 0.25, hy + 0.13, rw * (0.97 - sh * 0.4), 0.37))
+        if bb:
+            mx, my, mk = {"frente": (0.0, hy + 0.27, 1.0), "tres_quartos": (sh * 1.05, hy + 0.27, 0.85), "perfil": (rw * 0.7, hy + 0.28, 0.5)}[vista]
+            regiao = skia.Path(); regiao.addRect(skia.Rect.MakeLTRB(-2, hy + 0.12, 2, 2))
+            if vista == "perfil":
+                fora = skia.Path(); fora.addRect(skia.Rect.MakeLTRB(-2, -2, 0.02, 2))
+                bochecha = H.oval(rw * 0.32, hy + 0.1, rw * 0.58, 0.155)
+            else:
+                fora = skia.Path()
+                bochecha = H.oval(sh * 0.9, hy + 0.1, rw * (0.68 - sh * 0.5), 0.152)
+            ab = e.get("abertura", 0.0) if e.get("boca") in ("aberta", "o") else 0.0
+            boca = H.oval(mx, my + 0.01 + 0.025 * ab, 0.085 * mk, 0.03 + 0.05 * ab)
+            r = skia.Op(cab, regiao, skia.PathOp.kIntersect_PathOp)
+            for sub in (bochecha, boca, fora):
+                r = skia.Op(r, sub, skia.PathOp.kDifference_PathOp)
+            cor = H.C.get("barba", H.C["cabelo"])
+            c.drawPath(r, ER._pinta(cor, esp.get("barba_alpha", 0.85), 0.006))
+            w = 0.1 * mk                                                                     # bigode sobre a boca
+            b = skia.Path(); b.moveTo(mx - w, my + 0.005); b.quadTo(mx - w * 0.5, my - 0.05, mx, my - 0.035); b.quadTo(mx + w * 0.5, my - 0.05, mx + w, my + 0.005)
+            b.quadTo(mx, my - 0.012, mx - w, my + 0.005); b.close()
+            c.drawPath(b, ER._pinta(cor, min(1.0, esp.get("barba_alpha", 0.85) + 0.1), 0.004))
+        if oc:
+            aro = ER._traco(0xFF1C1C22, 0.02); vid = ER._pinta(0xFFDDEEFF, 0.12); y = hy + 0.035
+            if vista == "frente":
+                lentes = [(-0.155, 1.0), (0.155, 1.0)]
+            elif vista == "tres_quartos":
+                lentes = [(-0.15 + sh * 1.1, 1.0), (0.16 + sh * 0.9, 0.8)]
+            else:
+                lentes = [(rw * 0.6, 0.6)]
+            for x, ex in lentes:
+                q = H.rrect(x - 0.1 * ex, y - 0.075, x + 0.1 * ex, y + 0.07, 0.035)
+                c.drawPath(q, vid); c.drawPath(q, aro)
+            if vista == "perfil":
+                c.drawLine(rw * 0.6 - 0.06, y - 0.02, -0.04, y - 0.04, aro)
+            else:
+                (xa, ea), (xb, eb) = lentes
+                c.drawLine(xa + 0.1 * ea, y - 0.02, xb - 0.1 * eb, y - 0.02, aro)
+    H.desenhar_cabeca = desenhar_cabeca
+
+
 _CACHE = {}
 
 
@@ -350,6 +416,7 @@ def carregar(nome, hd=True):
         HD.instalar(P)
     _instalar_apetrechos(P)
     _instalar_cabeca(P)
+    _instalar_rosto_extra(P)
     _CACHE[nome] = P
     return P
 
@@ -357,3 +424,25 @@ def carregar(nome, hd=True):
 if __name__ == "__main__":
     for n in ESPECS:
         P = carregar(n); print(n, P.nome, P.altura_H, P.altura_m)
+
+
+# ---------------------------------------------------------------- figurantes do EP2 (11/12/2026)
+# Pedido do diretor: "pode alterar os cabelos também para não ficar muito parecido, colocar barba e óculos em alguns".
+# Cópias dos moradores do EP12 (mesmas paletas) com cabelo, barba e óculos variados; nenhum topete (é o do Matheus).
+VAR_FIG = {1: dict(barba_base=1.0, barba_alpha=0.8, barba_forma="curta"), 3: dict(oculos=True), 5: dict(cabelo="heitor", barba_base=1.0, barba_alpha=0.85, barba_forma="curta"),
+           6: dict(oculos=True), 7: dict(cabelo="chanel"), 8: dict(oculos=True), 10: dict(cabelo="chanel", oculos=True),
+           11: dict(cabelo="social"), 12: dict(cabelo="calvo", barba_base=1.0, barba_alpha=0.9, barba_forma="curta")}
+
+
+def figurantes():
+    import elenco_ep12 as E12
+    import elenco_ep11  # noqa: F401  (registra o cabelo "chanel")
+    out = []
+    for i, n in enumerate(E12.NOMES, start=1):
+        nome = f"fig2_{i}"
+        if nome not in RA.ESPECS:
+            e = copy.deepcopy(RA.ESPECS[n]); e.update(VAR_FIG.get(i, {})); e["nome"] = f"Figurante {i}"
+            e["versao"] = "MS EP2 figurante (morador do EP12 com cabelo/barba/óculos variados) — PROPOSTA"
+            RA.ESPECS[nome] = e; EL.NOMES.setdefault(nome, nome)
+        out.append(carregar(nome))
+    return out
