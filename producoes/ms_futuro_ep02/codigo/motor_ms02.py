@@ -330,7 +330,7 @@ def proj_ator(Pc, st):
     return ET.projetar(Pc, tuple(pos)), ET.projetar(Pc, (pos[0], pos[1], pos[2] + alt))
 
 
-def mao_anatomica(vista, pose_):
+def mao_anatomica(vista, pose_, P=None):
     """Mão na orientação anatômica no perfil e no 3/4 (regra de 09/12/2026, o diretor viu mãos invertidas no toque):
     o rig desenha o dorso da mão ESQUERDA espelhado nessas vistas; com o braço à frente o polegar ficava para baixo.
     Esquerda: vista da palma (polegar para cima, palma voltada para o corpo); direita: vista do dorso (pedir "palma"
@@ -338,16 +338,23 @@ def mao_anatomica(vista, pose_):
     if vista not in ("perfil", "tres_quartos"):
         return pose_
     p = dict(pose_)
-    if p.get("mao_vista_e") in (None, "dorso"):
+    erguida = {"d": False, "e": False}
+    if P is not None and vista == "tres_quartos":
+        # 11/12/2026 (o diretor viu mãos invertidas ao erguer): com a mão ACIMA do cotovelo (antebraço para cima), a troca
+        # palma ↔ dorso põe o polegar para FORA (a mão aparece de costas). Nesse caso vale a vista pedida, como de frente.
+        M_ = P.H.esqueleto(pose_, vista)
+        for l in "de":
+            erguida[l] = M_[f"mao_{l}"].mapXY(0, 0).y() < M_[f"antebraco_{l}"].mapXY(0, 0).y() - 0.25
+    if not erguida["e"] and p.get("mao_vista_e") in (None, "dorso"):
         p["mao_vista_e"] = "palma"
-    if p.get("mao_vista_d") == "palma":
+    if not erguida["d"] and p.get("mao_vista_d") == "palma":
         p["mao_vista_d"] = "dorso"
     return p
 
 
 def _rig(cv, st, x, y, tam, pose_):
     H = st["P"].H
-    pose_ = mao_anatomica(st["vista"], pose_)
+    pose_ = mao_anatomica(st["vista"], pose_, st["P"])
     for tent in range(4):
         try:
             cv.save(); M = H.desenhar(cv, x, y, tam, vista=st["vista"], direcao=st["direcao"], pose=pose_, rosto=st["rosto"]); cv.restore(); return M
@@ -366,14 +373,14 @@ def pelve_px(st, x, y, tam):
 def mao_px(st, x, y, tam, lado):
     """Posição da mão (px) do ator desenhado em (x, y) com altura tam."""
     P = st["P"]; u = tam / P.altura_H
-    hx, hy = P.G.encaixe_mundo(mao_anatomica(st["vista"], st["pose"]), st["vista"], lado)
+    hx, hy = P.G.encaixe_mundo(mao_anatomica(st["vista"], st["pose"], P), st["vista"], lado)
     return x + hx * u * st["direcao"], y + hy * u
 
 
 def cotovelo_px(st, x, y, tam, lado):
     """Posição do cotovelo (px): origem do antebraço no esqueleto do rig (H, a partir dos pés)."""
     P = st["P"]; u = tam / P.altura_H
-    M_ = P.H.esqueleto(mao_anatomica(st["vista"], st["pose"]), st["vista"])
+    M_ = P.H.esqueleto(mao_anatomica(st["vista"], st["pose"], P), st["vista"])
     o = M_[f"antebraco_{lado}"].mapXY(0, 0)
     return x + o.x() * u * st["direcao"], y + o.y() * u
 

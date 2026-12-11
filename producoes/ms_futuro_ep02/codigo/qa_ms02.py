@@ -14,6 +14,17 @@ import numpy as np
 
 P = Path(__file__).resolve().parents[1]; RAIZ = P.parents[1]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+if "--pre" in sys.argv and os.environ.get("PLACA_LEVE", "1") == "1":
+    # pré-QA: só a geometria da câmera de cada placa (manifest), sem as camadas EXR (as placas do EP1 têm ~1,5 GB cada)
+    import json as _json, motor_ms02 as _M
+
+    class _PlacaLeve:
+        def __init__(self, pasta):
+            self.pasta = Path(pasta); self.m = _json.loads((self.pasta / "manifest.json").read_text())
+            self.W, self.H = self.m["resolucao"]; I_ = self.m["intrinsecos"]
+            self.f, self.cx, self.cy = I_["f_px"], I_["cx"], I_["cy"]; self.grupos = self.m["grupos_luz"]; self.camadas = {}
+    _PlacaLeve.projetar_ponto = _M.Placa.projetar_ponto          # só matemática da câmera (não lê camadas)
+    _M.Placa = _PlacaLeve
 import cenas_ms02 as CE                                                      # noqa: E402
 AE = CE.AE
 R = []

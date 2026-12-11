@@ -72,44 +72,92 @@ def olhar_maos(P, v, t, k=1.0):
     return p
 
 
-def ik_maos(P, v, t, alvos, k=1.0, mao="aberta", palma=True, **extra):
-    """Mãos levadas por IK a pontos ao LADO do corpo (fx em H para fora do próprio lado, fy em fração da altura): no 2D de frente
-    o antebraço 'vindo para a câmera' não existe; mão erguida do próprio lado, com o antebraço para cima, lê como gesto."""
-    p = pose(P, v, t, **extra); b = pose(P, v, t, **extra)
-    for l, (fx_, fy_) in alvos.items():
-        sx = -P.G.lado_tela(v, l); f = dict(b); P.G.ik_braco(f, v, l, (sx * fx_, -(P.altura_H * fy_)), cotovelo=None)
-        for j in (f"braco_{l}", f"antebraco_{l}"):
-            p[j] = b.get(j, 0.0) + (f[j] - b.get(j, 0.0)) * k
+# Formas de braço (graus): (cotovelo abaixo da horizontal, para fora do ombro; antebraço a partir da vertical para cima, + = para fora)
+FORMAS = {
+    "ergue":   (58, 4),      # mãos para o alto, palmas para a frente (calma diante da arma)
+    "explica": (80, 52),     # cotovelo junto do corpo, antebraço aberto para o lado, palma para cima
+    "olha":    (80, 6),      # cotovelo baixo, antebraço em pé diante do ombro, dorso para a câmera (olhar as palmas); mãos separadas
+    "relogio": (78, -22),    # o pulso do relógio erguido diante do próprio lado do peito (sem passar do meio)
+    "punho":   (72, 0),    # punho fechado erguido diante do peito, do próprio lado
+}
+
+
+def braco_forma(P, v, base, l, a_cot, b_ant):
+    """Ângulos do braço `l` para a forma pedida: cotovelo na direção a_cot (abaixo da horizontal, PARA FORA do próprio ombro) e
+    antebraço na direção b_ant (da vertical para cima; + para fora). O lado 'para fora' vem do esqueleto (ombro em relação ao meio
+    do corpo), nunca de convenção de sinal; das duas soluções da IK fica a do cotovelo mais perto do desejado. A mão nunca passa do meio."""
+    H = P.H; Mb = H.esqueleto(base, v); o = Mb[f"braco_{l}"].mapXY(0, 0); sg = 1.0 if o.x() >= 0 else -1.0
+    l1 = H.OSS["braco"]; ex_, ey_ = H.ENCAIXE[base.get(f"mao_vista_{l}") or H.VISTA_MAO[v]]; l2 = math.hypot(ex_, H.OSS["antebraco"] + ey_)
+    a, b = math.radians(a_cot), math.radians(b_ant)
+    cx, cy = o.x() + sg * l1 * math.cos(a), o.y() + l1 * math.sin(a)
+    hx, hy = cx + sg * l2 * math.sin(b), cy - l2 * math.cos(b)
+    hx = sg * max(0.32, sg * hx)
+    sols = []
+    for cvb in (1, -1):
+        f = dict(base); P.G.ik_braco(f, v, l, (hx, hy), cotovelo=cvb)
+        e = H.esqueleto(f, v)[f"antebraco_{l}"].mapXY(0, 0)
+        inv = bool(P.G.cotovelo_invertido(f, v, l)[0])
+        sols.append((inv, math.hypot(e.x() - cx, e.y() - cy), cvb, f))
+    f = sorted(sols, key=lambda s_: s_[:2])[0][3]
+    return f[f"braco_{l}"], f[f"antebraco_{l}"]
+
+
+def maos_forma(P, v, t, formas, k=1.0, mao="aberta", palma=True, pose_fn=None, **extra):
+    """formas: {lado: nome em FORMAS ou (a_cot, b_ant)}."""
+    p = (pose_fn or pose)(P, v, t, **extra); b = dict(p)
+    for l, fm in formas.items():
+        if l in ("mao", "palma"):
+            continue
+        a_cot, b_ant = FORMAS[fm] if isinstance(fm, str) else fm
+        if palma:
+            b[f"mao_vista_{l}"] = "palma"
+        bb, aa = braco_forma(P, v, b, l, a_cot, b_ant)
+        p[f"braco_{l}"] = b.get(f"braco_{l}", 0.0) + (bb - b.get(f"braco_{l}", 0.0)) * k
+        p[f"antebraco_{l}"] = b.get(f"antebraco_{l}", 0.0) + (aa - b.get(f"antebraco_{l}", 0.0)) * k
         p[f"dedos_{l}"] = P.G.mao(mao)
         if palma:
             p[f"mao_vista_{l}"] = "palma"
     return p
 
 
-def maos_erguidas(P, v, t, k=1.0, tl=0.0, alt=0.8):
-    """Mãos meio erguidas, palmas para fora (calma diante da arma): cada mão do próprio lado, na altura do ombro."""
-    b = 0.03 * math.sin(2 * math.pi * 0.7 * tl)
-    return ik_maos(P, v, t, {"d": (0.95, alt + b), "e": (0.95, alt - b)}, k)
+def maos_erguidas(P, v, t, k=1.0, tl=0.0, alt=None):
+    """Mãos erguidas, palmas para a frente (calma diante da arma): cotovelo para fora e abaixo do ombro, antebraço para cima;
+    as duas mãos com tempos levemente diferentes (nada em sincronia)."""
+    b1 = 3.0 * math.sin(2 * math.pi * 0.55 * tl); b2 = 3.0 * math.sin(2 * math.pi * 0.47 * tl + 1.3)
+    return maos_forma(P, v, t, {"d": (58 + b1, 4), "e": (60 + b2, 6)}, k)
 
 
 def olhar_maos_ik(P, v, t, k=1.0):
-    return ik_maos(P, v, t, {"d": (0.62, 0.66), "e": (0.62, 0.66)}, k, cabeca=9 * k)
+    return maos_forma(P, v, t, {"d": "olha", "e": (82, 9)}, k, palma=False, cabeca=9 * k)
 
 
 def relogio_ik(P, v, t, k=1.0):
-    return ik_maos(P, v, t, {"e": (0.6, 0.68)}, k, palma=False, cabeca=8 * k)
+    return maos_forma(P, v, t, {"e": "relogio"}, k, mao="relaxada", palma=False, cabeca=8 * k)
+
+
+def explica(P, v, t, tl, k=1.0, fase=0.0):
+    """Fala com as mãos abertas: cotovelos junto do corpo, antebraços abrindo e fechando devagar, cada mão no seu tempo."""
+    a = 6 * math.sin(2 * math.pi * 0.6 * tl + fase); b = 6 * math.sin(2 * math.pi * 0.5 * tl + fase + 1.1)
+    return maos_forma(P, v, t, {"d": (80, 52 + a), "e": (80, 48 + b)}, k)
 
 
 def aceno(P, v, t, tl, k=1.0, lado="d"):
     """Aceno com o antebraço PARA CIMA (regra do rig) e a mão balançando."""
     s = 1 if lado == "d" else -1
-    kw = {f"braco_{lado}": s * 120 * k, f"antebraco_{lado}": s * (34 + 14 * math.sin(tl * 9)) * k}
+    kw = {f"braco_{lado}": s * 120 * k, f"antebraco_{lado}": s * (34 + 14 * math.sin(tl * 6.5)) * k}
     p = pose(P, v, t, **kw); p[f"dedos_{lado}"] = P.G.mao("aberta"); p[f"mao_vista_{lado}"] = "palma"; return p
 
 
-def braco_arma(P, v, t, alvo_H, mao="punho", base=None):
-    """Braço da pistola por IK até um ponto (H, referencial do desenho); punho fechado."""
-    p = pose(P, v, t, base=base); P.G.ik_braco(p, v, "d", alvo_H, cotovelo=None); p["dedos_d"] = P.G.mao(mao); return p
+def lado_arma(P, v, alvo_H):
+    """O braço da pistola é o do lado do alvo (ombro do mesmo lado no esqueleto): o braço nunca cruza o peito para mirar."""
+    M_ = P.H.esqueleto(pose(P, v, 0.0), v)
+    return min("de", key=lambda l: abs(M_[f"braco_{l}"].mapXY(0, 0).x() - alvo_H[0]))
+
+
+def braco_arma(P, v, t, alvo_H, mao="punho", base=None, lado=None):
+    """Braço da pistola por IK até um ponto (H, referencial do desenho); punho fechado; braço do lado do alvo."""
+    l = lado or lado_arma(P, v, alvo_H)
+    p = pose(P, v, t, base=base); P.G.ik_braco(p, v, l, alvo_H, cotovelo=None); p[f"dedos_{l}"] = P.G.mao(mao); return p
 
 
 # ---------------------------------------------------------------- objetos desenhados
@@ -249,7 +297,7 @@ def P08(tl, d):   # "…decidiu que não deixaria aquilo acontecer.": a mão fec
     st = est["atores"][-1]
 
     def fp(s):
-        p = ik_maos(MT, "frente", s, {"e": (0.7, 0.66)}, 1.0, palma=False, cabeca=6)
+        p = maos_forma(MT, "frente", s, {"e": "punho"}, 1.0, mao="punho", palma=False, cabeca=6)
         a, b = MT.G.mao("aberta"), MT.G.mao("punho")
         dd = {}
         for i, c in enumerate(("indicador", "medio", "anelar", "minimo")):
@@ -283,7 +331,7 @@ def P10(tl, d):   # "…e chamou a atenção…": plano aberto; os passantes vir
     sm["fpose"] = lambda s: pose(MT, "tres_quartos", s, braco_d=60, antebraco_d=10, braco_e=-10, antebraco_e=-14)
     sc = ator(tr(CR, Pc, CR_BAN, "tres_quartos", direcao_tela(Pc, (0, 1, 0)), "bravo"), tl)
     sc["fpose"] = lambda s: braco_arma(CR, "tres_quartos", s, (1.9, -(CR.altura_H * 0.76)))
-    sc["arma"] = "d"; sc["alvo_mundo"] = (MT_BAN[0], MT_BAN[1], 1.4)
+    sc["arma"] = lado_arma(CR, "tres_quartos", (1.9, 0)); sc["alvo_mundo"] = (MT_BAN[0], MT_BAN[1], 1.4)
     at = [sm, sc]
     for j, (P, (x, y)) in enumerate(_PASS_BAN + [(VG, VIG[:2])]):
         t0 = 0.18 + 0.23 * j + 0.07 * (j % 2)
@@ -322,7 +370,7 @@ def P12(tl, d):   # "A confusão foi enorme!": gente correndo para longe e se ab
     at = passantes(Pc, tl, it, rosto="preocupacao", tipo="correr")
     sc = ator(tr(CR, Pc, CR_BAN, "tres_quartos", 1, "bravo"), tl)
     sc["fpose"] = lambda s: braco_arma(CR, "tres_quartos", s, (1.6 + 0.2 * math.sin(s * 3), -(CR.altura_H * 0.72)), base=None)
-    sc["arma"] = "d"; sc["alvo_mundo"] = (5.0, 15.0, 1.3)
+    sc["arma"] = lado_arma(CR, "tres_quartos", (1.6, 0)); sc["alvo_mundo"] = (5.0, 15.0, 1.3)
     s5 = ator(tr(FIG[4], Pc, (5.3, 11.2, 0.15), "perfil", 1, "preocupacao"), tl)       # um passante se abaixa, de perfil
     s5["pose"] = ajoelhar(FIG[4], tl, sv((tl - 0.3) / 0.45))
     at += [sc, s5, ator(tr(MT, Pc, MT_BAN, "frente", 1, "determinado"), tl)]
@@ -563,7 +611,7 @@ def P27(tl, d):   # "…e avisar sobre os perigos…": por cima do ombro da senh
     sf["fpose"] = lambda s: pose(FIG[7], "costas", s, cabeca=5 * math.sin(s * 5.5) * janela(s, 0.3, 0.95))
     trj = tr(MT, Pc, (-4.85, 6.25, 0.15), "frente", 1, "preocupacao")
     st = ator(trj, tl); st["fala"] = True
-    st["fpose"] = lambda s: ik_maos(MT, "frente", s, {"d": (0.85, 0.62 + 0.04 * math.sin(s * 5)), "e": (0.8, 0.6)}, sv(s / 0.3))
+    st["fpose"] = lambda s: explica(MT, "frente", s, s, sv(s / 0.3))
     c = cam(Pc, (-4.95, 5.9, 1.3), tl, d, 1.3, 1.45, yf=0.45)
     return dict(placa="CEN_ots", cam=c, atores=[sf, st], hora="manha", foco_ator=1)
 
@@ -700,7 +748,7 @@ def P35(tl, d):   # "Uma mulher que ele avisou sobre uma traição…": por cima
     sm["fpose"] = lambda s: pose(MT, "costas", s, braco_d=10, antebraco_d=6, braco_e=-12, antebraco_e=-8)
     trj = tr(NA, Pc, (4.85, 12.4, 0.15), "frente", 1, "neutro"); trj.rosto(0.7, "preocupacao", (0.0, 0.0))
     st = ator(trj, tl)
-    st["fpose"] = lambda s: alcancar(NA, "frente", s, "e", (-0.12, -(NA.altura_H * 0.68)), k=sv((s - 0.75) / 0.4))
+    st["fpose"] = lambda s: maos_forma(NA, "frente", s, {"e": (80, -14)}, sv((s - 0.75) / 0.4), mao="relaxada", palma=False)
     c = cam(Pc, (4.8, 12.3, 1.3), tl, d, 1.35, 1.55, yf=0.45)
     est = dict(placa="TAR_ots", cam=c, atores=[sm, st], hora="tarde", foco_ator=1)
     est["lupa_img"] = (sv((tl - 0.9) / 0.25) * (1 - sv((tl - d + 0.3) / 0.25)), _abraco_silhuetas, (OW * 0.28, OH * 0.3))
@@ -771,6 +819,9 @@ def _cama(tl, rosto, relogio_olha=True):
         # a mão de trás apoiada EM CIMA do colchão (mao_no_apoio); a da frente com o relógio à frente do peito
         f = dict(base); MT.G.ik_braco(f, "perfil", "d", (-0.55, -(COLCHAO / u) - 0.05), cotovelo=None)
         base["braco_d"], base["antebraco_d"] = f["braco_d"], f["antebraco_d"]; base["dedos_d"] = MT.G.mao("aberta")
+        # a mão da frente descansa EM CIMA da coxa (nunca pendurada abaixo do colchão)
+        h = dict(base); MT.G.ik_braco(h, "perfil", "e", (0.62, -(COLCHAO / u) - 0.42), cotovelo=None)
+        base["braco_e"], base["antebraco_e"] = h["braco_e"], h["antebraco_e"]; base["dedos_e"] = MT.G.mao("relaxada")
         if relogio_olha:
             k = sv((s - 0.2) / 0.45)
             g = dict(base); MT.G.ik_braco(g, "perfil", "e", (0.85, -(COLCHAO / u) - 1.25), cotovelo=None)
@@ -838,7 +889,7 @@ def _dupla(tl, mt_rosto="sorriso", rf_rosto="sorriso", ym=7.82, yr=8.45):
 def P43(tl, d):   # "Os dois se cumprimentaram normalmente.": aperto de mão de amigo; tapinha no ombro; os dois rindo
     Pc, sm, sr = _dupla(tl, "alegria", "alegria")
     meio = (0.95, -(MT.altura_H * 0.52))
-    sm["fpose"] = lambda s: (lambda p: (MT.G.ik_braco(p, "perfil", "e", (1.55, -(MT.altura_H * 0.79) + 0.08 * abs(math.sin(s * 9)) * janela(s, 1.0, 1.7)), cotovelo=None)
+    sm["fpose"] = lambda s: (lambda p: (MT.G.ik_braco(p, "perfil", "e", (1.55, -(MT.altura_H * 0.79) + 0.08 * abs(math.sin(s * 5.5)) * janela(s, 1.0, 1.7)), cotovelo=None)
                                         if s > 0.85 else None, p)[1])(alcancar(MT, "perfil", s, "d", (meio[0], meio[1] + 0.06 * math.sin(s * 8) * janela(s, 0.3, 0.9)), k=sv(s / 0.3)))
     sr["fpose"] = lambda s: alcancar(RF, "perfil", s, "d", (0.95, -(RF.altura_H * 0.52) + 0.06 * math.sin(s * 8) * janela(s, 0.3, 0.9)), k=sv((s - 0.9) / 0.3))
     c = cam(Pc, (CAL_X, 8.13, 1.2), tl, d, 1.75, 1.9, yf=0.48, curva=suave)
@@ -967,7 +1018,7 @@ def _rafael_des(tl, rosto="medo", tosse=True):
     st = ator(trj, tl, sujo=1.0)
     if tosse:
         st["fpose"] = lambda s: (lambda p: (p.update(dedos_d=RF.G.mao("punho")), p)[1])(
-            alcancar(RF, "tres_quartos", s, "d", (0.15, -(RF.altura_H * 0.84)), k=janela(s, 0.75, 1.35, 0.15, 0.2)))
+            maos_forma(RF, "tres_quartos", s, {"d": (70, -30)}, janela(s, 1.05, 1.65, 0.15, 0.2), mao="punho", palma=False))
     return Pc, st, pos
 
 
@@ -1091,7 +1142,7 @@ def P62(tl, d):   # "Rafael perguntou o que tinha acontecido…": por cima do om
     sm = ator(tr(MT, Pc, (-5.32, 4.95, 0.15), "costas", 1, None), tl, desfoque=10)
     sm["fpose"] = lambda s: pose(MT, "costas", s, tronco=2 * math.sin(s * 6), braco_d=12, antebraco_d=6, braco_e=-12, antebraco_e=-6)
     st = ator(tr(RF, Pc, (-4.85, 6.25, 0.15), "frente", 1, "preocupacao"), tl); st["fala"] = True
-    st["fpose"] = lambda s: ik_maos(RF, "frente", s, {"d": (0.9, 0.6 + 0.04 * math.sin(s * 4.6)), "e": (0.9, 0.6 - 0.03 * math.sin(s * 4.6))}, 0.9 * sv(s / 0.35))
+    st["fpose"] = lambda s: explica(RF, "frente", s, s, 0.9 * sv(s / 0.35), fase=0.7)
     c = cam(Pc, (-4.95, 5.9, 1.32), tl, d, 1.3, 1.52, yf=0.45)
     return dict(placa="CEN_ots", cam=c, atores=[sm, st], hora="manha", foco_ator=1)
 
@@ -1208,7 +1259,10 @@ def carro_cena(est, Pc, pos, yaw, t, borrao=0.0):
         x0, y0 = X.tela((pos[0], pos[1], 0.15)); _, yt = X.tela((pos[0], pos[1], 1.55))
         phi = math.degrees(math.atan2(cpos[1] - pos[1], cpos[0] - pos[0]))
         GM.carro_sprite(cv, sprite_carro(phi - yaw), x0, y0, (y0 - yt) * 1.05, borrao=borrao)
-    obj(est, f, frente=True)
+    # profundidade real: o carro só fica por cima de quem está MAIS LONGE da câmera que ele (nunca atravessa os personagens)
+    dist = lambda q: math.hypot(q[0] - cpos[0], q[1] - cpos[1])
+    perto = [a for a in est.get("atores", []) if dist(a["pos"]) < dist(pos)]
+    obj(est, f, frente=not perto)
     return est
 
 
@@ -1309,7 +1363,7 @@ SUSTO = {"P01": "a pistola apontada para ele", "P03": "sem saber o que fazer, di
          "P33": "o carro passa raspando", "P46": "a visão mais assustadora (olho arregalado)", "P47": "o mergulho na visão assustadora",
          "P49": "a explosão", "P50": "pessoas fugindo da explosão", "P52": "gente fugindo na fumaça", "P53": "Rafael perdido na destruição",
          "P54": "Rafael na destruição", "P58": "o coração gela (o tempo congela)", "P60": "solta o braço do amigo, assustado",
-         "P61": "Rafael surpreso; Matheus ofegante", "P63": "não consegue responder (susto)"}
+         "P61": "Rafael surpreso; Matheus ofegante", "P63": "não consegue responder (susto)", "P51": "gente fugindo da explosão (visão)"}
 
 
 # ============================================================ estado e quadro
@@ -1318,6 +1372,27 @@ def plano_em(t):
         if p[1] <= t < p[2]:
             return p
     return PLANOS[-1]
+
+
+_JUNTAS = ("braco_d", "braco_e", "antebraco_d", "antebraco_e", "mao_d", "mao_e", "cabeca", "tronco")
+
+
+def _suave(f, t, dt=1 / 30):
+    """Filtro temporal leve (¼, ½, ¼ em t − 1 quadro, t, t + 1 quadro) nos ângulos do corpo: tira o ziguezague de ~1° por quadro
+    (pose segurada viva em degraus de 0,15 s) que o QA de tremor acusava, sem atrasar o gesto. Não mistura poses de vistas
+    diferentes nem a troca de lado do cotovelo (salto > 25° num quadro fica como está)."""
+    p = f(t)
+    try:
+        a, b = f(max(0.0, t - dt)), f(t + dt)
+    except Exception:
+        return p
+    out = dict(p)
+    for j in _JUNTAS:
+        if j in p and isinstance(p[j], (int, float)):
+            va, vb, v = a.get(j, p[j]), b.get(j, p[j]), p[j]
+            if abs(va - v) < 25 and abs(vb - v) < 25:
+                out[j] = 0.25 * va + 0.5 * v + 0.25 * vb
+    return out
 
 
 def pos_estado(est, tl, d):
@@ -1331,11 +1406,11 @@ def pos_estado(est, tl, d):
             else:
                 fp = (lambda p0: (lambda s: p0))(st["pose"])
             try:
-                st["pose"] = MN.vivo(P, fp, st.get("_t", tl))
+                st["pose"] = _suave(lambda s_: MN.vivo(P, fp, s_), st.get("_t", tl))
             except Exception:
                 st["pose"] = fp(st.get("_t", tl))
         elif st.get("fpose"):
-            st["pose"] = st["fpose"](st.get("_t", tl))
+            st["pose"] = _suave(st["fpose"], st.get("_t", tl))
         st["pose"] = AN.corrigir_cruzamento(P, st["pose"], st["vista"])
         for l in "de":
             if P.G.cotovelo_invertido(st["pose"], st["vista"], l)[0]:
