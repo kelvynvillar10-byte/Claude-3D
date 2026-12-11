@@ -1,5 +1,5 @@
 {
- "video": "MC_ms_futuro_ep02_v1.mp4",
+ "video": "MC_ms_futuro_ep02_v2.mp4",
  "verificacoes": [
   {
    "verificacao": "formato",
@@ -18,8 +18,8 @@
   },
   {
    "verificacao": "movimento_personagens",
-   "ok": false,
-   "detalhe": "quadros com AÇÃO visível: 85 % · plano com menos ação: 4 % · só troca de pose do corpo: 33 %"
+   "ok": true,
+   "detalhe": "quadros com AÇÃO visível: 86 % · plano com menos ação: 4 % · só troca de pose do corpo: 37 %"
   },
   {
    "verificacao": "camera_em_movimento",
@@ -109,12 +109,12 @@
   {
    "verificacao": "bracos_sem_cruzar",
    "ok": true,
-   "detalhe": "6141 poses de pé verificadas; 0 com braço/cotovelo cruzando ou mão no rosto"
+   "detalhe": "6353 poses de pé verificadas; 0 com braço/cotovelo cruzando ou mão no rosto"
   },
   {
    "verificacao": "mao_no_apoio",
    "ok": true,
-   "detalhe": "6436 mãos verificadas (todos os atores, 1 quadro a cada 2); deitados/sentados no apoio em 7 planos (P06, P15, P16, P17, P19, P38, P39); mão e braço nunca atravessam o chão nem a cama"
+   "detalhe": "6436 mãos verificadas (todos os atores, 1 quadro a cada 2); deitados/sentados no apoio em 3 planos (P06, P38, P39); mão e braço nunca atravessam o chão nem a cama"
   },
   {
    "verificacao": "criminoso_sem_rosto",
@@ -129,7 +129,7 @@
   {
    "verificacao": "arma_aponta_alvo",
    "ok": true,
-   "detalhe": "81 quadros com a pistola na mão (planos P02, P10, P12, P13; em escorço para a câmera: —); cano a < 30° do alvo e nunca para quem segura"
+   "detalhe": "76 quadros com a pistola na mão (planos P02, P10, P12, P13; em escorço para a câmera: —); cano a < 30° do alvo e nunca para quem segura"
   },
   {
    "verificacao": "rafael_mesmo_visual",
@@ -139,12 +139,12 @@
   {
    "verificacao": "ator_no_quadro",
    "ok": true,
-   "detalhe": "67 personagens × plano: cabeça dentro do quadro em ≥ 80 % dos quadros"
+   "detalhe": "68 personagens × plano: cabeça dentro do quadro em ≥ 80 % dos quadros"
   },
   {
    "verificacao": "maos_naturais_braco_vivo",
    "ok": false,
-   "detalhe": "braços e mãos (pele, --ref): parados 33 % dos quadros, maior parada 2.13 s (alvo: ≤ ~20 % e nenhuma > 0,7 s; v24 20 % / 0,67 s)"
+   "detalhe": "braços e mãos (pele, --ref): parados 32 % dos quadros, maior parada 2.13 s (alvo: ≤ ~20 % e nenhuma > 0,7 s; v24 20 % / 0,67 s)"
   }
  ],
  "acao_por_plano": {
@@ -162,11 +162,11 @@
   "P11b": 0.583,
   "P11c": 0.28,
   "P12": 1.0,
-  "P13": 0.513,
+  "P13": 1.0,
   "P14": 0.036,
-  "P15": 0.125,
+  "P15": 1.0,
   "P16": 1.0,
-  "P17": 0.898,
+  "P17": 0.966,
   "P18": 1.0,
   "P19": 1.0,
   "P20": 0.256,
@@ -236,7 +236,7 @@
   "P11b": 1.0,
   "P11c": 0.6,
   "P12": 0.893,
-  "P13": 0.923,
+  "P13": 1.0,
   "P14": 0.929,
   "P15": 0.938,
   "P16": 0.929,
@@ -247,7 +247,7 @@
   "P21": 1.0,
   "P22": 0.969,
   "P23": 1.0,
-  "P24": 0.927,
+  "P24": 0.951,
   "P25": 0.955,
   "P26": 0.952,
   "P27": 0.938,
