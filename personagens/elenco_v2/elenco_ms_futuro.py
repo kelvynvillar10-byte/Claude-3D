@@ -118,12 +118,13 @@ for _k in ESPECS:
     EL.NOMES.setdefault(_k, _k)
 
 # ---------------------------------------------------------------------------------------------- apetrechos
-_RELOGIO = {"aceso": 0.0}
+_RELOGIO = {"aceso": 0.0, "branco": 0.0}
 
 
-def relogio_aceso(k):
-    """0 = mostrador normal; 1 = aceso (azul-ciano com brilho), usado durante as visões."""
-    _RELOGIO["aceso"] = max(0.0, min(1.0, float(k)))
+def relogio_aceso(k, branco=0.0):
+    """0 = mostrador normal; 1 = aceso (azul-ciano com brilho), usado durante as visões.
+    branco 0..1 (EP3, a visão "diferente"): a luz do mostrador passa do ciano para um branco frio."""
+    _RELOGIO["aceso"] = max(0.0, min(1.0, float(k))); _RELOGIO["branco"] = max(0.0, min(1.0, float(branco)))
 
 
 def _p(cor, a=1.0, estilo=skia.Paint.kFill_Style, w=0.0, blur=0.0):
@@ -157,7 +158,8 @@ def _relogio(c, larg, frente=True, rachado=False):
             c.drawLine(ri * x0, y + ri * y0, ri * x1, y + ri * y1, tr)
         c.drawLine(-r * 0.9, y + r * 0.7, -r * 0.3, y + r * 0.95, _p((0.85, 0.85, 0.85), 0.5, skia.Paint.kStroke_Style, ri * 0.05))   # risco na caixa
         return
-    base = _rgb("#1f4f5c"); luz = _rgb("#6ff3ff")
+    base = _rgb("#1f4f5c"); luz = _rgb("#6ff3ff"); kb = _RELOGIO["branco"]
+    luz = tuple(luz[i] * (1 - kb) + (0.93, 0.97, 1.0)[i] * kb for i in range(3))
     cor = tuple(base[i] * (1 - k) + luz[i] * k for i in range(3))
     if k > 0.02:
         c.drawCircle(0, y, r * (1.6 + 1.4 * k), _p(luz, 0.55 * k, blur=r * 0.9))
