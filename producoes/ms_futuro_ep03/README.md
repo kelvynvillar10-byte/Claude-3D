@@ -3,8 +3,8 @@
 Planejamento e "Matheus do futuro" aprovados pelo diretor em 12/12/2026 ("Aprovado"), com as 7 decisões propostas no planejamento.
 
 ## Vídeo (v1)
-- `export/MC_ms_futuro_ep03_v1.mp4`: __DUR__ s, 1080×1920, 30 qps, 4.035 quadros, h264 + aac.
-- O arquivo tem __MB__ MB e fica fora do git. Está versionado em partes de 16 s em `export/partes/` (corte sem recodificar; cada parte abaixo de 100 MB).
+- `export/MC_ms_futuro_ep03_v1.mp4`: 134,5 s, 1080×1920, 30 qps, 4.035 quadros, h264 + aac.
+- O arquivo tem ~237 MB e fica fora do git. Está versionado em partes de 16 s em `export/partes/` (corte sem recodificar; cada parte abaixo de 100 MB).
 - Folha de contato: `saida/folha_contato_1qps.jpg`. Mapa fala → imagem: `saida/mapa_fala_imagem.json`. Planos: `saida/planos.json`.
 - Planejamento plano a plano: `planejamento/PLANEJAMENTO.md` (65 planos).
 - O roteiro foi seguido sem cortes nem alterações (`narracao_texto.txt`).
@@ -64,20 +64,26 @@ Achadas nos quadros de teste em resolução cheia e no pré-QA:
 
 ## Áudio
 - Narração do diretor (ElevenLabs) tratada em `narracao/edicoes/ms_futuro_ep03_narracao/`: 132,80 s, preset expressivo e emoção dirigida; "Era ele mesmo!" +6,0 dB.
-- Master: __LUFS__ LUFS, pico __PICO__ dBTP, **sem limitador**. A voz não tem compressão.
-- Expressividade no master: pior mudança __EXPR__ dB (tolerância ±1 dB).
+- Master: −15,8 LUFS, pico −1,0 dBTP, **sem limitador**. A voz não tem compressão.
+- Expressividade no master: pior mudança −0,4 dB (tolerância ±1 dB).
 - Trilha procedural de suspense (`codigo/audio_ms03.py`):
   - **silêncio total** de "Só que, de repente," (P22) até "Era ele mesmo!": só a voz, um tom agudo muito baixo, o vidro ao contrário, os passos ecoando e o coração;
   - piano triste e lento na conversa;
   - a trilha para no P53 e volta só com uma nota grave desafinada no sorriso do Rafael.
-- A voz fica acima da trilha no mínimo __VMIN__ dB, com mediana de __VMED__ dB.
+- A voz fica acima da trilha no mínimo 12,1 dB, com mediana de 27,2 dB.
 - **Áudio não ouvido por mim** (só medido).
 
 ## QA (`codigo/qa_ms03.py`)
-__QA__
+**25/29.** Medido no vídeo pronto (`QA_PLACA_LEVE=1`, log em `logs/qa_final.log`).
+
+- OK: formato; movimento dos personagens (86 % dos quadros com ação); mapa fala → imagem (63 palavras-chave); 4.035 quadros sem erro de estado; 0 cotovelos invertidos em 10.666 braços; rigs intactos; pés sem deslizar; loudness; expressividade; trilha abaixo da voz; legendas; marca d'água; estampas; gancho (fala em 0,15 s, 1º corte em 1,59 s); final; padrão do elenco; nenhum tremor em 96 plano × personagem; olho branco só nos sustos (P27, P37, P52); 0 braços cruzando em 5.333 poses; mão no apoio (P01); Matheus do futuro sem olho branco e com o relógio sempre apagado (682 quadros); silêncio da visão (trilha zerada de 41,06 a 53,42 s e de 102,82 a 107,84 s); Rafael igual em 318 quadros; ator no quadro em 56 personagem × plano.
+- FALHA `duracao`: 134,5 s (narração de 132,3 s + cartela).
+- FALHA `ritmo`: 65 planos, mediana 2,03 s, 29 cortes/min, nenhum plano de rajada. É o ritmo do planejamento aprovado (conversa longa na visão branca).
+- FALHA `camera_em_movimento`: 95 % dos quadros (o mínimo pede um pouco mais; nenhum plano com câmera parada).
+- FALHA `maos_naturais_braco_vivo`: braço/mão parados em 31 % dos quadros, maior parada 4,40 s. Medido em janelas de 8 s: a parada de 4,4 s é o fim (relógio no insert + cartela, 128–134,5 s, sem personagem); fora dele, as maiores são 2,17 s (80–88 s, close do Matheus do futuro na moldura) e 2,03 s (8–16 s, mão segurando o celular). Sem decisão do diretor sobre isso (o EP2 teve a mesma falha).
 
 ## Limitações
-- **Duração __DUR__ s**, acima dos 120 s da diretriz: a narração tem 132,8 s e nada do roteiro foi cortado.
+- **Duração 134,5 s**, acima dos 120 s da diretriz: a narração tem 132,8 s e nada do roteiro foi cortado.
 - O céu da fusão "os prédios voltaram ao normal" (P25) fica quase branco no centro da moldura: é a luz da visão branca. Os prédios continuam legíveis.
 - O Whisper ouviu "um rosto" onde o roteiro diz "o rosto" (58,8 s). O áudio não foi mexido.
 - O elenco novo (Matheus do futuro, `sorriso_estranho` do Rafael) segue como PROPOSTA em `personagens/elenco_v2/elenco_ms_futuro.py`.

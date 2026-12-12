@@ -119,7 +119,16 @@ Responda em português do Brasil. O usuário é o diretor do estúdio. Ele aprov
       - sprite 2D e boneco deitado não leem em câmera quase de cima: câmera baixa;
       - objeto que vem para a câmera não pode crescer além da resolução do sprite (deforma);
       - celular "diante do peito" em 3/4 não existe no 2D (o cotovelo sai para fora ou cruza o corpo): celular erguido ao lado do rosto, por IK com o cotovelo baixo, testado com `cotovelo_invertido` e `braco_cruzando` (`celular_peito` em `motor_ms01.py`).
-- **Minissérie EP3 (12/12/2026): planejamento e elenco entregues como PROPOSTA, aguardando aprovação do diretor (nada renderizado).**
+- **Minissérie EP3 PRODUZIDO (12/12/2026), v1 aguardando avaliação:** planejamento e Matheus do futuro aprovados pelo diretor ("Aprovado"). Vídeo `producoes/ms_futuro_ep03/export/MC_ms_futuro_ep03_v1.mp4` (134,5 s, 4.035 quadros, 65 planos; ~237 MB, versionado em 9 partes de 16 s em `export/partes/`).
+  - **QA 25/29.** Falhas: duração (narração de 132,8 s), ritmo (mediana 2,03 s, sem rajada), câmera 95 %, `maos_naturais_braco_vivo` 31 % / 4,40 s (a parada de 4,4 s é o insert final do relógio + cartela, sem personagem; fora dele 2,17 s). Sem decisão do diretor.
+  - Master −15,8 LUFS sem limitador, expressividade −0,4 dB, voz ≥ 12,1 dB acima da trilha; silêncio da visão medido. **Áudio não ouvido.** README com limitações.
+  - Código: `cenas_ms03.py`, `motor_ms03.py`, `graficos_ms03.py`, `audio_ms03.py`, `qa_ms03.py` (QA novo: `velho_sem_olho_branco`, `velho_relogio_apagado`, `silencio_da_visao`).
+  - Lições:
+    - o alvo da câmera precisa somar a altura do chão (`pos[2]`, 0,15 m na rua): sem isso o close corta a testa;
+    - na moldura oval da visão branca, o personagem fica entre 15 % e 85 % da largura (o oval esconde as bordas);
+    - contorno/halo que fica ATRÁS de um personagem: cópias em silhueta com `prof_extra` (empurra a ordem de desenho), nunca por cima;
+    - tempo negativo no `fpose` (plano que começa antes da ação) e troca de pose sem mistura geram tremor: `s=max(0,s)` e mistura de 0,4 s.
+- **Minissérie EP3 (histórico, 12/12/2026): planejamento e elenco entregues como PROPOSTA.**
   - Narração do diretor (ElevenLabs) tratada no padrão expressivo em `narracao/edicoes/ms_futuro_ep03_narracao/` (132,80 s, −19 LUFS, QA 14/14; "Era ele mesmo!" +6,0 dB). Roteiro exato em `producoes/ms_futuro_ep03/narracao_texto.txt`. O Whisper ouviu "um rosto" onde o roteiro diz "o rosto" (58,8 s); o áudio não foi mexido.
   - Planejamento: `producoes/ms_futuro_ep03/planejamento/PLANEJAMENTO.md` (65 planos, ~134,8 s; visão "diferente" com anel e relógio brancos, congelamento e silêncio, fusão do centro destruído para o centro vazio com placa nova `VAZ_*` na mesma câmera do DES_rua; 7 decisões para o diretor).
   - Elenco PROPOSTA: **Matheus do futuro** (`matheus_velho` em `elenco_ms_futuro.py`: o mesmo Matheus aos ~55 anos, grisalho, barba rala, rugas, camiseta vinho desbotada, relógio rachado que nunca acende; expressões `perdeu_tudo`, `velho_fala`) e o `sorriso_estranho` do Rafael. Folhas em `planejamento/elenco_*.jpg` (`codigo/folha_elenco_ep03.py`).
