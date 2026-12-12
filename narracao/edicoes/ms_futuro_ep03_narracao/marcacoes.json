@@ -1,0 +1,1196 @@
+{
+ "duracao_s": 132.8,
+ "frases": [
+  {
+   "n": 1,
+   "intencao": "suspense",
+   "nome": "Suspense",
+   "texto": "Matheus não conseguia tirar aquela visão da cabeça.",
+   "ini": 0.15,
+   "fim": 3.17
+  },
+  {
+   "n": 2,
+   "intencao": "curiosidade",
+   "nome": "Curiosidade",
+   "texto": "Como ele próprio poderia aparecer no meio de uma cidade destruída?",
+   "ini": 3.64,
+   "fim": 7.19
+  },
+  {
+   "n": 3,
+   "intencao": "curiosidade",
+   "nome": "Curiosidade",
+   "texto": "E por que seu melhor amigo, Rafael, estava envolvido naquela tragédia?",
+   "ini": 7.72,
+   "fim": 11.71
+  },
+  {
+   "n": 4,
+   "intencao": "tensao",
+   "nome": "Tensão",
+   "texto": "Desesperado por respostas, Matheus decidiu procurar Rafael.",
+   "ini": 12.24,
+   "fim": 15.72
+  },
+  {
+   "n": 5,
+   "intencao": "tensao",
+   "nome": "Tensão",
+   "texto": "Quando encontrou o amigo, tentou agir normalmente, mas estava morrendo de curiosidade.",
+   "ini": 16.26,
+   "fim": 21.07
+  },
+  {
+   "n": 6,
+   "intencao": "curiosidade",
+   "nome": "Curiosidade",
+   "texto": "Então perguntou:\n\n\"Rafael, tu está escondendo alguma coisa de mim?",
+   "ini": 21.47,
+   "fim": 25.51
+  },
+  {
+   "n": 7,
+   "intencao": "curiosidade",
+   "nome": "Curiosidade",
+   "texto": "\"\n\nRafael ficou confuso e respondeu:\n\n\"Do que tu está falando, cara?",
+   "ini": 26.05,
+   "fim": 30.34
+  },
+  {
+   "n": 8,
+   "intencao": "tensao",
+   "nome": "Tensão",
+   "texto": "\"\n\nMatheus resolveu tocar novamente no braço dele.",
+   "ini": 30.41,
+   "fim": 32.81
+  },
+  {
+   "n": 9,
+   "intencao": "misterio",
+   "nome": "Mistério",
+   "texto": "Mas dessa vez aconteceu algo completamente diferente.",
+   "ini": 33.28,
+   "fim": 36.82
+  },
+  {
+   "n": 10,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "A visão começou normalmente, mostrando a cidade destruída.",
+   "ini": 37.32,
+   "fim": 40.63
+  },
+  {
+   "n": 11,
+   "intencao": "surpresa",
+   "nome": "Surpresa",
+   "texto": "Só que, de repente, tudo ficou em silêncio.",
+   "ini": 41.14,
+   "fim": 43.73
+  },
+  {
+   "n": 12,
+   "intencao": "misterio",
+   "nome": "Mistério",
+   "texto": "A fumaça desapareceu.",
+   "ini": 44.26,
+   "fim": 45.59
+  },
+  {
+   "n": 13,
+   "intencao": "misterio",
+   "nome": "Mistério",
+   "texto": "Os prédios voltaram ao normal.",
+   "ini": 46.02,
+   "fim": 47.71
+  },
+  {
+   "n": 14,
+   "intencao": "suspense",
+   "nome": "Suspense",
+   "texto": "E uma pessoa apareceu caminhando no meio da rua.",
+   "ini": 48.22,
+   "fim": 50.89
+  },
+  {
+   "n": 15,
+   "intencao": "suspense",
+   "nome": "Suspense",
+   "texto": "Matheus ficou paralisado.",
+   "ini": 51.42,
+   "fim": 53.09
+  },
+  {
+   "n": 16,
+   "intencao": "surpresa",
+   "nome": "Surpresa",
+   "texto": "Era ele mesmo!",
+   "ini": 53.5,
+   "fim": 54.45
+  },
+  {
+   "n": 17,
+   "intencao": "descoberta",
+   "nome": "Descoberta/revelação",
+   "texto": "Mas não era o Matheus de agora.",
+   "ini": 54.97,
+   "fim": 56.36
+  },
+  {
+   "n": 18,
+   "intencao": "emocao",
+   "nome": "Emoção",
+   "texto": "Era uma versão muito mais velha, com o rosto cansado e uma expressão de quem tinha perdido tudo.",
+   "ini": 56.67,
+   "fim": 62.37
+  },
+  {
+   "n": 19,
+   "intencao": "suspense",
+   "nome": "Suspense",
+   "texto": "O homem olhou diretamente para ele e disse:\n\n\"Finalmente tu conseguiu me encontrar...",
+   "ini": 62.8,
+   "fim": 68.13
+  },
+  {
+   "n": 20,
+   "intencao": "tensao",
+   "nome": "Tensão",
+   "texto": "\"\n\nMatheus tentou falar, mas não conseguia se mexer.",
+   "ini": 68.53,
+   "fim": 71.3
+  },
+  {
+   "n": 21,
+   "intencao": "suspense",
+   "nome": "Suspense",
+   "texto": "Então seu eu do futuro continuou:\n\n\"Escuta com atenção.",
+   "ini": 71.72,
+   "fim": 75.15
+  },
+  {
+   "n": 22,
+   "intencao": "emocao",
+   "nome": "Emoção",
+   "texto": "Tu precisa parar de tentar mudar o futuro.",
+   "ini": 75.67,
+   "fim": 78.1
+  },
+  {
+   "n": 23,
+   "intencao": "emocao",
+   "nome": "Emoção",
+   "texto": "Cada vez que usa esse poder, fica mais perto de provocar a tragédia que tanto quer evitar.",
+   "ini": 78.4,
+   "fim": 83.68
+  },
+  {
+   "n": 24,
+   "intencao": "curiosidade",
+   "nome": "Curiosidade",
+   "texto": "\"\n\nMatheus perguntou desesperado:\n\n\"Mas como eu posso impedir isso?",
+   "ini": 84.15,
+   "fim": 87.84
+  },
+  {
+   "n": 25,
+   "intencao": "suspense",
+   "nome": "Suspense",
+   "texto": "\"\n\nO homem se aproximou e respondeu:\n\n\"Existe apenas uma maneira...",
+   "ini": 88.26,
+   "fim": 92.28
+  },
+  {
+   "n": 26,
+   "intencao": "descoberta",
+   "nome": "Descoberta/revelação",
+   "texto": "tu precisa descobrir quem te deu esse poder.",
+   "ini": 92.81,
+   "fim": 95.29
+  },
+  {
+   "n": 27,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "\"\n\nAntes que pudesse explicar, a visão começou a desaparecer.",
+   "ini": 95.78,
+   "fim": 98.93
+  },
+  {
+   "n": 28,
+   "intencao": "tensao",
+   "nome": "Tensão",
+   "texto": "Matheus voltou à realidade completamente assustado.",
+   "ini": 99.49,
+   "fim": 102.43
+  },
+  {
+   "n": 29,
+   "intencao": "suspense",
+   "nome": "Suspense",
+   "texto": "Mas havia um detalhe que ele não tinha percebido...",
+   "ini": 102.9,
+   "fim": 105.28
+  },
+  {
+   "n": 30,
+   "intencao": "misterio",
+   "nome": "Mistério",
+   "texto": "Rafael estava olhando para ele com um sorriso estranho.",
+   "ini": 106.02,
+   "fim": 108.84
+  },
+  {
+   "n": 31,
+   "intencao": "misterio",
+   "nome": "Mistério",
+   "texto": "E então disse:\n\n\"Tu finalmente encontrou ele, né?",
+   "ini": 109.17,
+   "fim": 112.38
+  },
+  {
+   "n": 32,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "\"\n\nMatheus ficou sem entender.",
+   "ini": 112.83,
+   "fim": 114.2
+  },
+  {
+   "n": 33,
+   "intencao": "curiosidade",
+   "nome": "Curiosidade",
+   "texto": "Como Rafael sabia daquela visão?",
+   "ini": 114.72,
+   "fim": 116.6
+  },
+  {
+   "n": 34,
+   "intencao": "curiosidade",
+   "nome": "Curiosidade",
+   "texto": "E como poderia conhecer alguém que só existia no futuro?",
+   "ini": 117.14,
+   "fim": 120.11
+  },
+  {
+   "n": 35,
+   "intencao": "descoberta",
+   "nome": "Descoberta/revelação",
+   "texto": "Naquele momento, Matheus percebeu que seu melhor amigo escondia um segredo muito maior do que imaginava.",
+   "ini": 120.57,
+   "fim": 126.24
+  },
+  {
+   "n": 36,
+   "intencao": "curiosidade",
+   "nome": "Curiosidade",
+   "texto": "Mas será que Rafael também sabia de onde vinha aquele poder?",
+   "ini": 126.71,
+   "fim": 130.08
+  },
+  {
+   "n": 37,
+   "intencao": "suspense",
+   "nome": "Suspense",
+   "texto": "Continua no episódio 4...",
+   "ini": 130.55,
+   "fim": 132.3
+  }
+ ],
+ "destaques": [],
+ "pausas": [
+  {
+   "ini": 3.17,
+   "fim": 3.64,
+   "dur": 0.47,
+   "depois_de": "cabeça",
+   "antes_de": "Como",
+   "funcao": "pausa de suspense"
+  },
+  {
+   "ini": 7.19,
+   "fim": 7.72,
+   "dur": 0.53,
+   "depois_de": "destruída",
+   "antes_de": "E",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 11.71,
+   "fim": 12.24,
+   "dur": 0.53,
+   "depois_de": "tragédia",
+   "antes_de": "Desesperado",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 14.01,
+   "fim": 14.27,
+   "dur": 0.26,
+   "depois_de": "respostas",
+   "antes_de": "Matheus",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 15.72,
+   "fim": 16.26,
+   "dur": 0.54,
+   "depois_de": "Rafael",
+   "antes_de": "Quando",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 17.42,
+   "fim": 17.71,
+   "dur": 0.29,
+   "depois_de": "amigo",
+   "antes_de": "tentou",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 21.07,
+   "fim": 21.47,
+   "dur": 0.4,
+   "depois_de": "curiosidade",
+   "antes_de": "Então",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 22.33,
+   "fim": 22.84,
+   "dur": 0.51,
+   "depois_de": "perguntou",
+   "antes_de": "Rafael",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 23.31,
+   "fim": 23.85,
+   "dur": 0.54,
+   "depois_de": "Rafael",
+   "antes_de": "tu",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 25.51,
+   "fim": 26.05,
+   "dur": 0.54,
+   "depois_de": "mim",
+   "antes_de": "Rafael",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 28.03,
+   "fim": 28.46,
+   "dur": 0.43,
+   "depois_de": "respondeu",
+   "antes_de": "Do",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 29.82,
+   "fim": 30.3,
+   "dur": 0.48,
+   "depois_de": "falando",
+   "antes_de": "cara",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 32.81,
+   "fim": 33.28,
+   "dur": 0.47,
+   "depois_de": "dele",
+   "antes_de": "Mas",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 36.82,
+   "fim": 37.32,
+   "dur": 0.5,
+   "depois_de": "diferente",
+   "antes_de": "A",
+   "funcao": "pausa de suspense"
+  },
+  {
+   "ini": 38.95,
+   "fim": 39.41,
+   "dur": 0.46,
+   "depois_de": "normalmente",
+   "antes_de": "mostrando",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 40.63,
+   "fim": 41.14,
+   "dur": 0.51,
+   "depois_de": "destruída",
+   "antes_de": "Só",
+   "funcao": "pausa antes de surpresa"
+  },
+  {
+   "ini": 42.1,
+   "fim": 42.71,
+   "dur": 0.61,
+   "depois_de": "repente",
+   "antes_de": "tudo",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 43.73,
+   "fim": 44.26,
+   "dur": 0.53,
+   "depois_de": "silêncio",
+   "antes_de": "A",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 45.59,
+   "fim": 46.02,
+   "dur": 0.43,
+   "depois_de": "desapareceu",
+   "antes_de": "Os",
+   "funcao": "pausa de suspense"
+  },
+  {
+   "ini": 47.71,
+   "fim": 48.22,
+   "dur": 0.51,
+   "depois_de": "normal",
+   "antes_de": "E",
+   "funcao": "pausa de suspense"
+  },
+  {
+   "ini": 50.89,
+   "fim": 51.42,
+   "dur": 0.53,
+   "depois_de": "rua",
+   "antes_de": "Matheus",
+   "funcao": "pausa de suspense"
+  },
+  {
+   "ini": 53.09,
+   "fim": 53.5,
+   "dur": 0.41,
+   "depois_de": "paralisado",
+   "antes_de": "Era",
+   "funcao": "pausa antes de surpresa"
+  },
+  {
+   "ini": 54.45,
+   "fim": 54.97,
+   "dur": 0.52,
+   "depois_de": "mesmo",
+   "antes_de": "Mas",
+   "funcao": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 56.36,
+   "fim": 56.67,
+   "dur": 0.31,
+   "depois_de": "agora",
+   "antes_de": "Era",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 62.37,
+   "fim": 62.8,
+   "dur": 0.43,
+   "depois_de": "tudo",
+   "antes_de": "O",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 65.43,
+   "fim": 66.11,
+   "dur": 0.68,
+   "depois_de": "disse",
+   "antes_de": "Finalmente",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 68.13,
+   "fim": 68.53,
+   "dur": 0.4,
+   "depois_de": "encontrar",
+   "antes_de": "Matheus",
+   "funcao": "pausa de suspense"
+  },
+  {
+   "ini": 71.3,
+   "fim": 71.72,
+   "dur": 0.42,
+   "depois_de": "mexer",
+   "antes_de": "Então",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 73.57,
+   "fim": 74.05,
+   "dur": 0.48,
+   "depois_de": "continuou",
+   "antes_de": "Escuta",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 75.15,
+   "fim": 75.67,
+   "dur": 0.52,
+   "depois_de": "atenção",
+   "antes_de": "Tu",
+   "funcao": "pausa de suspense"
+  },
+  {
+   "ini": 78.1,
+   "fim": 78.4,
+   "dur": 0.3,
+   "depois_de": "futuro",
+   "antes_de": "Cada",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 80.13,
+   "fim": 80.45,
+   "dur": 0.32,
+   "depois_de": "poder",
+   "antes_de": "fica",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 83.68,
+   "fim": 84.15,
+   "dur": 0.47,
+   "depois_de": "evitar",
+   "antes_de": "Matheus",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 85.82,
+   "fim": 86.04,
+   "dur": 0.22,
+   "depois_de": "desesperado",
+   "antes_de": "Mas",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 87.84,
+   "fim": 88.26,
+   "dur": 0.42,
+   "depois_de": "isso",
+   "antes_de": "O",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 90.15,
+   "fim": 90.78,
+   "dur": 0.63,
+   "depois_de": "respondeu",
+   "antes_de": "Existe",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 92.28,
+   "fim": 92.81,
+   "dur": 0.53,
+   "depois_de": "maneira",
+   "antes_de": "tu",
+   "funcao": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 95.29,
+   "fim": 95.78,
+   "dur": 0.49,
+   "depois_de": "poder",
+   "antes_de": "Antes",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 97.09,
+   "fim": 97.31,
+   "dur": 0.22,
+   "depois_de": "explicar",
+   "antes_de": "a",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 98.93,
+   "fim": 99.49,
+   "dur": 0.56,
+   "depois_de": "desaparecer",
+   "antes_de": "Matheus",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 102.43,
+   "fim": 102.9,
+   "dur": 0.47,
+   "depois_de": "assustado",
+   "antes_de": "Mas",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 105.28,
+   "fim": 106.02,
+   "dur": 0.74,
+   "depois_de": "percebido",
+   "antes_de": "Rafael",
+   "funcao": "pausa de suspense"
+  },
+  {
+   "ini": 108.84,
+   "fim": 109.17,
+   "dur": 0.33,
+   "depois_de": "estranho",
+   "antes_de": "E",
+   "funcao": "pausa de suspense"
+  },
+  {
+   "ini": 110.07,
+   "fim": 110.54,
+   "dur": 0.47,
+   "depois_de": "disse",
+   "antes_de": "Tu",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 112.38,
+   "fim": 112.83,
+   "dur": 0.45,
+   "depois_de": "né",
+   "antes_de": "Matheus",
+   "funcao": "pausa de suspense"
+  },
+  {
+   "ini": 114.2,
+   "fim": 114.72,
+   "dur": 0.52,
+   "depois_de": "entender",
+   "antes_de": "Como",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 116.6,
+   "fim": 117.14,
+   "dur": 0.54,
+   "depois_de": "visão",
+   "antes_de": "E",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 120.11,
+   "fim": 120.57,
+   "dur": 0.46,
+   "depois_de": "futuro",
+   "antes_de": "Naquele",
+   "funcao": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 121.42,
+   "fim": 121.82,
+   "dur": 0.4,
+   "depois_de": "momento",
+   "antes_de": "Matheus",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 126.24,
+   "fim": 126.71,
+   "dur": 0.47,
+   "depois_de": "imaginava",
+   "antes_de": "Mas",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 130.08,
+   "fim": 130.55,
+   "dur": 0.47,
+   "depois_de": "poder",
+   "antes_de": "Continua",
+   "funcao": "respiro entre frases"
+  }
+ ],
+ "cortes_visuais": [
+  {
+   "t": 3.405,
+   "tipo": "corte entre frases",
+   "motivo": "Suspense → Curiosidade"
+  },
+  {
+   "t": 7.455,
+   "tipo": "corte entre frases",
+   "motivo": "Curiosidade → Curiosidade"
+  },
+  {
+   "t": 11.975,
+   "tipo": "corte entre frases",
+   "motivo": "Curiosidade → Tensão"
+  },
+  {
+   "t": 15.99,
+   "tipo": "corte entre frases",
+   "motivo": "Tensão → Tensão"
+  },
+  {
+   "t": 17.565,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 5"
+  },
+  {
+   "t": 21.27,
+   "tipo": "corte entre frases",
+   "motivo": "Tensão → Curiosidade"
+  },
+  {
+   "t": 23.58,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 6"
+  },
+  {
+   "t": 25.78,
+   "tipo": "corte entre frases",
+   "motivo": "Curiosidade → Curiosidade"
+  },
+  {
+   "t": 28.245,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 7"
+  },
+  {
+   "t": 30.375,
+   "tipo": "corte entre frases",
+   "motivo": "Curiosidade → Tensão"
+  },
+  {
+   "t": 33.045,
+   "tipo": "corte entre frases",
+   "motivo": "Tensão → Mistério"
+  },
+  {
+   "t": 37.07,
+   "tipo": "corte entre frases",
+   "motivo": "Mistério → Explicação"
+  },
+  {
+   "t": 40.885,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Surpresa"
+  },
+  {
+   "t": 43.995,
+   "tipo": "corte entre frases",
+   "motivo": "Surpresa → Mistério"
+  },
+  {
+   "t": 45.805,
+   "tipo": "corte entre frases",
+   "motivo": "Mistério → Mistério"
+  },
+  {
+   "t": 47.965,
+   "tipo": "corte entre frases",
+   "motivo": "Mistério → Suspense"
+  },
+  {
+   "t": 51.155,
+   "tipo": "corte entre frases",
+   "motivo": "Suspense → Suspense"
+  },
+  {
+   "t": 53.295,
+   "tipo": "corte entre frases",
+   "motivo": "Suspense → Surpresa"
+  },
+  {
+   "t": 54.71,
+   "tipo": "corte entre frases",
+   "motivo": "Surpresa → Descoberta/revelação"
+  },
+  {
+   "t": 56.515,
+   "tipo": "corte entre frases",
+   "motivo": "Descoberta/revelação → Emoção"
+  },
+  {
+   "t": 62.585,
+   "tipo": "corte entre frases",
+   "motivo": "Emoção → Suspense"
+  },
+  {
+   "t": 65.77,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 19"
+  },
+  {
+   "t": 68.33,
+   "tipo": "corte entre frases",
+   "motivo": "Suspense → Tensão"
+  },
+  {
+   "t": 71.51,
+   "tipo": "corte entre frases",
+   "motivo": "Tensão → Suspense"
+  },
+  {
+   "t": 75.41,
+   "tipo": "corte entre frases",
+   "motivo": "Suspense → Emoção"
+  },
+  {
+   "t": 78.25,
+   "tipo": "corte entre frases",
+   "motivo": "Emoção → Emoção"
+  },
+  {
+   "t": 80.29,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 23"
+  },
+  {
+   "t": 83.915,
+   "tipo": "corte entre frases",
+   "motivo": "Emoção → Curiosidade"
+  },
+  {
+   "t": 85.93,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 24"
+  },
+  {
+   "t": 88.05,
+   "tipo": "corte entre frases",
+   "motivo": "Curiosidade → Suspense"
+  },
+  {
+   "t": 90.465,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 25"
+  },
+  {
+   "t": 92.545,
+   "tipo": "corte entre frases",
+   "motivo": "Suspense → Descoberta/revelação"
+  },
+  {
+   "t": 95.535,
+   "tipo": "corte entre frases",
+   "motivo": "Descoberta/revelação → Explicação"
+  },
+  {
+   "t": 99.21,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Tensão"
+  },
+  {
+   "t": 102.665,
+   "tipo": "corte entre frases",
+   "motivo": "Tensão → Suspense"
+  },
+  {
+   "t": 105.65,
+   "tipo": "corte entre frases",
+   "motivo": "Suspense → Mistério"
+  },
+  {
+   "t": 109.005,
+   "tipo": "corte entre frases",
+   "motivo": "Mistério → Mistério"
+  },
+  {
+   "t": 112.605,
+   "tipo": "corte entre frases",
+   "motivo": "Mistério → Explicação"
+  },
+  {
+   "t": 114.46,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Curiosidade"
+  },
+  {
+   "t": 116.87,
+   "tipo": "corte entre frases",
+   "motivo": "Curiosidade → Curiosidade"
+  },
+  {
+   "t": 120.34,
+   "tipo": "corte entre frases",
+   "motivo": "Curiosidade → Descoberta/revelação"
+  },
+  {
+   "t": 121.62,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 35"
+  },
+  {
+   "t": 126.475,
+   "tipo": "corte entre frases",
+   "motivo": "Descoberta/revelação → Curiosidade"
+  },
+  {
+   "t": 130.315,
+   "tipo": "corte entre frases",
+   "motivo": "Curiosidade → Suspense"
+  }
+ ],
+ "impactos": [
+  {
+   "t": 41.14,
+   "frase": 11,
+   "motivo": "início de surpresa"
+  },
+  {
+   "t": 53.5,
+   "frase": 16,
+   "motivo": "início de surpresa"
+  },
+  {
+   "t": 54.97,
+   "frase": 17,
+   "motivo": "início de descoberta/revelação"
+  },
+  {
+   "t": 92.81,
+   "frase": 26,
+   "motivo": "início de descoberta/revelação"
+  },
+  {
+   "t": 120.57,
+   "frase": 35,
+   "motivo": "início de descoberta/revelação"
+  }
+ ],
+ "espacos_para_sfx": [
+  {
+   "ini": 3.17,
+   "fim": 3.64,
+   "sugestao": "ambiente grave/tensão baixa",
+   "motivo": "pausa de suspense"
+  },
+  {
+   "ini": 36.82,
+   "fim": 37.32,
+   "sugestao": "ambiente grave/tensão baixa",
+   "motivo": "pausa de suspense"
+  },
+  {
+   "ini": 40.63,
+   "fim": 41.14,
+   "sugestao": "subida curta (riser) ou respiro de ambiente terminando na próxima palavra",
+   "motivo": "pausa antes de surpresa"
+  },
+  {
+   "ini": 45.59,
+   "fim": 46.02,
+   "sugestao": "ambiente grave/tensão baixa",
+   "motivo": "pausa de suspense"
+  },
+  {
+   "ini": 47.71,
+   "fim": 48.22,
+   "sugestao": "ambiente grave/tensão baixa",
+   "motivo": "pausa de suspense"
+  },
+  {
+   "ini": 50.89,
+   "fim": 51.42,
+   "sugestao": "ambiente grave/tensão baixa",
+   "motivo": "pausa de suspense"
+  },
+  {
+   "ini": 53.09,
+   "fim": 53.5,
+   "sugestao": "subida curta (riser) ou respiro de ambiente terminando na próxima palavra",
+   "motivo": "pausa antes de surpresa"
+  },
+  {
+   "ini": 54.45,
+   "fim": 54.97,
+   "sugestao": "subida curta (riser) ou respiro de ambiente terminando na próxima palavra",
+   "motivo": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 68.13,
+   "fim": 68.53,
+   "sugestao": "ambiente grave/tensão baixa",
+   "motivo": "pausa de suspense"
+  },
+  {
+   "ini": 75.15,
+   "fim": 75.67,
+   "sugestao": "ambiente grave/tensão baixa",
+   "motivo": "pausa de suspense"
+  },
+  {
+   "ini": 92.28,
+   "fim": 92.81,
+   "sugestao": "subida curta (riser) ou respiro de ambiente terminando na próxima palavra",
+   "motivo": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 105.28,
+   "fim": 106.02,
+   "sugestao": "ambiente grave/tensão baixa",
+   "motivo": "pausa de suspense"
+  },
+  {
+   "ini": 108.84,
+   "fim": 109.17,
+   "sugestao": "ambiente grave/tensão baixa",
+   "motivo": "pausa de suspense"
+  },
+  {
+   "ini": 112.38,
+   "fim": 112.83,
+   "sugestao": "ambiente grave/tensão baixa",
+   "motivo": "pausa de suspense"
+  },
+  {
+   "ini": 120.11,
+   "fim": 120.57,
+   "sugestao": "subida curta (riser) ou respiro de ambiente terminando na próxima palavra",
+   "motivo": "pausa antes de descoberta/revelação"
+  }
+ ],
+ "transicoes": [
+  {
+   "t": 3.405,
+   "de": "Suspense",
+   "para": "Curiosidade"
+  },
+  {
+   "t": 11.975,
+   "de": "Curiosidade",
+   "para": "Tensão"
+  },
+  {
+   "t": 21.27,
+   "de": "Tensão",
+   "para": "Curiosidade"
+  },
+  {
+   "t": 30.375,
+   "de": "Curiosidade",
+   "para": "Tensão"
+  },
+  {
+   "t": 33.045,
+   "de": "Tensão",
+   "para": "Mistério"
+  },
+  {
+   "t": 37.07,
+   "de": "Mistério",
+   "para": "Explicação"
+  },
+  {
+   "t": 40.885,
+   "de": "Explicação",
+   "para": "Surpresa"
+  },
+  {
+   "t": 43.995,
+   "de": "Surpresa",
+   "para": "Mistério"
+  },
+  {
+   "t": 47.965,
+   "de": "Mistério",
+   "para": "Suspense"
+  },
+  {
+   "t": 53.295,
+   "de": "Suspense",
+   "para": "Surpresa"
+  },
+  {
+   "t": 54.71,
+   "de": "Surpresa",
+   "para": "Descoberta/revelação"
+  },
+  {
+   "t": 56.515,
+   "de": "Descoberta/revelação",
+   "para": "Emoção"
+  },
+  {
+   "t": 62.585,
+   "de": "Emoção",
+   "para": "Suspense"
+  },
+  {
+   "t": 68.33,
+   "de": "Suspense",
+   "para": "Tensão"
+  },
+  {
+   "t": 71.51,
+   "de": "Tensão",
+   "para": "Suspense"
+  },
+  {
+   "t": 75.41,
+   "de": "Suspense",
+   "para": "Emoção"
+  },
+  {
+   "t": 83.915,
+   "de": "Emoção",
+   "para": "Curiosidade"
+  },
+  {
+   "t": 88.05,
+   "de": "Curiosidade",
+   "para": "Suspense"
+  },
+  {
+   "t": 92.545,
+   "de": "Suspense",
+   "para": "Descoberta/revelação"
+  },
+  {
+   "t": 95.535,
+   "de": "Descoberta/revelação",
+   "para": "Explicação"
+  },
+  {
+   "t": 99.21,
+   "de": "Explicação",
+   "para": "Tensão"
+  },
+  {
+   "t": 102.665,
+   "de": "Tensão",
+   "para": "Suspense"
+  },
+  {
+   "t": 105.65,
+   "de": "Suspense",
+   "para": "Mistério"
+  },
+  {
+   "t": 112.605,
+   "de": "Mistério",
+   "para": "Explicação"
+  },
+  {
+   "t": 114.46,
+   "de": "Explicação",
+   "para": "Curiosidade"
+  },
+  {
+   "t": 120.34,
+   "de": "Curiosidade",
+   "para": "Descoberta/revelação"
+  },
+  {
+   "t": 126.475,
+   "de": "Descoberta/revelação",
+   "para": "Curiosidade"
+  },
+  {
+   "t": 130.315,
+   "de": "Curiosidade",
+   "para": "Suspense"
+  }
+ ],
+ "observacao": "Tempos do áudio final. Sugestões para a edição audiovisual; nenhum efeito sonoro foi adicionado."
+}

@@ -1,0 +1,341 @@
+{
+ "verificacoes": [
+  {
+   "verificacao": "original_preservado",
+   "ok": true,
+   "detalhe": "SHA-256 0f615bf1d7fb3083… igual ao registrado"
+  },
+  {
+   "verificacao": "palavras_intactas",
+   "ok": true,
+   "detalhe": "diferença máxima entre cada palavra do original (com o ganho dirigido) e a editada: 0.00e+00 (arredondamento de tempo ≤ 1 amostra)"
+  },
+  {
+   "verificacao": "sem_aceleracao",
+   "ok": true,
+   "detalhe": "maior diferença de duração de uma palavra: 0.00 ms (321 palavras)"
+  },
+  {
+   "verificacao": "tempos_coerentes",
+   "ok": true,
+   "detalhe": "palavras em ordem, sem sobreposição e dentro do áudio final"
+  },
+  {
+   "verificacao": "pausas_dentro_das_regras",
+   "ok": true,
+   "detalhe": "maior silêncio interno medido no final: 0.560 s (teto 0.7 s; proibido ≥ 0,8 s)"
+  },
+  {
+   "verificacao": "pausas_com_fala_preservadas",
+   "ok": true,
+   "detalhe": "0 pausa(s) não editada(s) por conter fala (listadas no relatório)"
+  },
+  {
+   "verificacao": "loudness",
+   "ok": true,
+   "detalhe": "-19.0 LUFS (alvo -19.0 ± 0,6)"
+  },
+  {
+   "verificacao": "pico_verdadeiro",
+   "ok": true,
+   "detalhe": "-1.8 dBTP (máx. -1.5)"
+  },
+  {
+   "verificacao": "sem_clipagem",
+   "ok": true,
+   "detalhe": "0 amostra(s) em fundo de escala"
+  },
+  {
+   "verificacao": "tom_preservado",
+   "ok": true,
+   "detalhe": "tom mediano 115.2 → 115.9 Hz (+0.61 %); faixa 19.2 → 17.9 semitons"
+  },
+  {
+   "verificacao": "timbre_sem_exagero",
+   "ok": true,
+   "detalhe": "variação por banda (dB, final − original): graves_20_80 -4.35, corpo_80_250 -0.04, lama_250_500 +0.11, medios_500_2k -0.04, presenca_2k_5k +0.11, sibilancia_5k_10k +0.18, ar_10k_mais +0.17"
+  },
+  {
+   "verificacao": "expressividade_preservada",
+   "ok": true,
+   "detalhe": "nível de cada frase em relação à mediana, original → final: maior mudança -0.5 dB (frase 11; tolerância ±1.0 dB) · frases mais fortes: 16 +6.0 → +6.0 dB; 2 +3.0 → +3.1 dB; 37 +3.0 → +3.0 dB · faixa de loudness 3.9 → 3.9 LU"
+  },
+  {
+   "verificacao": "sincronia_final",
+   "ok": true,
+   "detalhe": "deslocamento entre o áudio editado e o tratado: 0 amostra(s) (os tempos das palavras valem para o final)"
+  },
+  {
+   "verificacao": "atraso_dos_filtros_compensado",
+   "ok": true,
+   "detalhe": "atraso medido e compensado: filtros -4 amostra(s), loudness 0 amostra(s)"
+  }
+ ],
+ "medidas": {
+  "expressividade": {
+   "frases": [
+    {
+     "n": 1,
+     "rel_original_db": -0.8,
+     "rel_final_db": -0.8,
+     "mudanca_db": 0.0
+    },
+    {
+     "n": 2,
+     "rel_original_db": 3.0,
+     "rel_final_db": 3.1,
+     "mudanca_db": 0.0
+    },
+    {
+     "n": 3,
+     "rel_original_db": 2.7,
+     "rel_final_db": 2.8,
+     "mudanca_db": 0.1
+    },
+    {
+     "n": 4,
+     "rel_original_db": -0.3,
+     "rel_final_db": -0.4,
+     "mudanca_db": -0.1
+    },
+    {
+     "n": 5,
+     "rel_original_db": 0.6,
+     "rel_final_db": 0.8,
+     "mudanca_db": 0.2
+    },
+    {
+     "n": 6,
+     "rel_original_db": 0.8,
+     "rel_final_db": 0.6,
+     "mudanca_db": -0.3
+    },
+    {
+     "n": 7,
+     "rel_original_db": -1.2,
+     "rel_final_db": -0.9,
+     "mudanca_db": 0.3
+    },
+    {
+     "n": 8,
+     "rel_original_db": 0.6,
+     "rel_final_db": 0.7,
+     "mudanca_db": 0.1
+    },
+    {
+     "n": 9,
+     "rel_original_db": -2.4,
+     "rel_final_db": -2.8,
+     "mudanca_db": -0.4
+    },
+    {
+     "n": 10,
+     "rel_original_db": 0.1,
+     "rel_final_db": 0.2,
+     "mudanca_db": 0.1
+    },
+    {
+     "n": 11,
+     "rel_original_db": -2.2,
+     "rel_final_db": -2.7,
+     "mudanca_db": -0.5
+    },
+    {
+     "n": 12,
+     "rel_original_db": -2.4,
+     "rel_final_db": -2.9,
+     "mudanca_db": -0.4
+    },
+    {
+     "n": 13,
+     "rel_original_db": 0.8,
+     "rel_final_db": 0.9,
+     "mudanca_db": 0.0
+    },
+    {
+     "n": 14,
+     "rel_original_db": 0.9,
+     "rel_final_db": 1.0,
+     "mudanca_db": 0.1
+    },
+    {
+     "n": 15,
+     "rel_original_db": -1.1,
+     "rel_final_db": -1.0,
+     "mudanca_db": 0.1
+    },
+    {
+     "n": 16,
+     "rel_original_db": 6.0,
+     "rel_final_db": 6.0,
+     "mudanca_db": 0.0
+    },
+    {
+     "n": 17,
+     "rel_original_db": 0.7,
+     "rel_final_db": 0.8,
+     "mudanca_db": 0.0
+    },
+    {
+     "n": 18,
+     "rel_original_db": 0.4,
+     "rel_final_db": 0.3,
+     "mudanca_db": -0.0
+    },
+    {
+     "n": 19,
+     "rel_original_db": -1.6,
+     "rel_final_db": -1.7,
+     "mudanca_db": -0.1
+    },
+    {
+     "n": 20,
+     "rel_original_db": -1.9,
+     "rel_final_db": -1.8,
+     "mudanca_db": 0.2
+    },
+    {
+     "n": 21,
+     "rel_original_db": -3.1,
+     "rel_final_db": -2.8,
+     "mudanca_db": 0.3
+    },
+    {
+     "n": 22,
+     "rel_original_db": -0.6,
+     "rel_final_db": -1.0,
+     "mudanca_db": -0.4
+    },
+    {
+     "n": 23,
+     "rel_original_db": -0.1,
+     "rel_final_db": 0.0,
+     "mudanca_db": 0.1
+    },
+    {
+     "n": 24,
+     "rel_original_db": 1.5,
+     "rel_final_db": 1.6,
+     "mudanca_db": 0.1
+    },
+    {
+     "n": 25,
+     "rel_original_db": -0.6,
+     "rel_final_db": -0.5,
+     "mudanca_db": 0.0
+    },
+    {
+     "n": 26,
+     "rel_original_db": -4.0,
+     "rel_final_db": -4.4,
+     "mudanca_db": -0.4
+    },
+    {
+     "n": 27,
+     "rel_original_db": -2.3,
+     "rel_final_db": -2.2,
+     "mudanca_db": 0.1
+    },
+    {
+     "n": 28,
+     "rel_original_db": 0.0,
+     "rel_final_db": -0.0,
+     "mudanca_db": -0.0
+    },
+    {
+     "n": 29,
+     "rel_original_db": -0.8,
+     "rel_final_db": -0.7,
+     "mudanca_db": 0.1
+    },
+    {
+     "n": 30,
+     "rel_original_db": -0.5,
+     "rel_final_db": -0.5,
+     "mudanca_db": 0.0
+    },
+    {
+     "n": 31,
+     "rel_original_db": 0.6,
+     "rel_final_db": 0.5,
+     "mudanca_db": -0.1
+    },
+    {
+     "n": 32,
+     "rel_original_db": 1.0,
+     "rel_final_db": 1.1,
+     "mudanca_db": 0.1
+    },
+    {
+     "n": 33,
+     "rel_original_db": -1.3,
+     "rel_final_db": -1.3,
+     "mudanca_db": 0.1
+    },
+    {
+     "n": 34,
+     "rel_original_db": 1.5,
+     "rel_final_db": 1.5,
+     "mudanca_db": -0.1
+    },
+    {
+     "n": 35,
+     "rel_original_db": 1.3,
+     "rel_final_db": 1.4,
+     "mudanca_db": 0.1
+    },
+    {
+     "n": 36,
+     "rel_original_db": 0.2,
+     "rel_final_db": 0.4,
+     "mudanca_db": 0.2
+    },
+    {
+     "n": 37,
+     "rel_original_db": 3.0,
+     "rel_final_db": 3.0,
+     "mudanca_db": -0.1
+    }
+   ],
+   "lra_original": 3.9,
+   "lra_final": 3.9
+  },
+  "loudness_final": {
+   "integrado_lufs": -19.0,
+   "faixa_lu": 3.9,
+   "pico_verdadeiro_dbtp": -1.8
+  },
+  "tom_original": {
+   "mediana_hz": 115.2,
+   "p10_hz": 61.0,
+   "p90_hz": 185.1,
+   "faixa_semitons": 19.2,
+   "quadros_com_voz": 9498
+  },
+  "tom_final": {
+   "mediana_hz": 115.9,
+   "p10_hz": 66.6,
+   "p90_hz": 187.2,
+   "faixa_semitons": 17.9,
+   "quadros_com_voz": 9252
+  },
+  "bandas_original": {
+   "graves_20_80": -24.41,
+   "corpo_80_250": -2.91,
+   "lama_250_500": -4.75,
+   "medios_500_2k": -8.82,
+   "presenca_2k_5k": -22.18,
+   "sibilancia_5k_10k": -21.88,
+   "ar_10k_mais": -23.23
+  },
+  "bandas_final": {
+   "graves_20_80": -28.76,
+   "corpo_80_250": -2.95,
+   "lama_250_500": -4.64,
+   "medios_500_2k": -8.86,
+   "presenca_2k_5k": -22.07,
+   "sibilancia_5k_10k": -21.7,
+   "ar_10k_mais": -23.06
+  }
+ }
+}
