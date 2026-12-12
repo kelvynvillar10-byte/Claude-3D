@@ -137,16 +137,26 @@ def _rgb(h):
     h = h.lstrip("#"); return tuple(int(h[i:i + 2], 16) / 255 for i in (0, 2, 4))
 
 
-def _relogio(c, larg, frente=True):
-    """Relógio no pulso (sistema do antebraço/mão: o pulso em y≈0, o antebraço para y<0). larg = largura do pulso."""
+def _relogio(c, larg, frente=True, rachado=False):
+    """Relógio no pulso (sistema do antebraço/mão: o pulso em y≈0, o antebraço para y<0). larg = largura do pulso.
+    rachado=True (o Matheus do futuro, EP3): mostrador apagado, vidro rachado, caixa riscada; nunca acende."""
     y = -0.13; bw = larg * 1.08; bh = 0.062
     c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeLTRB(-bw / 2, y - bh / 2, bw / 2, y + bh / 2), 0.02, 0.02), _p(_rgb("#17181c")))
     c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeLTRB(-bw / 2, y - bh / 2, bw / 2, y - bh / 2 + 0.012), 0.01, 0.01), _p(_rgb("#3a3d45"), 0.8))
     if not frente:
         return
-    r = larg * 0.36; k = _RELOGIO["aceso"]
-    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeLTRB(-r, y - r, r, y + r), r * 0.45, r * 0.45), _p(_rgb("#c9ced6")))   # caixa
+    r = larg * 0.36; k = 0.0 if rachado else _RELOGIO["aceso"]
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeLTRB(-r, y - r, r, y + r), r * 0.45, r * 0.45), _p(_rgb("#8e939a" if rachado else "#c9ced6")))   # caixa
     ri = r * 0.78
+    if rachado:                      # mostrador morto, sem ponteiro aceso; vidro rachado do canto ao centro
+        c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeLTRB(-ri, y - ri, ri, y + ri), ri * 0.4, ri * 0.4), _p(_rgb("#121a1d")))
+        c.drawLine(0, y, ri * 0.1, y - ri * 0.5, _p((0.55, 0.55, 0.55), 0.8, skia.Paint.kStroke_Style, ri * 0.12))
+        tr = _p((0.92, 0.95, 0.97), 0.75, skia.Paint.kStroke_Style, ri * 0.07)
+        for (x0, y0, x1, y1) in ((-0.9, -0.85, -0.1, -0.05), (-0.1, -0.05, 0.55, 0.3), (-0.1, -0.05, 0.2, -0.75), (-0.1, -0.05, -0.75, 0.45),
+                                 (0.55, 0.3, 0.85, 0.15), (0.55, 0.3, 0.6, 0.8)):
+            c.drawLine(ri * x0, y + ri * y0, ri * x1, y + ri * y1, tr)
+        c.drawLine(-r * 0.9, y + r * 0.7, -r * 0.3, y + r * 0.95, _p((0.85, 0.85, 0.85), 0.5, skia.Paint.kStroke_Style, ri * 0.05))   # risco na caixa
+        return
     base = _rgb("#1f4f5c"); luz = _rgb("#6ff3ff")
     cor = tuple(base[i] * (1 - k) + luz[i] * k for i in range(3))
     if k > 0.02:
@@ -159,11 +169,12 @@ def _relogio(c, larg, frente=True):
     c.drawCircle(-ri * 0.3, y - ri * 0.35, ri * 0.22, _p((1, 1, 1), 0.35))                                                  # reflexo
 
 
-def _pulseira(c, larg):
+def _pulseira(c, larg, gasta=False):
     y = -0.12; bw = larg * 1.06
+    cores = (_rgb("#7d4a44"), _rgb("#93605a")) if gasta else (_rgb("#c0392b"), _rgb("#e0574a"))   # gasta: o vermelho desbotado
     for i, dy in enumerate((-0.012, 0.0, 0.012)):
-        c.drawLine(-bw / 2, y + dy, bw / 2, y + dy + 0.004, _p(_rgb("#c0392b") if i != 1 else _rgb("#e0574a"), 1.0, skia.Paint.kStroke_Style, 0.014))
-    c.drawCircle(bw * 0.18, y + 0.02, 0.016, _p(_rgb("#f2c230")))       # continha
+        c.drawLine(-bw / 2, y + dy, bw / 2, y + dy + 0.004, _p(cores[0] if i != 1 else cores[1], 1.0, skia.Paint.kStroke_Style, 0.014))
+    c.drawCircle(bw * 0.18, y + 0.02, 0.016, _p(_rgb("#a08a52" if gasta else "#f2c230")))       # continha
 
 
 def _instalar_apetrechos(P):
@@ -186,10 +197,10 @@ def _instalar_apetrechos(P):
         vista = estado["vista"]
         lado = "e" if espelho == (vista != "costas") else "d"
         _mao(c, dedos, mv, espelho, ll, objeto)
-        if lado == "e" and "relogio" in ap:
-            _relogio(c, larg, frente=vista != "costas")
-        elif lado == "d" and "pulseira" in ap:
-            _pulseira(c, larg)
+        if lado == "e" and ("relogio" in ap or "relogio_rachado" in ap):
+            _relogio(c, larg, frente=vista != "costas", rachado="relogio_rachado" in ap)
+        elif lado == "d" and ("pulseira" in ap or "pulseira_gasta" in ap):
+            _pulseira(c, larg, gasta="pulseira_gasta" in ap)
     H.desenhar_mao = desenhar_mao
 
 
@@ -351,7 +362,8 @@ def _instalar_rosto_extra(P):
     """Óculos e barba no rosto do estilo das referências (o rosto v24 não desenha os do rig adulto; pedido do diretor de
     11/12/2026: variar os figurantes com barba e óculos). Fora do rig: embrulha desenhar_cabeca, como o bigode do EP08."""
     esp = P.esp; oc = esp.get("oculos"); bb = esp.get("barba_forma") == "curta" and esp.get("barba_base", 0) > 0.5
-    if not (oc or bb):
+    rg = esp.get("rugas", 0.0)
+    if not (oc or bb or rg):
         return
     import estilo_ref as ER
     H = P.H; _cab = H.desenhar_cabeca
@@ -365,6 +377,23 @@ def _instalar_rosto_extra(P):
             cab = ER._uniao(H.oval(0, hy, rw * 1.03, rh), H.oval(rw * 0.22, hy + 0.14, rw * 0.82, 0.36))
         else:
             cab = ER._uniao(H.oval(0, hy, rw, rh), H.oval(sh * 0.25, hy + 0.13, rw * (0.97 - sh * 0.4), 0.37))
+        if rg:                       # rugas (o Matheus do futuro): testa, pés de galinha e o sulco do nariz à boca
+            tr = ER._traco(H.C.get("pele_s", 0xFF000000) if isinstance(H.C.get("pele_s"), int) else 0xFF6E4A33, 0.012, 0.55 * rg, 0.004)
+            if vista == "perfil":
+                x0 = rw * 0.55
+                for dy in (-0.25, -0.2):
+                    c.drawLine(x0 - 0.12, hy + dy, x0 + 0.06, hy + dy - 0.01, tr)
+                c.drawLine(rw * 0.42, hy + 0.0, rw * 0.32, hy + 0.04, tr)
+                c.drawLine(rw * 0.75, hy + 0.12, rw * 0.66, hy + 0.27, tr)
+            else:
+                cx = sh * 0.9
+                for dy, w in ((-0.27, 0.22), (-0.215, 0.18)):
+                    pt = skia.Path(); pt.moveTo(cx - w, hy + dy + 0.01); pt.quadTo(cx, hy + dy - 0.015, cx + w, hy + dy + 0.01); c.drawPath(pt, tr)
+                for sx in (-1, 1):
+                    ox = cx + sx * (0.27 - sh * (0.25 if sx < 0 else -0.1))
+                    for dd in (-0.025, 0.012):
+                        c.drawLine(ox, hy + 0.03 + dd, ox + sx * 0.05, hy + 0.03 + dd * 1.6, tr)
+                    pt = skia.Path(); pt.moveTo(cx + sx * 0.1, hy + 0.14); pt.quadTo(cx + sx * 0.15, hy + 0.21, cx + sx * 0.13, hy + 0.27); c.drawPath(pt, tr)
         if bb:
             mx, my, mk = {"frente": (0.0, hy + 0.27, 1.0), "tres_quartos": (sh * 1.05, hy + 0.27, 0.85), "perfil": (rw * 0.7, hy + 0.28, 0.5)}[vista]
             regiao = skia.Path(); regiao.addRect(skia.Rect.MakeLTRB(-2, hy + 0.12, 2, 2))
@@ -404,6 +433,19 @@ def _instalar_rosto_extra(P):
     H.desenhar_cabeca = desenhar_cabeca
 
 
+def _expressoes_ep03(P):
+    """EP3 (PROPOSTA): o "sorriso estranho" do Rafael (meio sorriso torto, pálpebras baixas, uma sobrancelha erguida; sem
+    olho branco) e o "perdeu tudo" do Matheus do futuro (cansado e triste, olhar baixo, olheira)."""
+    X = P.H._expr if hasattr(P.H, "_expr") else None
+    if X is None:
+        return
+    P.H.EXPRESSOES.update({
+        "sorriso_estranho": X(palp_inf=0.25, palp_sup=0.4, olhar=(0.0, 0.05), sobr=(-0.03, 0.03, 0.07), boca="meio_sorriso", sorriso=0.95, assimetria=0.6, largura=1.1),
+        "perdeu_tudo": X(palp_sup=0.5, olhar=(0.0, 0.25), sobr=(0.1, -0.05, 0.0), boca="linha", sorriso=-0.5, largura=0.8, olheira=1.0),
+        "velho_fala": X(palp_sup=0.45, sobr=(0.08, -0.04, 0.0), boca="aberta", abertura=0.35, sorriso=-0.3, largura=0.9, olheira=1.0),
+    })
+
+
 _CACHE = {}
 
 
@@ -412,6 +454,7 @@ def carregar(nome, hd=True):
         return _CACHE[nome]
     P = EL.carregar(nome)
     E9._expressoes(P)
+    _expressoes_ep03(P)
     if hd:
         HD.instalar(P)
     _instalar_apetrechos(P)
@@ -446,3 +489,23 @@ def figurantes():
             RA.ESPECS[nome] = e; EL.NOMES.setdefault(nome, nome)
         out.append(carregar(nome))
     return out
+
+
+# ---------------------------------------------------------------------------------------------- EP3 (PROPOSTA, 12/12/2026)
+# O Matheus do futuro: "uma versão muito mais velha, com o rosto cansado e uma expressão de quem tinha perdido tudo".
+# Mesmo rosto, mesmo topete e mesma roupa do Matheus (para o público reconhecer na hora), só que ~55 anos: cabelo e barba
+# grisalhos, rugas, olheira (expressão "exausto" do EP08), pele mais apagada, camiseta vinho desbotada, relógio rachado e
+# apagado e a pulseira de cordão desbotada. Um pouco mais baixo (curvado: 1,68 m).
+MATHEUS_VELHO_PAL = dict(MATHEUS_PAL, pele="#b98463", pele_s="#946546", cabelo="#8f8a85", cabelo_s="#6b6661", cabelo_b="#c2bdb6",
+                         barba="#8a857f", boca="#6e3a30", camisa="#7f4448", camisa_s="#62343a", gola="#4d2a2e", jeans="#3d4659",
+                         jeans_s="#2b3242", barra="#525d73", tenis="#2a2a2e", tenis_s="#1c1c1f", tenis_faixa="#a89a5e", sola="#bdb7aa")
+ESPECS_EP3 = {
+    "matheus_velho": _esp("Matheus do futuro", 6.1, 1.68, MATHEUS_VELHO_PAL, copy.deepcopy(L_MATHEUS), cabelo="topete", crianca=True, queixo=0.09,
+                          barba_base=1.0, barba_alpha=0.36, barba_forma="curta", rugas=1.0,
+                          manga_barra=dict(E8.MB_JOSE), apetrechos=("relogio_rachado", "pulseira_gasta"),
+                          tenis_modelo=("cano_alto", "#2a2a2e", "#1c1c1f", "#a89a5e", "#bdb7aa", "raio"),
+                          descricao="~55 anos, o Matheus do futuro: topete grisalho, barba grisalha, rugas e olheira, camiseta vinho desbotada, relógio rachado e apagado"),
+}
+ESPECS.update(ESPECS_EP3); RA.ESPECS.update(ESPECS_EP3)
+for _k in ESPECS_EP3:
+    EL.NOMES.setdefault(_k, _k)
