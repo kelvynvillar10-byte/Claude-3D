@@ -467,7 +467,7 @@ def P11(tl, d):   # "…tentou agir normalmente,": o Matheus chega de perfil, de
     else:
         sm["fpose"] = lambda s: alcancar(MT, "perfil", s, "d", (0.55, -(MT.altura_H * 0.86)), k=janela(s, TS + 0.1, 1.45, 0.25, 0.25))
     sr["fpose"] = lambda s: pose(RF, "perfil", s, braco_d=-6, antebraco_d=-30, braco_e=-4, antebraco_e=-12)
-    c = cam(Pc, (PT_MT[0], 0.78, 1.15), tl, d, 1.25, 1.35, yf=0.48)
+    c = cam(Pc, lambda s: (PT_MT[0], 0.62 + 0.16 * sv(s / 0.9), 1.15), tl, d, 1.25, 1.35, yf=0.48)   # acompanha a chegada
     return dict(placa="CEN_ponto", cam=c, atores=[sm, sr], hora="manha", foco_ator=0)
 
 
@@ -549,6 +549,7 @@ def P18(tl, d):   # "Mas dessa vez aconteceu algo…": insert do toque em câmer
     sm["pose"] = _toque_pose(2.0, 1.0); sm["sem_vivo"] = True
     sm["relogio"] = sv((tl - 0.4) / 0.3); sm["relogio_branco"] = 1.0
     c = cam(Pc, (PT_MT[0], 0.8, 1.0), tl, d, 2.45, 2.8, yf=0.5)
+    sm["fora_de_quadro"] = sr["fora_de_quadro"] = True      # insert das mãos: as cabeças ficam fora por escolha
     est = dict(placa="CEN_ponto", cam=c, atores=[sm, sr], hora="manha")
     k = sv((tl - 0.35) / 0.8)
     fx(est, lambda cv, X: GM.anel_toque(cv, *X.mao(0, "e")[0], X.mao(0, "e")[1] * 1.1, tl, k, cor=0xFFF4FAFF))
@@ -674,10 +675,10 @@ def P27(tl, d):   # "Matheus ficou paralisado.": o jovem de frente, imóvel, olh
     Pc = placa("VAZ_rev")
     st = ator(tr(MT, Pc, MT_V, "frente", 1, "medo"), tl)
     st["fpose"] = lambda s: pose(MT, "frente", s, braco_d=6, antebraco_d=8, braco_e=-6, antebraco_e=-8, tronco=0.6 * math.sin(s * 9))
-    trj = andando(MV, Pc, (-0.95, 21.6, 0.15), (0, -1, 0), tl + 3.2, "exausto", mult=0.42)
-    sv_ = ator(trj, tl + 3.2, desfoque=12)
+    trj = andando(MV, Pc, (-0.6, 21.9, 0.15), (0, -1, 0), tl, "exausto", mult=0.42)
+    sv_ = ator(trj, tl, desfoque=12)
     z = 1.7 + 0.5 * sv(tl / d)
-    c = cam(Pc, (MT_V[0], MT_V[1], AE.altura(MT) * 0.82), tl, d, z, z, yf=0.42)
+    c = cam(Pc, (MT_V[0], MT_V[1], MT_V[2] + AE.altura(MT) * 0.86), tl, d, z, z, yf=0.42)
     return dict(placa="VAZ_rev", cam=c, atores=[sv_, st], hora="vazio", visao="branca", foco_ator=1, susto=True)
 
 
@@ -774,21 +775,23 @@ def P36(tl, d):   # "Matheus tentou falar,": close do jovem: a boca abre e não 
 
 
 def _contorno(st, tl, k):
-    """O contorno branco que prende o jovem: uma cópia em silhueta branca, desfocada, tremendo em volta dele."""
+    """O contorno branco que prende o jovem: quatro cópias em silhueta branca, desfocadas, um pouco deslocadas e desenhadas ATRÁS
+    dele (prof_extra), tremendo: aparece só a borda branca em volta do corpo."""
     if k <= 0:
-        return None
-    p = V(st["pos"], float)
-    j = 0.012 * math.sin(tl * 47) + 0.009 * math.sin(tl * 31 + 1.0)
-    return dict(st, silhueta=True, silhueta_cor=0xFFF4FAFF, alfa=0.75 * k, desfoque=7, pos=p + [j, 0.05, 0.0], sem_sombra_proj=True, sem_vivo=True)
-
+        return []
+    p = V(st["pos"], float); out = []
+    for i, (dx, dy) in enumerate(((0.06, 0.06), (-0.06, -0.06), (0.06, -0.06), (-0.06, 0.06))):
+        j = 0.01 * math.sin(tl * 47 + i * 1.7) + 0.008 * math.sin(tl * 31 + i)
+        out.append(dict(st, silhueta=True, silhueta_cor=0xFFBFEFFF, alfa=0.95 * k, desfoque=3, pos=p + [dx + j, dy - j, 0.0],
+                        prof_extra=0.4, sem_sombra_proj=True, sem_vivo=True))
+    return out
 
 def P37(tl, d):   # "…mas não conseguia se mexer.": os braços tentam subir e travam; um contorno branco treme em volta e o prende
-    tenta = lambda s: 0.45 * janela(s, 0.25, 1.4, 0.3, 0.2) * (0.8 + 0.2 * math.sin(s * 23))
+    # duas tentativas lentas de erguer os braços, que travam e voltam (sem vibração: regra do tremor)
+    tenta = lambda s: 0.45 * janela(s, 0.2, 0.75, 0.25, 0.2) + 0.55 * janela(s, 0.95, 1.6, 0.25, 0.25)
     est, st, Pc = _jovem_rev(tl, "medo", 1.55, 1.72, d, zf=0.62,
-                             fpose=lambda s: maos_forma(MT, "frente", s, {"d": (70, 30), "e": (72, 26)}, tenta(s), tronco=1.2 * math.sin(s * 19)))
-    ct = _contorno(st, tl, sv(tl / 0.3))
-    if ct:
-        est["atores"].insert(1, ct)
+                             fpose=lambda s: maos_forma(MT, "frente", s, {"d": (70, 30), "e": (72, 26)}, tenta(s), tronco=1.5 * tenta(s)))
+    est["atores"][1:1] = _contorno(st, tl, sv(tl / 0.3))
     est["susto"] = True; est["foco_ator"] = len(est["atores"]) - 1
     return est
 
@@ -809,7 +812,7 @@ def P38(tl, d):   # "Então seu eu do futuro continuou:": os dois de perfil, fre
     else:
         y_ = trj.estado(TS)["pos"][1]; sv_ = ator(tr(MV, Pc, (-0.05, y_, 0.15), "perfil", -dl, "perdeu_tudo"), tl)
     sm["fpose"] = lambda s: pose(MT, "perfil", s, braco_d=-4, antebraco_d=-10, braco_e=-3, antebraco_e=-8)
-    c = cam(Pc, (0.0, 19.4, 1.15), tl, d, 1.12, 1.22, yf=0.48)
+    c = cam(Pc, (0.0, 19.38, 1.15), tl, d, 0.92, 0.98, yf=0.48)
     return dict(placa="VAZ_medio", cam=c, atores=[sm, sv_], hora="vazio", visao="branca", foco_ator=1)
 
 
@@ -869,8 +872,8 @@ def P44(tl, d):   # "Matheus perguntou desesperado:": o contorno estoura; o jove
     sm["pos"] = V(sm["pos"]) + [0, 0.22 * sv((tl - 0.3) / 0.45), 0]
     sm["fpose"] = lambda s: maos_calma(MT, "perfil", s, 0.85 * sv((s - 0.35) / 0.4), s)
     ct = _contorno(sm, tl, 1 - sv(tl / 0.25))
-    at = [sm, sv_] + ([ct] if ct else [])
-    c = cam(Pc, (0.0, 19.35, 1.15), tl, d, 1.15, 1.3, yf=0.48)
+    at = [sm, sv_] + ct
+    c = cam(Pc, (0.0, 19.35, 1.15), tl, d, 0.95, 1.02, yf=0.48)
     est = dict(placa="VAZ_medio", cam=c, atores=at, hora="vazio", visao="branca", foco_ator=0)
 
     def estouro(cv, X):
@@ -894,25 +897,30 @@ def P45(tl, d):   # "Mas como eu posso impedir isso?": close do jovem, boca mexe
 def P46(tl, d):   # "O homem se aproximou e respondeu:": de perfil: o velho anda até ele e põe a mão no ombro dele
     Pc, sm, sv_, dl = _medio(tl, d)
     ym = 18.9; TS = 1.3
-    trj = andando(MV, Pc, (-0.05, 20.3, 0.15), (0, -1, 0), min(tl, TS), "perdeu_tudo", mult=0.6)
+    trj = andando(MV, Pc, (-0.05, 19.85, 0.15), (0, -1, 0), min(tl, TS), "perdeu_tudo", mult=0.6)
     yv = trj.estado(min(tl, TS))["pos"][1]
     pm = pose(MT, "perfil", tl, braco_d=-4, antebraco_d=-10, braco_e=-3, antebraco_e=-8)
     sm["pose"] = pm; sm["sem_vivo"] = True
 
     def _v(s):
+        s = max(0.0, s)
         yv_ = trj.estado(min(s, TS))["pos"][1]
         if s < TS:
             return trj.estado(s)["pose"], yv_
-        pv = pose(MV, "perfil", s, tronco=4)
+        pv = pose(MV, "perfil", s, tronco=4); w = trj.estado(TS)["pose"]; kk = sv((s - TS) / 0.4)
+        for k_ in ("braco_d", "braco_e", "antebraco_d", "antebraco_e"):     # os braços saem do balanço do passo sem salto
+            pv[k_] = w.get(k_, 0.0) + (pv.get(k_, 0.0) - w.get(k_, 0.0)) * kk
         return _segura(MV, pv, yv_, "d", _ponto_de(MT, pm, ym, ("ombro", "d"), frente=1), k=sv((s - TS) / 0.45), mao="aberta", frente=-1), yv_
     pv, yv = _v(tl)
+    _suaviza_bracos(pv, [_v(tl + dt)[0] for dt in (-0.15, -0.1, -0.05, 0.05, 0.1, 0.15)])   # também na passagem do passo para a mão no ombro
     if tl >= TS:
-        _suaviza_bracos(pv, [_v(tl + dt)[0] for dt in (-0.1, -0.05, 0.05, 0.1)])
-        sv_ = ator(tr(MV, Pc, (-0.05, yv, 0.15), "perfil", -dl, "perdeu_tudo"), tl); sv_["pose"] = pv; sv_["sem_vivo"] = True
+        sv_ = ator(tr(MV, Pc, (-0.05, yv, 0.15), "perfil", -dl, "perdeu_tudo"), tl)
     else:
         sv_ = ator(trj, tl)
+    sv_["pose"] = dict(sv_.get("pose") or {}, **{k: pv[k] for k in ("braco_d", "braco_e", "antebraco_d", "antebraco_e") if k in pv}) if tl < TS else pv
+    sv_["sem_vivo"] = True
     sv_["fala"] = tl > 1.6
-    c = cam(Pc, (0.0, ym + 0.3, 1.2), tl, d, 1.2, 1.45, yf=0.47)
+    c = cam(Pc, (0.0, ym + 0.3, 1.2), tl, d, 1.0, 1.15, yf=0.47)
     return dict(placa="VAZ_medio", cam=c, atores=[sm, sv_], hora="vazio", visao="branca", foco_ator=1)
 
 
@@ -944,7 +952,7 @@ def P50(tl, d):   # "…a visão começou a desaparecer.": a rua vazia racha com
     Pc, sm, sv_, dl = _medio(tl, d, yv=19.6)
     sm["fpose"] = lambda s: alcancar(MT, "perfil", s, "d", (1.4, -(MT.altura_H * 0.68)), k=sv((s - 0.2) / 0.5))
     sm["rosto"] = MT.A.rosto_com_piscada("preocupacao", tl)
-    c = cam(Pc, (0.0, 19.25, 1.2), tl, d, 1.4, 1.1, yf=0.47)
+    c = cam(Pc, (0.0, 19.25, 1.2), tl, d, 1.1, 0.92, yf=0.47)
     est = dict(placa="VAZ_medio", cam=c, atores=[sm, sv_], hora="vazio", visao="branca", foco_ator=0)
     est["estilhaca"] = (0.2 + 0.8 * sv((tl - 0.35) / (d - 0.5)), (OW * 0.5, OH * 0.42))
     return est
@@ -1080,6 +1088,7 @@ def P63(tl, d):   # "…um segredo muito maior do que imaginava.": plano aberto:
     st = ator(tr(MT, Pc, (CAL_X, 8.0, 0.15), "perfil", 1, "preocupacao"), tl)
     st["fpose"] = lambda s: pose(MT, "perfil", s, cabeca=-4, braco_d=-4, braco_e=-4)
     sr = ator(andando(RF, Pc, (CAL_X - 0.1, 9.0, 0.15), (0, 1, 0), tl + 1.0, "sorriso_estranho", mult=0.55), tl + 1.0)
+    sr["fora_de_quadro"] = True            # ele sai de quadro indo embora; fica a sombra enorme na parede
     c = cam(Pc, lambda s: (CAL_X, 8.6 + 0.3 * sv(s / d), 1.3), tl, d, 1.55, 1.05, yf=0.47, curva=suave)
     est = dict(placa="CEN_calcada", cam=c, atores=[st, sr], hora="manha", foco_ator=0)
 

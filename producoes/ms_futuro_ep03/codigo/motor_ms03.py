@@ -474,7 +474,7 @@ SS = HD.SombraSilhueta()
 
 def cena_canvas(Pc, est, t):
     atores = [(st, *proj_ator(Pc, st)) for st in est.get("atores", [])]
-    ordem = sorted(atores, key=lambda r: -r[1][2])
+    ordem = sorted(atores, key=lambda r: -(r[1][2] + r[0].get("prof_extra", 0.0)))   # prof_extra: desenhar atrás (contorno)
 
     def desenhar(cv, proj):
         X = Ctx(Pc, None, est, proj=proj).em(cv)
