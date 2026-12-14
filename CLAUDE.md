@@ -119,7 +119,22 @@ Responda em português do Brasil. O usuário é o diretor do estúdio. Ele aprov
       - sprite 2D e boneco deitado não leem em câmera quase de cima: câmera baixa;
       - objeto que vem para a câmera não pode crescer além da resolução do sprite (deforma);
       - celular "diante do peito" em 3/4 não existe no 2D (o cotovelo sai para fora ou cruza o corpo): celular erguido ao lado do rosto, por IK com o cotovelo baixo, testado com `cotovelo_invertido` e `braco_cruzando` (`celular_peito` em `motor_ms01.py`).
-- **Minissérie EP4 (final), 14/12/2026: planejamento entregue como PROPOSTA, aguardando aprovação (nada do episódio renderizado).**
+- **Minissérie EP4 (final) PRODUZIDO (14/12/2026), v1 aguardando avaliação:** planejamento aprovado pelo diretor ("Pode seguir", com as 9 decisões, final A). Vídeo `producoes/ms_futuro_ep04/export/MC_ms_futuro_ep04_v1.mp4` (160,5 s, 4.815 quadros, 74 planos; ~376 MB, versionado em 12 partes em `export/partes/`, o trecho 80–96 s em 2 partes de 8 s porque passava de 100 MB).
+  - **QA 24/30.** Falhas: duração (narração de 157,5 s), ritmo (mediana 2,02 s), `movimento_personagens` 81 %, câmera 93 %, gancho (1º corte em 2,26 s) e `maos_naturais_braco_vivo` 30 % / 3,77 s (as paradas longas são os inserts do relógio, a entrada da visão e o cartão final). Sem decisão do diretor.
+  - Pré-QA 12/12, com o QA novo `sem_gancho`: depois do P68 o relógio nunca acende, a pessoa misteriosa e o Matheus do futuro não voltam.
+  - Master −15,5 LUFS sem limitador, expressividade +0,4 dB, voz ≥ 14,0 dB acima da trilha, meio segundo de silêncio na implosão. **Áudio não ouvido.** README com os ajustes de encenação e as limitações.
+  - Código: `cenas_ms04.py`, `motor_ms04.py`, `graficos_ms04.py`, `audio_ms04.py`, `qa_ms04.py`; placas em `codigo/placas_ms04.json` (mapa fixo nome → pasta do cache).
+  - Lições:
+    - o hash da chave de cache das placas inclui `cenografia/componentes`: componente novo muda a chave das placas antigas; use o mapa fixo `placas_*.json` (`--fixar`) para achar as reaproveitadas;
+    - a câmera da escada (`MAQ_escada`) olha para cima: ator no pé da escada fica fora; núcleo emissivo dentro da visão estoura em branco acima do peso 0,8;
+    - silhueta lisa de perfil lê como poste: use 3/4;
+    - `foto()` chamada na montagem do estado quebra o pré-QA com placa leve: desenhe de forma preguiçosa (dentro da função de desenho);
+    - IK fora do alcance deixa a mão no ar: aproxime o corpo e incline o tronco;
+    - o pan trava na borda da placa: centre a caminhada no alvo da placa;
+    - a correção de braço cruzando pula quadro a quadro com a mão perto do meio do corpo em 3/4 (o "relógio" (78, −22) no braço "e"): use uma forma do próprio lado, (76, 8), e confira a série do ângulo, não só o QA;
+    - objeto que anda em direção à câmera (carro) pode passar dela: não desenhe quando a altura na tela for ≤ 0 ou > 2,5 telas (o sprite pediu 266 GB e derrubou o render); a retomada `seg_Nb` usa o código novo, então mantenha a mesma trajetória para a emenda não pular;
+    - quem desce por uma abertura (`clip_mundo`) fica fora do `mao_no_apoio`.
+  - Histórico: planejamento entregue em 14/12/2026 como PROPOSTA.
   - Narração do diretor (MiniMax Audio, voz dele) tratada no padrão expressivo + emoção dirigida em `narracao/edicoes/ms_futuro_ep04_narracao/` (157,97 s, QA 15/15; as 2 exclamações levadas a +1,6/+1,9 dB; "FIM DA MINISSÉRIE." fica no nível falado, é título). Roteiro exato em `producoes/ms_futuro_ep04/narracao_texto.txt`. **Áudio não ouvido.**
   - Planejamento: `producoes/ms_futuro_ep04/planejamento/PLANEJAMENTO.md` (74 planos, ~160,5 s; fonte das tabelas `codigo/decupagem_ms04.py`; 9 decisões para o diretor, a 1ª sobre o final pedido "terminar na parte em que ele fala").
   - Regras do diretor para este EP: Matheus e Rafael idênticos; o Matheus do futuro parecido com o original; máquina subterrânea cinematográfica; cidade em perigo; desligamento com tensão; o poder sumindo na tela; final emocionante; roteiro integral; **sem gancho para um EP5**.

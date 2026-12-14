@@ -3,9 +3,9 @@
 Planejamento aprovado pelo diretor em 14/12/2026 ("Pode seguir"), com as 9 decisões propostas, inclusive o final **A**: termina na fala "onde o futuro não foi feito para ser controlado", com o cartão "FIM DA MINISSÉRIE".
 
 ## Vídeo (v1)
-- `export/MC_ms_futuro_ep04_v1.mp4`: __DUR__ s, 1080×1920, 30 qps, __NQ__ quadros, h264 + aac.
-- O arquivo tem ~__MB__ MB e fica fora do git. Está versionado em partes de 16 s em `export/partes/` (corte sem recodificar; cada parte abaixo de 100 MB).
-- Folha de contato: `saida/folha_contato_1qps.jpg`. Mapa fala → imagem: `saida/mapa_fala_imagem.json`. Planos: `saida/planos.json`.
+- `export/MC_ms_futuro_ep04_v1.mp4`: 160,5 s, 1080×1920, 30 qps, 4.815 quadros, h264 + aac.
+- O arquivo tem ~376 MB e fica fora do git. Está versionado em 12 partes em `export/partes/` (corte sem recodificar, nos quadros-chave; cortes em 16, 32, 48, 64, 80, 88, 96, 112, 128, 144 e 160 s). O trecho da máquina (80–96 s) foi dividido em dois porque passava de 100 MB. Cada parte fica abaixo de 100 MB.
+- Folhas de contato: `saida/folha_contato_1qps.jpg` (0–120 s) e `saida/folha_contato_final_118s.jpg` (118 s ao fim). Mapa fala → imagem: `saida/mapa_fala_imagem.json`. Planos: `saida/planos.json`.
 - Planejamento plano a plano: `planejamento/PLANEJAMENTO.md` (74 planos).
 - O roteiro foi seguido sem cortes nem alterações (`narracao_texto.txt`).
 
@@ -85,9 +85,46 @@ Achadas nos quadros de teste em resolução cheia e no pré-QA:
 - **Áudio não ouvido por mim** (só medido).
 
 ## QA (`codigo/qa_ms04.py`)
-__QA__
+**24/30.** Medido no vídeo pronto (`QA_PLACA_LEVE=1`, log em `logs/qa_final.log`; relatório em `saida/qa_relatorio.json`).
+
+- OK (24):
+  - formato;
+  - mapa fala → imagem (73 palavras-chave);
+  - 4.815 quadros sem erro de estado;
+  - 0 cotovelos invertidos em 12.668 braços;
+  - rigs intactos;
+  - pés sem deslizar;
+  - loudness e expressividade no master;
+  - trilha abaixo da voz;
+  - legendas, marca d'água e estampas;
+  - final (as frases finais na tela, a câmera sobe pela cidade, cartão "FIM DA MINISSÉRIE / MODO CURIOSO");
+  - padrão do elenco;
+  - nenhum tremor em 97 plano × personagem;
+  - olho branco só nos sustos (P23, P29, P46);
+  - 0 braços cruzando em 6.334 poses;
+  - mão no apoio (6.344 mãos);
+  - Matheus do futuro sem olho branco e com o relógio sempre apagado;
+  - silêncio da implosão (124,52–125,02 s);
+  - sem gancho;
+  - Rafael igual (673 quadros);
+  - ator no quadro (71 personagem × plano).
+- FALHA `duracao`: 160,5 s (narração de 157,5 s + cartão final).
+- FALHA `ritmo`: 74 planos, mediana 2,02 s, 27 cortes/min, 2 planos de rajada e 22 de respiro. É o ritmo do planejamento aprovado.
+- FALHA `movimento_personagens`: ação visível em 81 % dos quadros (mínimo 85 %); só troca de pose do corpo: 25 % (pose segurada da atuação natural).
+- FALHA `camera_em_movimento`: 93 % dos quadros; nenhum plano com a câmera parada.
+- FALHA `gancho`: a fala começa em 0,15 s, mas o 1º corte só vem em 2,26 s (o mínimo pede o corte antes).
+- FALHA `maos_naturais_braco_vivo`: braço/mão parados em 30 % dos quadros, maior parada 3,77 s. Medido em janelas de 8 s (`tools/analise/movimento_personagem.py --pele --ref`), as paradas longas caem em planos sem personagem de corpo inteiro:
+  - 136–144 s, parada de 3,77 s: os inserts do relógio que se apaga ("seu poder havia desaparecido"), com o pulso parado;
+  - 40–48 s, 3,33 s: o insert do relógio ("o poder de Matheus não apareceu por acaso");
+  - 152–160 s, 2,63 s: a câmera subindo pela cidade e o cartão final;
+  - 72–80 s, 2,60 s: a entrada da visão (o olho e a cidade destruída).
+  
+  Fora delas, a maior parada é de 1,50 s (56–64 s).
+
+As falhas são do mesmo tipo das do EP3 e ficam sem decisão do diretor.
 
 ## Limitações
-- **Duração __DUR__ s**, acima dos 120 s da diretriz: a narração tem 158 s e nada do roteiro foi cortado.
+- O P65 é o reflexo do Matheus na vitrine: a faixa escura à direita e embaixo é o caixilho, desenhado de propósito.
+- **Duração 160,5 s**, acima dos 120 s da diretriz: a narração tem 158 s e nada do roteiro foi cortado.
 - O elenco novo (Matheus criança e a pessoa misteriosa) segue como PROPOSTA em `personagens/elenco_v2/elenco_ms_futuro.py`.
 - O Whisper escreve "Mateus" e "ajudá -lo"/"desligá -la". Isso está só na transcrição; o áudio não foi mexido.
