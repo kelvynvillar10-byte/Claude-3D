@@ -271,6 +271,8 @@ def carro_cena(est, Pc, pos, yaw, t, borrao=0.0, farol=0.0, escuro=0.0):
         spr = sprite_carro(phi - yaw)
         if escuro > 0:
             spr = spr.copy(); spr[..., :3] = (spr[..., :3].astype(np.float32) * (1 - escuro)).astype(np.uint8)
+        if not (0 < (y0 - yt) * 1.05 < 2.5 * OH):          # o carro passou da câmera (ou colou nela): não desenha (o sprite estoura a memória)
+            return
         GM.carro_sprite(cv, spr, x0, y0, (y0 - yt) * 1.05, borrao=borrao)
         if farol > 0:                       # os faróis acesos (à noite): dois pontos e o clarão em volta
             h = (y0 - yt) * 1.05; r = math.radians(phi - yaw)
