@@ -1,0 +1,996 @@
+[
+ {
+  "ini": 0.15,
+  "fim": 1.31,
+  "txt": "MATHEUS FICOU OLHANDO",
+  "dest": [
+   "MATHEUS"
+  ]
+ },
+ {
+  "ini": 1.31,
+  "fim": 2.26,
+  "txt": "PARA RAFAEL",
+  "dest": [
+   "RAFAEL"
+  ]
+ },
+ {
+  "ini": 2.26,
+  "fim": 3.35,
+  "txt": "SEM ENTENDER COMO",
+  "dest": []
+ },
+ {
+  "ini": 3.35,
+  "fim": 4.21,
+  "txt": "ELE SABIA SOBRE",
+  "dest": []
+ },
+ {
+  "ini": 4.21,
+  "fim": 5.39,
+  "txt": "AQUELA VISÃO",
+  "dest": [
+   "VISÃO"
+  ]
+ },
+ {
+  "ini": 5.39,
+  "fim": 6.66,
+  "txt": "ENTÃO PERGUNTOU",
+  "dest": []
+ },
+ {
+  "ini": 6.66,
+  "fim": 7.39,
+  "txt": "COMO TU SABE",
+  "dest": []
+ },
+ {
+  "ini": 7.39,
+  "fim": 8.71,
+  "txt": "QUEM EU ENCONTREI?",
+  "dest": []
+ },
+ {
+  "ini": 8.71,
+  "fim": 9.07,
+  "txt": "E O QUE",
+  "dest": []
+ },
+ {
+  "ini": 9.07,
+  "fim": 9.91,
+  "txt": "ESTÁ ESCONDENDO DE",
+  "dest": [
+   "ESCONDENDO"
+  ]
+ },
+ {
+  "ini": 9.91,
+  "fim": 10.49,
+  "txt": "MIM?",
+  "dest": []
+ },
+ {
+  "ini": 10.49,
+  "fim": 11.57,
+  "txt": "RAFAEL ABAIXOU A",
+  "dest": [
+   "RAFAEL"
+  ]
+ },
+ {
+  "ini": 11.57,
+  "fim": 12.78,
+  "txt": "CABEÇA E RESPIROU",
+  "dest": []
+ },
+ {
+  "ini": 12.78,
+  "fim": 13.77,
+  "txt": "FUNDO",
+  "dest": []
+ },
+ {
+  "ini": 13.8,
+  "fim": 14.34,
+  "txt": "DEPOIS DE ALGUNS",
+  "dest": []
+ },
+ {
+  "ini": 14.34,
+  "fim": 14.78,
+  "txt": "SEGUNDOS",
+  "dest": []
+ },
+ {
+  "ini": 14.78,
+  "fim": 15.89,
+  "txt": "REVELOU",
+  "dest": [
+   "REVELOU"
+  ]
+ },
+ {
+  "ini": 15.89,
+  "fim": 16.51,
+  "txt": "PORQUE EU JÁ",
+  "dest": []
+ },
+ {
+  "ini": 16.51,
+  "fim": 17.27,
+  "txt": "PASSEI POR TUDO",
+  "dest": []
+ },
+ {
+  "ini": 17.27,
+  "fim": 17.83,
+  "txt": "ISSO",
+  "dest": []
+ },
+ {
+  "ini": 17.83,
+  "fim": 18.77,
+  "txt": "MATHEUS",
+  "dest": [
+   "MATHEUS"
+  ]
+ },
+ {
+  "ini": 18.82,
+  "fim": 20.32,
+  "txt": "MATHEUS FICOU COMPLETAMENTE",
+  "dest": [
+   "MATHEUS"
+  ]
+ },
+ {
+  "ini": 20.32,
+  "fim": 21.3,
+  "txt": "CONFUSO",
+  "dest": [
+   "CONFUSO"
+  ]
+ },
+ {
+  "ini": 21.3,
+  "fim": 22.72,
+  "txt": "RAFAEL EXPLICOU QUE",
+  "dest": [
+   "RAFAEL"
+  ]
+ },
+ {
+  "ini": 22.72,
+  "fim": 24.08,
+  "txt": "ALGUNS ANOS ANTES",
+  "dest": []
+ },
+ {
+  "ini": 24.08,
+  "fim": 24.86,
+  "txt": "TAMBÉM TINHA ENCONTRADO",
+  "dest": []
+ },
+ {
+  "ini": 24.86,
+  "fim": 25.98,
+  "txt": "UMA PESSOA MISTERIOSA",
+  "dest": [
+   "MISTERIOSA"
+  ]
+ },
+ {
+  "ini": 25.98,
+  "fim": 27.1,
+  "txt": "QUE CONSEGUIA PREVER",
+  "dest": []
+ },
+ {
+  "ini": 27.1,
+  "fim": 28.1,
+  "txt": "O FUTURO",
+  "dest": [
+   "FUTURO"
+  ]
+ },
+ {
+  "ini": 28.1,
+  "fim": 29.58,
+  "txt": "ESSA PESSOA HAVIA",
+  "dest": []
+ },
+ {
+  "ini": 29.58,
+  "fim": 30.28,
+  "txt": "DADO A ELE",
+  "dest": []
+ },
+ {
+  "ini": 30.28,
+  "fim": 31.29,
+  "txt": "UMA MISSÃO",
+  "dest": [
+   "MISSÃO"
+  ]
+ },
+ {
+  "ini": 31.29,
+  "fim": 33.06,
+  "txt": "ENCONTRAR ALGUÉM CAPAZ",
+  "dest": []
+ },
+ {
+  "ini": 33.06,
+  "fim": 34.15,
+  "txt": "DE ENXERGAR O",
+  "dest": [
+   "ENXERGAR"
+  ]
+ },
+ {
+  "ini": 34.15,
+  "fim": 35.57,
+  "txt": "FUTURO E AJUDÁ-LO",
+  "dest": [
+   "FUTURO"
+  ]
+ },
+ {
+  "ini": 35.57,
+  "fim": 36.86,
+  "txt": "A IMPEDIR UMA",
+  "dest": []
+ },
+ {
+  "ini": 36.86,
+  "fim": 38.46,
+  "txt": "GRANDE TRAGÉDIA",
+  "dest": [
+   "TRAGÉDIA"
+  ]
+ },
+ {
+  "ini": 38.46,
+  "fim": 38.98,
+  "txt": "E ESSE ALGUÉM",
+  "dest": []
+ },
+ {
+  "ini": 38.98,
+  "fim": 40.29,
+  "txt": "ERA MATHEUS",
+  "dest": [
+   "MATHEUS"
+  ]
+ },
+ {
+  "ini": 40.31,
+  "fim": 40.97,
+  "txt": "MAS HAVIA UM",
+  "dest": []
+ },
+ {
+  "ini": 40.97,
+  "fim": 41.94,
+  "txt": "DETALHE QUE RAFAEL",
+  "dest": [
+   "DETALHE",
+   "RAFAEL"
+  ]
+ },
+ {
+  "ini": 41.94,
+  "fim": 42.82,
+  "txt": "AINDA NÃO TINHA",
+  "dest": []
+ },
+ {
+  "ini": 42.82,
+  "fim": 43.97,
+  "txt": "CONTADO",
+  "dest": []
+ },
+ {
+  "ini": 44.02,
+  "fim": 44.8,
+  "txt": "O PODER DE",
+  "dest": [
+   "PODER"
+  ]
+ },
+ {
+  "ini": 44.8,
+  "fim": 46.1,
+  "txt": "MATHEUS NÃO APARECEU",
+  "dest": [
+   "MATHEUS"
+  ]
+ },
+ {
+  "ini": 46.1,
+  "fim": 47.24,
+  "txt": "POR ACASO",
+  "dest": [
+   "ACASO"
+  ]
+ },
+ {
+  "ini": 47.24,
+  "fim": 48.34,
+  "txt": "TUDO COMEÇOU QUANDO",
+  "dest": []
+ },
+ {
+  "ini": 48.34,
+  "fim": 48.96,
+  "txt": "ELE SOFREU UM",
+  "dest": []
+ },
+ {
+  "ini": 48.96,
+  "fim": 50.12,
+  "txt": "ACIDENTE MISTERIOSO",
+  "dest": [
+   "ACIDENTE"
+  ]
+ },
+ {
+  "ini": 50.12,
+  "fim": 51.57,
+  "txt": "AINDA CRIANÇA",
+  "dest": [
+   "CRIANÇA"
+  ]
+ },
+ {
+  "ini": 51.57,
+  "fim": 52.59,
+  "txt": "NAQUELE DIA",
+  "dest": []
+ },
+ {
+  "ini": 52.59,
+  "fim": 53.88,
+  "txt": "UMA PESSOA DESCONHECIDA",
+  "dest": []
+ },
+ {
+  "ini": 53.88,
+  "fim": 55.14,
+  "txt": "SALVOU SUA VIDA",
+  "dest": [
+   "SALVOU",
+   "VIDA"
+  ]
+ },
+ {
+  "ini": 55.14,
+  "fim": 56.18,
+  "txt": "E DEIXOU ALGO",
+  "dest": []
+ },
+ {
+  "ini": 56.18,
+  "fim": 57.3,
+  "txt": "DENTRO DELE",
+  "dest": []
+ },
+ {
+  "ini": 57.3,
+  "fim": 58.44,
+  "txt": "A CAPACIDADE DE",
+  "dest": []
+ },
+ {
+  "ini": 58.44,
+  "fim": 59.86,
+  "txt": "ENXERGAR POSSIBILIDADES",
+  "dest": [
+   "ENXERGAR",
+   "POSSIBILIDADES"
+  ]
+ },
+ {
+  "ini": 59.86,
+  "fim": 61.15,
+  "txt": "DO FUTURO",
+  "dest": [
+   "FUTURO"
+  ]
+ },
+ {
+  "ini": 61.43,
+  "fim": 62.65,
+  "txt": "MATHEUS FICOU ASSUSTADO",
+  "dest": [
+   "MATHEUS",
+   "ASSUSTADO"
+  ]
+ },
+ {
+  "ini": 62.65,
+  "fim": 63.92,
+  "txt": "E PERGUNTOU",
+  "dest": []
+ },
+ {
+  "ini": 63.92,
+  "fim": 64.57,
+  "txt": "ENTÃO QUER DIZER",
+  "dest": []
+ },
+ {
+  "ini": 64.57,
+  "fim": 65.11,
+  "txt": "QUE TUDO ISSO",
+  "dest": []
+ },
+ {
+  "ini": 65.11,
+  "fim": 66.51,
+  "txt": "FOI PLANEJADO?",
+  "dest": [
+   "PLANEJADO"
+  ]
+ },
+ {
+  "ini": 66.51,
+  "fim": 68.03,
+  "txt": "RAFAEL RESPONDEU",
+  "dest": [
+   "RAFAEL"
+  ]
+ },
+ {
+  "ini": 68.03,
+  "fim": 69.51,
+  "txt": "NÃO EXATAMENTE",
+  "dest": [
+   "EXATAMENTE"
+  ]
+ },
+ {
+  "ini": 69.82,
+  "fim": 70.66,
+  "txt": "MAS EXISTE UMA",
+  "dest": []
+ },
+ {
+  "ini": 70.66,
+  "fim": 71.26,
+  "txt": "COISA QUE TU",
+  "dest": []
+ },
+ {
+  "ini": 71.26,
+  "fim": 72.72,
+  "txt": "AINDA NÃO SABE",
+  "dest": []
+ },
+ {
+  "ini": 72.8,
+  "fim": 74.08,
+  "txt": "NAQUELE INSTANTE",
+  "dest": []
+ },
+ {
+  "ini": 74.08,
+  "fim": 74.82,
+  "txt": "MATHEUS COMEÇOU A",
+  "dest": [
+   "MATHEUS"
+  ]
+ },
+ {
+  "ini": 74.82,
+  "fim": 76.11,
+  "txt": "TER OUTRA VISÃO",
+  "dest": [
+   "VISÃO"
+  ]
+ },
+ {
+  "ini": 76.11,
+  "fim": 76.98,
+  "txt": "A CIDADE ESTAVA",
+  "dest": []
+ },
+ {
+  "ini": 76.98,
+  "fim": 78.67,
+  "txt": "DESTRUÍDA NOVAMENTE",
+  "dest": [
+   "DESTRUÍDA"
+  ]
+ },
+ {
+  "ini": 78.67,
+  "fim": 79.69,
+  "txt": "MAS DESSA VEZ",
+  "dest": []
+ },
+ {
+  "ini": 79.69,
+  "fim": 80.28,
+  "txt": "ELE VIU O",
+  "dest": []
+ },
+ {
+  "ini": 80.28,
+  "fim": 81.52,
+  "txt": "QUE REALMENTE PROVOCAVA",
+  "dest": []
+ },
+ {
+  "ini": 81.52,
+  "fim": 82.61,
+  "txt": "A TRAGÉDIA",
+  "dest": [
+   "TRAGÉDIA"
+  ]
+ },
+ {
+  "ini": 82.61,
+  "fim": 83.42,
+  "txt": "ERA UMA ENORME",
+  "dest": []
+ },
+ {
+  "ini": 83.42,
+  "fim": 84.38,
+  "txt": "MÁQUINA ESCONDIDA",
+  "dest": [
+   "MÁQUINA"
+  ]
+ },
+ {
+  "ini": 84.38,
+  "fim": 85.56,
+  "txt": "DEBAIXO DA CIDADE",
+  "dest": []
+ },
+ {
+  "ini": 85.56,
+  "fim": 86.7,
+  "txt": "QUE ESTAVA CAUSANDO",
+  "dest": []
+ },
+ {
+  "ini": 86.7,
+  "fim": 88.51,
+  "txt": "EXPLOSÕES E APAGÕES",
+  "dest": [
+   "EXPLOSÕES",
+   "APAGÕES"
+  ]
+ },
+ {
+  "ini": 88.51,
+  "fim": 89.64,
+  "txt": "E DIANTE DELA",
+  "dest": []
+ },
+ {
+  "ini": 89.64,
+  "fim": 90.76,
+  "txt": "ESTAVA SEU PRÓPRIO",
+  "dest": [
+   "PRÓPRIO"
+  ]
+ },
+ {
+  "ini": 90.76,
+  "fim": 92.65,
+  "txt": "EU DO FUTURO!",
+  "dest": [
+   "FUTURO"
+  ]
+ },
+ {
+  "ini": 92.65,
+  "fim": 94.3,
+  "txt": "MATHEUS ENTENDEU TUDO",
+  "dest": [
+   "MATHEUS"
+  ]
+ },
+ {
+  "ini": 94.3,
+  "fim": 95.06,
+  "txt": "SEU EU DO",
+  "dest": []
+ },
+ {
+  "ini": 95.06,
+  "fim": 96.38,
+  "txt": "FUTURO HAVIA TENTADO",
+  "dest": [
+   "FUTURO"
+  ]
+ },
+ {
+  "ini": 96.38,
+  "fim": 98.31,
+  "txt": "CONTROLAR CADA ACONTECIMENTO",
+  "dest": [
+   "CONTROLAR"
+  ]
+ },
+ {
+  "ini": 98.31,
+  "fim": 99.97,
+  "txt": "MUDAR CADA DESTINO",
+  "dest": [
+   "DESTINO"
+  ]
+ },
+ {
+  "ini": 99.97,
+  "fim": 101.11,
+  "txt": "E IMPEDIR TODOS",
+  "dest": []
+ },
+ {
+  "ini": 101.11,
+  "fim": 102.39,
+  "txt": "OS PROBLEMAS",
+  "dest": []
+ },
+ {
+  "ini": 102.39,
+  "fim": 103.09,
+  "txt": "MAS",
+  "dest": []
+ },
+ {
+  "ini": 103.09,
+  "fim": 104.06,
+  "txt": "AO TENTAR CONTROLAR",
+  "dest": [
+   "CONTROLAR"
+  ]
+ },
+ {
+  "ini": 104.06,
+  "fim": 104.57,
+  "txt": "TUDO",
+  "dest": []
+ },
+ {
+  "ini": 104.57,
+  "fim": 105.93,
+  "txt": "ACABOU PROVOCANDO",
+  "dest": []
+ },
+ {
+  "ini": 105.93,
+  "fim": 107.25,
+  "txt": "JUSTAMENTE A DESTRUIÇÃO",
+  "dest": [
+   "DESTRUIÇÃO"
+  ]
+ },
+ {
+  "ini": 107.25,
+  "fim": 108.65,
+  "txt": "QUE QUERIA EVITAR",
+  "dest": []
+ },
+ {
+  "ini": 108.65,
+  "fim": 109.69,
+  "txt": "MATHEUS PERCEBEU QUE",
+  "dest": [
+   "MATHEUS"
+  ]
+ },
+ {
+  "ini": 109.69,
+  "fim": 111.82,
+  "txt": "PRECISAVA FAZER DIFERENTE",
+  "dest": [
+   "DIFERENTE"
+  ]
+ },
+ {
+  "ini": 111.87,
+  "fim": 112.25,
+  "txt": "EM VEZ DE",
+  "dest": []
+ },
+ {
+  "ini": 112.25,
+  "fim": 113.23,
+  "txt": "TENTAR PREVER CADA",
+  "dest": []
+ },
+ {
+  "ini": 113.23,
+  "fim": 113.71,
+  "txt": "DETALHE",
+  "dest": [
+   "DETALHE"
+  ]
+ },
+ {
+  "ini": 113.71,
+  "fim": 114.85,
+  "txt": "DECIDIU CONFIAR NAS",
+  "dest": []
+ },
+ {
+  "ini": 114.85,
+  "fim": 115.98,
+  "txt": "PRÓPRIAS ESCOLHAS",
+  "dest": [
+   "ESCOLHAS"
+  ]
+ },
+ {
+  "ini": 115.98,
+  "fim": 116.69,
+  "txt": "E AGIR PARA",
+  "dest": []
+ },
+ {
+  "ini": 116.69,
+  "fim": 118.01,
+  "txt": "DESLIGAR A MÁQUINA",
+  "dest": [
+   "DESLIGAR",
+   "MÁQUINA"
+  ]
+ },
+ {
+  "ini": 118.01,
+  "fim": 118.63,
+  "txt": "COM A AJUDA",
+  "dest": []
+ },
+ {
+  "ini": 118.63,
+  "fim": 119.75,
+  "txt": "DE RAFAEL",
+  "dest": [
+   "RAFAEL"
+  ]
+ },
+ {
+  "ini": 119.75,
+  "fim": 120.51,
+  "txt": "ENCONTROU A ENTRADA",
+  "dest": []
+ },
+ {
+  "ini": 120.51,
+  "fim": 121.39,
+  "txt": "SECRETA",
+  "dest": [
+   "SECRETA"
+  ]
+ },
+ {
+  "ini": 121.39,
+  "fim": 122.86,
+  "txt": "E CONSEGUIU DESLIGÁ-LA",
+  "dest": []
+ },
+ {
+  "ini": 122.86,
+  "fim": 123.99,
+  "txt": "SEGUNDOS ANTES DE",
+  "dest": []
+ },
+ {
+  "ini": 123.99,
+  "fim": 125.48,
+  "txt": "UMA GRANDE EXPLOSÃO",
+  "dest": [
+   "EXPLOSÃO"
+  ]
+ },
+ {
+  "ini": 125.48,
+  "fim": 126.35,
+  "txt": "A CIDADE FOI",
+  "dest": []
+ },
+ {
+  "ini": 126.35,
+  "fim": 127.35,
+  "txt": "SALVA!",
+  "dest": [
+   "SALVA"
+  ]
+ },
+ {
+  "ini": 127.37,
+  "fim": 128.71,
+  "txt": "DEPOIS DE TUDO",
+  "dest": []
+ },
+ {
+  "ini": 128.71,
+  "fim": 129.51,
+  "txt": "MATHEUS PERCEBEU QUE",
+  "dest": [
+   "MATHEUS"
+  ]
+ },
+ {
+  "ini": 129.51,
+  "fim": 130.23,
+  "txt": "SEUS OLHOS JÁ",
+  "dest": []
+ },
+ {
+  "ini": 130.23,
+  "fim": 131.91,
+  "txt": "NÃO BRILHAVAM MAIS",
+  "dest": [
+   "BRILHAVAM"
+  ]
+ },
+ {
+  "ini": 131.91,
+  "fim": 132.79,
+  "txt": "ELE TENTOU TOCAR",
+  "dest": []
+ },
+ {
+  "ini": 132.79,
+  "fim": 133.53,
+  "txt": "EM RAFAEL PARA",
+  "dest": [
+   "RAFAEL"
+  ]
+ },
+ {
+  "ini": 133.53,
+  "fim": 134.95,
+  "txt": "VER SEU FUTURO",
+  "dest": [
+   "FUTURO"
+  ]
+ },
+ {
+  "ini": 135.0,
+  "fim": 135.71,
+  "txt": "MAS",
+  "dest": []
+ },
+ {
+  "ini": 135.71,
+  "fim": 136.74,
+  "txt": "NÃO CONSEGUIU ENXERGAR",
+  "dest": [
+   "ENXERGAR"
+  ]
+ },
+ {
+  "ini": 136.74,
+  "fim": 138.39,
+  "txt": "ABSOLUTAMENTE NADA",
+  "dest": [
+   "NADA"
+  ]
+ },
+ {
+  "ini": 138.39,
+  "fim": 139.79,
+  "txt": "SEU PODER",
+  "dest": [
+   "PODER"
+  ]
+ },
+ {
+  "ini": 139.79,
+  "fim": 142.11,
+  "txt": "HAVIA DESAPARECIDO",
+  "dest": [
+   "DESAPARECIDO"
+  ]
+ },
+ {
+  "ini": 142.35,
+  "fim": 142.41,
+  "txt": "E",
+  "dest": []
+ },
+ {
+  "ini": 142.41,
+  "fim": 143.52,
+  "txt": "PELA PRIMEIRA VEZ",
+  "dest": []
+ },
+ {
+  "ini": 143.52,
+  "fim": 144.95,
+  "txt": "MATHEUS ESTAVA TRANQUILO",
+  "dest": [
+   "MATHEUS",
+   "TRANQUILO"
+  ]
+ },
+ {
+  "ini": 144.95,
+  "fim": 145.61,
+  "txt": "SEM SABER O",
+  "dest": []
+ },
+ {
+  "ini": 145.61,
+  "fim": 146.55,
+  "txt": "QUE ACONTECERIA NO",
+  "dest": []
+ },
+ {
+  "ini": 146.55,
+  "fim": 147.73,
+  "txt": "DIA SEGUINTE",
+  "dest": []
+ },
+ {
+  "ini": 147.73,
+  "fim": 148.75,
+  "txt": "PORQUE FINALMENTE",
+  "dest": []
+ },
+ {
+  "ini": 148.75,
+  "fim": 149.81,
+  "txt": "ENTENDEU QUE O",
+  "dest": []
+ },
+ {
+  "ini": 149.81,
+  "fim": 150.77,
+  "txt": "FUTURO NÃO EXISTE",
+  "dest": [
+   "FUTURO"
+  ]
+ },
+ {
+  "ini": 150.77,
+  "fim": 152.5,
+  "txt": "PARA SER CONTROLADO",
+  "dest": [
+   "CONTROLADO"
+  ]
+ },
+ {
+  "ini": 152.55,
+  "fim": 153.51,
+  "txt": "ELE EXISTE PARA",
+  "dest": []
+ },
+ {
+  "ini": 153.51,
+  "fim": 154.77,
+  "txt": "SER CONSTRUÍDO ATRAVÉS",
+  "dest": [
+   "CONSTRUÍDO"
+  ]
+ },
+ {
+  "ini": 154.77,
+  "fim": 156.48,
+  "txt": "DAS NOSSAS ESCOLHAS",
+  "dest": [
+   "ESCOLHAS"
+  ]
+ },
+ {
+  "ini": 156.58,
+  "fim": 157.82,
+  "txt": "FIM DA MINISSÉRIE",
+  "dest": [
+   "FIM",
+   "MINISSÉRIE"
+  ]
+ }
+]

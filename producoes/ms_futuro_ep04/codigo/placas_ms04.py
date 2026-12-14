@@ -7,7 +7,7 @@ DES_*, INT_alto, QUA_cama. Novas (PROPOSTA, 14/12/2026):
   giroflex está no grupo "efeito": o compositor faz o núcleo ciano (ligada), vermelho (sobrecarga) ou apagado (desligada)
   na MESMA placa. As telas e as luminárias estão no grupo "artificial".
 - CEN_tampa: a calçada do centro de manhã com a tampa de serviço (a entrada secreta), câmera baixa olhando a tampa.
-Uso: placas_ms04.py [--previa] [--so=A,B] [--lista]"""
+Uso: placas_ms04.py [--previa] [--so=A,B] [--lista] [--fixar]  (--fixar: renderiza as que faltam e grava placas_ms04.json)"""
 import copy, sys, time
 from pathlib import Path
 
@@ -72,10 +72,64 @@ def pasta(nome, S):
 
 NOVAS = list(CAMS)
 
+# ---------------------------------------------------------------------------------------------------- mapa fixo das placas
+# A chave do cache inclui o hash de TODOS os arquivos de `cenografia/componentes/`: criar `maquina_ms04.py` mudou a chave de
+# todas as placas já renderizadas dos EPs 1–3 (os arquivos continuam no disco, iguais). Para não renderizar tudo de novo (e
+# sem mexer no núcleo), as reaproveitadas são localizadas pela chave ANTIGA (o hash sem o componente novo) e as novas pela
+# chave atual; o caminho de cada uma fica gravado em `placas_ms04.json`, que o motor do EP4 usa no lugar da chave.
+COMP_NOVO = "maquina_ms04.py"
+MAPA = Path(__file__).resolve().parent / "placas_ms04.json"
+RENDERIZAR_ANTIGAS = {"DES_alto"}          # reaproveitadas que não estavam no cache com a chave antiga
+
+
+def _hash_sem_novo():
+    import hashlib
+    h = hashlib.sha256()
+    for nome in R.MODULOS_DA_PLACA:
+        q = R.CENOGRAFIA / "nucleo" / nome; h.update(nome.encode()); h.update(q.read_bytes())
+    for q in sorted((R.CENOGRAFIA / "componentes").glob("*.py")):
+        if q.name != COMP_NOVO:
+            h.update(q.name.encode()); h.update(q.read_bytes())
+    return h.hexdigest()
+
+
+def chave_antiga(receita):
+    orig = R.hash_codigo; R.hash_codigo = _hash_sem_novo
+    try:
+        return R.chave(receita)
+    finally:
+        R.hash_codigo = orig
+
+
+def fixar(S):
+    import json
+    mapa = {}
+    for nome, sp in S.items():
+        if nome not in NOVAS:
+            k = chave_antiga(sp["receita"])
+            if C.valido(k):
+                mapa[nome] = str(C.pasta(k).relative_to(RAIZ)); continue
+            if nome not in RENDERIZAR_ANTIGAS:
+                continue
+        t = time.time(); k, m, hit = CO.construir(sp["receita"])
+        print(nome, k[:12], "cache" if hit else f"{time.time() - t:.0f} s", flush=True)
+        mapa[nome] = str(C.pasta(k).relative_to(RAIZ))
+        MAPA.write_text(json.dumps(mapa, indent=1, ensure_ascii=False))
+    MAPA.write_text(json.dumps(mapa, indent=1, ensure_ascii=False))
+    print(len(mapa), "placas no mapa", MAPA)
+
+
+def pasta_fixa(nome):
+    import json
+    return RAIZ / json.loads(MAPA.read_text())[nome]
+
+
 if __name__ == "__main__":
     previa = "--previa" in sys.argv
     so = next((a.split("=", 1)[1].split(",") for a in sys.argv if a.startswith("--so=")), None)
     S = specs(previa)
+    if "--fixar" in sys.argv:
+        fixar(S); sys.exit()
     if "--lista" in sys.argv:
         for nome in S:
             print(nome, C.valido(R.chave(S[nome]["receita"])))
