@@ -705,7 +705,7 @@ def P24(tl, d):   # "Naquele dia, uma pessoa desconhecida…": tudo congela; got
     Pc = placa("BAN_perfil"); dy = direcao_tela(Pc, (0, -1, 0))
     sc = ator(tr(MC, Pc, (3.05, 10.38, 0.15), "tres_quartos", dy, "preocupacao"), 0.0)
     _ator_fixo(sc, recuar(MC, "tres_quartos", 1.0, 1.0))
-    trj = andando(MI, Pc, (3.25, 11.55, 0.15), (0, -1, 0), tl, "neutro", mult=0.75, dur=1.4)
+    trj = andando(MI, Pc, (3.25, 11.35, 0.15), (0, -1, 0), tl, "neutro", mult=0.75, dur=1.4)
     si = ator(trj, tl)
     c = cam(Pc, (3.15, 11.0, 0.95), tl, d, 1.25, 1.45, yf=0.47, curva=lambda x: sv((x * d - 0.6) / (d - 0.6)))
     est = dict(placa="BAN_perfil", cam=c, atores=[sc, si], hora="ambar_noite", memoria=1.0, memoria_noite=True, foco_ator=1)
