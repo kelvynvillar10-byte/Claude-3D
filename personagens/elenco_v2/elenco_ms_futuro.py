@@ -511,3 +511,76 @@ ESPECS_EP3 = {
 ESPECS.update(ESPECS_EP3); RA.ESPECS.update(ESPECS_EP3)
 for _k in ESPECS_EP3:
     EL.NOMES.setdefault(_k, _k)
+
+
+# ---------------------------------------------------------------------------------------------- EP4 (PROPOSTA, 14/12/2026)
+# O Matheus criança (~8 anos, o acidente misterioso): o mesmo rosto, o mesmo topete e a mesma cor de camiseta do Matheus,
+# só que menor (1,28 m, cabeça maior em relação ao corpo), sem relógio e sem pulseira (o poder ainda não existe).
+# A pessoa misteriosa (quem previu o futuro para o Rafael e quem salvou o Matheus criança): capuz escuro e roupa escura;
+# o rosto NUNCA aparece (o capuz deixa só sombra). Aparece quase sempre em contraluz.
+MATHEUS_CRIANCA_PAL = dict(MATHEUS_PAL, camisa="#a33f44", camisa_s="#7f2e34", gola="#5e1f24", jeans="#3b4a68", jeans_s="#29344d",
+                           barra="#52648a", tenis="#d9d4ca", tenis_s="#b8b2a6", tenis_faixa="#a33f44", sola="#ece8df")
+MISTERIO_PAL = {"pele": "#7a5a48", "pele_s": "#5c4334", "cabelo": "#111114", "cabelo_s": "#08080a", "cabelo_b": "#26262b",
+                "olho": "#0a0a0c", "pupila": "#000000", "boca": "#3a2a24", "boca_interna": "#120a08", "barba": "#111114",
+                "camisa": "#23262e", "camisa_s": "#16181e", "gola": "#101216", "jeans": "#1d1f26", "jeans_s": "#121419", "barra": "#1d1f26",
+                "tenis": "#141518", "tenis_s": "#0b0b0d", "tenis_faixa": "#141518", "sola": "#202024"}
+L_CRIANCA = dict(L_MATHEUS, ombro=0.66, cintura=0.56, barra=0.56, quadril=0.56, braco_x=0.62, pescoco_largura=0.14,
+                 braco=[0.25, 0.22], antebraco=[0.225, 0.17], coxa=[0.46, 0.38], canela=[0.38, 0.3], escala_mao=1.15, escala_pe=1.05)
+ESPECS_EP4 = {
+    "matheus_crianca": _esp("Matheus criança", 4.7, 1.28, MATHEUS_CRIANCA_PAL, copy.deepcopy(L_CRIANCA), cabelo="topete", crianca=True,
+                            queixo=0.05, manga_barra=dict(E8.MB_JOSE),
+                            tenis_modelo=("corrida", "#d9d4ca", "#b8b2a6", "#a33f44", "#ece8df", "raio"),
+                            descricao="~8 anos, o Matheus criança: o mesmo topete e o mesmo rosto, camiseta vinho, sem relógio"),
+    "misterio": _esp("Pessoa misteriosa", 6.4, 1.82, MISTERIO_PAL, copy.deepcopy(L_CRIM), cabelo="calvo", crianca=True, queixo=0.12,
+                     manga_barra=dict(E8.MB_JOSE), apetrechos=("capuz",),
+                     tenis_modelo=("robusto", "#141518", "#0b0b0d", "#141518", "#202024", "hexagono"),
+                     descricao="a pessoa misteriosa: capuz e roupa escuros, o rosto sempre na sombra (nunca aparece)"),
+}
+ESPECS.update(ESPECS_EP4); RA.ESPECS.update(ESPECS_EP4)
+for _k in ESPECS_EP4:
+    EL.NOMES.setdefault(_k, _k)
+
+
+def _capuz(c, vista, hy, rw, pw, pb, lado_luz):
+    """Capuz de moletom escuro: cobre a cabeça e cai sobre os ombros; a abertura do rosto fica em sombra total
+    (nenhum traço do rosto aparece em nenhuma vista)."""
+    sh = _SHV[vista]
+    if vista == "perfil":
+        cab = _un(_ov(-0.04, hy - 0.02, rw * 1.2, 0.6), _ov(-rw * 0.2, hy + 0.3, rw * 1.05, 0.42))
+    else:
+        cab = _un(_ov(sh * 0.2, hy - 0.02, rw * 1.22, 0.6), _ov(sh * 0.2, hy + 0.3, rw * 1.1, 0.42))
+    drape = skia.Path()                                # o capuz cai sobre os ombros (trapézio arredondado)
+    drape.moveTo(-rw * 0.95, hy + 0.3); drape.lineTo(rw * 0.95, hy + 0.3)
+    drape.quadTo(rw * 1.2, pb, rw * 1.35, pb + 0.2); drape.lineTo(-rw * 1.35, pb + 0.2)
+    drape.quadTo(-rw * 1.2, pb, -rw * 0.95, hy + 0.3); drape.close()
+    forma = _un(cab, drape)
+    _sombreia(c, forma, _PRETO, _PRETO_S, _PRETO_L, lado_luz)
+    if vista == "costas":
+        c.drawPath(forma, _p(_rgb("#050507"), 0.5, skia.Paint.kStroke_Style, 0.012)); return
+    if vista == "perfil":
+        abertura = _ov(rw * 0.72, hy + 0.08, rw * 0.5, 0.42)
+    else:
+        abertura = _ov(sh * 1.3, hy + 0.08, rw * (0.82 - sh * 0.6), 0.44)
+    abertura = _inter(abertura, cab)
+    c.drawPath(abertura, _p(_rgb("#030304")))                       # o rosto: só sombra
+    b = abertura.getBounds()                                        # a borda do capuz faz a sombra descer em degradê
+    c.save(); c.clipPath(abertura, doAntiAlias=True)
+    c.drawPath(abertura, _p(_rgb("#1c1d22"), 0.9, skia.Paint.kStroke_Style, 0.09, blur=0.05))
+    c.restore()
+    c.drawPath(abertura, _p(_PRETO_L, 0.7, skia.Paint.kStroke_Style, 0.028))   # borda dobrada do capuz
+    c.drawPath(forma, _p(_rgb("#050507"), 0.5, skia.Paint.kStroke_Style, 0.012))
+
+
+_inst_cab_orig = _instalar_cabeca
+
+
+def _instalar_cabeca(P):        # noqa: F811  (estende o do EP1 com o capuz do EP4)
+    if "capuz" not in P.esp.get("apetrechos", ()):
+        return _inst_cab_orig(P)
+    H = P.H; _cab = H.desenhar_cabeca
+    L = P.esp["larguras_H"]; pw = L.get("pescoco_largura", 0.12); pb = L.get("pescoco_baixo", 0.18)
+
+    def desenhar_cabeca(c, vista, e, ll):
+        _cab(c, vista, e, ll)
+        _capuz(c, vista, -0.58, H.PROP["largura_cabeca"] / 2, pw, pb, ll)
+    H.desenhar_cabeca = desenhar_cabeca
