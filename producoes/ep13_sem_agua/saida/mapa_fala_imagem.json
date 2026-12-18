@@ -8,10 +8,10 @@
  },
  {
   "palavra": "acordar",
-  "t": null,
-  "plano": "P02",
-  "plano_no_instante": null,
-  "acao": "senta e boceja"
+  "t": 0.64,
+  "plano": "P01",
+  "plano_no_instante": "P01",
+  "acao": "o olho abre (acordando)"
  },
  {
   "palavra": "banheiro",
@@ -58,9 +58,9 @@
  {
   "palavra": "manutenção",
   "t": 9.5,
-  "plano": "P09",
+  "plano": "P10",
   "plano_no_instante": "P10",
-  "acao": "dá de ombros"
+  "acao": "os cones da manutenção"
  },
  {
   "palavra": "bairro",
@@ -584,7 +584,7 @@
   "palavra": "valiosos",
   "t": 147.68,
   "plano": "P84",
-  "plano_no_instante": "P85",
+  "plano_no_instante": "P84",
   "acao": "a gota diamante"
  },
  {

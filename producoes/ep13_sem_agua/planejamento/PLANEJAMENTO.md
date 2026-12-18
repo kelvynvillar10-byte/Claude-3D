@@ -223,8 +223,8 @@ Os inserts usam fundo azul-marinho com bokeh, como nas referências. Nenhuma mar
 | 81 | 141,15–142,60 | 1,4 | "…e sair água normalmente," | Macro: a água escorrendo pela mão, com brilho. | Câmera lenta. |
 | 82 | 142,60–144,05 | 1,5 | "…lembra de uma coisa:" | O protagonista olha para a câmera e ergue um dedo (do próprio lado). | Push-in. |
 | 83 | 144,05–145,85 | 1,8 | "Talvez tu esteja desperdiçando…" | O protagonista escovando com a torneira aberta, a água correndo à toa; ele repara e para. | Plano médio. |
-| 84 | 145,85–147,55 | 1,7 | "…justamente um dos recursos mais valiosos…" | Ele fecha a torneira; a última gota fica pendurada e brilha como diamante. | Push-in até a gota. |
-| 85 | 147,55–150,05 | 2,5 | "…que existem no planeta." | Insert: a Terra no espaço, azul. | Pull-out. |
+| 84 | 145,85–148,28 | 2,4 | "…justamente um dos recursos mais valiosos…" | Ele fecha a torneira; a última gota fica pendurada e brilha como diamante. | Push-in até a gota. |
+| 85 | 148,28–150,05 | 1,8 | "…que existem no planeta." | Insert: a Terra no espaço, azul. | Pull-out. |
 | 86 | 150,05–153,05 | 3,0 | "Porque dinheiro pode acabar e ser recuperado..." | A nota de dinheiro da sarjeta sobe ao vento e volta a uma carteira; um cofrinho enche de moedas. | Câmera acompanhando a nota. |
 | 87 | 153,05–156,45 | 3,4 | "Mas sem água, ninguém consegue sobreviver." | Uma gota cai em câmera lenta sobre o barro rachado; a trilha para. | Push-in lento. |
 | 88 | 156,45–163,00 | 6,6 | "E aí, tu conseguiria passar 30 dias sem água encanada?" | Close do protagonista olhando para a câmera, sobrancelha erguida ("curioso"); o contador "30 DIAS" aparece ao lado com um ponto de interrogação e fica até o fim. | Push-in lento; segura 2 s no fim. |

@@ -110,7 +110,7 @@ SEQ = [
   (142.60, "\"…lembra de uma coisa:\"", "O protagonista olha para a câmera e ergue um dedo (do próprio lado).", "Push-in."),
   (144.05, "\"Talvez tu esteja desperdiçando…\"", "O protagonista escovando com a torneira aberta, a água correndo à toa; ele repara e para.", "Plano médio."),
   (145.85, "\"…justamente um dos recursos mais valiosos…\"", "Ele fecha a torneira; a última gota fica pendurada e brilha como diamante.", "Push-in até a gota."),
-  (147.55, "\"…que existem no planeta.\"", "Insert: a Terra no espaço, azul.", "Pull-out."),
+  (148.28, "\"…que existem no planeta.\"", "Insert: a Terra no espaço, azul.", "Pull-out."),
   (150.05, "\"Porque dinheiro pode acabar e ser recuperado...\"", "A nota de dinheiro da sarjeta sobe ao vento e volta a uma carteira; um cofrinho enche de moedas.", "Câmera acompanhando a nota."),
   (153.05, "\"Mas sem água, ninguém consegue sobreviver.\"", "Uma gota cai em câmera lenta sobre o barro rachado; a trilha para.", "Push-in lento."),
   (156.45, "\"E aí, tu conseguiria passar 30 dias sem água encanada?\"", "Close do protagonista olhando para a câmera, sobrancelha erguida (\"curioso\"); o contador \"30 DIAS\" aparece ao lado com um ponto de interrogação e fica até o fim.", "Push-in lento; segura 2 s no fim."),

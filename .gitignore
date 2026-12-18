@@ -36,3 +36,5 @@ producoes/ep12_muro_parte2/saida/mix.wav
 producoes/ms_futuro_ep04/saida/mix.wav
 # EP13: mix de 24 bits refeito por audio_ep13.py (o mix entra no vídeo final)
 producoes/ep13_sem_agua/saida/mix.wav
+# EP13: vídeo inteiro (128 MB) fora do git; versionado em partes em export/partes/
+producoes/ep13_sem_agua/export/MC_ep13_sem_agua_v1.mp4

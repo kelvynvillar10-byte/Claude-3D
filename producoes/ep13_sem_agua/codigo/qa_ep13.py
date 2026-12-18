@@ -162,7 +162,8 @@ def trilha_para_no_fim():
 
 
 def ator_no_quadro():
-    """Personagem com nome (não figurante) dentro do quadro: a cabeça projetada fica entre 4 % e 96 % da largura em pelo menos
+    """Personagem com nome (não figurante) dentro do quadro: a cabeça projetada fica entre 4 % e 96 % da largura (e com o topo
+    no quadro, na altura) em pelo menos
     80 % dos quadros do plano (entrar ou sair de quadro é permitido; ficar fora o plano inteiro, não). Achado no EP2: no P21 o
     Matheus andava para fora da placa e o pan trava na borda; o plano ficou vazio."""
     import motor_ep13 as M
@@ -177,8 +178,11 @@ def ator_no_quadro():
                 continue
             if a.get("incl"):            # deitado: a cabeça projetada (cabeca_tela) supõe o corpo em pé; conferido na folha de contato
                 deit.add(st["id"]); continue
-            x, _, _ = M.cabeca_tela(Pc, st["cam"], a)
-            c = cont.setdefault((st["id"], a["P"].nome), [0, 0]); c[1] += 1; c[0] += not (0.04 * M.OW < x < 0.96 * M.OW)
+            x, yc, sh = M.cabeca_tela(Pc, st["cam"], a)
+            # na altura também (achado no EP13 v1: P09/P82 com a testa cortada e P30 sem cabeça; só a largura era medida):
+            # o topo da cabeça (centro − 0,5 H) não sobe mais que 0,2 H acima do quadro, e o centro não desce abaixo de 96 %
+            dentro = 0.04 * M.OW < x < 0.96 * M.OW and yc - 0.5 * sh > -0.2 * sh and yc < 0.96 * M.OH
+            c = cont.setdefault((st["id"], a["P"].nome), [0, 0]); c[1] += 1; c[0] += not dentro
     ruins = [f"{p} {n} ({f}/{t})" for (p, n), (f, t) in sorted(cont.items()) if f > 0.2 * t]
     ok("ator_no_quadro", not ruins, (f"{len(cont)} personagens × plano: cabeça dentro do quadro em ≥ 80 % dos quadros" if not ruins else "fora do quadro: " + "; ".join(ruins))
        + (f"; deitados fora da medida (conferidos na folha de contato): {sorted(deit)}" if deit else ""))

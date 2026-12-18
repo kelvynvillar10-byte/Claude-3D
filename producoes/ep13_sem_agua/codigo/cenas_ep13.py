@@ -349,6 +349,7 @@ def P03(tl, d):   # "…ir até o banheiro,": entra de perfil, escova de dentes 
 def _na_pia(tl, k_mao=0.0, rosto="sonolento", escova=False, fpose=None):
     Pc = placa("BAN13_esp")
     st = ator(tr(CAIO, Pc, PIA, "costas", 1, None), tl)
+    st["fora_de_quadro"] = True     # por cima do ombro: a nuca sai pelo topo de propósito; o rosto inteiro está no espelho (conferido no v1)
     st["fpose"] = fpose or (lambda s: pose(CAIO, "costas", s, braco_d=22 * k_mao, antebraco_d=-18 * k_mao, braco_e=10, antebraco_e=6,
                                            cabeca=3 * k_mao))
     est = dict(placa="BAN13_esp", atores=[st], hora="ban")
@@ -395,8 +396,8 @@ def P09(tl, d):   # "No começo, tu pensa que é só uma manutenção…": dá d
     st = ator(trj, tl); st["rosto"] = CAIO.A.rosto_com_piscada("neutro" if tl < 0.9 else "pensativo", tl)
     st["fpose"] = lambda s: ombros(CAIO, v, s, 0.9 * janela(s, 0.35, 1.15, 0.3, 0.35))
     olhar(st, 0.3, -0.1)
-    alvo = lambda s: (FRENTE_PORTA[0] + 0.0, FRENTE_PORTA[1] - 0.1 + 0.25 * sv(s / d), 1.2)
-    return dict(placa="BAN13_porta", cam=cam(Pc, alvo, tl, d, 1.55, 1.7), atores=[st], hora="ban")
+    alvo = lambda s: (FRENTE_PORTA[0] + 0.0, FRENTE_PORTA[1] - 0.1 + 0.25 * sv(s / d), 1.42)   # v1: 1,2 com zoom 1,55: a cabeça saía pelo topo
+    return dict(placa="BAN13_porta", cam=cam(Pc, alvo, tl, d, 1.35, 1.5), atores=[st], hora="ban")
 
 
 def P10(tl, d):   # "…no bairro.": a rua com cones; um vizinho abre a torneira do jardim e nada sai
@@ -580,14 +581,12 @@ def P29(tl, d):   # "No quinto dia,": "DIA 5"; os dias anteriores riscados
     return INS(lambda t_: G13.contador(tl, [(0.0, 4), (0.12, 5)], riscos=0.5 + 0.5 * sv(tl / 0.8), zoom0=1.0, zoom1=1.1, dur=d))
 
 
-def P30(tl, d):   # "…tomar banho começa a virar um luxo.": o box: chuveiro seco; o balde com um dedo de água e a caneca
-    Pc = placa("BAN13_box"); v = vista_de(Pc, (0.55, -0.85))
-    st = ator(tr(CAIO, Pc, BOX_OLHA, v, direcao_tela(Pc, (0.55, -0.85, 0)), "pensativo"), tl + 0.4)
-    st["fpose"] = lambda s: pose(CAIO, v, s, cabeca=10, braco_d=6, antebraco_d=10, braco_e=-6, antebraco_e=-10)
-    olhar(st, 0.3, 0.7)
-    k = suave(min(1.0, max(0.0, (tl - 0.25) / 1.5)))
+def P30(tl, d):   # "…tomar banho começa a virar um luxo.": o box: a câmera desce do chuveiro seco ao balde com um dedo de água e a caneca
+    # v1 tinha o Caio na porta do box: a câmera do box (1,65 m, olhando para baixo) não alcança a cabeça dele e o corpo
+    # aparecia sem cabeça. Fica só o tilt do chuveiro seco ao balde, com o brilho de "luxo".
+    Pc = placa("BAN13_box")
     alvo = lambda s: (1.0 - 0.22 * suave(min(1.0, max(0.0, (s - 0.25) / 1.5))), -0.9, 1.95 - 1.55 * suave(min(1.0, max(0.0, (s - 0.25) / 1.5))))
-    est = dict(placa="BAN13_box", cam=cam(Pc, alvo, tl, d, 1.35, 1.6), atores=[st], hora="ban", seca=0.15)
+    est = dict(placa="BAN13_box", cam=cam(Pc, alvo, tl, d, 1.35, 1.6), atores=[], hora="ban", seca=0.15)
     kb = janela(tl, 1.75, 2.4, 0.2, 0.25)
     if kb > 0:
         fx(est, lambda cv, X: GF.brilhos(cv, *X.tela((BALDE_BOX[0] + 0.08, BALDE_BOX[1], 0.42)), 200, tl, n=8, cor=0xFFFFE08A, forca=kb))
@@ -1105,9 +1104,13 @@ T_PARA = 1.25     # P79: os figurantes desaceleram e param; a imagem congela
 def P79(tl, d):   # "…que começa a parar.": tudo para; a câmera desacelera até congelar
     d78 = DUR["P78"]
     tv = d78 + (min(tl, T_PARA) - 0.5 * min(tl, T_PARA) ** 2 / T_PARA)      # tempo que desacelera até parar
-    Pc, est = _centro_seco(tv, d78, min(tv, d78), 1.2, 1.3)
+    Pc, est = _centro_seco(tv, d78, tv, 1.2, 1.3)        # v1: min(tv, d78) travava a câmera no fim do P78 (parada desde o início)
     ks = sv((tl - T_PARA) / 0.5)
     est["pos_final"] = [lambda img: G13.secar(img, 0.8 + 0.2 * ks), lambda img: vinheta(img, 0.5 * ks)]
+    # v1: depois do congelamento a câmera ficava parada (QA camera_em_movimento). A cidade continua congelada; só a câmera
+    # se aproxima devagar (+6 %), o que reforça o "parar".
+    if tl > T_PARA:
+        est["cam"] = dict(est["cam"]); est["cam"]["zoom"] = est["cam"]["zoom"] * (1.0 + 0.06 * suave(min(1.0, (tl - T_PARA) / max(0.1, d - T_PARA))))
     return est
 
 
@@ -1131,7 +1134,7 @@ def P80(tl, d):   # "Então, da próxima vez que tu abrir uma torneira…": luz 
 
 
 def P81(tl, d):   # "…e sair água normalmente,": macro: a água escorrendo pela mão, com brilho
-    return INS(lambda t_: G13.torneira(0.6 * tl, "agua", zoom0=1.1, zoom1=1.22, dur=d, giro=1.0, agua=1.0, mao=1.0))
+    return INS(lambda t_: G13.torneira(0.6 * tl, "agua", zoom0=1.1, zoom1=1.22, dur=d, giro=1.0, agua=1.0, mao=0.0))   # v1: mão chapada mal lida
 
 
 def P82(tl, d):   # "…lembra de uma coisa:": olha para a câmera e ergue um dedo (do próprio lado)
@@ -1139,7 +1142,7 @@ def P82(tl, d):   # "…lembra de uma coisa:": olha para a câmera e ergue um de
     st = ator(tr(CAIO, Pc, FRENTE_PORTA, "frente", 1, "sereno"), tl)
     st["fpose"] = lambda s: maos_forma(CAIO, "frente", s, {"d": "ergue"}, sv((s - 0.25) / 0.35), mao="apontar", palma=True, cabeca=3)
     st["rosto"] = CAIO.A.rosto_com_piscada("sereno" if tl < 0.3 else "convencido", tl)
-    return dict(placa="BAN13_porta", cam=cam(Pc, _cabeca_mundo(CAIO, FRENTE_PORTA, -0.25), tl, d, 1.8, 2.15), atores=[st], hora="ban")
+    return dict(placa="BAN13_porta", cam=cam(Pc, _cabeca_mundo(CAIO, FRENTE_PORTA, -0.08), tl, d, 1.35, 1.55, xf=0.57), atores=[st], hora="ban")   # v1: −0,25 e 1,8–2,15 cortavam a cabeça
 
 
 def P83(tl, d):   # "Talvez tu esteja desperdiçando…": escovando com a torneira aberta; ele repara e para
@@ -1202,9 +1205,9 @@ PLANOS = _planos(); INI = {p[0]: p[1] for p in PLANOS}; DUR = {p[0]: p[2] - p[1]
 ANTERIOR = {PLANOS[i][0]: PLANOS[i - 1][0] for i in range(1, len(PLANOS))}
 
 # mapa fala → imagem: a palavra-chave de cada plano e a ação que aparece nela
-MAPA = [("imagina", "P01", "o olho abre"), ("acordar", "P02", "senta e boceja"), ("banheiro", "P03", "entra no banheiro"), ("torneira", "P04", "gira o registro"),
+MAPA = [("imagina", "P01", "o olho abre"), ("acordar", "P01", "o olho abre (acordando)"), ("banheiro", "P03", "entra no banheiro"), ("torneira", "P04", "gira o registro"),
         ("escovar", "P05", "a escova debaixo da bica"), ("sair", "P06", "só um sopro de ar"), ("absolutamente", "P07", "o registro até o fim, o estalo"),
-        ("nada", "P08", "o susto, a escova na boca"), ("manutenção", "P09", "dá de ombros"), ("bairro", "P10", "os cones; a mangueira seca"),
+        ("nada", "P08", "o susto, a escova na boca"), ("manutenção", "P10", "os cones da manutenção"), ("bairro", "P10", "os cones; a mangueira seca"),
         ("celular", "P11", "ergue o celular"), ("notícia", "P12", "a manchete"), ("assustadora", "P13", "a luz da tela no rosto"),
         ("brasil", "P14", "o mapa secando"), ("abastecimento", "P15", "os canos param"), ("casas", "P16", "as caixas d'água"),
         ("milhões", "P17", "MILHÕES DE PESSOAS SEM ÁGUA"), ("primeiro", "P18", "DIA 1"), ("tranquilo", "P19", "vizinhos conversando"),
