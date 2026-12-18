@@ -22,6 +22,8 @@
 - **Decupagem:** 88 planos, mediana de 1,7 s (≈32 cortes/min, como as referências). Tem 21 planos curtos (< 1,2 s), em rajadas nas listas do roteiro, alternados com planos de respiro. A fonte das tabelas é `codigo/decupagem_ep13.py`.
 - **Gancho:** o 1º corte cai em 0,90 s (nos episódios anteriores o QA reprovou cortes em 2,0–2,3 s).
 
+**Decisão do diretor (18/12/2026): o protagonista é o Caio (opção B).** O figurante de camiseta verde troca de cor neste episódio. A Bia fica no repositório, sem uso.
+
 ## Elenco: protagonista novo (pedido do diretor em 18/12/2026: "Fazer com outro personagem principal")
 Há duas opções novas para o "tu" do episódio, em `personagens/elenco_v2/elenco_ep13.py` (PROPOSTA). As duas seguem o padrão aprovado dos próximos episódios: rosto v24 chamativo, acabamento HD, manga de 70 %, camiseta maior e tênis próprio com marca só em símbolo. Folhas em `planejamento/elenco_*.jpg` (`codigo/folha_elenco_ep13.py`).
 
@@ -39,7 +41,7 @@ Há duas opções novas para o "tu" do episódio, em `personagens/elenco_v2/elen
   - Se for o Caio, o mesmo vale para o figurante de camiseta verde.
 - **Figurantes:** os moradores da minissérie, com cabelo, barba e óculos variados. Fazem os vizinhos, a fila, os clientes do mercado, o motorista do caminhão-pipa e o funcionário do hospital.
   - No figurante de camiseta creme a estampa fica fraca: ele fica só ao fundo.
-- Nas tabelas abaixo, "o protagonista" é quem o diretor escolher.
+- Nas tabelas abaixo, "o protagonista" é o Caio.
 
 ## Fio condutor: o contador de dias
 Um calendário de parede na casa do protagonista marca a passagem do tempo do roteiro: DIA 1, DIA 3, DIA 5, DIA 7, DIA 15 e DIA 30. A cada salto:
@@ -301,7 +303,7 @@ O resto usa "curioso" (descoberta), "preocupacao" (tensão), "aflito" (garrafa v
 
 ## Decisões para o diretor
 1. **Duração de ~163 s** (acima de 120 s) para manter o roteiro inteiro. Pode?
-2. **Protagonista:** Bia (opção A) ou Caio (opção B)? Ou quer ajustar algo neles (cabelo, cor da camiseta, idade)?
+2. ~~Protagonista~~: **decidido, o Caio** (18/12/2026).
 3. **Contador de dias** (calendário "DIA 1 → DIA 30") como fio condutor do episódio e da imagem final "30 DIAS?". Aprova?
 4. **Números na tela:** o roteiro não traz dados técnicos, então não vou inventar estatística. Na tela entram só:
    - os dias;
