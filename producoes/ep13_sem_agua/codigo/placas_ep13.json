@@ -25,5 +25,16 @@
  "RUA13_cones": ".cache/cenografia/07e9dbe2a642462f7fac5d70551030f404ebe03cdd96015f7761d9e9566da814",
  "PIPA_baixo": ".cache/cenografia/91b79788a26c2072e0397c19c06e50b4e29086bdd3d480afbcc773ba95bd4167",
  "PIPA_traseira": ".cache/cenografia/604c1b058ce26fd2040d9965508771f8c788bb50b378f8f2be95bac139caeb03",
- "PIPA_ots": ".cache/cenografia/fc265b0dbfd4eb5e1825041fe4bf76e0e8558c83cfc4ded70f9e490d6e3b8ab8"
+ "PIPA_ots": ".cache/cenografia/fc265b0dbfd4eb5e1825041fe4bf76e0e8558c83cfc4ded70f9e490d6e3b8ab8",
+ "FILA_alto": ".cache/cenografia/2c481d3a6424f2f289f893bfc1279056a4e0e3fd204d47eca646ce24f33cd19f",
+ "FILA_lado": ".cache/cenografia/9408be3b4499fc0215c3a7d371d8e542673c462333c59fd7c06a09330a35ab6e",
+ "SARJETA": ".cache/cenografia/0d9aaa03aee1375f1e4a28cf48a9c8a96cd82731c16bbb33b17aad8116886a5e",
+ "SERV_rest": ".cache/cenografia/fc5518c618595a3d671ba4cdd1dcf38bf387377c4e3f3d7130c29483769197de",
+ "SERV_escola": ".cache/cenografia/779701e183c26a15e0a0f483362ab55751a2a5181d82d7e1ae538f9240068041",
+ "SERV_hosp": ".cache/cenografia/d51f09e9ca2f155cb93e5e113dfe262940c93e5df85c43856c993c88f582d7f4",
+ "SERV_hosp_porta": ".cache/cenografia/566c1a29db7364445d5047c3eda71154cfddc544b72954e656b8562c73d683ac",
+ "CAMPO_geral": ".cache/cenografia/9851a09440902bfac4ea834f6bd3b766093c3e75a7c6ed56ccc28657db040bb6",
+ "CAMPO_chao": ".cache/cenografia/845dd3ff66d12fe668bccc50d05fb6faa30f3ed3867e231e31fa005fcaeecfd2",
+ "CAMPO_acude": ".cache/cenografia/5f92109b94faf7bd6e67ad2933bdfac3324d29032f3f67b308613638337e1b2d",
+ "CASA13_sala": ".cache/cenografia/a28049d47983ba9164bcc5820dd563ddd70edee46cf6cad9200dd154ea4f84db"
 }
