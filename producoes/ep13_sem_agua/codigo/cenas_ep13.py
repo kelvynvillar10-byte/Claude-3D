@@ -178,7 +178,7 @@ ESPELHO = [(-0.32, 1.386, 2.0), (0.32, 1.386, 2.0), (0.32, 1.386, 1.2), (-0.32, 
 PIA = (-0.1, 0.6, 0.0)                  # diante da pia, de costas para a câmera (BAN13_esp)
 BICA = (0.0, 1.28, 0.98)                # a bica da torneira da pia (aprox.)
 FRENTE_PORTA = (-0.35, 0.0, 0.0)        # de pé no meio do banheiro, de frente para a câmera da porta (BAN13_porta)
-VASO_LADO = (0.62, 0.3, 0.0)            # ao lado do vaso, de 3/4 para a câmera (BAN13_vaso)
+VASO_LADO = (0.45, 0.55, 0.0)           # ao lado do vaso, de perfil: o botão fica à frente dele na tela (em 0,62/0,3 ficava atrás do corpo)
 BOTAO = (1.02, 0.55, 0.86)              # o botão da caixa acoplada
 BOX_OLHA = (0.15, -0.5, 0.0)            # vestido, na porta do box, olhando o balde (BAN13_box)
 BALDE_BOX = (0.78, -0.92, 0.0)
@@ -655,10 +655,10 @@ def P35(tl, d):   # "…começam a enfrentar dificuldades…": um funcionário d
 
 
 # ============================================================ 6. A descarga
-def _vaso(tl, rosto, k_mao, cel_k=0.0):
+def _vaso(tl, rosto, k_mao, cel_k=0.0, alvo=(1.07, -3.22)):
     Pc = placa("BAN13_vaso"); v = vista_de(Pc, (0.25, -1.0)); dr = direcao_tela(Pc, (1, 0, 0))
     st = ator(tr(CAIO, Pc, VASO_LADO, v, dr, rosto), tl)
-    st["fpose"] = lambda s: alcancar(CAIO, v, s, "d", (1.55, -2.55), k_mao(s), base=cel(CAIO, v, s, cel_k) if cel_k else None)
+    st["fpose"] = lambda s: alcancar(CAIO, v, s, "d", alvo, k_mao(s), base=cel(CAIO, v, s, cel_k) if cel_k else None)   # alvo = o botão (medido na tela)
     if cel_k:
         st["celular"] = "e"
     return Pc, st
@@ -676,7 +676,7 @@ def P36(tl, d):   # "E aquela descarga que tu dava sem pensar duas vezes?": lemb
 
 
 def P37(tl, d):   # "Agora tu precisa pensar muito bem…": a mão parada sobre o botão, olhos apertados, uma gota de suor; ×3,6
-    Pc, st = _vaso(tl, "pensativo", lambda s: 0.9)
+    Pc, st = _vaso(tl, "pensativo", lambda s: sv(s / 0.4), alvo=(1.02, -3.5))   # a mão parada logo acima do botão
     olhar(st, 0.55, 0.25)
     est = dict(placa="BAN13_vaso", atores=[st], hora="ban", seca=0.15,
                cam=cam(Pc, _cabeca_mundo(CAIO, VASO_LADO, -0.12), tl, d, 1.15, 2.0, curva=suave))
