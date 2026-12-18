@@ -1,0 +1,1058 @@
+[
+ {
+  "ini": 0.15,
+  "fim": 1.71,
+  "txt": "IMAGINA ACORDAR AMANHÃ",
+  "dest": [
+   "IMAGINA"
+  ]
+ },
+ {
+  "ini": 1.71,
+  "fim": 2.28,
+  "txt": "IR ATÉ O",
+  "dest": []
+ },
+ {
+  "ini": 2.28,
+  "fim": 3.08,
+  "txt": "BANHEIRO",
+  "dest": []
+ },
+ {
+  "ini": 3.08,
+  "fim": 3.7,
+  "txt": "ABRIR A TORNEIRA",
+  "dest": [
+   "TORNEIRA"
+  ]
+ },
+ {
+  "ini": 3.7,
+  "fim": 4.48,
+  "txt": "PARA ESCOVAR OS",
+  "dest": []
+ },
+ {
+  "ini": 4.48,
+  "fim": 5.05,
+  "txt": "DENTES",
+  "dest": []
+ },
+ {
+  "ini": 5.05,
+  "fim": 5.66,
+  "txt": "E NÃO SAIR",
+  "dest": []
+ },
+ {
+  "ini": 5.66,
+  "fim": 7.52,
+  "txt": "ABSOLUTAMENTE NADA!",
+  "dest": [
+   "NADA"
+  ]
+ },
+ {
+  "ini": 7.54,
+  "fim": 8.5,
+  "txt": "NO COMEÇO",
+  "dest": []
+ },
+ {
+  "ini": 8.5,
+  "fim": 9.04,
+  "txt": "TU PENSA QUE",
+  "dest": []
+ },
+ {
+  "ini": 9.04,
+  "fim": 9.5,
+  "txt": "É SÓ UMA",
+  "dest": []
+ },
+ {
+  "ini": 9.5,
+  "fim": 10.77,
+  "txt": "MANUTENÇÃO NO BAIRRO",
+  "dest": []
+ },
+ {
+  "ini": 10.77,
+  "fim": 11.68,
+  "txt": "MAS AÍ PEGA",
+  "dest": []
+ },
+ {
+  "ini": 11.68,
+  "fim": 12.74,
+  "txt": "O CELULAR E",
+  "dest": []
+ },
+ {
+  "ini": 12.74,
+  "fim": 13.83,
+  "txt": "DESCOBRE UMA NOTÍCIA",
+  "dest": [
+   "NOTÍCIA"
+  ]
+ },
+ {
+  "ini": 13.83,
+  "fim": 15.24,
+  "txt": "ASSUSTADORA",
+  "dest": [
+   "ASSUSTADORA"
+  ]
+ },
+ {
+  "ini": 15.24,
+  "fim": 16.24,
+  "txt": "O BRASIL INTEIRO",
+  "dest": [
+   "BRASIL"
+  ]
+ },
+ {
+  "ini": 16.24,
+  "fim": 17.34,
+  "txt": "ESTÁ ENFRENTANDO UMA",
+  "dest": []
+ },
+ {
+  "ini": 17.34,
+  "fim": 19.09,
+  "txt": "CRISE DE ABASTECIMENTO",
+  "dest": [
+   "CRISE"
+  ]
+ },
+ {
+  "ini": 19.09,
+  "fim": 20.06,
+  "txt": "NÃO EXISTE ÁGUA",
+  "dest": []
+ },
+ {
+  "ini": 20.06,
+  "fim": 21.14,
+  "txt": "CHEGANDO ÀS CASAS",
+  "dest": []
+ },
+ {
+  "ini": 21.14,
+  "fim": 22.12,
+  "txt": "DE MILHÕES DE",
+  "dest": [
+   "MILHÕES"
+  ]
+ },
+ {
+  "ini": 22.12,
+  "fim": 22.88,
+  "txt": "PESSOAS",
+  "dest": []
+ },
+ {
+  "ini": 22.88,
+  "fim": 24.14,
+  "txt": "NO PRIMEIRO DIA",
+  "dest": [
+   "PRIMEIRO"
+  ]
+ },
+ {
+  "ini": 24.14,
+  "fim": 24.68,
+  "txt": "TODO MUNDO FICA",
+  "dest": []
+ },
+ {
+  "ini": 24.68,
+  "fim": 25.52,
+  "txt": "TRANQUILO",
+  "dest": []
+ },
+ {
+  "ini": 25.52,
+  "fim": 26.46,
+  "txt": "AFINAL",
+  "dest": []
+ },
+ {
+  "ini": 26.46,
+  "fim": 27.24,
+  "txt": "DEVE VOLTAR LOGO",
+  "dest": []
+ },
+ {
+  "ini": 27.24,
+  "fim": 27.98,
+  "txt": "NÉ?",
+  "dest": []
+ },
+ {
+  "ini": 27.98,
+  "fim": 29.32,
+  "txt": "MAS PASSAM TRÊS",
+  "dest": [
+   "TRÊS"
+  ]
+ },
+ {
+  "ini": 29.32,
+  "fim": 30.44,
+  "txt": "DIAS",
+  "dest": []
+ },
+ {
+  "ini": 30.52,
+  "fim": 31.78,
+  "txt": "E NADA!",
+  "dest": [
+   "NADA"
+  ]
+ },
+ {
+  "ini": 31.78,
+  "fim": 32.22,
+  "txt": "TU VAI AO",
+  "dest": []
+ },
+ {
+  "ini": 32.22,
+  "fim": 33.38,
+  "txt": "SUPERMERCADO COMPRAR",
+  "dest": [
+   "SUPERMERCADO"
+  ]
+ },
+ {
+  "ini": 33.38,
+  "fim": 34.5,
+  "txt": "ALGUMAS GARRAFAS",
+  "dest": []
+ },
+ {
+  "ini": 34.5,
+  "fim": 35.52,
+  "txt": "MAS ENCONTRA AS",
+  "dest": []
+ },
+ {
+  "ini": 35.52,
+  "fim": 37.08,
+  "txt": "PRATELEIRAS COMPLETAMENTE",
+  "dest": []
+ },
+ {
+  "ini": 37.08,
+  "fim": 38.07,
+  "txt": "VAZIAS",
+  "dest": [
+   "VAZIAS"
+  ]
+ },
+ {
+  "ini": 38.07,
+  "fim": 38.78,
+  "txt": "TODO MUNDO TEVE",
+  "dest": []
+ },
+ {
+  "ini": 38.78,
+  "fim": 40.05,
+  "txt": "A MESMA IDEIA",
+  "dest": []
+ },
+ {
+  "ini": 40.05,
+  "fim": 41.18,
+  "txt": "NO QUINTO DIA",
+  "dest": [
+   "QUINTO"
+  ]
+ },
+ {
+  "ini": 41.18,
+  "fim": 42.14,
+  "txt": "TOMAR BANHO COMEÇA",
+  "dest": []
+ },
+ {
+  "ini": 42.14,
+  "fim": 42.78,
+  "txt": "A VIRAR UM",
+  "dest": []
+ },
+ {
+  "ini": 42.78,
+  "fim": 43.66,
+  "txt": "LUXO",
+  "dest": [
+   "LUXO"
+  ]
+ },
+ {
+  "ini": 43.66,
+  "fim": 44.5,
+  "txt": "AS PESSOAS PASSAM",
+  "dest": []
+ },
+ {
+  "ini": 44.5,
+  "fim": 45.54,
+  "txt": "A ECONOMIZAR CADA",
+  "dest": []
+ },
+ {
+  "ini": 45.54,
+  "fim": 46.74,
+  "txt": "GOTA",
+  "dest": [
+   "GOTA"
+  ]
+ },
+ {
+  "ini": 46.76,
+  "fim": 48.12,
+  "txt": "RESTAURANTES FECHAM",
+  "dest": [
+   "RESTAURANTES"
+  ]
+ },
+ {
+  "ini": 48.12,
+  "fim": 48.98,
+  "txt": "ESCOLAS SUSPENDEM",
+  "dest": [
+   "ESCOLAS"
+  ]
+ },
+ {
+  "ini": 48.98,
+  "fim": 49.88,
+  "txt": "AS AULAS E",
+  "dest": []
+ },
+ {
+  "ini": 49.88,
+  "fim": 50.8,
+  "txt": "ATÉ OS HOSPITAIS",
+  "dest": [
+   "HOSPITAIS"
+  ]
+ },
+ {
+  "ini": 50.8,
+  "fim": 51.84,
+  "txt": "COMEÇAM A ENFRENTAR",
+  "dest": []
+ },
+ {
+  "ini": 51.84,
+  "fim": 52.78,
+  "txt": "DIFICULDADES PARA",
+  "dest": []
+ },
+ {
+  "ini": 52.78,
+  "fim": 54.45,
+  "txt": "MANTER SEUS SERVIÇOS",
+  "dest": []
+ },
+ {
+  "ini": 54.45,
+  "fim": 55.28,
+  "txt": "E AQUELA DESCARGA",
+  "dest": [
+   "DESCARGA"
+  ]
+ },
+ {
+  "ini": 55.28,
+  "fim": 55.72,
+  "txt": "QUE TU DAVA",
+  "dest": []
+ },
+ {
+  "ini": 55.72,
+  "fim": 56.5,
+  "txt": "SEM PENSAR DUAS",
+  "dest": []
+ },
+ {
+  "ini": 56.5,
+  "fim": 57.4,
+  "txt": "VEZES?",
+  "dest": []
+ },
+ {
+  "ini": 57.4,
+  "fim": 57.98,
+  "txt": "AGORA TU PRECISA",
+  "dest": []
+ },
+ {
+  "ini": 57.98,
+  "fim": 59.14,
+  "txt": "PENSAR MUITO BEM",
+  "dest": []
+ },
+ {
+  "ini": 59.14,
+  "fim": 60.56,
+  "txt": "ANTES DE APERTAR",
+  "dest": [
+   "APERTAR"
+  ]
+ },
+ {
+  "ini": 60.56,
+  "fim": 61.94,
+  "txt": "UMA SEMANA DEPOIS",
+  "dest": [
+   "SEMANA"
+  ]
+ },
+ {
+  "ini": 61.94,
+  "fim": 63.52,
+  "txt": "CAMINHÕES-PIPA COMEÇAM",
+  "dest": [
+   "CAMINHÕES-PIPA"
+  ]
+ },
+ {
+  "ini": 63.52,
+  "fim": 64.52,
+  "txt": "A ABASTECER OS",
+  "dest": []
+ },
+ {
+  "ini": 64.52,
+  "fim": 65.25,
+  "txt": "BAIRROS",
+  "dest": []
+ },
+ {
+  "ini": 65.25,
+  "fim": 66.86,
+  "txt": "FILAS ENORMES SE",
+  "dest": [
+   "FILAS"
+  ]
+ },
+ {
+  "ini": 66.86,
+  "fim": 68.07,
+  "txt": "FORMAM NAS RUAS",
+  "dest": []
+ },
+ {
+  "ini": 68.07,
+  "fim": 69.98,
+  "txt": "PESSOAS CARREGAM BALDES",
+  "dest": [
+   "BALDES"
+  ]
+ },
+ {
+  "ini": 69.98,
+  "fim": 71.21,
+  "txt": "GALÕES E QUALQUER",
+  "dest": [
+   "GALÕES"
+  ]
+ },
+ {
+  "ini": 71.21,
+  "fim": 72.33,
+  "txt": "RECIPIENTE QUE POSSA",
+  "dest": []
+ },
+ {
+  "ini": 72.33,
+  "fim": 73.46,
+  "txt": "GUARDAR ÁGUA",
+  "dest": []
+ },
+ {
+  "ini": 73.46,
+  "fim": 73.95,
+  "txt": "E O MAIS",
+  "dest": []
+ },
+ {
+  "ini": 73.95,
+  "fim": 75.02,
+  "txt": "ASSUSTADOR É QUE",
+  "dest": []
+ },
+ {
+  "ini": 75.02,
+  "fim": 75.8,
+  "txt": "O DINHEIRO COMEÇA",
+  "dest": [
+   "DINHEIRO"
+  ]
+ },
+ {
+  "ini": 75.8,
+  "fim": 77.27,
+  "txt": "A PERDER IMPORTÂNCIA",
+  "dest": []
+ },
+ {
+  "ini": 77.27,
+  "fim": 77.92,
+  "txt": "PORQUE TU PODE",
+  "dest": []
+ },
+ {
+  "ini": 77.92,
+  "fim": 78.84,
+  "txt": "TER MILHÕES NA",
+  "dest": [
+   "MILHÕES"
+  ]
+ },
+ {
+  "ini": 78.84,
+  "fim": 79.54,
+  "txt": "CONTA",
+  "dest": []
+ },
+ {
+  "ini": 79.54,
+  "fim": 80.18,
+  "txt": "MAS",
+  "dest": []
+ },
+ {
+  "ini": 80.18,
+  "fim": 80.86,
+  "txt": "SE NÃO TIVER",
+  "dest": []
+ },
+ {
+  "ini": 80.86,
+  "fim": 82.18,
+  "txt": "ÁGUA PARA BEBER",
+  "dest": []
+ },
+ {
+  "ini": 82.18,
+  "fim": 82.98,
+  "txt": "ESSES MILHÕES NÃO",
+  "dest": [
+   "MILHÕES"
+  ]
+ },
+ {
+  "ini": 82.98,
+  "fim": 83.86,
+  "txt": "VÃO RESOLVER MUITA",
+  "dest": []
+ },
+ {
+  "ini": 83.86,
+  "fim": 84.9,
+  "txt": "COISA",
+  "dest": []
+ },
+ {
+  "ini": 84.9,
+  "fim": 85.89,
+  "txt": "DEPOIS DE QUINZE",
+  "dest": [
+   "QUINZE"
+  ]
+ },
+ {
+  "ini": 85.89,
+  "fim": 86.71,
+  "txt": "DIAS",
+  "dest": []
+ },
+ {
+  "ini": 86.71,
+  "fim": 87.73,
+  "txt": "A SITUAÇÃO FICA",
+  "dest": []
+ },
+ {
+  "ini": 87.73,
+  "fim": 88.89,
+  "txt": "AINDA PIOR",
+  "dest": [
+   "PIOR"
+  ]
+ },
+ {
+  "ini": 88.89,
+  "fim": 89.71,
+  "txt": "A PRODUÇÃO DE",
+  "dest": []
+ },
+ {
+  "ini": 89.71,
+  "fim": 90.71,
+  "txt": "ALIMENTOS COMEÇA A",
+  "dest": [
+   "ALIMENTOS"
+  ]
+ },
+ {
+  "ini": 90.71,
+  "fim": 91.56,
+  "txt": "SER AFETADA",
+  "dest": []
+ },
+ {
+  "ini": 91.56,
+  "fim": 93.17,
+  "txt": "PLANTAÇÕES SECAM",
+  "dest": []
+ },
+ {
+  "ini": 93.17,
+  "fim": 94.46,
+  "txt": "ANIMAIS SOFREM E",
+  "dest": []
+ },
+ {
+  "ini": 94.46,
+  "fim": 95.03,
+  "txt": "OS PREÇOS DOS",
+  "dest": []
+ },
+ {
+  "ini": 95.03,
+  "fim": 96.45,
+  "txt": "ALIMENTOS DISPARAM",
+  "dest": [
+   "ALIMENTOS",
+   "DISPARAM"
+  ]
+ },
+ {
+  "ini": 96.45,
+  "fim": 97.71,
+  "txt": "A ÁGUA POTÁVEL",
+  "dest": []
+ },
+ {
+  "ini": 97.71,
+  "fim": 98.54,
+  "txt": "PASSA A SER",
+  "dest": []
+ },
+ {
+  "ini": 98.54,
+  "fim": 100.29,
+  "txt": "TRATADA COMO OURO",
+  "dest": [
+   "OURO"
+  ]
+ },
+ {
+  "ini": 100.29,
+  "fim": 100.99,
+  "txt": "E DEPOIS DE",
+  "dest": []
+ },
+ {
+  "ini": 100.99,
+  "fim": 101.71,
+  "txt": "UM MÊS",
+  "dest": [
+   "MÊS"
+  ]
+ },
+ {
+  "ini": 101.71,
+  "fim": 102.35,
+  "txt": "O BRASIL QUE",
+  "dest": [
+   "BRASIL"
+  ]
+ },
+ {
+  "ini": 102.35,
+  "fim": 103.19,
+  "txt": "TU CONHECE JÁ",
+  "dest": []
+ },
+ {
+  "ini": 103.19,
+  "fim": 103.67,
+  "txt": "NÃO É MAIS",
+  "dest": []
+ },
+ {
+  "ini": 103.67,
+  "fim": 104.68,
+  "txt": "O MESMO",
+  "dest": []
+ },
+ {
+  "ini": 104.69,
+  "fim": 105.97,
+  "txt": "CIDADES INTEIRAS ENFRENTAM",
+  "dest": []
+ },
+ {
+  "ini": 105.97,
+  "fim": 107.15,
+  "txt": "DIFICULDADES",
+  "dest": []
+ },
+ {
+  "ini": 107.15,
+  "fim": 108.03,
+  "txt": "AS PESSOAS PRECISAM",
+  "dest": []
+ },
+ {
+  "ini": 108.03,
+  "fim": 109.39,
+  "txt": "MUDAR COMPLETAMENTE",
+  "dest": []
+ },
+ {
+  "ini": 109.39,
+  "fim": 110.4,
+  "txt": "SEUS HÁBITOS",
+  "dest": [
+   "HÁBITOS"
+  ]
+ },
+ {
+  "ini": 110.4,
+  "fim": 111.73,
+  "txt": "LAVAR ROUPA",
+  "dest": []
+ },
+ {
+  "ini": 111.73,
+  "fim": 112.73,
+  "txt": "COZINHAR",
+  "dest": []
+ },
+ {
+  "ini": 112.73,
+  "fim": 113.82,
+  "txt": "TOMAR BANHO E",
+  "dest": []
+ },
+ {
+  "ini": 113.82,
+  "fim": 114.68,
+  "txt": "ATÉ ESCOVAR OS",
+  "dest": []
+ },
+ {
+  "ini": 114.68,
+  "fim": 115.76,
+  "txt": "DENTES SE TORNAM",
+  "dest": []
+ },
+ {
+  "ini": 115.76,
+  "fim": 117.55,
+  "txt": "DESAFIOS DIÁRIOS",
+  "dest": []
+ },
+ {
+  "ini": 117.55,
+  "fim": 118.18,
+  "txt": "E SABE QUAL",
+  "dest": []
+ },
+ {
+  "ini": 118.18,
+  "fim": 118.86,
+  "txt": "SERIA A PARTE",
+  "dest": []
+ },
+ {
+  "ini": 118.86,
+  "fim": 120.4,
+  "txt": "MAIS ASSUSTADORA?",
+  "dest": [
+   "ASSUSTADORA"
+  ]
+ },
+ {
+  "ini": 120.42,
+  "fim": 121.11,
+  "txt": "A ÁGUA NÃO",
+  "dest": []
+ },
+ {
+  "ini": 121.11,
+  "fim": 121.69,
+  "txt": "É APENAS ALGO",
+  "dest": []
+ },
+ {
+  "ini": 121.69,
+  "fim": 122.27,
+  "txt": "QUE SAI DA",
+  "dest": []
+ },
+ {
+  "ini": 122.27,
+  "fim": 123.04,
+  "txt": "TORNEIRA",
+  "dest": [
+   "TORNEIRA"
+  ]
+ },
+ {
+  "ini": 123.04,
+  "fim": 123.77,
+  "txt": "ELA ESTÁ POR",
+  "dest": []
+ },
+ {
+  "ini": 123.77,
+  "fim": 125.0,
+  "txt": "TRÁS DE PRATICAMENTE",
+  "dest": []
+ },
+ {
+  "ini": 125.0,
+  "fim": 125.77,
+  "txt": "TUDO QUE MANTÉM",
+  "dest": []
+ },
+ {
+  "ini": 125.77,
+  "fim": 127.42,
+  "txt": "NOSSA SOCIEDADE FUNCIONANDO",
+  "dest": []
+ },
+ {
+  "ini": 127.42,
+  "fim": 128.39,
+  "txt": "ALIMENTOS",
+  "dest": [
+   "ALIMENTOS"
+  ]
+ },
+ {
+  "ini": 128.39,
+  "fim": 129.19,
+  "txt": "HOSPITAIS",
+  "dest": [
+   "HOSPITAIS"
+  ]
+ },
+ {
+  "ini": 129.19,
+  "fim": 130.73,
+  "txt": "ENERGIA E INDÚSTRIA",
+  "dest": [
+   "ENERGIA",
+   "INDÚSTRIA"
+  ]
+ },
+ {
+  "ini": 130.73,
+  "fim": 131.94,
+  "txt": "SEM ÁGUA",
+  "dest": []
+ },
+ {
+  "ini": 131.94,
+  "fim": 132.56,
+  "txt": "NÃO É APENAS",
+  "dest": []
+ },
+ {
+  "ini": 132.56,
+  "fim": 133.75,
+  "txt": "O BANHO QUE",
+  "dest": []
+ },
+ {
+  "ini": 133.75,
+  "fim": 134.29,
+  "txt": "ACABA",
+  "dest": []
+ },
+ {
+  "ini": 134.29,
+  "fim": 135.64,
+  "txt": "É PRATICAMENTE A",
+  "dest": []
+ },
+ {
+  "ini": 135.64,
+  "fim": 136.9,
+  "txt": "VIDA COMO CONHECEMOS",
+  "dest": [
+   "VIDA"
+  ]
+ },
+ {
+  "ini": 136.9,
+  "fim": 138.12,
+  "txt": "QUE COMEÇA A",
+  "dest": []
+ },
+ {
+  "ini": 138.12,
+  "fim": 138.93,
+  "txt": "PARAR",
+  "dest": [
+   "PARAR"
+  ]
+ },
+ {
+  "ini": 138.93,
+  "fim": 139.24,
+  "txt": "ENTÃO",
+  "dest": []
+ },
+ {
+  "ini": 139.24,
+  "fim": 139.94,
+  "txt": "DA PRÓXIMA VEZ",
+  "dest": []
+ },
+ {
+  "ini": 139.94,
+  "fim": 140.44,
+  "txt": "QUE TU ABRIR",
+  "dest": []
+ },
+ {
+  "ini": 140.44,
+  "fim": 141.24,
+  "txt": "UMA TORNEIRA E",
+  "dest": [
+   "TORNEIRA"
+  ]
+ },
+ {
+  "ini": 141.24,
+  "fim": 142.7,
+  "txt": "SAIR ÁGUA NORMALMENTE",
+  "dest": []
+ },
+ {
+  "ini": 142.7,
+  "fim": 143.34,
+  "txt": "LEMBRA DE UMA",
+  "dest": [
+   "LEMBRA"
+  ]
+ },
+ {
+  "ini": 143.34,
+  "fim": 144.12,
+  "txt": "COISA",
+  "dest": []
+ },
+ {
+  "ini": 144.12,
+  "fim": 145.14,
+  "txt": "TALVEZ TU ESTEJA",
+  "dest": []
+ },
+ {
+  "ini": 145.14,
+  "fim": 146.52,
+  "txt": "DESPERDIÇANDO JUSTAMENTE",
+  "dest": [
+   "DESPERDIÇANDO"
+  ]
+ },
+ {
+  "ini": 146.52,
+  "fim": 147.34,
+  "txt": "UM DOS RECURSOS",
+  "dest": []
+ },
+ {
+  "ini": 147.34,
+  "fim": 148.56,
+  "txt": "MAIS VALIOSOS QUE",
+  "dest": [
+   "VALIOSOS"
+  ]
+ },
+ {
+  "ini": 148.56,
+  "fim": 150.08,
+  "txt": "EXISTEM NO PLANETA",
+  "dest": [
+   "PLANETA"
+  ]
+ },
+ {
+  "ini": 150.14,
+  "fim": 150.96,
+  "txt": "PORQUE DINHEIRO PODE",
+  "dest": [
+   "DINHEIRO"
+  ]
+ },
+ {
+  "ini": 150.96,
+  "fim": 151.9,
+  "txt": "ACABAR E SER",
+  "dest": []
+ },
+ {
+  "ini": 151.9,
+  "fim": 153.17,
+  "txt": "RECUPERADO",
+  "dest": []
+ },
+ {
+  "ini": 153.17,
+  "fim": 154.58,
+  "txt": "MAS SEM ÁGUA",
+  "dest": []
+ },
+ {
+  "ini": 154.58,
+  "fim": 156.55,
+  "txt": "NINGUÉM CONSEGUE SOBREVIVER",
+  "dest": [
+   "SOBREVIVER"
+  ]
+ },
+ {
+  "ini": 156.55,
+  "fim": 157.36,
+  "txt": "E AÍ",
+  "dest": []
+ },
+ {
+  "ini": 157.36,
+  "fim": 158.64,
+  "txt": "TU CONSEGUIRIA PASSAR",
+  "dest": []
+ },
+ {
+  "ini": 158.64,
+  "fim": 159.63,
+  "txt": "30 DIAS SEM",
+  "dest": [
+   "30"
+  ]
+ },
+ {
+  "ini": 159.63,
+  "fim": 160.88,
+  "txt": "ÁGUA ENCANADA?",
+  "dest": [
+   "ENCANADA"
+  ]
+ }
+]

@@ -1,0 +1,618 @@
+[
+ {
+  "palavra": "imagina",
+  "t": 0.15,
+  "plano": "P01",
+  "plano_no_instante": "P01",
+  "acao": "o olho abre"
+ },
+ {
+  "palavra": "acordar",
+  "t": null,
+  "plano": "P02",
+  "plano_no_instante": null,
+  "acao": "senta e boceja"
+ },
+ {
+  "palavra": "banheiro",
+  "t": 2.28,
+  "plano": "P03",
+  "plano_no_instante": "P03",
+  "acao": "entra no banheiro"
+ },
+ {
+  "palavra": "torneira",
+  "t": 3.38,
+  "plano": "P04",
+  "plano_no_instante": "P04",
+  "acao": "gira o registro"
+ },
+ {
+  "palavra": "escovar",
+  "t": 3.92,
+  "plano": "P05",
+  "plano_no_instante": "P05",
+  "acao": "a escova debaixo da bica"
+ },
+ {
+  "palavra": "sair",
+  "t": 5.48,
+  "plano": "P06",
+  "plano_no_instante": "P06",
+  "acao": "só um sopro de ar"
+ },
+ {
+  "palavra": "absolutamente",
+  "t": 5.66,
+  "plano": "P07",
+  "plano_no_instante": "P07",
+  "acao": "o registro até o fim, o estalo"
+ },
+ {
+  "palavra": "nada",
+  "t": 6.46,
+  "plano": "P08",
+  "plano_no_instante": "P08",
+  "acao": "o susto, a escova na boca"
+ },
+ {
+  "palavra": "manutenção",
+  "t": 9.5,
+  "plano": "P09",
+  "plano_no_instante": "P10",
+  "acao": "dá de ombros"
+ },
+ {
+  "palavra": "bairro",
+  "t": 10.22,
+  "plano": "P10",
+  "plano_no_instante": "P10",
+  "acao": "os cones; a mangueira seca"
+ },
+ {
+  "palavra": "celular",
+  "t": 11.86,
+  "plano": "P11",
+  "plano_no_instante": "P11",
+  "acao": "ergue o celular"
+ },
+ {
+  "palavra": "notícia",
+  "t": 13.32,
+  "plano": "P12",
+  "plano_no_instante": "P12",
+  "acao": "a manchete"
+ },
+ {
+  "palavra": "assustadora",
+  "t": 13.83,
+  "plano": "P13",
+  "plano_no_instante": "P13",
+  "acao": "a luz da tela no rosto"
+ },
+ {
+  "palavra": "brasil",
+  "t": 15.42,
+  "plano": "P14",
+  "plano_no_instante": "P14",
+  "acao": "o mapa secando"
+ },
+ {
+  "palavra": "abastecimento",
+  "t": 17.84,
+  "plano": "P15",
+  "plano_no_instante": "P15",
+  "acao": "os canos param"
+ },
+ {
+  "palavra": "casas",
+  "t": 20.72,
+  "plano": "P16",
+  "plano_no_instante": "P16",
+  "acao": "as caixas d'água"
+ },
+ {
+  "palavra": "milhões",
+  "t": 21.36,
+  "plano": "P17",
+  "plano_no_instante": "P17",
+  "acao": "MILHÕES DE PESSOAS SEM ÁGUA"
+ },
+ {
+  "palavra": "primeiro",
+  "t": 23.06,
+  "plano": "P18",
+  "plano_no_instante": "P18",
+  "acao": "DIA 1"
+ },
+ {
+  "palavra": "tranquilo",
+  "t": 24.68,
+  "plano": "P19",
+  "plano_no_instante": "P19",
+  "acao": "vizinhos conversando"
+ },
+ {
+  "palavra": "logo",
+  "t": 26.94,
+  "plano": "P20",
+  "plano_no_instante": "P20",
+  "acao": "dá de ombros no portão"
+ },
+ {
+  "palavra": "passam",
+  "t": 28.32,
+  "plano": "P21",
+  "plano_no_instante": "P21",
+  "acao": "DIA 2, DIA 3"
+ },
+ {
+  "palavra": "três",
+  "t": 28.96,
+  "plano": "P22",
+  "plano_no_instante": "P22",
+  "acao": "abre a torneira devagar"
+ },
+ {
+  "palavra": "nada",
+  "t": 30.77,
+  "plano": "P23",
+  "plano_no_instante": "P23",
+  "acao": "a bica seca"
+ },
+ {
+  "palavra": "supermercado",
+  "t": 32.22,
+  "plano": "P24",
+  "plano_no_instante": "P24",
+  "acao": "entra no supermercado"
+ },
+ {
+  "palavra": "garrafas",
+  "t": 33.7,
+  "plano": "P25",
+  "plano_no_instante": "P25",
+  "acao": "o corredor da ÁGUA"
+ },
+ {
+  "palavra": "prateleiras",
+  "t": 35.52,
+  "plano": "P26",
+  "plano_no_instante": "P26",
+  "acao": "as prateleiras vazias"
+ },
+ {
+  "palavra": "vazias",
+  "t": 37.08,
+  "plano": "P27",
+  "plano_no_instante": "P27",
+  "acao": "o close preocupado"
+ },
+ {
+  "palavra": "ideia",
+  "t": 39.2,
+  "plano": "P28",
+  "plano_no_instante": "P28",
+  "acao": "todos levando fardos"
+ },
+ {
+  "palavra": "quinto",
+  "t": 40.24,
+  "plano": "P29",
+  "plano_no_instante": "P29",
+  "acao": "DIA 5"
+ },
+ {
+  "palavra": "banho",
+  "t": 41.46,
+  "plano": "P30",
+  "plano_no_instante": "P30",
+  "acao": "o balde no box"
+ },
+ {
+  "palavra": "gota",
+  "t": 45.54,
+  "plano": "P31",
+  "plano_no_instante": "P31",
+  "acao": "a gota da caneca"
+ },
+ {
+  "palavra": "restaurantes",
+  "t": 46.76,
+  "plano": "P32",
+  "plano_no_instante": "P32",
+  "acao": "a porta de aço desce"
+ },
+ {
+  "palavra": "escolas",
+  "t": 48.12,
+  "plano": "P33",
+  "plano_no_instante": "P33",
+  "acao": "AULAS SUSPENSAS"
+ },
+ {
+  "palavra": "hospitais",
+  "t": 50.38,
+  "plano": "P34",
+  "plano_no_instante": "P34",
+  "acao": "o hospital"
+ },
+ {
+  "palavra": "dificuldades",
+  "t": 51.84,
+  "plano": "P35",
+  "plano_no_instante": "P35",
+  "acao": "o funcionário com galões"
+ },
+ {
+  "palavra": "descarga",
+  "t": 54.8,
+  "plano": "P36",
+  "plano_no_instante": "P36",
+  "acao": "a lembrança da descarga"
+ },
+ {
+  "palavra": "agora",
+  "t": 57.4,
+  "plano": "P37",
+  "plano_no_instante": "P37",
+  "acao": "a mão parada no botão"
+ },
+ {
+  "palavra": "apertar",
+  "t": 59.66,
+  "plano": "P38",
+  "plano_no_instante": "P38",
+  "acao": "o dedo encosta e recua"
+ },
+ {
+  "palavra": "semana",
+  "t": 60.8,
+  "plano": "P39",
+  "plano_no_instante": "P39",
+  "acao": "DIA 7"
+ },
+ {
+  "palavra": "caminhões-pipa",
+  "t": 61.94,
+  "plano": "P40",
+  "plano_no_instante": "P40",
+  "acao": "o caminhão-pipa"
+ },
+ {
+  "palavra": "abastecer",
+  "t": 63.72,
+  "plano": "P41",
+  "plano_no_instante": "P41",
+  "acao": "a mangueira enche o balde"
+ },
+ {
+  "palavra": "filas",
+  "t": 65.25,
+  "plano": "P42",
+  "plano_no_instante": "P42",
+  "acao": "a fila do alto"
+ },
+ {
+  "palavra": "formam",
+  "t": 66.86,
+  "plano": "P43",
+  "plano_no_instante": "P43",
+  "acao": "chega ao fim da fila"
+ },
+ {
+  "palavra": "baldes",
+  "t": 69.02,
+  "plano": "P44",
+  "plano_no_instante": "P44",
+  "acao": "mãos nos baldes"
+ },
+ {
+  "palavra": "galões",
+  "t": 69.98,
+  "plano": "P45",
+  "plano_no_instante": "P45",
+  "acao": "o galão passa"
+ },
+ {
+  "palavra": "recipiente",
+  "t": 71.21,
+  "plano": "P46",
+  "plano_no_instante": "P46",
+  "acao": "panela, banheirinha, vaso"
+ },
+ {
+  "palavra": "assustador",
+  "t": 73.95,
+  "plano": "P47",
+  "plano_no_instante": "P47",
+  "acao": "olha o celular na fila"
+ },
+ {
+  "palavra": "importância",
+  "t": 76.24,
+  "plano": "P48",
+  "plano_no_instante": "P48",
+  "acao": "a nota na sarjeta"
+ },
+ {
+  "palavra": "milhões",
+  "t": 78.16,
+  "plano": "P49",
+  "plano_no_instante": "P49",
+  "acao": "R$ 1.000.000,00"
+ },
+ {
+  "palavra": "beber",
+  "t": 81.3,
+  "plano": "P50",
+  "plano_no_instante": "P50",
+  "acao": "a garrafa vazia"
+ },
+ {
+  "palavra": "resolver",
+  "t": 83.16,
+  "plano": "P51",
+  "plano_no_instante": "P51",
+  "acao": "o motorista nega"
+ },
+ {
+  "palavra": "quinze",
+  "t": 85.59,
+  "plano": "P52",
+  "plano_no_instante": "P52",
+  "acao": "DIA 15"
+ },
+ {
+  "palavra": "pior",
+  "t": 88.17,
+  "plano": "P53",
+  "plano_no_instante": "P53",
+  "acao": "a rua seca"
+ },
+ {
+  "palavra": "alimentos",
+  "t": 89.71,
+  "plano": "P54",
+  "plano_no_instante": "P54",
+  "acao": "o campo seco"
+ },
+ {
+  "palavra": "plantações",
+  "t": 91.56,
+  "plano": "P55",
+  "plano_no_instante": "P55",
+  "acao": "a rachadura"
+ },
+ {
+  "palavra": "animais",
+  "t": 93.17,
+  "plano": "P56",
+  "plano_no_instante": "P56",
+  "acao": "o gado ao longe"
+ },
+ {
+  "palavra": "disparam",
+  "t": 95.47,
+  "plano": "P57",
+  "plano_no_instante": "P57",
+  "acao": "o preço dispara"
+ },
+ {
+  "palavra": "potável",
+  "t": 96.89,
+  "plano": "P58",
+  "plano_no_instante": "P58",
+  "acao": "a última garrafa"
+ },
+ {
+  "palavra": "ouro",
+  "t": 99.31,
+  "plano": "P59",
+  "plano_no_instante": "P59",
+  "acao": "a vitrine dourada"
+ },
+ {
+  "palavra": "mês",
+  "t": 101.11,
+  "plano": "P60",
+  "plano_no_instante": "P60",
+  "acao": "DIA 30"
+ },
+ {
+  "palavra": "brasil",
+  "t": 101.93,
+  "plano": "P61",
+  "plano_no_instante": "P61",
+  "acao": "o mapa todo seco"
+ },
+ {
+  "palavra": "cidades",
+  "t": 104.69,
+  "plano": "P62",
+  "plano_no_instante": "P62",
+  "acao": "o centro seco"
+ },
+ {
+  "palavra": "hábitos",
+  "t": 109.67,
+  "plano": "P63",
+  "plano_no_instante": "P63",
+  "acao": "a sala com bacias"
+ },
+ {
+  "palavra": "lavar",
+  "t": 110.4,
+  "plano": "P64",
+  "plano_no_instante": "P64",
+  "acao": "a roupa na bacia"
+ },
+ {
+  "palavra": "cozinhar",
+  "t": 111.73,
+  "plano": "P65",
+  "plano_no_instante": "P65",
+  "acao": "a panela"
+ },
+ {
+  "palavra": "banho",
+  "t": 113.09,
+  "plano": "P66",
+  "plano_no_instante": "P66",
+  "acao": "a caneca no balde"
+ },
+ {
+  "palavra": "escovar",
+  "t": 114.02,
+  "plano": "P67",
+  "plano_no_instante": "P67",
+  "acao": "o copinho"
+ },
+ {
+  "palavra": "desafios",
+  "t": 115.76,
+  "plano": "P68",
+  "plano_no_instante": "P68",
+  "acao": "senta exausto"
+ },
+ {
+  "palavra": "assustadora",
+  "t": 119.18,
+  "plano": "P69",
+  "plano_no_instante": "P69",
+  "acao": "o close; a luz cai"
+ },
+ {
+  "palavra": "torneira",
+  "t": 122.27,
+  "plano": "P70",
+  "plano_no_instante": "P70",
+  "acao": "a gota parada no ar"
+ },
+ {
+  "palavra": "tudo",
+  "t": 125.0,
+  "plano": "P71",
+  "plano_no_instante": "P71",
+  "acao": "as raízes de cano"
+ },
+ {
+  "palavra": "sociedade",
+  "t": 126.03,
+  "plano": "P72",
+  "plano_no_instante": "P72",
+  "acao": "a cidade dentro da gota"
+ },
+ {
+  "palavra": "alimentos",
+  "t": 127.42,
+  "plano": "P73",
+  "plano_no_instante": "P73",
+  "acao": "o milho"
+ },
+ {
+  "palavra": "hospitais",
+  "t": 128.39,
+  "plano": "P74",
+  "plano_no_instante": "P74",
+  "acao": "a cruz"
+ },
+ {
+  "palavra": "energia",
+  "t": 129.19,
+  "plano": "P75",
+  "plano_no_instante": "P75",
+  "acao": "a barragem"
+ },
+ {
+  "palavra": "indústria",
+  "t": 129.77,
+  "plano": "P76",
+  "plano_no_instante": "P76",
+  "acao": "a fábrica"
+ },
+ {
+  "palavra": "acaba",
+  "t": 133.75,
+  "plano": "P77",
+  "plano_no_instante": "P77",
+  "acao": "tudo apaga"
+ },
+ {
+  "palavra": "vida",
+  "t": 135.64,
+  "plano": "P78",
+  "plano_no_instante": "P78",
+  "acao": "o centro em movimento"
+ },
+ {
+  "palavra": "parar",
+  "t": 138.12,
+  "plano": "P79",
+  "plano_no_instante": "P79",
+  "acao": "tudo para"
+ },
+ {
+  "palavra": "torneira",
+  "t": 140.64,
+  "plano": "P80",
+  "plano_no_instante": "P80",
+  "acao": "a água sai"
+ },
+ {
+  "palavra": "normalmente",
+  "t": 141.7,
+  "plano": "P81",
+  "plano_no_instante": "P81",
+  "acao": "a água na mão"
+ },
+ {
+  "palavra": "lembra",
+  "t": 142.7,
+  "plano": "P82",
+  "plano_no_instante": "P82",
+  "acao": "ergue o dedo"
+ },
+ {
+  "palavra": "desperdiçando",
+  "t": 145.14,
+  "plano": "P83",
+  "plano_no_instante": "P83",
+  "acao": "a água correndo à toa"
+ },
+ {
+  "palavra": "valiosos",
+  "t": 147.68,
+  "plano": "P84",
+  "plano_no_instante": "P85",
+  "acao": "a gota diamante"
+ },
+ {
+  "palavra": "planeta",
+  "t": 149.02,
+  "plano": "P85",
+  "plano_no_instante": "P85",
+  "acao": "a Terra"
+ },
+ {
+  "palavra": "dinheiro",
+  "t": 150.28,
+  "plano": "P86",
+  "plano_no_instante": "P86",
+  "acao": "a nota volta"
+ },
+ {
+  "palavra": "sobreviver",
+  "t": 155.28,
+  "plano": "P87",
+  "plano_no_instante": "P87",
+  "acao": "a gota no barro"
+ },
+ {
+  "palavra": "30",
+  "t": 158.64,
+  "plano": "P88",
+  "plano_no_instante": "P88",
+  "acao": "30 DIAS?"
+ }
+]

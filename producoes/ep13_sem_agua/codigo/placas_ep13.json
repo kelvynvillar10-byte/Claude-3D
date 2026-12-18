@@ -1,0 +1,22 @@
+{
+ "QUA_a": ".cache/cenografia/4819624b21fb1434ae8355699a4a9600215f2cd26b6fad0f96d5cacd2cdc44c9",
+ "QUA_b": ".cache/cenografia/38b3aff2ac80af85fa112d3ee854f0a3b78980e7937f5035b2e600b31b82e3d4",
+ "CASA_a": ".cache/cenografia/cf582d18dbb9fb7692efdc2414aa6ebcd9641c46cfe9ffe5659dd1c08881008e",
+ "CASA_b": ".cache/cenografia/730c89be346f056f26d6afcfecc2f864780512585dee5981b81eb5d94b2b73c8",
+ "CORRE": ".cache/cenografia/ef2b1d3dbad9721e0719d9f32e32cd61538dd63468ceb635a706c93af41ebe50",
+ "CEN_geral": ".cache/cenografia/0f30b3e2a9a2a9d9ac511367d6a317e7c51a06c3d47064c5f5dcdb7982ed4029",
+ "CEN_rua": ".cache/cenografia/75a5003acd45559c913901809f60a41d05617cf54d63d4a535f3644edc5a8736",
+ "CEN_calcada": ".cache/cenografia/9964dff601f6e6a6e09383c564dd1d13c87a63dffa3240e0ea3469deade0de3a",
+ "CEN_medio": ".cache/cenografia/b55516cec72462f2c8f485390324167543805c5502497caf6ab00af753bcd3b1",
+ "CEN_close": ".cache/cenografia/4529e74f8f4ae2468d5266f6c3c656e6eb44902114360b309b2e0e3ac1dc8413",
+ "CEN_ots": ".cache/cenografia/1750ed55996e17713acc0c20148ed2dd62788002e04a349f9885984809afb630",
+ "CEN_faixa": ".cache/cenografia/dba1b222707c1429e09e839ce191d5946724805e151e4299c4a360e95881f8e7",
+ "BAN13_esp": ".cache/cenografia/c400cdcf7d7594a5c6fa13a3d540e0903a68f3309252dbb35266d77833b83709",
+ "BAN13_pia": ".cache/cenografia/035568730a9671cf04a5727f94de730c1ba801de5b7984a14b69698e70cdee4e",
+ "BAN13_porta": ".cache/cenografia/0adead839042cab5360570a699bb5f8ca8df77564729fa1bf0ebfb552e8ecd69",
+ "BAN13_vaso": ".cache/cenografia/d8bf2a0c2c7ecbe39d27ee20b031f09000b2f741f5fa32273d5fea0d7f75542e",
+ "BAN13_box": ".cache/cenografia/18d5f4e99f1b2e5d13be61fb5a1107adfcd6e72221f2fbbfc8280d4f4c6e03b6",
+ "MER_entrada": ".cache/cenografia/21c229057311a0172ac0eeccee69706a6841c77bf482928c59bea9ea3d973d4e",
+ "MER_corredor": ".cache/cenografia/8892e86e996b670a7293b2b42d0aaadeafb8d86006e81cedb1a3437c3dfad711",
+ "MER_vazio": ".cache/cenografia/48460f804c425d70e025522874db0d913ab0f0de87e54c918fc90a9b8eafdd5a"
+}
