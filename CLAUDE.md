@@ -119,16 +119,24 @@ Responda em português do Brasil. O usuário é o diretor do estúdio. Ele aprov
       - sprite 2D e boneco deitado não leem em câmera quase de cima: câmera baixa;
       - objeto que vem para a câmera não pode crescer além da resolução do sprite (deforma);
       - celular "diante do peito" em 3/4 não existe no 2D (o cotovelo sai para fora ou cruza o corpo): celular erguido ao lado do rosto, por IK com o cotovelo baixo, testado com `cotovelo_invertido` e `braco_cruzando` (`celular_peito` em `motor_ms01.py`).
-- **EP13 "sem água" (17/12/2026): planejamento entregue como PROPOSTA, aguardando aprovação (não renderizar antes).**
-  - Roteiro do diretor ("Imagina acordar amanhã… tu conseguiria passar 30 dias sem água encanada?") em `producoes/ep13_sem_agua/narracao_texto.txt`.
-  - Narração (MiniMax, voz do diretor) tratada em `narracao/edicoes/ep13_sem_agua_narracao/`: 161,0 s, QA 15/15. As 2 exclamações sem aspas foram marcadas à mão em `emocao`. **Áudio não ouvido.**
-  - Planejamento: `producoes/ep13_sem_agua/planejamento/PLANEJAMENTO.md` (fonte `codigo/decupagem_ep13.py`).
-    - 88 planos, ~163 s, mediana 1,7 s, 1º corte em 0,90 s.
-    - Fio condutor: contador de dias (DIA 1 → DIA 30).
-    - Susto só no P08.
-    - 8 decisões para o diretor.
-  - Elenco: o diretor pediu outro protagonista em vez do Dudu (18/12/2026, "Fazer com outro personagem principal"). Duas opções novas, PROPOSTA, em `personagens/elenco_v2/elenco_ep13.py`: **Bia** (rabo de cavalo alto, camiseta azul-água) e **Caio** (cabelo ondulado com franja, camiseta verde-garrafa), com cabelos novos `rabo_alto` e `ondulado`. Folhas em `planejamento/elenco_*.jpg`. **Escolhido pelo diretor (18/12/2026): Caio.** Neste episódio o figurante de camiseta verde troca de cor. Figurantes da minissérie. Faltam as outras 7 decisões do planejamento.
-  - Cenários novos propostos (kit `cenografia/componentes/agua_ep13.py`, ainda não escrito): banheiro com vaso, supermercado vazio, caminhão-pipa, fachadas de escola/hospital/restaurante, campo seco.
+- **EP13 "sem água" PRODUZIDO (18/12/2026), v1 aguardando avaliação:** planejamento autorizado pelo diretor ("Pode", 18/12/2026, com as 7 propostas). Protagonista **Caio**, escolhido pelo diretor (PROPOSTA em `personagens/elenco_v2/elenco_ep13.py`; a Bia fica sem uso).
+  - Vídeo: `producoes/ep13_sem_agua/export/MC_ep13_sem_agua_v1.mp4` (163,0 s, 4.890 quadros, 88 planos; ~128 MB, fora do git, versionado em 10 partes em `export/partes/`).
+  - **QA 23/26.** Falhas: duração (narração de 160,5 s); `movimento_personagens` 81 % (pose segurada); `maos_naturais_braco_vivo` 40 % / 4,57 s (as paradas longas caem nos inserts). Sem decisão do diretor.
+  - Pré-QA 8/8.
+  - Master −16,2 LUFS sem limitador, expressividade +0,6 dB, voz ≥ 10,5 dB acima da trilha; a trilha para em 153,15 s. **Áudio não ouvido.**
+  - README com as mudanças de encenação e as limitações.
+  - Roteiro e narração do diretor (MiniMax, `narracao/edicoes/ep13_sem_agua_narracao/`, 161,0 s, QA 15/15); planejamento em `planejamento/PLANEJAMENTO.md` (fonte `codigo/decupagem_ep13.py`).
+  - Cenários novos: kit `cenografia/componentes/agua_ep13.py` (banheiro com vaso, supermercado vazio, caminhão-pipa, fachadas de escola/hospital/restaurante, campo seco, sala com bacias). 26 placas novas e 12 reaproveitadas no mapa fixo `codigo/placas_ep13.json`.
+  - Código: `cenas_ep13.py`, `motor_ep13.py`, `graficos_ep13.py`, `audio_ep13.py`, `qa_ep13.py`, `remendo_ep13.py`.
+  - Lições:
+    - **o `ator_no_quadro` agora mede também a altura** (o topo da cabeça no quadro). No v1 a cabeça saía pelo topo em P09, P30 e P82 e só a folha de contato mostrou. Plano por cima do ombro com o rosto no espelho: `fora_de_quadro=True`;
+    - câmera alta olhando para baixo (box a 1,65 m) não alcança a cabeça de quem está perto: tire o ator ou mude a câmera;
+    - close com mira no peito e zoom ≥ 1,8 corta a testa: mire na cabeça (−0,1 m) e use zoom ~1,5;
+    - plano que "desacelera" a partir do anterior: passe o tempo que desacelera para a câmera (`min(tv, d)` travou a câmera no v1);
+    - depois de um congelamento, uma aproximação lenta (+6 %) mantém a câmera viva;
+    - palavra-chave do mapa não pode cair logo depois do corte: confira com os tempos do Whisper antes do render (P84 → P85 passou para depois de "valiosos");
+    - mão 2D chapada (retângulos) em insert não se lê: melhor sem mão;
+    - render com `setsid nohup` em 2 processos: 4.890 quadros em ~2 h.
 - **Minissérie EP4 (final) PRODUZIDO (14/12/2026), v1 aguardando avaliação:** planejamento aprovado pelo diretor ("Pode seguir", com as 9 decisões, final A). Vídeo `producoes/ms_futuro_ep04/export/MC_ms_futuro_ep04_v1.mp4` (160,5 s, 4.815 quadros, 74 planos; ~376 MB, versionado em 12 partes em `export/partes/`, o trecho 80–96 s em 2 partes de 8 s porque passava de 100 MB).
   - **QA 24/30.** Falhas: duração (narração de 157,5 s), ritmo (mediana 2,02 s), `movimento_personagens` 81 %, câmera 93 %, gancho (1º corte em 2,26 s) e `maos_naturais_braco_vivo` 30 % / 3,77 s (as paradas longas são os inserts do relógio, a entrada da visão e o cartão final). Sem decisão do diretor.
   - Pré-QA 12/12, com o QA novo `sem_gancho`: depois do P68 o relógio nunca acende, a pessoa misteriosa e o Matheus do futuro não voltam.

@@ -23,8 +23,8 @@
   },
   {
    "verificacao": "camera_em_movimento",
-   "ok": false,
-   "detalhe": "câmera se move em 96 % dos quadros; planos com câmera parada: ['P79']"
+   "ok": true,
+   "detalhe": "câmera se move em 96 % dos quadros; planos com câmera parada: nenhum"
   },
   {
    "verificacao": "mapa_fala_imagem",
@@ -129,7 +129,7 @@
   {
    "verificacao": "maos_naturais_braco_vivo",
    "ok": false,
-   "detalhe": "braços e mãos (pele, --ref): parados 41 % dos quadros, maior parada 4.57 s (alvo: ≤ ~20 % e nenhuma > 0,7 s; v24 20 % / 0,67 s)"
+   "detalhe": "braços e mãos (pele, --ref): parados 40 % dos quadros, maior parada 4.57 s (alvo: ≤ ~20 % e nenhuma > 0,7 s; v24 20 % / 0,67 s)"
   }
  ],
  "acao_por_plano": {
@@ -301,7 +301,7 @@
   "P76": 1.0,
   "P77": 1.0,
   "P78": 1.0,
-  "P79": 0.413,
+  "P79": 0.714,
   "P80": 1.0,
   "P81": 1.0,
   "P82": 0.932,
