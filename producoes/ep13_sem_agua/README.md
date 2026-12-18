@@ -26,7 +26,7 @@ Roteiro e narração do diretor (MiniMax Audio, voz dele), recebidos em 17/12/20
 - A Bia, a outra opção, fica no repositório sem uso.
 - Figurantes da minissérie, com cabelo, barba e óculos variados. Neste episódio o figurante de camiseta verde veste vinho, para não se confundir com o Caio.
 - Fora do Caio, nenhum personagem novo.
-- O motorista do caminhão-pipa e o funcionário do hospital são figurantes da minissérie (o do hospital de jaleco, com o patch "Modo Curioso").
+- O motorista do caminhão-pipa e o funcionário do hospital são figurantes da minissérie (o do hospital com a camiseta trocada por branco de jaleco, estampa "Modo Curioso" escura, como pede a ID-002 em camiseta clara).
 
 ## Cenários
 - **Reaproveitados** (achados pelo mapa fixo `codigo/placas_ep13.json`):
