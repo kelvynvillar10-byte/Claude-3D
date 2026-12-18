@@ -151,7 +151,7 @@ CAMS = {   # nome: (base, câmera)
     "BAN13_esp":    ("ban", {"pos": [0.42, -0.35, 1.62], "alvo": [0.0, 1.4, 1.45], "lente_mm": 24}),      # por cima do ombro, no espelho
     "BAN13_pia":    ("ban", {"pos": [0.5, 0.72, 1.22], "alvo": [0.0, 1.2, 1.0], "lente_mm": 35}),          # a cuba e a torneira de lado
     "BAN13_porta":  ("ban", {"pos": [0.95, 0.05, 1.45], "alvo": [-1.1, -0.05, 1.15], "lente_mm": 18}),    # a porta e a pia (entrar)
-    "BAN13_vaso":   ("ban", {"pos": [-0.62, -0.45, 1.5], "alvo": [0.85, 0.55, 0.72], "lente_mm": 22}),    # o vaso em 3/4
+    "BAN13_vaso":   ("ban", {"pos": [-0.7, -0.6, 1.55], "alvo": [0.85, 0.45, 1.05], "lente_mm": 18}),    # o vaso em 3/4 (câmera mais alta no alvo: a cabeça do Caio cabe)
     "BAN13_box":    ("ban", {"pos": [-0.65, 0.55, 1.65], "alvo": [0.8, -1.0, 0.85], "lente_mm": 20}),      # o box: chuveiro e balde
     "MER_entrada":  ("mer", {"pos": [5.6, 2.6, 1.45], "alvo": [-0.6, 1.1, 1.15], "lente_mm": 18}),        # entrar de perfil pela porta (vidro atrás)
     "MER_corredor": ("mer", {"pos": [0.0, 1.2, 1.6], "alvo": [0.0, 12.0, 1.7], "lente_mm": 24}),          # o corredor e a placa ÁGUA

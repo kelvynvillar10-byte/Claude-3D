@@ -166,7 +166,9 @@ def beira(P, v="perfil", assento_m=0.52):
     if v == "perfil":
         p["raiz"] = [0.0, P.H.PROP["barra_camisa"] - assento_m / u]
         # mãos no colo, EM CIMA da coxa (regra do diretor: a mão nunca desce abaixo do assento; com o atraso do braço vivo, medido ≥ assento + 4 cm)
-        p.update(braco_d=-32.0, antebraco_d=-52.0, braco_e=-30.0, antebraco_e=-50.0)
+        p.update(braco_d=-10.0, antebraco_d=-64.0, braco_e=-8.0, antebraco_e=-62.0)   # cotovelo dobrado, mão pousada na coxa
+        if assento_m >= 0.5:      # cama: o braço vivo deriva para trás durante o celular; folga de 5 cm (medida no pré-QA)
+            p.update(braco_d=-14.0, antebraco_d=-72.0, braco_e=-12.0, antebraco_e=-70.0)
     return p
 
 
@@ -328,8 +330,8 @@ def P02(tl, d):   # "…acordar amanhã,": de PERFIL, senta na beira da cama, es
     trj = tr(CAIO, Pc, BEIRA, "perfil", -1, "sonolento", base=lambda v, t: beira(CAIO, v))
     st = ator(trj, tl); st["apoio_m"] = 0.5
     kd = lambda s: sv((s - 0.05) / 0.4) * (1 - sv((s - 0.5) / 0.25)); ke = lambda s: sv((s - 0.1) / 0.4) * (1 - sv((s - 0.52) / 0.25))
-    st["fpose"] = lambda s: pose(CAIO, "perfil", s, base=beira(CAIO, "perfil"), braco_d=-32 - 132 * kd(s), antebraco_d=-52 + 40 * kd(s),
-                                 braco_e=-30 - 128 * ke(s), antebraco_e=-50 + 40 * ke(s),
+    st["fpose"] = lambda s: pose(CAIO, "perfil", s, base=beira(CAIO, "perfil"), braco_d=-10 - 154 * kd(s), antebraco_d=-64 + 52 * kd(s),
+                                 braco_e=-8 - 150 * ke(s), antebraco_e=-62 + 52 * ke(s),
                                  tronco=-4 * k, cabeca=-8 * k)
     e = dict(CAIO.A.rosto_com_piscada("sonolento", tl)); ab = 0.55 * janela(tl, 0.1, 0.55, 0.15, 0.15)
     e.update(boca="aberta" if ab > 0.05 else e.get("boca", "linha"), abertura=ab); st["rosto"] = e; st["sem_fala_auto"] = True
@@ -705,7 +707,7 @@ def P40(tl, d):   # "…caminhões-pipa começam…": câmera baixa: o caminhão
 def P41(tl, d):   # "…a abastecer os bairros.": o motorista abre o registro; a mangueira enche um balde
     Pc = placa("PIPA_traseira"); pm = (-3.15, 14.55, 0.15); v = vista_de(Pc, (0.75, 0.6))
     sm = ator(tr(MOTORISTA, Pc, pm, v, direcao_tela(Pc, (1, 0, 0)), "determinado"), tl)
-    sm["fpose"] = lambda s: alcancar(MOTORISTA, v, s, "d", (-1.8, -3.1), sv((s - 0.05) / 0.35))
+    sm["fpose"] = lambda s: alcancar(MOTORISTA, v, s, "e", (1.8, -3.1), sv((s - 0.05) / 0.35))   # a mão do lado do registro (sem cruzar o corpo)
     olhar(sm, 0.4, 0.3)
     est = dict(placa="PIPA_traseira", cam=cam(Pc, (-2.95, 14.2, 0.85), tl, d, 1.35, 1.6), atores=[sm], hora="pipa", seca=0.3)
     pb = (-2.85, 13.75, 0.15)
@@ -1009,8 +1011,8 @@ def P68(tl, d):   # "…se tornam desafios diários.": senta num balde virado na
     trj = tr(CAIO, Pc, p0, "perfil", direcao_tela(Pc, (0, 1, 0)), "exausto", base=lambda v, t: beira(CAIO, v, 0.42))
     st = ator(trj, tl); st["apoio_m"] = 0.42
     ks = sv((tl - 0.2) / 0.6)
-    st["fpose"] = lambda s: pose(CAIO, "perfil", s, base=beira(CAIO, "perfil", 0.42), braco_d=-32 - 6 * sv((s - 0.2) / 0.6), antebraco_d=-52 - 10 * sv((s - 0.2) / 0.6),
-                                 braco_e=-30 - 4 * sv((s - 0.3) / 0.6), antebraco_e=-50 - 8 * sv((s - 0.3) / 0.6), cabeca=-9 * sv((s - 0.2) / 0.6),
+    st["fpose"] = lambda s: pose(CAIO, "perfil", s, base=beira(CAIO, "perfil", 0.42), braco_d=-10 - 3 * sv((s - 0.2) / 0.6), antebraco_d=-64 - 3 * sv((s - 0.2) / 0.6),
+                                 braco_e=-8 - 3 * sv((s - 0.3) / 0.6), antebraco_e=-62 - 3 * sv((s - 0.3) / 0.6), cabeca=-9 * sv((s - 0.2) / 0.6),
                                  tronco=1.5 * math.sin(s * 2.0))
     est = dict(placa="CASA_a", cam=cam(Pc, (p0[0], p0[1], 0.95), tl, d, 2.0, 1.6, curva=suave), atores=[st], hora="manha", seca=0.8,
                pos_final=[lambda img: G13.secar(img, 0.6)])
