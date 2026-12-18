@@ -127,7 +127,7 @@ Responda em português do Brasil. O usuário é o diretor do estúdio. Ele aprov
     - Fio condutor: contador de dias (DIA 1 → DIA 30).
     - Susto só no P08.
     - 8 decisões para o diretor.
-  - Elenco: o Dudu como "tu", no padrão HD (folhas `planejamento/elenco_*.jpg`); figurantes da minissérie. Nenhum personagem novo.
+  - Elenco: o diretor pediu outro protagonista em vez do Dudu (18/12/2026, "Fazer com outro personagem principal"). Duas opções novas, PROPOSTA, em `personagens/elenco_v2/elenco_ep13.py`: **Bia** (rabo de cavalo alto, camiseta azul-água) e **Caio** (cabelo ondulado com franja, camiseta verde-garrafa), com cabelos novos `rabo_alto` e `ondulado`. Folhas em `planejamento/elenco_*.jpg`. Aguardando a escolha. Figurantes da minissérie.
   - Cenários novos propostos (kit `cenografia/componentes/agua_ep13.py`, ainda não escrito): banheiro com vaso, supermercado vazio, caminhão-pipa, fachadas de escola/hospital/restaurante, campo seco.
 - **Minissérie EP4 (final) PRODUZIDO (14/12/2026), v1 aguardando avaliação:** planejamento aprovado pelo diretor ("Pode seguir", com as 9 decisões, final A). Vídeo `producoes/ms_futuro_ep04/export/MC_ms_futuro_ep04_v1.mp4` (160,5 s, 4.815 quadros, 74 planos; ~376 MB, versionado em 12 partes em `export/partes/`, o trecho 80–96 s em 2 partes de 8 s porque passava de 100 MB).
   - **QA 24/30.** Falhas: duração (narração de 157,5 s), ritmo (mediana 2,02 s), `movimento_personagens` 81 %, câmera 93 %, gancho (1º corte em 2,26 s) e `maos_naturais_braco_vivo` 30 % / 3,77 s (as paradas longas são os inserts do relógio, a entrada da visão e o cartão final). Sem decisão do diretor.
