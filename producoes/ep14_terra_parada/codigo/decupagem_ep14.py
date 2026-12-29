@@ -102,5 +102,6 @@ for nome, a, b, n in resumo:
 out.append(f"| **Total** | | **{br(FIM, 1)} s** | **{len(planos)}** |")
 import statistics
 d = [e - p[0] for p, e in zip(planos, fins)]
-print("\n".join(out))
-print(f"\n<!-- planos {len(planos)}, mediana {statistics.median(d):.2f}, curtos<1.2 {sum(x<1.2 for x in d)}, >3 {sum(x>3 for x in d)}, max {max(d):.2f} -->")
+if __name__ == "__main__":
+    print("\n".join(out))
+    print(f"\n<!-- planos {len(planos)}, mediana {statistics.median(d):.2f}, curtos<1.2 {sum(x<1.2 for x in d)}, >3 {sum(x>3 for x in d)}, max {max(d):.2f} -->")

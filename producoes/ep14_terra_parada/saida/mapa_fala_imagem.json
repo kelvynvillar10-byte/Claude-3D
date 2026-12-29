@@ -1,0 +1,373 @@
+[
+ {
+  "palavra": "imagina",
+  "t": 0.15,
+  "plano": "P01",
+  "plano_no_instante": "P01",
+  "acao": "lambendo a casquinha"
+ },
+ {
+  "palavra": "andando",
+  "t": 1.06,
+  "plano": "P02",
+  "plano_no_instante": "P02",
+  "acao": "anda de perfil"
+ },
+ {
+  "palavra": "sorvete",
+  "t": 2.92,
+  "plano": "P03",
+  "plano_no_instante": "P03",
+  "acao": "a casquinha em macro"
+ },
+ {
+  "palavra": "nada",
+  "t": 4.35,
+  "plano": "P04",
+  "plano_no_instante": "P04",
+  "acao": "o centro normal"
+ },
+ {
+  "palavra": "terra",
+  "t": 4.99,
+  "plano": "P05",
+  "plano_no_instante": "P05",
+  "acao": "a Terra girando"
+ },
+ {
+  "palavra": "para",
+  "t": 5.35,
+  "plano": "P06",
+  "plano_no_instante": "P06",
+  "acao": "a Terra trava"
+ },
+ {
+  "palavra": "girar",
+  "t": 5.89,
+  "plano": "P07",
+  "plano_no_instante": "P07",
+  "acao": "o susto"
+ },
+ {
+  "palavra": "mudar",
+  "t": 7.73,
+  "plano": "P08",
+  "plano_no_instante": "P08",
+  "acao": "dá de ombros"
+ },
+ {
+  "palavra": "girando",
+  "t": 9.93,
+  "plano": "P09",
+  "plano_no_instante": "P09",
+  "acao": "o mini-Heitor no globo"
+ },
+ {
+  "palavra": "brasil",
+  "t": 12.19,
+  "plano": "P10",
+  "plano_no_instante": "P10",
+  "acao": "o alfinete no Brasil"
+ },
+ {
+  "palavra": "pé",
+  "t": 13.99,
+  "plano": "P11",
+  "plano_no_instante": "P11",
+  "acao": "o tênis pisando"
+ },
+ {
+  "palavra": "mil",
+  "t": 15.502,
+  "plano": "P12",
+  "plano_no_instante": "P12",
+  "acao": "o velocímetro"
+ },
+ {
+  "palavra": "junto",
+  "t": 18.05,
+  "plano": "P13",
+  "plano_no_instante": "P13",
+  "acao": "tudo desliza para a direita"
+ },
+ {
+  "palavra": "freia",
+  "t": 19.83,
+  "plano": "P14",
+  "plano_no_instante": "P14",
+  "acao": "o freio e as faíscas"
+ },
+ {
+  "palavra": "para",
+  "t": 21.67,
+  "plano": "P15",
+  "plano_no_instante": "P15",
+  "acao": "os pés param; congela"
+ },
+ {
+  "palavra": "não",
+  "t": 23.17,
+  "plano": "P16",
+  "plano_no_instante": "P16",
+  "acao": "ele tomba e voa"
+ },
+ {
+  "palavra": "leste",
+  "t": 24.73,
+  "plano": "P17",
+  "plano_no_instante": "P17",
+  "acao": "LESTE →"
+ },
+ {
+  "palavra": "som",
+  "t": 26.19,
+  "plano": "P18",
+  "plano_no_instante": "P18",
+  "acao": "anéis de choque"
+ },
+ {
+  "palavra": "carro",
+  "t": 27.79,
+  "plano": "P19",
+  "plano_no_instante": "P19",
+  "acao": "o carro de teste bate"
+ },
+ {
+  "palavra": "quase",
+  "t": 30.48,
+  "plano": "P20",
+  "plano_no_instante": "P20",
+  "acao": "a barra sobe"
+ },
+ {
+  "palavra": "mil",
+  "t": 30.98,
+  "plano": "P21",
+  "plano_no_instante": "P21",
+  "acao": "× 900"
+ },
+ {
+  "palavra": "só",
+  "t": 33.22,
+  "plano": "P22",
+  "plano_no_instante": "P22",
+  "acao": "olha para trás"
+ },
+ {
+  "palavra": "carro",
+  "t": 33.73,
+  "plano": "P23",
+  "plano_no_instante": "P23",
+  "acao": "o carro voa"
+ },
+ {
+  "palavra": "ônibus",
+  "t": 34.4,
+  "plano": "P24",
+  "plano_no_instante": "P24",
+  "acao": "o ônibus voa"
+ },
+ {
+  "palavra": "árvore",
+  "t": 35.24,
+  "plano": "P25",
+  "plano_no_instante": "P25",
+  "acao": "a árvore arrancada"
+ },
+ {
+  "palavra": "disparado",
+  "t": 37.78,
+  "plano": "P26",
+  "plano_no_instante": "P26",
+  "acao": "tudo voando"
+ },
+ {
+  "palavra": "ar",
+  "t": 39.14,
+  "plano": "P27",
+  "plano_no_instante": "P27",
+  "acao": "as nuvens disparam"
+ },
+ {
+  "palavra": "vento",
+  "t": 40.92,
+  "plano": "P28",
+  "plano_no_instante": "P28",
+  "acao": "toldos e papéis"
+ },
+ {
+  "palavra": "quatro",
+  "t": 44.44,
+  "plano": "P29",
+  "plano_no_instante": "P29",
+  "acao": "× 3,7"
+ },
+ {
+  "palavra": "mar",
+  "t": 49.02,
+  "plano": "P30",
+  "plano_no_instante": "P30",
+  "acao": "o Atlântico"
+ },
+ {
+  "palavra": "contrário",
+  "t": 51.64,
+  "plano": "P31",
+  "plano_no_instante": "P31",
+  "acao": "a onda riscada"
+ },
+ {
+  "palavra": "praia",
+  "t": 54.04,
+  "plano": "P32",
+  "plano_no_instante": "P32",
+  "acao": "o mar recua"
+ },
+ {
+  "palavra": "áfrica",
+  "t": 56.06,
+  "plano": "P33",
+  "plano_no_instante": "P33",
+  "acao": "a água corre para a África"
+ },
+ {
+  "palavra": "pesado",
+  "t": 60.51,
+  "plano": "P34",
+  "plano_no_instante": "P34",
+  "acao": "a balança"
+ },
+ {
+  "palavra": "duzentos",
+  "t": 61.57,
+  "plano": "P35",
+  "plano_no_instante": "P35",
+  "acao": "+200 g"
+ },
+ {
+  "palavra": "mais",
+  "t": 62.85,
+  "plano": "P36",
+  "plano_no_instante": "P36",
+  "acao": "o close indignado"
+ },
+ {
+  "palavra": "boa",
+  "t": 64.87,
+  "plano": "P37",
+  "plano_no_instante": "P37",
+  "acao": "a sobrancelha"
+ },
+ {
+  "palavra": "norte",
+  "t": 68.06,
+  "plano": "P38",
+  "plano_no_instante": "P38",
+  "acao": "o Polo Norte"
+ },
+ {
+  "palavra": "sul",
+  "t": 69.1,
+  "plano": "P39",
+  "plano_no_instante": "P39",
+  "acao": "o Polo Sul"
+ },
+ {
+  "palavra": "mexe",
+  "t": 71.76,
+  "plano": "P40",
+  "plano_no_instante": "P40",
+  "acao": "o Heitor de gorro no polo"
+ },
+ {
+  "palavra": "pior",
+  "t": 72.82,
+  "plano": "P41",
+  "plano_no_instante": "P41",
+  "acao": "a luz cai"
+ },
+ {
+  "palavra": "horas",
+  "t": 77.56,
+  "plano": "P42",
+  "plano_no_instante": "P42",
+  "acao": "o relógio trava"
+ },
+ {
+  "palavra": "ano",
+  "t": 79.35,
+  "plano": "P43",
+  "plano_no_instante": "P43",
+  "acao": "1 DIA = 1 ANO"
+ },
+ {
+  "palavra": "sol",
+  "t": 81.6,
+  "plano": "P44",
+  "plano_no_instante": "P44",
+  "acao": "o sol a pino"
+ },
+ {
+  "palavra": "noite",
+  "t": 84.57,
+  "plano": "P45",
+  "plano_no_instante": "P45",
+  "acao": "a noite, a lanterna"
+ },
+ {
+  "palavra": "calma",
+  "t": 85.43,
+  "plano": "P46",
+  "plano_no_instante": "P46",
+  "acao": "mão no peito"
+ },
+ {
+  "palavra": "freando",
+  "t": 86.92,
+  "plano": "P47",
+  "plano_no_instante": "P47",
+  "acao": "o freio minúsculo"
+ },
+ {
+  "palavra": "milésimos",
+  "t": 90.96,
+  "plano": "P48",
+  "plano_no_instante": "P48",
+  "acao": "+0,002 s"
+ },
+ {
+  "palavra": "cem",
+  "t": 93.26,
+  "plano": "P49",
+  "plano_no_instante": "P49",
+  "acao": "2026 → 2126"
+ },
+ {
+  "palavra": "parasse",
+  "t": 96.84,
+  "plano": "P50",
+  "plano_no_instante": "P50",
+  "acao": "os três balões"
+ },
+ {
+  "palavra": "comenta",
+  "t": 97.6,
+  "plano": "P51",
+  "plano_no_instante": "P51",
+  "acao": "aponta; ícone de comentário"
+ },
+ {
+  "palavra": "parte",
+  "t": 100.24,
+  "plano": "P52",
+  "plano_no_instante": "P52",
+  "acao": "PARTE 2"
+ },
+ {
+  "palavra": "oceanos",
+  "t": 102.38,
+  "plano": "P53",
+  "plano_no_instante": "P53",
+  "acao": "os oceanos escorrem"
+ }
+]

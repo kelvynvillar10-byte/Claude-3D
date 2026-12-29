@@ -1,0 +1,814 @@
+[
+ {
+  "ini": 0.15,
+  "fim": 1.5,
+  "txt": "IMAGINA TU ANDANDO",
+  "dest": [
+   "IMAGINA"
+  ]
+ },
+ {
+  "ini": 1.5,
+  "fim": 2.3,
+  "txt": "NA RUA",
+  "dest": []
+ },
+ {
+  "ini": 2.3,
+  "fim": 4.01,
+  "txt": "TOMANDO UM SORVETE...",
+  "dest": [
+   "SORVETE"
+  ]
+ },
+ {
+  "ini": 4.01,
+  "fim": 4.15,
+  "txt": "E",
+  "dest": []
+ },
+ {
+  "ini": 4.15,
+  "fim": 4.81,
+  "txt": "DO NADA",
+  "dest": []
+ },
+ {
+  "ini": 4.81,
+  "fim": 5.61,
+  "txt": "A TERRA PARA",
+  "dest": [
+   "TERRA",
+   "PARA"
+  ]
+ },
+ {
+  "ini": 5.61,
+  "fim": 6.64,
+  "txt": "DE GIRAR",
+  "dest": [
+   "GIRAR"
+  ]
+ },
+ {
+  "ini": 6.64,
+  "fim": 7.29,
+  "txt": "TU ACHA QUE",
+  "dest": []
+ },
+ {
+  "ini": 7.29,
+  "fim": 8.27,
+  "txt": "NADA IA MUDAR",
+  "dest": []
+ },
+ {
+  "ini": 8.27,
+  "fim": 8.61,
+  "txt": "NÉ?",
+  "dest": []
+ },
+ {
+  "ini": 8.61,
+  "fim": 9.09,
+  "txt": "AFINAL",
+  "dest": []
+ },
+ {
+  "ini": 9.09,
+  "fim": 9.75,
+  "txt": "TU NEM SENTE",
+  "dest": []
+ },
+ {
+  "ini": 9.75,
+  "fim": 10.76,
+  "txt": "ELA GIRANDO",
+  "dest": []
+ },
+ {
+  "ini": 10.76,
+  "fim": 11.87,
+  "txt": "AGORA MESMO",
+  "dest": []
+ },
+ {
+  "ini": 11.87,
+  "fim": 12.76,
+  "txt": "AQUI NO BRASIL",
+  "dest": [
+   "BRASIL"
+  ]
+ },
+ {
+  "ini": 12.76,
+  "fim": 13.61,
+  "txt": "O CHÃO EMBAIXO",
+  "dest": []
+ },
+ {
+  "ini": 13.61,
+  "fim": 14.29,
+  "txt": "DO TEU PÉ",
+  "dest": []
+ },
+ {
+  "ini": 14.29,
+  "fim": 15.17,
+  "txt": "ESTÁ ANDANDO A",
+  "dest": []
+ },
+ {
+  "ini": 15.17,
+  "fim": 16.166,
+  "txt": "UNS MIL E",
+  "dest": [
+   "MIL"
+  ]
+ },
+ {
+  "ini": 16.166,
+  "fim": 16.83,
+  "txt": "QUINHENTOS QUILÔMETROS",
+  "dest": [
+   "QUINHENTOS"
+  ]
+ },
+ {
+  "ini": 16.83,
+  "fim": 17.66,
+  "txt": "POR HORA",
+  "dest": []
+ },
+ {
+  "ini": 17.66,
+  "fim": 18.05,
+  "txt": "E TU VAI",
+  "dest": []
+ },
+ {
+  "ini": 18.05,
+  "fim": 19.15,
+  "txt": "JUNTO COM ELE",
+  "dest": []
+ },
+ {
+  "ini": 19.15,
+  "fim": 19.83,
+  "txt": "SE A TERRA",
+  "dest": [
+   "TERRA"
+  ]
+ },
+ {
+  "ini": 19.83,
+  "fim": 20.63,
+  "txt": "FREIA DE UMA",
+  "dest": []
+ },
+ {
+  "ini": 20.63,
+  "fim": 21.11,
+  "txt": "VEZ",
+  "dest": []
+ },
+ {
+  "ini": 21.11,
+  "fim": 22.46,
+  "txt": "O CHÃO PARA...",
+  "dest": [
+   "PARA"
+  ]
+ },
+ {
+  "ini": 22.48,
+  "fim": 23.63,
+  "txt": "MAS TU NÃO",
+  "dest": []
+ },
+ {
+  "ini": 23.63,
+  "fim": 24.57,
+  "txt": "TU SAI VOANDO",
+  "dest": []
+ },
+ {
+  "ini": 24.57,
+  "fim": 25.22,
+  "txt": "PRO LESTE",
+  "dest": [
+   "LESTE"
+  ]
+ },
+ {
+  "ini": 25.22,
+  "fim": 26.03,
+  "txt": "MAIS RÁPIDO QUE",
+  "dest": []
+ },
+ {
+  "ini": 26.03,
+  "fim": 26.78,
+  "txt": "O SOM!",
+  "dest": [
+   "SOM"
+  ]
+ },
+ {
+  "ini": 26.78,
+  "fim": 27.47,
+  "txt": "É COMO BATER",
+  "dest": []
+ },
+ {
+  "ini": 27.47,
+  "fim": 28.44,
+  "txt": "DE CARRO A",
+  "dest": [
+   "CARRO"
+  ]
+ },
+ {
+  "ini": 28.44,
+  "fim": 29.84,
+  "txt": "CINQUENTA POR HORA...",
+  "dest": [
+   "CINQUENTA"
+  ]
+ },
+ {
+  "ini": 29.84,
+  "fim": 30.48,
+  "txt": "SÓ QUE COM",
+  "dest": []
+ },
+ {
+  "ini": 30.48,
+  "fim": 31.72,
+  "txt": "QUASE MIL VEZES",
+  "dest": [
+   "MIL"
+  ]
+ },
+ {
+  "ini": 31.72,
+  "fim": 32.88,
+  "txt": "MAIS FORÇA",
+  "dest": [
+   "FORÇA"
+  ]
+ },
+ {
+  "ini": 32.88,
+  "fim": 33.22,
+  "txt": "E NÃO É",
+  "dest": []
+ },
+ {
+  "ini": 33.22,
+  "fim": 33.73,
+  "txt": "SÓ TU",
+  "dest": []
+ },
+ {
+  "ini": 33.73,
+  "fim": 34.4,
+  "txt": "CARRO",
+  "dest": [
+   "CARRO"
+  ]
+ },
+ {
+  "ini": 34.4,
+  "fim": 35.24,
+  "txt": "ÔNIBUS",
+  "dest": [
+   "ÔNIBUS"
+  ]
+ },
+ {
+  "ini": 35.24,
+  "fim": 35.63,
+  "txt": "ÁRVORE",
+  "dest": [
+   "ÁRVORE"
+  ]
+ },
+ {
+  "ini": 35.63,
+  "fim": 36.3,
+  "txt": "TUDO QUE NÃO",
+  "dest": []
+ },
+ {
+  "ini": 36.3,
+  "fim": 36.96,
+  "txt": "ESTÁ BEM PRESO",
+  "dest": []
+ },
+ {
+  "ini": 36.96,
+  "fim": 37.78,
+  "txt": "NO CHÃO SAI",
+  "dest": []
+ },
+ {
+  "ini": 37.78,
+  "fim": 38.94,
+  "txt": "DISPARADO",
+  "dest": [
+   "DISPARADO"
+  ]
+ },
+ {
+  "ini": 38.94,
+  "fim": 39.64,
+  "txt": "O AR TAMBÉM",
+  "dest": [
+   "AR"
+  ]
+ },
+ {
+  "ini": 39.64,
+  "fim": 40.56,
+  "txt": "NÃO PARA",
+  "dest": [
+   "PARA"
+  ]
+ },
+ {
+  "ini": 40.56,
+  "fim": 41.26,
+  "txt": "VIRA UM VENTO",
+  "dest": [
+   "VENTO"
+  ]
+ },
+ {
+  "ini": 41.26,
+  "fim": 42.352,
+  "txt": "DE MIL E",
+  "dest": [
+   "MIL"
+  ]
+ },
+ {
+  "ini": 42.352,
+  "fim": 43.08,
+  "txt": "QUINHENTOS QUILÔMETROS",
+  "dest": [
+   "QUINHENTOS"
+  ]
+ },
+ {
+  "ini": 43.08,
+  "fim": 43.79,
+  "txt": "POR HORA",
+  "dest": []
+ },
+ {
+  "ini": 43.79,
+  "fim": 45.52,
+  "txt": "QUASE QUATRO VEZES",
+  "dest": [
+   "QUATRO"
+  ]
+ },
+ {
+  "ini": 45.52,
+  "fim": 46.7,
+  "txt": "A RAJADA MAIS",
+  "dest": [
+   "RAJADA"
+  ]
+ },
+ {
+  "ini": 46.7,
+  "fim": 47.42,
+  "txt": "FORTE QUE JÁ",
+  "dest": []
+ },
+ {
+  "ini": 47.42,
+  "fim": 48.75,
+  "txt": "MEDIRAM NO PLANETA",
+  "dest": []
+ },
+ {
+  "ini": 48.75,
+  "fim": 49.68,
+  "txt": "E O MAR?",
+  "dest": [
+   "MAR"
+  ]
+ },
+ {
+  "ini": 49.68,
+  "fim": 50.72,
+  "txt": "AQUI NO BRASIL",
+  "dest": [
+   "BRASIL"
+  ]
+ },
+ {
+  "ini": 50.72,
+  "fim": 51.64,
+  "txt": "ELE FARIA O",
+  "dest": []
+ },
+ {
+  "ini": 51.64,
+  "fim": 52.2,
+  "txt": "CONTRÁRIO DO QUE",
+  "dest": []
+ },
+ {
+  "ini": 52.2,
+  "fim": 53.16,
+  "txt": "TU IMAGINA",
+  "dest": [
+   "IMAGINA"
+  ]
+ },
+ {
+  "ini": 53.16,
+  "fim": 54.04,
+  "txt": "IA FUGIR DA",
+  "dest": []
+ },
+ {
+  "ini": 54.04,
+  "fim": 54.9,
+  "txt": "PRAIA",
+  "dest": [
+   "PRAIA"
+  ]
+ },
+ {
+  "ini": 54.9,
+  "fim": 55.84,
+  "txt": "CORRENDO NA DIREÇÃO",
+  "dest": []
+ },
+ {
+  "ini": 55.84,
+  "fim": 56.93,
+  "txt": "DA ÁFRICA",
+  "dest": [
+   "ÁFRICA"
+  ]
+ },
+ {
+  "ini": 56.93,
+  "fim": 57.53,
+  "txt": "AH",
+  "dest": []
+ },
+ {
+  "ini": 57.53,
+  "fim": 58.31,
+  "txt": "E SEM O",
+  "dest": []
+ },
+ {
+  "ini": 58.31,
+  "fim": 58.82,
+  "txt": "GIRO",
+  "dest": []
+ },
+ {
+  "ini": 58.82,
+  "fim": 59.61,
+  "txt": "TU AINDA FICARIA",
+  "dest": []
+ },
+ {
+  "ini": 59.61,
+  "fim": 60.51,
+  "txt": "UM POUQUINHO MAIS",
+  "dest": []
+ },
+ {
+  "ini": 60.51,
+  "fim": 61.27,
+  "txt": "PESADO",
+  "dest": [
+   "PESADO"
+  ]
+ },
+ {
+  "ini": 61.27,
+  "fim": 62.69,
+  "txt": "UNS DUZENTOS GRAMAS",
+  "dest": [
+   "DUZENTOS"
+  ]
+ },
+ {
+  "ini": 62.69,
+  "fim": 63.52,
+  "txt": "A MAIS",
+  "dest": []
+ },
+ {
+  "ini": 63.52,
+  "fim": 64.37,
+  "txt": "SABE QUEM IA",
+  "dest": []
+ },
+ {
+  "ini": 64.37,
+  "fim": 65.47,
+  "txt": "FICAR DE BOA?",
+  "dest": []
+ },
+ {
+  "ini": 65.47,
+  "fim": 66.44,
+  "txt": "SÓ QUEM ESTIVESSE",
+  "dest": []
+ },
+ {
+  "ini": 66.44,
+  "fim": 67.56,
+  "txt": "EXATAMENTE EM CIMA",
+  "dest": []
+ },
+ {
+  "ini": 67.56,
+  "fim": 68.39,
+  "txt": "DO POLO NORTE",
+  "dest": [
+   "POLO",
+   "NORTE"
+  ]
+ },
+ {
+  "ini": 68.39,
+  "fim": 69.1,
+  "txt": "OU DO POLO",
+  "dest": [
+   "POLO"
+  ]
+ },
+ {
+  "ini": 69.1,
+  "fim": 69.5,
+  "txt": "SUL",
+  "dest": [
+   "SUL"
+  ]
+ },
+ {
+  "ini": 69.5,
+  "fim": 70.1,
+  "txt": "LÁ",
+  "dest": []
+ },
+ {
+  "ini": 70.1,
+  "fim": 71.22,
+  "txt": "O CHÃO PRATICAMENTE",
+  "dest": []
+ },
+ {
+  "ini": 71.22,
+  "fim": 72.41,
+  "txt": "NÃO SE MEXE",
+  "dest": []
+ },
+ {
+  "ini": 72.41,
+  "fim": 73.1,
+  "txt": "MAS O PIOR",
+  "dest": [
+   "PIOR"
+  ]
+ },
+ {
+  "ini": 73.1,
+  "fim": 74.52,
+  "txt": "VEM DEPOIS",
+  "dest": []
+ },
+ {
+  "ini": 74.57,
+  "fim": 75.08,
+  "txt": "COM A TERRA",
+  "dest": [
+   "TERRA"
+  ]
+ },
+ {
+  "ini": 75.08,
+  "fim": 75.73,
+  "txt": "PARADA",
+  "dest": []
+ },
+ {
+  "ini": 75.73,
+  "fim": 76.56,
+  "txt": "UM DIA NÃO",
+  "dest": []
+ },
+ {
+  "ini": 76.56,
+  "fim": 77.16,
+  "txt": "DURA MAIS VINTE",
+  "dest": []
+ },
+ {
+  "ini": 77.16,
+  "fim": 78.56,
+  "txt": "E QUATRO HORAS...",
+  "dest": [
+   "QUATRO"
+  ]
+ },
+ {
+  "ini": 78.56,
+  "fim": 79.7,
+  "txt": "DURA UM ANO",
+  "dest": [
+   "ANO"
+  ]
+ },
+ {
+  "ini": 79.7,
+  "fim": 80.51,
+  "txt": "INTEIRO",
+  "dest": []
+ },
+ {
+  "ini": 80.51,
+  "fim": 81.6,
+  "txt": "SEIS MESES DE",
+  "dest": []
+ },
+ {
+  "ini": 81.6,
+  "fim": 82.46,
+  "txt": "SOL DIRETO NA",
+  "dest": [
+   "SOL"
+  ]
+ },
+ {
+  "ini": 82.46,
+  "fim": 83.41,
+  "txt": "CABEÇA...",
+  "dest": []
+ },
+ {
+  "ini": 83.41,
+  "fim": 84.37,
+  "txt": "E SEIS MESES",
+  "dest": []
+ },
+ {
+  "ini": 84.37,
+  "fim": 85.43,
+  "txt": "DE NOITE",
+  "dest": [
+   "NOITE"
+  ]
+ },
+ {
+  "ini": 85.43,
+  "fim": 86.08,
+  "txt": "CALMA",
+  "dest": [
+   "CALMA"
+  ]
+ },
+ {
+  "ini": 86.08,
+  "fim": 86.92,
+  "txt": "A TERRA ESTÁ",
+  "dest": [
+   "TERRA"
+  ]
+ },
+ {
+  "ini": 86.92,
+  "fim": 88.2,
+  "txt": "FREANDO DE VERDADE",
+  "dest": [
+   "FREANDO"
+  ]
+ },
+ {
+  "ini": 88.2,
+  "fim": 89.39,
+  "txt": "MAS TÃO DEVAGAR",
+  "dest": []
+ },
+ {
+  "ini": 89.39,
+  "fim": 89.8,
+  "txt": "QUE O DIA",
+  "dest": []
+ },
+ {
+  "ini": 89.8,
+  "fim": 90.7,
+  "txt": "FICA SÓ UNS",
+  "dest": []
+ },
+ {
+  "ini": 90.7,
+  "fim": 91.74,
+  "txt": "DOIS MILÉSIMOS DE",
+  "dest": [
+   "MILÉSIMOS"
+  ]
+ },
+ {
+  "ini": 91.74,
+  "fim": 92.93,
+  "txt": "SEGUNDO MAIS LONGO",
+  "dest": []
+ },
+ {
+  "ini": 92.93,
+  "fim": 93.54,
+  "txt": "A CADA CEM",
+  "dest": [
+   "CEM"
+  ]
+ },
+ {
+  "ini": 93.54,
+  "fim": 94.33,
+  "txt": "ANOS",
+  "dest": []
+ },
+ {
+  "ini": 94.33,
+  "fim": 94.96,
+  "txt": "E AÍ",
+  "dest": []
+ },
+ {
+  "ini": 94.96,
+  "fim": 95.66,
+  "txt": "ONDE TU IA",
+  "dest": []
+ },
+ {
+  "ini": 95.66,
+  "fim": 96.48,
+  "txt": "QUERER ESTAR QUANDO",
+  "dest": []
+ },
+ {
+  "ini": 96.48,
+  "fim": 97.6,
+  "txt": "A TERRA PARASSE?",
+  "dest": [
+   "TERRA"
+  ]
+ },
+ {
+  "ini": 97.6,
+  "fim": 98.58,
+  "txt": "COMENTA AÍ!",
+  "dest": [
+   "COMENTA"
+  ]
+ },
+ {
+  "ini": 98.58,
+  "fim": 99.4,
+  "txt": "E SEGUE AÍ",
+  "dest": []
+ },
+ {
+  "ini": 99.4,
+  "fim": 100.03,
+  "txt": "PRA VER",
+  "dest": []
+ },
+ {
+  "ini": 100.03,
+  "fim": 101.15,
+  "txt": "NA PARTE DOIS",
+  "dest": [
+   "PARTE"
+  ]
+ },
+ {
+  "ini": 101.15,
+  "fim": 101.94,
+  "txt": "O QUE ACONTECE",
+  "dest": []
+ },
+ {
+  "ini": 101.94,
+  "fim": 103.16,
+  "txt": "COM OS OCEANOS",
+  "dest": [
+   "OCEANOS"
+  ]
+ }
+]

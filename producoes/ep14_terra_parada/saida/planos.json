@@ -1,0 +1,320 @@
+[
+ {
+  "id": "P01",
+  "ini": 0.0,
+  "fim": 1.05,
+  "entrada": null
+ },
+ {
+  "id": "P02",
+  "ini": 1.05,
+  "fim": 2.3,
+  "entrada": "corte"
+ },
+ {
+  "id": "P03",
+  "ini": 2.3,
+  "fim": 4.01,
+  "entrada": "corte"
+ },
+ {
+  "id": "P04",
+  "ini": 4.01,
+  "fim": 4.81,
+  "entrada": "corte"
+ },
+ {
+  "id": "P05",
+  "ini": 4.81,
+  "fim": 5.28,
+  "entrada": "corte"
+ },
+ {
+  "id": "P06",
+  "ini": 5.28,
+  "fim": 5.61,
+  "entrada": "crash"
+ },
+ {
+  "id": "P07",
+  "ini": 5.61,
+  "fim": 6.6,
+  "entrada": "crash"
+ },
+ {
+  "id": "P08",
+  "ini": 6.6,
+  "fim": 8.55,
+  "entrada": "chicote"
+ },
+ {
+  "id": "P09",
+  "ini": 8.55,
+  "fim": 10.7,
+  "entrada": "corte"
+ },
+ {
+  "id": "P10",
+  "ini": 10.7,
+  "fim": 12.7,
+  "entrada": "corte"
+ },
+ {
+  "id": "P11",
+  "ini": 12.7,
+  "fim": 14.25,
+  "entrada": "corte"
+ },
+ {
+  "id": "P12",
+  "ini": 14.25,
+  "fim": 17.6,
+  "entrada": "corte"
+ },
+ {
+  "id": "P13",
+  "ini": 17.6,
+  "fim": 19.1,
+  "entrada": "corte"
+ },
+ {
+  "id": "P14",
+  "ini": 19.1,
+  "fim": 21.05,
+  "entrada": "corte"
+ },
+ {
+  "id": "P15",
+  "ini": 21.05,
+  "fim": 22.45,
+  "entrada": "corte"
+ },
+ {
+  "id": "P16",
+  "ini": 22.45,
+  "fim": 23.6,
+  "entrada": "corte"
+ },
+ {
+  "id": "P17",
+  "ini": 23.6,
+  "fim": 25.18,
+  "entrada": "corte"
+ },
+ {
+  "id": "P18",
+  "ini": 25.18,
+  "fim": 26.75,
+  "entrada": "crash"
+ },
+ {
+  "id": "P19",
+  "ini": 26.75,
+  "fim": 29.8,
+  "entrada": "corte"
+ },
+ {
+  "id": "P20",
+  "ini": 29.8,
+  "fim": 30.96,
+  "entrada": "corte"
+ },
+ {
+  "id": "P21",
+  "ini": 30.96,
+  "fim": 32.85,
+  "entrada": "crash"
+ },
+ {
+  "id": "P22",
+  "ini": 32.85,
+  "fim": 33.68,
+  "entrada": "corte"
+ },
+ {
+  "id": "P23",
+  "ini": 33.68,
+  "fim": 34.37,
+  "entrada": "corte"
+ },
+ {
+  "id": "P24",
+  "ini": 34.37,
+  "fim": 35.2,
+  "entrada": "chicote"
+ },
+ {
+  "id": "P25",
+  "ini": 35.2,
+  "fim": 35.6,
+  "entrada": "corte"
+ },
+ {
+  "id": "P26",
+  "ini": 35.6,
+  "fim": 38.9,
+  "entrada": "corte"
+ },
+ {
+  "id": "P27",
+  "ini": 38.9,
+  "fim": 40.52,
+  "entrada": "corte"
+ },
+ {
+  "id": "P28",
+  "ini": 40.52,
+  "fim": 43.75,
+  "entrada": "corte"
+ },
+ {
+  "id": "P29",
+  "ini": 43.75,
+  "fim": 48.7,
+  "entrada": "corte"
+ },
+ {
+  "id": "P30",
+  "ini": 48.7,
+  "fim": 49.64,
+  "entrada": "corte"
+ },
+ {
+  "id": "P31",
+  "ini": 49.64,
+  "fim": 53.12,
+  "entrada": "corte"
+ },
+ {
+  "id": "P32",
+  "ini": 53.12,
+  "fim": 54.86,
+  "entrada": "corte"
+ },
+ {
+  "id": "P33",
+  "ini": 54.86,
+  "fim": 56.9,
+  "entrada": "corte"
+ },
+ {
+  "id": "P34",
+  "ini": 56.9,
+  "fim": 61.23,
+  "entrada": "corte"
+ },
+ {
+  "id": "P35",
+  "ini": 61.23,
+  "fim": 62.67,
+  "entrada": "crash"
+ },
+ {
+  "id": "P36",
+  "ini": 62.67,
+  "fim": 63.48,
+  "entrada": "corte"
+ },
+ {
+  "id": "P37",
+  "ini": 63.48,
+  "fim": 65.43,
+  "entrada": "corte"
+ },
+ {
+  "id": "P38",
+  "ini": 65.43,
+  "fim": 68.35,
+  "entrada": "corte"
+ },
+ {
+  "id": "P39",
+  "ini": 68.35,
+  "fim": 69.45,
+  "entrada": "chicote"
+ },
+ {
+  "id": "P40",
+  "ini": 69.45,
+  "fim": 72.37,
+  "entrada": "corte"
+ },
+ {
+  "id": "P41",
+  "ini": 72.37,
+  "fim": 74.53,
+  "entrada": "corte"
+ },
+ {
+  "id": "P42",
+  "ini": 74.53,
+  "fim": 78.5,
+  "entrada": "corte"
+ },
+ {
+  "id": "P43",
+  "ini": 78.5,
+  "fim": 80.46,
+  "entrada": "corte"
+ },
+ {
+  "id": "P44",
+  "ini": 80.46,
+  "fim": 83.36,
+  "entrada": "corte"
+ },
+ {
+  "id": "P45",
+  "ini": 83.36,
+  "fim": 85.4,
+  "entrada": "fusao"
+ },
+ {
+  "id": "P46",
+  "ini": 85.4,
+  "fim": 86.05,
+  "entrada": "fusao"
+ },
+ {
+  "id": "P47",
+  "ini": 86.05,
+  "fim": 88.15,
+  "entrada": "corte"
+ },
+ {
+  "id": "P48",
+  "ini": 88.15,
+  "fim": 92.08,
+  "entrada": "crash"
+ },
+ {
+  "id": "P49",
+  "ini": 92.08,
+  "fim": 94.3,
+  "entrada": "corte"
+ },
+ {
+  "id": "P50",
+  "ini": 94.3,
+  "fim": 97.55,
+  "entrada": "corte"
+ },
+ {
+  "id": "P51",
+  "ini": 97.55,
+  "fim": 98.55,
+  "entrada": "corte"
+ },
+ {
+  "id": "P52",
+  "ini": 98.55,
+  "fim": 101.1,
+  "entrada": "corte"
+ },
+ {
+  "id": "P53",
+  "ini": 101.1,
+  "fim": 104.8,
+  "entrada": "fusao"
+ }
+]

@@ -322,8 +322,12 @@ def instalar(P):
     # 1. todo preenchimento de roupa (mangas, quadril, barra, gola…) ganha o tecido
     _pre = H.preenche
 
+    ultima_sarja = {}
+
     def preenche(c, forma, cor, cor_s, lado, frac=0.3, linha=True):
         _pre(c, forma, cor, cor_s, lado, frac, linha)
+        if cor == C.get("jeans"):
+            ultima_sarja["forma"] = forma          # o quadril do jeans: os pespontos do cós ficam dentro dela
         if ATIVO and tipo(cor):
             tecido(c, forma, tipo(cor))
     H.preenche = preenche
@@ -485,9 +489,14 @@ def instalar(P):
     _qd = H.desenhar_quadril
 
     def desenhar_quadril(c, vista, lado_luz):
+        ultima_sarja.pop("forma", None)
         _qd(c, vista, lado_luz)
         if not ATIVO or C["jeans"] not in sarja:
             return
+        forma_q = ultima_sarja.get("forma")
+        c.save()
+        if forma_q is not None:     # 29/12/2026: de perfil o cós (±0,42 H) saía para fora do quadril (0,24 H)
+            c.clipPath(forma_q, doAntiAlias=True)
         if vista == "frente":
             for s in (-1, 1):
                 pesponto(c, _linha(s * 0.36, 0.005, s * 0.17, 0.135, s * 0.31, 0.12), linha_jeans, a=0.6)
@@ -497,6 +506,7 @@ def instalar(P):
         elif vista in ("tres_quartos", "perfil"):
             pesponto(c, _linha(0.25, 0.005, 0.08, 0.13, 0.2, 0.12), linha_jeans, a=0.55)
         pesponto(c, _linha(-0.42, 0.03, 0.42, 0.03), linha_jeans, a=0.4)           # cós
+        c.restore()
     H.desenhar_quadril = desenhar_quadril
 
     # 6. cabelo: mechas/cachos em dois tons dentro da forma do cabelo

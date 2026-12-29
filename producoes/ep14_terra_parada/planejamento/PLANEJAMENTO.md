@@ -1,6 +1,6 @@
 # EP14 "E se a Terra parasse de girar de repente?": planejamento
 
-**PROPOSTA para aprovação do diretor (29/12/2026). Nada foi renderizado.** Protagonista: o **Heitor** ("Pode prosseguir", 29/12/2026).
+**APROVADO pelo diretor em 29/12/2026 ("Prosseguir"), com as 6 propostas como estão:** leste = direita; carro e boneco de teste genéricos; o próprio Heitor de gorro e cachecol no polo; nenhum cenário 3D novo (mar em mapa 2D); correção da costura da camiseta no acabamento HD; título "E se a Terra parasse de girar de repente?". Protagonista: o **Heitor** ("Pode prosseguir", 29/12/2026).
 
 ## Base
 - **Roteiro:** o roteiro v1 (`producoes/ep14_terra_parada/roteiro.md`), integral e na ordem; texto exato em `narracao_texto.txt`. Nada foi resumido, removido nem inventado na fala.
