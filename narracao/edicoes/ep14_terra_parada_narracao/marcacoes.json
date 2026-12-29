@@ -1,0 +1,1062 @@
+{
+ "duracao_s": 103.31,
+ "frases": [
+  {
+   "n": 1,
+   "intencao": "suspense",
+   "nome": "Suspense",
+   "texto": "Imagina tu andando na rua, tomando um sorvete…",
+   "ini": 0.15,
+   "fim": 3.46
+  },
+  {
+   "n": 2,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "e, do nada, a Terra PARA de girar.",
+   "ini": 4.01,
+   "fim": 6.09
+  },
+  {
+   "n": 3,
+   "intencao": "curiosidade",
+   "nome": "Curiosidade",
+   "texto": "Tu acha que nada ia mudar, né?",
+   "ini": 6.64,
+   "fim": 8.31
+  },
+  {
+   "n": 4,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Afinal, tu nem sente ela girando.",
+   "ini": 8.61,
+   "fim": 10.33
+  },
+  {
+   "n": 5,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Agora mesmo, aqui no Brasil, o chão embaixo do teu pé está andando a uns mil e quinhentos quilômetros por hora.",
+   "ini": 10.76,
+   "fim": 17.32
+  },
+  {
+   "n": 6,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "E tu vai junto com ele.",
+   "ini": 17.66,
+   "fim": 18.72
+  },
+  {
+   "n": 7,
+   "intencao": "suspense",
+   "nome": "Suspense",
+   "texto": "Se a Terra freia de uma vez, o chão para…",
+   "ini": 19.15,
+   "fim": 21.86
+  },
+  {
+   "n": 8,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "mas tu não.",
+   "ini": 22.48,
+   "fim": 23.38
+  },
+  {
+   "n": 9,
+   "intencao": "tensao",
+   "nome": "Tensão",
+   "texto": "Tu sai voando pro leste, mais rápido que o som!",
+   "ini": 23.63,
+   "fim": 26.33
+  },
+  {
+   "n": 10,
+   "intencao": "acao",
+   "nome": "Ação",
+   "texto": "É como bater de carro a cinquenta por hora…",
+   "ini": 26.78,
+   "fim": 29.29
+  },
+  {
+   "n": 11,
+   "intencao": "suspense",
+   "nome": "Suspense",
+   "texto": "só que com quase MIL vezes mais força.",
+   "ini": 29.84,
+   "fim": 32.38
+  },
+  {
+   "n": 12,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "E não é só tu.",
+   "ini": 32.88,
+   "fim": 33.54
+  },
+  {
+   "n": 13,
+   "intencao": "acao",
+   "nome": "Ação",
+   "texto": "Carro, ônibus, árvore, tudo que não está bem preso no chão sai disparado.",
+   "ini": 33.73,
+   "fim": 38.52
+  },
+  {
+   "n": 14,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "O ar também não para.",
+   "ini": 38.94,
+   "fim": 40.12
+  },
+  {
+   "n": 15,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Vira um vento de mil e quinhentos quilômetros por hora.",
+   "ini": 40.56,
+   "fim": 43.54
+  },
+  {
+   "n": 16,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Quase QUATRO vezes a rajada mais forte que já mediram no planeta.",
+   "ini": 43.79,
+   "fim": 48.35
+  },
+  {
+   "n": 17,
+   "intencao": "curiosidade",
+   "nome": "Curiosidade",
+   "texto": "E o mar?",
+   "ini": 48.75,
+   "fim": 49.18
+  },
+  {
+   "n": 18,
+   "intencao": "acao",
+   "nome": "Ação",
+   "texto": "Aqui no Brasil, ele faria o contrário do que tu imagina: ia fugir da praia, correndo na direção da África.",
+   "ini": 49.68,
+   "fim": 56.43
+  },
+  {
+   "n": 19,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Ah, e sem o giro, tu ainda ficaria um pouquinho mais pesado.",
+   "ini": 56.93,
+   "fim": 60.92
+  },
+  {
+   "n": 20,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Uns duzentos gramas a mais.",
+   "ini": 61.27,
+   "fim": 63.07
+  },
+  {
+   "n": 21,
+   "intencao": "curiosidade",
+   "nome": "Curiosidade",
+   "texto": "Sabe quem ia ficar de boa?",
+   "ini": 63.52,
+   "fim": 65.02
+  },
+  {
+   "n": 22,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Só quem estivesse exatamente em cima do Polo Norte ou do Polo Sul.",
+   "ini": 65.47,
+   "fim": 69.22
+  },
+  {
+   "n": 23,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Lá, o chão praticamente não se mexe.",
+   "ini": 69.5,
+   "fim": 71.96
+  },
+  {
+   "n": 24,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Mas o pior vem depois.",
+   "ini": 72.41,
+   "fim": 73.92
+  },
+  {
+   "n": 25,
+   "intencao": "suspense",
+   "nome": "Suspense",
+   "texto": "Com a Terra parada, um dia não dura mais vinte e quatro horas…",
+   "ini": 74.57,
+   "fim": 78.01
+  },
+  {
+   "n": 26,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "dura um ano inteiro.",
+   "ini": 78.56,
+   "fim": 80.06
+  },
+  {
+   "n": 27,
+   "intencao": "suspense",
+   "nome": "Suspense",
+   "texto": "Seis meses de sol direto na cabeça…",
+   "ini": 80.51,
+   "fim": 82.91
+  },
+  {
+   "n": 28,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "e seis meses de noite.",
+   "ini": 83.41,
+   "fim": 84.83
+  },
+  {
+   "n": 29,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Calma: a Terra está freando de verdade, mas tão devagar que o dia fica só uns dois milésimos de segundo mais longo a cada cem anos.",
+   "ini": 85.43,
+   "fim": 93.89
+  },
+  {
+   "n": 30,
+   "intencao": "curiosidade",
+   "nome": "Curiosidade",
+   "texto": "E aí, onde tu ia querer estar quando a Terra parasse?",
+   "ini": 94.33,
+   "fim": 97.3
+  },
+  {
+   "n": 31,
+   "intencao": "entusiasmo",
+   "nome": "Entusiasmo",
+   "texto": "Comenta aí!",
+   "ini": 97.6,
+   "fim": 98.13
+  },
+  {
+   "n": 32,
+   "intencao": "conclusao",
+   "nome": "Conclusão",
+   "texto": "E segue aí pra ver, na parte dois, o que acontece com os oceanos.",
+   "ini": 98.58,
+   "fim": 102.81
+  }
+ ],
+ "destaques": [],
+ "pausas": [
+  {
+   "ini": 2.01,
+   "fim": 2.3,
+   "dur": 0.29,
+   "depois_de": "rua",
+   "antes_de": "tomando",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 3.46,
+   "fim": 4.01,
+   "dur": 0.55,
+   "depois_de": "sorvete",
+   "antes_de": "e",
+   "funcao": "pausa de suspense"
+  },
+  {
+   "ini": 4.61,
+   "fim": 4.81,
+   "dur": 0.2,
+   "depois_de": "nada",
+   "antes_de": "a",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 6.09,
+   "fim": 6.64,
+   "dur": 0.55,
+   "depois_de": "girar",
+   "antes_de": "Tu",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 8.31,
+   "fim": 8.61,
+   "dur": 0.3,
+   "depois_de": "né",
+   "antes_de": "Afinal",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 8.94,
+   "fim": 9.09,
+   "dur": 0.15,
+   "depois_de": "Afinal",
+   "antes_de": "tu",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 10.33,
+   "fim": 10.76,
+   "dur": 0.43,
+   "depois_de": "girando",
+   "antes_de": "Agora",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 12.59,
+   "fim": 12.76,
+   "dur": 0.17,
+   "depois_de": "Brasil",
+   "antes_de": "o",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 17.32,
+   "fim": 17.66,
+   "dur": 0.34,
+   "depois_de": "hora",
+   "antes_de": "E",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 18.72,
+   "fim": 19.15,
+   "dur": 0.43,
+   "depois_de": "ele",
+   "antes_de": "Se",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 20.95,
+   "fim": 21.11,
+   "dur": 0.16,
+   "depois_de": "vez",
+   "antes_de": "o",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 21.86,
+   "fim": 22.48,
+   "dur": 0.62,
+   "depois_de": "para",
+   "antes_de": "mas",
+   "funcao": "pausa de suspense"
+  },
+  {
+   "ini": 23.38,
+   "fim": 23.63,
+   "dur": 0.25,
+   "depois_de": "não",
+   "antes_de": "Tu",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 25.06,
+   "fim": 25.22,
+   "dur": 0.16,
+   "depois_de": "leste",
+   "antes_de": "mais",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 26.33,
+   "fim": 26.78,
+   "dur": 0.45,
+   "depois_de": "som",
+   "antes_de": "É",
+   "funcao": "pausa antes de ação"
+  },
+  {
+   "ini": 29.29,
+   "fim": 29.84,
+   "dur": 0.55,
+   "depois_de": "hora",
+   "antes_de": "só",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 32.38,
+   "fim": 32.88,
+   "dur": 0.5,
+   "depois_de": "força",
+   "antes_de": "E",
+   "funcao": "pausa de suspense"
+  },
+  {
+   "ini": 33.54,
+   "fim": 33.73,
+   "dur": 0.19,
+   "depois_de": "tu",
+   "antes_de": "Carro",
+   "funcao": "pausa antes de ação"
+  },
+  {
+   "ini": 34.96,
+   "fim": 35.24,
+   "dur": 0.28,
+   "depois_de": "ônibus",
+   "antes_de": "árvore",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 35.47,
+   "fim": 35.63,
+   "dur": 0.16,
+   "depois_de": "árvore",
+   "antes_de": "tudo",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 38.52,
+   "fim": 38.94,
+   "dur": 0.42,
+   "depois_de": "disparado",
+   "antes_de": "O",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 40.12,
+   "fim": 40.56,
+   "dur": 0.44,
+   "depois_de": "para",
+   "antes_de": "Vira",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 43.54,
+   "fim": 43.79,
+   "dur": 0.25,
+   "depois_de": "hora",
+   "antes_de": "Quase",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 48.35,
+   "fim": 48.75,
+   "dur": 0.4,
+   "depois_de": "planeta",
+   "antes_de": "E",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 49.18,
+   "fim": 49.68,
+   "dur": 0.5,
+   "depois_de": "mar",
+   "antes_de": "Aqui",
+   "funcao": "pausa antes de ação"
+  },
+  {
+   "ini": 50.48,
+   "fim": 50.72,
+   "dur": 0.24,
+   "depois_de": "Brasil",
+   "antes_de": "ele",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 52.83,
+   "fim": 53.16,
+   "dur": 0.33,
+   "depois_de": "imagina",
+   "antes_de": "ia",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 54.36,
+   "fim": 54.9,
+   "dur": 0.54,
+   "depois_de": "praia",
+   "antes_de": "correndo",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 56.43,
+   "fim": 56.93,
+   "dur": 0.5,
+   "depois_de": "África",
+   "antes_de": "Ah",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 57.31,
+   "fim": 57.53,
+   "dur": 0.22,
+   "depois_de": "Ah",
+   "antes_de": "e",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 58.49,
+   "fim": 58.82,
+   "dur": 0.33,
+   "depois_de": "giro",
+   "antes_de": "tu",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 60.92,
+   "fim": 61.27,
+   "dur": 0.35,
+   "depois_de": "pesado",
+   "antes_de": "Uns",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 63.07,
+   "fim": 63.52,
+   "dur": 0.45,
+   "depois_de": "mais",
+   "antes_de": "Sabe",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 65.02,
+   "fim": 65.47,
+   "dur": 0.45,
+   "depois_de": "boa",
+   "antes_de": "Só",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 69.22,
+   "fim": 69.5,
+   "dur": 0.28,
+   "depois_de": "Sul",
+   "antes_de": "Lá",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 69.78,
+   "fim": 70.1,
+   "dur": 0.32,
+   "depois_de": "Lá",
+   "antes_de": "o",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 71.96,
+   "fim": 72.41,
+   "dur": 0.45,
+   "depois_de": "mexe",
+   "antes_de": "Mas",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 73.92,
+   "fim": 74.57,
+   "dur": 0.65,
+   "depois_de": "depois",
+   "antes_de": "Com",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 75.49,
+   "fim": 75.73,
+   "dur": 0.24,
+   "depois_de": "parada",
+   "antes_de": "um",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 78.01,
+   "fim": 78.56,
+   "dur": 0.55,
+   "depois_de": "horas",
+   "antes_de": "dura",
+   "funcao": "pausa de suspense"
+  },
+  {
+   "ini": 80.06,
+   "fim": 80.51,
+   "dur": 0.45,
+   "depois_de": "inteiro",
+   "antes_de": "Seis",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 82.91,
+   "fim": 83.41,
+   "dur": 0.5,
+   "depois_de": "cabeça",
+   "antes_de": "e",
+   "funcao": "pausa de suspense"
+  },
+  {
+   "ini": 84.83,
+   "fim": 85.43,
+   "dur": 0.6,
+   "depois_de": "noite",
+   "antes_de": "Calma",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 85.8,
+   "fim": 86.08,
+   "dur": 0.28,
+   "depois_de": "Calma",
+   "antes_de": "a",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 87.94,
+   "fim": 88.2,
+   "dur": 0.26,
+   "depois_de": "verdade",
+   "antes_de": "mas",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 93.89,
+   "fim": 94.33,
+   "dur": 0.44,
+   "depois_de": "anos",
+   "antes_de": "E",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 94.71,
+   "fim": 94.96,
+   "dur": 0.25,
+   "depois_de": "aí",
+   "antes_de": "onde",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 97.3,
+   "fim": 97.6,
+   "dur": 0.3,
+   "depois_de": "parasse",
+   "antes_de": "Comenta",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 98.13,
+   "fim": 98.58,
+   "dur": 0.45,
+   "depois_de": "aí",
+   "antes_de": "E",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 99.81,
+   "fim": 100.03,
+   "dur": 0.22,
+   "depois_de": "ver",
+   "antes_de": "na",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 100.9,
+   "fim": 101.15,
+   "dur": 0.25,
+   "depois_de": "dois",
+   "antes_de": "o",
+   "funcao": "pausa interna"
+  }
+ ],
+ "cortes_visuais": [
+  {
+   "t": 3.735,
+   "tipo": "corte entre frases",
+   "motivo": "Suspense → Explicação"
+  },
+  {
+   "t": 6.365,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Curiosidade"
+  },
+  {
+   "t": 8.46,
+   "tipo": "corte entre frases",
+   "motivo": "Curiosidade → Explicação"
+  },
+  {
+   "t": 10.545,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 12.675,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 5"
+  },
+  {
+   "t": 17.49,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 18.935,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Suspense"
+  },
+  {
+   "t": 22.17,
+   "tipo": "corte entre frases",
+   "motivo": "Suspense → Explicação"
+  },
+  {
+   "t": 23.505,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Tensão"
+  },
+  {
+   "t": 26.555,
+   "tipo": "corte entre frases",
+   "motivo": "Tensão → Ação"
+  },
+  {
+   "t": 29.565,
+   "tipo": "corte entre frases",
+   "motivo": "Ação → Suspense"
+  },
+  {
+   "t": 32.63,
+   "tipo": "corte entre frases",
+   "motivo": "Suspense → Explicação"
+  },
+  {
+   "t": 33.635,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Ação"
+  },
+  {
+   "t": 35.55,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 13"
+  },
+  {
+   "t": 38.73,
+   "tipo": "corte entre frases",
+   "motivo": "Ação → Explicação"
+  },
+  {
+   "t": 40.34,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 43.665,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 48.55,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Curiosidade"
+  },
+  {
+   "t": 49.43,
+   "tipo": "corte entre frases",
+   "motivo": "Curiosidade → Ação"
+  },
+  {
+   "t": 52.995,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 18"
+  },
+  {
+   "t": 56.68,
+   "tipo": "corte entre frases",
+   "motivo": "Ação → Explicação"
+  },
+  {
+   "t": 58.655,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 19"
+  },
+  {
+   "t": 61.095,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 63.295,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Curiosidade"
+  },
+  {
+   "t": 65.245,
+   "tipo": "corte entre frases",
+   "motivo": "Curiosidade → Explicação"
+  },
+  {
+   "t": 69.36,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 72.185,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 74.245,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Suspense"
+  },
+  {
+   "t": 78.285,
+   "tipo": "corte entre frases",
+   "motivo": "Suspense → Explicação"
+  },
+  {
+   "t": 80.285,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Suspense"
+  },
+  {
+   "t": 83.16,
+   "tipo": "corte entre frases",
+   "motivo": "Suspense → Explicação"
+  },
+  {
+   "t": 85.13,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 88.07,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 29"
+  },
+  {
+   "t": 94.11,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Curiosidade"
+  },
+  {
+   "t": 97.45,
+   "tipo": "corte entre frases",
+   "motivo": "Curiosidade → Entusiasmo"
+  },
+  {
+   "t": 98.355,
+   "tipo": "corte entre frases",
+   "motivo": "Entusiasmo → Conclusão"
+  },
+  {
+   "t": 101.025,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 32"
+  }
+ ],
+ "impactos": [
+  {
+   "t": 26.78,
+   "frase": 10,
+   "motivo": "início de ação"
+  },
+  {
+   "t": 33.73,
+   "frase": 13,
+   "motivo": "início de ação"
+  },
+  {
+   "t": 49.68,
+   "frase": 18,
+   "motivo": "início de ação"
+  }
+ ],
+ "espacos_para_sfx": [
+  {
+   "ini": 3.46,
+   "fim": 4.01,
+   "sugestao": "ambiente grave/tensão baixa",
+   "motivo": "pausa de suspense"
+  },
+  {
+   "ini": 21.86,
+   "fim": 22.48,
+   "sugestao": "ambiente grave/tensão baixa",
+   "motivo": "pausa de suspense"
+  },
+  {
+   "ini": 26.33,
+   "fim": 26.78,
+   "sugestao": "subida curta (riser) ou respiro de ambiente terminando na próxima palavra",
+   "motivo": "pausa antes de ação"
+  },
+  {
+   "ini": 32.38,
+   "fim": 32.88,
+   "sugestao": "ambiente grave/tensão baixa",
+   "motivo": "pausa de suspense"
+  },
+  {
+   "ini": 33.54,
+   "fim": 33.73,
+   "sugestao": "subida curta (riser) ou respiro de ambiente terminando na próxima palavra",
+   "motivo": "pausa antes de ação"
+  },
+  {
+   "ini": 49.18,
+   "fim": 49.68,
+   "sugestao": "subida curta (riser) ou respiro de ambiente terminando na próxima palavra",
+   "motivo": "pausa antes de ação"
+  },
+  {
+   "ini": 78.01,
+   "fim": 78.56,
+   "sugestao": "ambiente grave/tensão baixa",
+   "motivo": "pausa de suspense"
+  },
+  {
+   "ini": 82.91,
+   "fim": 83.41,
+   "sugestao": "ambiente grave/tensão baixa",
+   "motivo": "pausa de suspense"
+  },
+  {
+   "ini": 26.78,
+   "fim": 29.29,
+   "sugestao": "impacto ou whoosh sincronizado à palavra de ação",
+   "motivo": "frase de ação"
+  },
+  {
+   "ini": 33.73,
+   "fim": 38.52,
+   "sugestao": "impacto ou whoosh sincronizado à palavra de ação",
+   "motivo": "frase de ação"
+  },
+  {
+   "ini": 49.68,
+   "fim": 56.43,
+   "sugestao": "impacto ou whoosh sincronizado à palavra de ação",
+   "motivo": "frase de ação"
+  }
+ ],
+ "transicoes": [
+  {
+   "t": 3.735,
+   "de": "Suspense",
+   "para": "Explicação"
+  },
+  {
+   "t": 6.365,
+   "de": "Explicação",
+   "para": "Curiosidade"
+  },
+  {
+   "t": 8.46,
+   "de": "Curiosidade",
+   "para": "Explicação"
+  },
+  {
+   "t": 18.935,
+   "de": "Explicação",
+   "para": "Suspense"
+  },
+  {
+   "t": 22.17,
+   "de": "Suspense",
+   "para": "Explicação"
+  },
+  {
+   "t": 23.505,
+   "de": "Explicação",
+   "para": "Tensão"
+  },
+  {
+   "t": 26.555,
+   "de": "Tensão",
+   "para": "Ação"
+  },
+  {
+   "t": 29.565,
+   "de": "Ação",
+   "para": "Suspense"
+  },
+  {
+   "t": 32.63,
+   "de": "Suspense",
+   "para": "Explicação"
+  },
+  {
+   "t": 33.635,
+   "de": "Explicação",
+   "para": "Ação"
+  },
+  {
+   "t": 38.73,
+   "de": "Ação",
+   "para": "Explicação"
+  },
+  {
+   "t": 48.55,
+   "de": "Explicação",
+   "para": "Curiosidade"
+  },
+  {
+   "t": 49.43,
+   "de": "Curiosidade",
+   "para": "Ação"
+  },
+  {
+   "t": 56.68,
+   "de": "Ação",
+   "para": "Explicação"
+  },
+  {
+   "t": 63.295,
+   "de": "Explicação",
+   "para": "Curiosidade"
+  },
+  {
+   "t": 65.245,
+   "de": "Curiosidade",
+   "para": "Explicação"
+  },
+  {
+   "t": 74.245,
+   "de": "Explicação",
+   "para": "Suspense"
+  },
+  {
+   "t": 78.285,
+   "de": "Suspense",
+   "para": "Explicação"
+  },
+  {
+   "t": 80.285,
+   "de": "Explicação",
+   "para": "Suspense"
+  },
+  {
+   "t": 83.16,
+   "de": "Suspense",
+   "para": "Explicação"
+  },
+  {
+   "t": 94.11,
+   "de": "Explicação",
+   "para": "Curiosidade"
+  },
+  {
+   "t": 97.45,
+   "de": "Curiosidade",
+   "para": "Entusiasmo"
+  },
+  {
+   "t": 98.355,
+   "de": "Entusiasmo",
+   "para": "Conclusão"
+  }
+ ],
+ "observacao": "Tempos do áudio final. Sugestões para a edição audiovisual; nenhum efeito sonoro foi adicionado."
+}

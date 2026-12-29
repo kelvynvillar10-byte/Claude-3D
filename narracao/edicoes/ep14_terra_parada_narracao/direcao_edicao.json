@@ -1,0 +1,807 @@
+{
+ "versao": 1,
+ "revisado": true,
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Imagina tu andando na rua, tomando um sorvete…",
+   "c0": 0,
+   "c1": 46,
+   "palavras": [
+    0,
+    7
+   ],
+   "intencao": "suspense",
+   "justificativa": "rascunho por regra (\\.\\.\\.|…)",
+   "pausa_antes_s": 0.45,
+   "pausa_depois_s": 0.6,
+   "virgula_s": [
+    0.16,
+    0.32
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 2,
+   "texto": "e, do nada, a Terra PARA de girar.",
+   "c0": 47,
+   "c1": 81,
+   "palavras": [
+    8,
+    15
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 3,
+   "texto": "Tu acha que nada ia mudar, né?",
+   "c0": 82,
+   "c1": 112,
+   "palavras": [
+    16,
+    22
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "rascunho por regra (\\?\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 4,
+   "texto": "Afinal, tu nem sente ela girando.",
+   "c0": 113,
+   "c1": 146,
+   "palavras": [
+    23,
+    28
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 5,
+   "texto": "Agora mesmo, aqui no Brasil, o chão embaixo do teu pé está andando a uns mil e quinhentos quilômetros por hora.",
+   "c0": 147,
+   "c1": 258,
+   "palavras": [
+    29,
+    49
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 6,
+   "texto": "E tu vai junto com ele.",
+   "c0": 259,
+   "c1": 282,
+   "palavras": [
+    50,
+    55
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 7,
+   "texto": "Se a Terra freia de uma vez, o chão para…",
+   "c0": 283,
+   "c1": 324,
+   "palavras": [
+    56,
+    65
+   ],
+   "intencao": "suspense",
+   "justificativa": "rascunho por regra (\\.\\.\\.|…)",
+   "pausa_antes_s": 0.45,
+   "pausa_depois_s": 0.6,
+   "virgula_s": [
+    0.16,
+    0.32
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 8,
+   "texto": "mas tu não.",
+   "c0": 325,
+   "c1": 336,
+   "palavras": [
+    66,
+    68
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 9,
+   "texto": "Tu sai voando pro leste, mais rápido que o som!",
+   "c0": 337,
+   "c1": 384,
+   "palavras": [
+    69,
+    78
+   ],
+   "intencao": "tensao",
+   "justificativa": "rascunho por regra (\\brápido\\b)",
+   "pausa_antes_s": 0.15,
+   "pausa_depois_s": 0.2,
+   "virgula_s": [
+    0.06,
+    0.15
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 10,
+   "texto": "É como bater de carro a cinquenta por hora…",
+   "c0": 385,
+   "c1": 428,
+   "palavras": [
+    79,
+    87
+   ],
+   "intencao": "acao",
+   "justificativa": "rascunho por regra (\\bbat[eiu])",
+   "pausa_antes_s": 0.12,
+   "pausa_depois_s": 0.15,
+   "virgula_s": [
+    0.05,
+    0.12
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 11,
+   "texto": "só que com quase MIL vezes mais força.",
+   "c0": 429,
+   "c1": 467,
+   "palavras": [
+    88,
+    95
+   ],
+   "intencao": "suspense",
+   "justificativa": "rascunho por regra (\\bsó que\\b)",
+   "pausa_antes_s": 0.45,
+   "pausa_depois_s": 0.6,
+   "virgula_s": [
+    0.16,
+    0.32
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 12,
+   "texto": "E não é só tu.",
+   "c0": 468,
+   "c1": 482,
+   "palavras": [
+    96,
+    100
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 13,
+   "texto": "Carro, ônibus, árvore, tudo que não está bem preso no chão sai disparado.",
+   "c0": 483,
+   "c1": 556,
+   "palavras": [
+    101,
+    113
+   ],
+   "intencao": "acao",
+   "justificativa": "rascunho por regra (\\bdispar)",
+   "pausa_antes_s": 0.12,
+   "pausa_depois_s": 0.15,
+   "virgula_s": [
+    0.05,
+    0.12
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 14,
+   "texto": "O ar também não para.",
+   "c0": 557,
+   "c1": 578,
+   "palavras": [
+    114,
+    118
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 15,
+   "texto": "Vira um vento de mil e quinhentos quilômetros por hora.",
+   "c0": 579,
+   "c1": 634,
+   "palavras": [
+    119,
+    128
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 16,
+   "texto": "Quase QUATRO vezes a rajada mais forte que já mediram no planeta.",
+   "c0": 635,
+   "c1": 700,
+   "palavras": [
+    129,
+    140
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 17,
+   "texto": "E o mar?",
+   "c0": 701,
+   "c1": 709,
+   "palavras": [
+    141,
+    143
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "rascunho por regra (\\?\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 18,
+   "texto": "Aqui no Brasil, ele faria o contrário do que tu imagina: ia fugir da praia, correndo na direção da África.",
+   "c0": 710,
+   "c1": 816,
+   "palavras": [
+    144,
+    163
+   ],
+   "intencao": "acao",
+   "justificativa": "rascunho por regra (\\bcorr[eiu])",
+   "pausa_antes_s": 0.12,
+   "pausa_depois_s": 0.15,
+   "virgula_s": [
+    0.05,
+    0.12
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 19,
+   "texto": "Ah, e sem o giro, tu ainda ficaria um pouquinho mais pesado.",
+   "c0": 817,
+   "c1": 877,
+   "palavras": [
+    164,
+    175
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 20,
+   "texto": "Uns duzentos gramas a mais.",
+   "c0": 878,
+   "c1": 905,
+   "palavras": [
+    176,
+    180
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 21,
+   "texto": "Sabe quem ia ficar de boa?",
+   "c0": 906,
+   "c1": 932,
+   "palavras": [
+    181,
+    186
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "rascunho por regra (\\?\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 22,
+   "texto": "Só quem estivesse exatamente em cima do Polo Norte ou do Polo Sul.",
+   "c0": 933,
+   "c1": 999,
+   "palavras": [
+    187,
+    199
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 23,
+   "texto": "Lá, o chão praticamente não se mexe.",
+   "c0": 1000,
+   "c1": 1036,
+   "palavras": [
+    200,
+    206
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 24,
+   "texto": "Mas o pior vem depois.",
+   "c0": 1037,
+   "c1": 1059,
+   "palavras": [
+    207,
+    211
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 25,
+   "texto": "Com a Terra parada, um dia não dura mais vinte e quatro horas…",
+   "c0": 1060,
+   "c1": 1122,
+   "palavras": [
+    212,
+    224
+   ],
+   "intencao": "suspense",
+   "justificativa": "rascunho por regra (\\.\\.\\.|…)",
+   "pausa_antes_s": 0.45,
+   "pausa_depois_s": 0.6,
+   "virgula_s": [
+    0.16,
+    0.32
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 26,
+   "texto": "dura um ano inteiro.",
+   "c0": 1123,
+   "c1": 1143,
+   "palavras": [
+    225,
+    228
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 27,
+   "texto": "Seis meses de sol direto na cabeça…",
+   "c0": 1144,
+   "c1": 1179,
+   "palavras": [
+    229,
+    235
+   ],
+   "intencao": "suspense",
+   "justificativa": "rascunho por regra (\\.\\.\\.|…)",
+   "pausa_antes_s": 0.45,
+   "pausa_depois_s": 0.6,
+   "virgula_s": [
+    0.16,
+    0.32
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 28,
+   "texto": "e seis meses de noite.",
+   "c0": 1180,
+   "c1": 1202,
+   "palavras": [
+    236,
+    240
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 29,
+   "texto": "Calma: a Terra está freando de verdade, mas tão devagar que o dia fica só uns dois milésimos de segundo mais longo a cada cem anos.",
+   "c0": 1203,
+   "c1": 1334,
+   "palavras": [
+    241,
+    266
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 30,
+   "texto": "E aí, onde tu ia querer estar quando a Terra parasse?",
+   "c0": 1335,
+   "c1": 1388,
+   "palavras": [
+    267,
+    277
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "rascunho por regra (\\?\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 31,
+   "texto": "Comenta aí!",
+   "c0": 1389,
+   "c1": 1400,
+   "palavras": [
+    278,
+    279
+   ],
+   "intencao": "entusiasmo",
+   "justificativa": "rascunho por regra (!\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 32,
+   "texto": "E segue aí pra ver, na parte dois, o que acontece com os oceanos.",
+   "c0": 1401,
+   "c1": 1466,
+   "palavras": [
+    280,
+    293
+   ],
+   "intencao": "conclusao",
+   "justificativa": "rascunho por regra (última frase)",
+   "pausa_antes_s": 0.5,
+   "pausa_depois_s": 0.0,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  }
+ ],
+ "ajustes_pausa": {
+  "7": {
+   "alvo_s": 0.55,
+   "motivo": "suspense (sorvete… → e, do nada): segura antes do choque"
+  },
+  "15": {
+   "alvo_s": 0.55,
+   "motivo": "ritmo (girar → Tu): a notícia assenta antes da pergunta"
+  },
+  "65": {
+   "alvo_s": 0.62,
+   "motivo": "suspense (para… → mas tu não): a virada do gancho"
+  },
+  "68": {
+   "alvo_s": 0.25,
+   "motivo": "ação (não → Tu sai voando): emenda rápida"
+  },
+  "87": {
+   "alvo_s": 0.55,
+   "motivo": "suspense (hora… → só que): prepara o número"
+  },
+  "95": {
+   "alvo_s": 0.5,
+   "motivo": "ritmo (força → E não é só tu): respira depois do número"
+  },
+  "143": {
+   "alvo_s": 0.5,
+   "motivo": "curiosidade (mar? → Aqui): a pergunta respira"
+  },
+  "158": {
+   "alvo_s": 0.3,
+   "motivo": "ritmo (praia, → correndo): vírgula no meio da frase, a gravada era 0,56 s"
+  },
+  "163": {
+   "alvo_s": 0.5,
+   "motivo": "ritmo (África → Ah): troca de assunto"
+  },
+  "186": {
+   "alvo_s": 0.45,
+   "motivo": "curiosidade (boa? → Só quem): a pergunta respira"
+  },
+  "211": {
+   "alvo_s": 0.65,
+   "motivo": "suspense (depois → Com a Terra parada): virada para o pior"
+  },
+  "224": {
+   "alvo_s": 0.55,
+   "motivo": "suspense (horas… → dura um ano): revela o número"
+  },
+  "228": {
+   "alvo_s": 0.45,
+   "motivo": "ritmo (inteiro → Seis meses): assenta a revelação"
+  },
+  "235": {
+   "alvo_s": 0.5,
+   "motivo": "suspense (cabeça… → e seis meses de noite)"
+  },
+  "240": {
+   "alvo_s": 0.6,
+   "motivo": "ritmo (noite → Calma): virada para o alívio"
+  },
+  "195": {
+   "alvo_s": 0.12,
+   "motivo": "ritmo (Norte → ou): pausa sem pontuação no meio da frase"
+  },
+  "250": {
+   "alvo_s": 0.12,
+   "motivo": "ritmo (devagar → que): pausa sem pontuação no meio da frase"
+  },
+  "260": {
+   "alvo_s": 0.12,
+   "motivo": "ritmo (segundo → mais): pausa sem pontuação no meio da frase"
+  },
+  "277": {
+   "alvo_s": 0.3,
+   "motivo": "ritmo (parasse? → Comenta aí): a pergunta respira antes do pedido"
+  },
+  "279": {
+   "alvo_s": 0.45,
+   "motivo": "ritmo (aí! → E segue aí): separa o pedido do gancho"
+  }
+ },
+ "regras": {
+  "teto_geral_s": 0.7,
+  "tetos_por_intencao_s": {
+   "suspense": 0.7,
+   "descoberta": 0.7,
+   "surpresa": 0.5,
+   "acao": 0.15
+  },
+  "pausa_inicio_s": 0.15,
+  "pausa_final_s": 0.5,
+  "pausa_sem_pontuacao_inadequada_s": 0.25,
+  "pausa_sem_pontuacao_alvo_s": 0.1
+ },
+ "modo": "expressivo",
+ "emocao": []
+}
