@@ -1,0 +1,1228 @@
+{
+ "duracao_s": 161.03,
+ "frases": [
+  {
+   "n": 1,
+   "intencao": "suspense",
+   "nome": "Suspense",
+   "texto": "Imagina acordar amanhã, ir até o banheiro, abrir a torneira para escovar os dentes...",
+   "ini": 0.15,
+   "fim": 4.78
+  },
+  {
+   "n": 2,
+   "intencao": "entusiasmo",
+   "nome": "Entusiasmo",
+   "texto": "e não sair absolutamente nada!",
+   "ini": 5.05,
+   "fim": 6.92
+  },
+  {
+   "n": 3,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "No começo, tu pensa que é só uma manutenção no bairro.",
+   "ini": 7.54,
+   "fim": 10.61
+  },
+  {
+   "n": 4,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Mas aí pega o celular e descobre uma notícia assustadora: o Brasil inteiro está enfrentando uma crise de abastecimento.",
+   "ini": 10.77,
+   "fim": 18.69
+  },
+  {
+   "n": 5,
+   "intencao": "entusiasmo",
+   "nome": "Entusiasmo",
+   "texto": "Não existe água chegando às casas de milhões de pessoas.",
+   "ini": 19.09,
+   "fim": 22.49
+  },
+  {
+   "n": 6,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "No primeiro dia, todo mundo fica tranquilo.",
+   "ini": 22.88,
+   "fim": 25.19
+  },
+  {
+   "n": 7,
+   "intencao": "curiosidade",
+   "nome": "Curiosidade",
+   "texto": "Afinal, deve voltar logo, né?",
+   "ini": 25.52,
+   "fim": 27.38
+  },
+  {
+   "n": 8,
+   "intencao": "suspense",
+   "nome": "Suspense",
+   "texto": "Mas passam três dias...",
+   "ini": 27.98,
+   "fim": 29.84
+  },
+  {
+   "n": 9,
+   "intencao": "entusiasmo",
+   "nome": "Entusiasmo",
+   "texto": "e nada!",
+   "ini": 30.52,
+   "fim": 31.23
+  },
+  {
+   "n": 10,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Tu vai ao supermercado comprar algumas garrafas, mas encontra as prateleiras completamente vazias.",
+   "ini": 31.78,
+   "fim": 37.99
+  },
+  {
+   "n": 11,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Todo mundo teve a mesma ideia.",
+   "ini": 38.07,
+   "fim": 39.65
+  },
+  {
+   "n": 12,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "No quinto dia, tomar banho começa a virar um luxo.",
+   "ini": 40.05,
+   "fim": 43.42
+  },
+  {
+   "n": 13,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "As pessoas passam a economizar cada gota.",
+   "ini": 43.66,
+   "fim": 46.14
+  },
+  {
+   "n": 14,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Restaurantes fecham, escolas suspendem as aulas e até os hospitais começam a enfrentar dificuldades para manter seus serviços.",
+   "ini": 46.76,
+   "fim": 53.98
+  },
+  {
+   "n": 15,
+   "intencao": "curiosidade",
+   "nome": "Curiosidade",
+   "texto": "E aquela descarga que tu dava sem pensar duas vezes?",
+   "ini": 54.45,
+   "fim": 56.84
+  },
+  {
+   "n": 16,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Agora tu precisa pensar muito bem antes de apertar.",
+   "ini": 57.4,
+   "fim": 60.08
+  },
+  {
+   "n": 17,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Uma semana depois, caminhões-pipa começam a abastecer os bairros.",
+   "ini": 60.56,
+   "fim": 64.9
+  },
+  {
+   "n": 18,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Filas enormes se formam nas ruas.",
+   "ini": 65.25,
+   "fim": 67.66
+  },
+  {
+   "n": 19,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Pessoas carregam baldes, galões e qualquer recipiente que possa guardar água.",
+   "ini": 68.07,
+   "fim": 73.0
+  },
+  {
+   "n": 20,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "E o mais assustador é que o dinheiro começa a perder importância.",
+   "ini": 73.46,
+   "fim": 77.18
+  },
+  {
+   "n": 21,
+   "intencao": "entusiasmo",
+   "nome": "Entusiasmo",
+   "texto": "Porque tu pode ter milhões na conta, mas, se não tiver água para beber, esses milhões não vão resolver muita coisa.",
+   "ini": 77.27,
+   "fim": 84.35
+  },
+  {
+   "n": 22,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Depois de quinze dias, a situação fica ainda pior.",
+   "ini": 84.9,
+   "fim": 88.48
+  },
+  {
+   "n": 23,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "A produção de alimentos começa a ser afetada.",
+   "ini": 88.89,
+   "fim": 91.36
+  },
+  {
+   "n": 24,
+   "intencao": "acao",
+   "nome": "Ação",
+   "texto": "Plantações secam, animais sofrem e os preços dos alimentos disparam.",
+   "ini": 91.56,
+   "fim": 96.08
+  },
+  {
+   "n": 25,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "A água potável passa a ser tratada como ouro.",
+   "ini": 96.45,
+   "fim": 99.74
+  },
+  {
+   "n": 26,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "E depois de um mês, o Brasil que tu conhece já não é mais o mesmo.",
+   "ini": 100.29,
+   "fim": 104.08
+  },
+  {
+   "n": 27,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Cidades inteiras enfrentam dificuldades.",
+   "ini": 104.69,
+   "fim": 106.73
+  },
+  {
+   "n": 28,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "As pessoas precisam mudar completamente seus hábitos.",
+   "ini": 107.15,
+   "fim": 110.18
+  },
+  {
+   "n": 29,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Lavar roupa, cozinhar, tomar banho e até escovar os dentes se tornam desafios diários.",
+   "ini": 110.4,
+   "fim": 116.95
+  },
+  {
+   "n": 30,
+   "intencao": "curiosidade",
+   "nome": "Curiosidade",
+   "texto": "E sabe qual seria a parte mais assustadora?",
+   "ini": 117.55,
+   "fim": 119.8
+  },
+  {
+   "n": 31,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "A água não é apenas algo que sai da torneira.",
+   "ini": 120.42,
+   "fim": 122.67
+  },
+  {
+   "n": 32,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Ela está por trás de praticamente tudo que mantém nossa sociedade funcionando: alimentos, hospitais, energia e indústria.",
+   "ini": 123.04,
+   "fim": 130.18
+  },
+  {
+   "n": 33,
+   "intencao": "suspense",
+   "nome": "Suspense",
+   "texto": "Sem água, não é apenas o banho que acaba...",
+   "ini": 130.73,
+   "fim": 134.15
+  },
+  {
+   "n": 34,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "é praticamente a vida como conhecemos que começa a parar.",
+   "ini": 134.29,
+   "fim": 138.33
+  },
+  {
+   "n": 35,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Então, da próxima vez que tu abrir uma torneira e sair água normalmente, lembra de uma coisa:\n\nTalvez tu esteja desperdiçando justamente um dos recursos mais valiosos que existem no planeta.",
+   "ini": 138.93,
+   "fim": 149.48
+  },
+  {
+   "n": 36,
+   "intencao": "suspense",
+   "nome": "Suspense",
+   "texto": "Porque dinheiro pode acabar e ser recuperado...",
+   "ini": 150.14,
+   "fim": 152.57
+  },
+  {
+   "n": 37,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Mas sem água, ninguém consegue sobreviver.",
+   "ini": 153.17,
+   "fim": 155.95
+  },
+  {
+   "n": 38,
+   "intencao": "curiosidade",
+   "nome": "Curiosidade",
+   "texto": "E aí, tu conseguiria passar 30 dias sem água encanada?",
+   "ini": 156.55,
+   "fim": 160.53
+  }
+ ],
+ "destaques": [],
+ "pausas": [
+  {
+   "ini": 1.44,
+   "fim": 1.71,
+   "dur": 0.27,
+   "depois_de": "amanhã",
+   "antes_de": "ir",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 2.62,
+   "fim": 3.08,
+   "dur": 0.46,
+   "depois_de": "banheiro",
+   "antes_de": "abrir",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 4.78,
+   "fim": 5.05,
+   "dur": 0.27,
+   "depois_de": "dentes",
+   "antes_de": "e",
+   "funcao": "pausa de suspense"
+  },
+  {
+   "ini": 6.92,
+   "fim": 7.54,
+   "dur": 0.62,
+   "depois_de": "nada",
+   "antes_de": "No",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 8.22,
+   "fim": 8.5,
+   "dur": 0.28,
+   "depois_de": "começo",
+   "antes_de": "tu",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 10.61,
+   "fim": 10.77,
+   "dur": 0.16,
+   "depois_de": "bairro",
+   "antes_de": "Mas",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 14.84,
+   "fim": 15.24,
+   "dur": 0.4,
+   "depois_de": "assustadora",
+   "antes_de": "o",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 18.69,
+   "fim": 19.09,
+   "dur": 0.4,
+   "depois_de": "abastecimento",
+   "antes_de": "Não",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 22.49,
+   "fim": 22.88,
+   "dur": 0.39,
+   "depois_de": "pessoas",
+   "antes_de": "No",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 23.66,
+   "fim": 24.14,
+   "dur": 0.48,
+   "depois_de": "dia",
+   "antes_de": "todo",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 25.19,
+   "fim": 25.52,
+   "dur": 0.33,
+   "depois_de": "tranquilo",
+   "antes_de": "Afinal",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 26.0,
+   "fim": 26.46,
+   "dur": 0.46,
+   "depois_de": "Afinal",
+   "antes_de": "deve",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 27.38,
+   "fim": 27.98,
+   "dur": 0.6,
+   "depois_de": "né",
+   "antes_de": "Mas",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 28.78,
+   "fim": 28.96,
+   "dur": 0.18,
+   "depois_de": "passam",
+   "antes_de": "três",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 29.84,
+   "fim": 30.52,
+   "dur": 0.68,
+   "depois_de": "dias",
+   "antes_de": "e",
+   "funcao": "pausa de suspense"
+  },
+  {
+   "ini": 31.23,
+   "fim": 31.78,
+   "dur": 0.55,
+   "depois_de": "nada",
+   "antes_de": "Tu",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 34.32,
+   "fim": 34.5,
+   "dur": 0.18,
+   "depois_de": "garrafas",
+   "antes_de": "mas",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 39.65,
+   "fim": 40.05,
+   "dur": 0.4,
+   "depois_de": "ideia",
+   "antes_de": "No",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 43.42,
+   "fim": 43.66,
+   "dur": 0.24,
+   "depois_de": "luxo",
+   "antes_de": "As",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 46.14,
+   "fim": 46.76,
+   "dur": 0.62,
+   "depois_de": "gota",
+   "antes_de": "Restaurantes",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 47.58,
+   "fim": 48.12,
+   "dur": 0.54,
+   "depois_de": "fecham",
+   "antes_de": "escolas",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 53.98,
+   "fim": 54.45,
+   "dur": 0.47,
+   "depois_de": "serviços",
+   "antes_de": "E",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 56.84,
+   "fim": 57.4,
+   "dur": 0.56,
+   "depois_de": "vezes",
+   "antes_de": "Agora",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 60.08,
+   "fim": 60.56,
+   "dur": 0.48,
+   "depois_de": "apertar",
+   "antes_de": "Uma",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 64.9,
+   "fim": 65.25,
+   "dur": 0.35,
+   "depois_de": "bairros",
+   "antes_de": "Filas",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 67.66,
+   "fim": 68.07,
+   "dur": 0.41,
+   "depois_de": "ruas",
+   "antes_de": "Pessoas",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 69.64,
+   "fim": 69.98,
+   "dur": 0.34,
+   "depois_de": "baldes",
+   "antes_de": "galões",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 73.0,
+   "fim": 73.46,
+   "dur": 0.46,
+   "depois_de": "água",
+   "antes_de": "E",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 74.6,
+   "fim": 74.75,
+   "dur": 0.15,
+   "depois_de": "assustador",
+   "antes_de": "é",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 79.24,
+   "fim": 79.54,
+   "dur": 0.3,
+   "depois_de": "conta",
+   "antes_de": "mas",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 79.99,
+   "fim": 80.18,
+   "dur": 0.19,
+   "depois_de": "mas",
+   "antes_de": "se",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 81.73,
+   "fim": 82.18,
+   "dur": 0.45,
+   "depois_de": "beber",
+   "antes_de": "esses",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 84.35,
+   "fim": 84.9,
+   "dur": 0.55,
+   "depois_de": "coisa",
+   "antes_de": "Depois",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 86.33,
+   "fim": 86.71,
+   "dur": 0.38,
+   "depois_de": "dias",
+   "antes_de": "a",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 88.48,
+   "fim": 88.89,
+   "dur": 0.41,
+   "depois_de": "pior",
+   "antes_de": "A",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 91.36,
+   "fim": 91.56,
+   "dur": 0.2,
+   "depois_de": "afetada",
+   "antes_de": "Plantações",
+   "funcao": "pausa antes de ação"
+  },
+  {
+   "ini": 92.85,
+   "fim": 93.17,
+   "dur": 0.32,
+   "depois_de": "secam",
+   "antes_de": "animais",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 96.08,
+   "fim": 96.45,
+   "dur": 0.37,
+   "depois_de": "disparam",
+   "antes_de": "A",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 97.47,
+   "fim": 97.71,
+   "dur": 0.24,
+   "depois_de": "potável",
+   "antes_de": "passa",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 99.74,
+   "fim": 100.29,
+   "dur": 0.55,
+   "depois_de": "ouro",
+   "antes_de": "E",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 101.37,
+   "fim": 101.71,
+   "dur": 0.34,
+   "depois_de": "mês",
+   "antes_de": "o",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 104.08,
+   "fim": 104.69,
+   "dur": 0.61,
+   "depois_de": "mesmo",
+   "antes_de": "Cidades",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 106.73,
+   "fim": 107.15,
+   "dur": 0.42,
+   "depois_de": "dificuldades",
+   "antes_de": "As",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 110.18,
+   "fim": 110.4,
+   "dur": 0.22,
+   "depois_de": "hábitos",
+   "antes_de": "Lavar",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 111.43,
+   "fim": 111.73,
+   "dur": 0.3,
+   "depois_de": "roupa",
+   "antes_de": "cozinhar",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 112.38,
+   "fim": 112.73,
+   "dur": 0.35,
+   "depois_de": "cozinhar",
+   "antes_de": "tomar",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 114.96,
+   "fim": 115.16,
+   "dur": 0.2,
+   "depois_de": "dentes",
+   "antes_de": "se",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 116.95,
+   "fim": 117.55,
+   "dur": 0.6,
+   "depois_de": "diários",
+   "antes_de": "E",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 119.8,
+   "fim": 120.42,
+   "dur": 0.62,
+   "depois_de": "assustadora",
+   "antes_de": "A",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 122.67,
+   "fim": 123.04,
+   "dur": 0.37,
+   "depois_de": "torneira",
+   "antes_de": "Ela",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 127.19,
+   "fim": 127.42,
+   "dur": 0.23,
+   "depois_de": "funcionando",
+   "antes_de": "alimentos",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 128.13,
+   "fim": 128.39,
+   "dur": 0.26,
+   "depois_de": "alimentos",
+   "antes_de": "hospitais",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 128.87,
+   "fim": 129.19,
+   "dur": 0.32,
+   "depois_de": "hospitais",
+   "antes_de": "energia",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 130.18,
+   "fim": 130.73,
+   "dur": 0.55,
+   "depois_de": "indústria",
+   "antes_de": "Sem",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 131.52,
+   "fim": 131.94,
+   "dur": 0.42,
+   "depois_de": "água",
+   "antes_de": "não",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 133.32,
+   "fim": 133.75,
+   "dur": 0.43,
+   "depois_de": "que",
+   "antes_de": "acaba",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 138.33,
+   "fim": 138.93,
+   "dur": 0.6,
+   "depois_de": "parar",
+   "antes_de": "Então",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 142.37,
+   "fim": 142.7,
+   "dur": 0.33,
+   "depois_de": "normalmente",
+   "antes_de": "lembra",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 143.63,
+   "fim": 144.12,
+   "dur": 0.49,
+   "depois_de": "coisa",
+   "antes_de": "Talvez",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 149.48,
+   "fim": 150.14,
+   "dur": 0.66,
+   "depois_de": "planeta",
+   "antes_de": "Porque",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 152.57,
+   "fim": 153.17,
+   "dur": 0.6,
+   "depois_de": "recuperado",
+   "antes_de": "Mas",
+   "funcao": "pausa de suspense"
+  },
+  {
+   "ini": 154.04,
+   "fim": 154.58,
+   "dur": 0.54,
+   "depois_de": "água",
+   "antes_de": "ninguém",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 155.95,
+   "fim": 156.55,
+   "dur": 0.6,
+   "depois_de": "sobreviver",
+   "antes_de": "E",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 157.1,
+   "fim": 157.36,
+   "dur": 0.26,
+   "depois_de": "aí",
+   "antes_de": "tu",
+   "funcao": "pausa interna"
+  }
+ ],
+ "cortes_visuais": [
+  {
+   "t": 2.85,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 1"
+  },
+  {
+   "t": 4.915,
+   "tipo": "corte entre frases",
+   "motivo": "Suspense → Entusiasmo"
+  },
+  {
+   "t": 7.23,
+   "tipo": "corte entre frases",
+   "motivo": "Entusiasmo → Explicação"
+  },
+  {
+   "t": 10.69,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 15.04,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 4"
+  },
+  {
+   "t": 18.89,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Entusiasmo"
+  },
+  {
+   "t": 22.685,
+   "tipo": "corte entre frases",
+   "motivo": "Entusiasmo → Explicação"
+  },
+  {
+   "t": 25.355,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Curiosidade"
+  },
+  {
+   "t": 27.68,
+   "tipo": "corte entre frases",
+   "motivo": "Curiosidade → Suspense"
+  },
+  {
+   "t": 30.18,
+   "tipo": "corte entre frases",
+   "motivo": "Suspense → Entusiasmo"
+  },
+  {
+   "t": 31.505,
+   "tipo": "corte entre frases",
+   "motivo": "Entusiasmo → Explicação"
+  },
+  {
+   "t": 34.41,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 10"
+  },
+  {
+   "t": 38.03,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 39.85,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 43.54,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 46.45,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 47.85,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 14"
+  },
+  {
+   "t": 54.215,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Curiosidade"
+  },
+  {
+   "t": 57.12,
+   "tipo": "corte entre frases",
+   "motivo": "Curiosidade → Explicação"
+  },
+  {
+   "t": 60.32,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 65.075,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 67.865,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 69.81,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 19"
+  },
+  {
+   "t": 73.23,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 74.675,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 20"
+  },
+  {
+   "t": 77.225,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Entusiasmo"
+  },
+  {
+   "t": 80.085,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 21"
+  },
+  {
+   "t": 84.625,
+   "tipo": "corte entre frases",
+   "motivo": "Entusiasmo → Explicação"
+  },
+  {
+   "t": 86.52,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 22"
+  },
+  {
+   "t": 88.685,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 91.46,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Ação"
+  },
+  {
+   "t": 93.01,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 24"
+  },
+  {
+   "t": 96.265,
+   "tipo": "corte entre frases",
+   "motivo": "Ação → Explicação"
+  },
+  {
+   "t": 100.015,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 101.54,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 26"
+  },
+  {
+   "t": 104.385,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 106.94,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 110.29,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 115.06,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 29"
+  },
+  {
+   "t": 117.25,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Curiosidade"
+  },
+  {
+   "t": 120.11,
+   "tipo": "corte entre frases",
+   "motivo": "Curiosidade → Explicação"
+  },
+  {
+   "t": 122.855,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 127.305,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 32"
+  },
+  {
+   "t": 130.455,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Suspense"
+  },
+  {
+   "t": 134.22,
+   "tipo": "corte entre frases",
+   "motivo": "Suspense → Explicação"
+  },
+  {
+   "t": 138.63,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 143.875,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 35"
+  },
+  {
+   "t": 149.81,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Suspense"
+  },
+  {
+   "t": 152.87,
+   "tipo": "corte entre frases",
+   "motivo": "Suspense → Explicação"
+  },
+  {
+   "t": 156.25,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Curiosidade"
+  },
+  {
+   "t": 157.23,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 38"
+  }
+ ],
+ "impactos": [
+  {
+   "t": 91.56,
+   "frase": 24,
+   "motivo": "início de ação"
+  }
+ ],
+ "espacos_para_sfx": [
+  {
+   "ini": 4.78,
+   "fim": 5.05,
+   "sugestao": "ambiente grave/tensão baixa",
+   "motivo": "pausa de suspense"
+  },
+  {
+   "ini": 29.84,
+   "fim": 30.52,
+   "sugestao": "ambiente grave/tensão baixa",
+   "motivo": "pausa de suspense"
+  },
+  {
+   "ini": 91.36,
+   "fim": 91.56,
+   "sugestao": "subida curta (riser) ou respiro de ambiente terminando na próxima palavra",
+   "motivo": "pausa antes de ação"
+  },
+  {
+   "ini": 152.57,
+   "fim": 153.17,
+   "sugestao": "ambiente grave/tensão baixa",
+   "motivo": "pausa de suspense"
+  },
+  {
+   "ini": 91.56,
+   "fim": 96.08,
+   "sugestao": "impacto ou whoosh sincronizado à palavra de ação",
+   "motivo": "frase de ação"
+  }
+ ],
+ "transicoes": [
+  {
+   "t": 4.915,
+   "de": "Suspense",
+   "para": "Entusiasmo"
+  },
+  {
+   "t": 7.23,
+   "de": "Entusiasmo",
+   "para": "Explicação"
+  },
+  {
+   "t": 18.89,
+   "de": "Explicação",
+   "para": "Entusiasmo"
+  },
+  {
+   "t": 22.685,
+   "de": "Entusiasmo",
+   "para": "Explicação"
+  },
+  {
+   "t": 25.355,
+   "de": "Explicação",
+   "para": "Curiosidade"
+  },
+  {
+   "t": 27.68,
+   "de": "Curiosidade",
+   "para": "Suspense"
+  },
+  {
+   "t": 30.18,
+   "de": "Suspense",
+   "para": "Entusiasmo"
+  },
+  {
+   "t": 31.505,
+   "de": "Entusiasmo",
+   "para": "Explicação"
+  },
+  {
+   "t": 54.215,
+   "de": "Explicação",
+   "para": "Curiosidade"
+  },
+  {
+   "t": 57.12,
+   "de": "Curiosidade",
+   "para": "Explicação"
+  },
+  {
+   "t": 77.225,
+   "de": "Explicação",
+   "para": "Entusiasmo"
+  },
+  {
+   "t": 84.625,
+   "de": "Entusiasmo",
+   "para": "Explicação"
+  },
+  {
+   "t": 91.46,
+   "de": "Explicação",
+   "para": "Ação"
+  },
+  {
+   "t": 96.265,
+   "de": "Ação",
+   "para": "Explicação"
+  },
+  {
+   "t": 117.25,
+   "de": "Explicação",
+   "para": "Curiosidade"
+  },
+  {
+   "t": 120.11,
+   "de": "Curiosidade",
+   "para": "Explicação"
+  },
+  {
+   "t": 130.455,
+   "de": "Explicação",
+   "para": "Suspense"
+  },
+  {
+   "t": 134.22,
+   "de": "Suspense",
+   "para": "Explicação"
+  },
+  {
+   "t": 149.81,
+   "de": "Explicação",
+   "para": "Suspense"
+  },
+  {
+   "t": 152.87,
+   "de": "Suspense",
+   "para": "Explicação"
+  },
+  {
+   "t": 156.25,
+   "de": "Explicação",
+   "para": "Curiosidade"
+  }
+ ],
+ "observacao": "Tempos do áudio final. Sugestões para a edição audiovisual; nenhum efeito sonoro foi adicionado."
+}

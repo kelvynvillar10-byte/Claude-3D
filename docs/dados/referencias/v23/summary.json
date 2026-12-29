@@ -1,0 +1,99 @@
+{
+ "dur": 110.73,
+ "fps": 30.0,
+ "resol": "1080x1920",
+ "shots": 81,
+ "cuts_per_min": 43.9,
+ "asl_mean": 1.37,
+ "asl_median": 1.33,
+ "asl_p10": 0.27,
+ "asl_p90": 2.5,
+ "cam_tags": {
+  "push-in": 39,
+  "pan esq": 13,
+  "crash-zoom": 12,
+  "pull-out": 12,
+  "tilt cima": 11,
+  "parada": 10,
+  "giro": 9,
+  "pan dir": 9,
+  "chicote": 8,
+  "tilt baixo": 7,
+  "pull-out forte": 5
+ },
+ "push_rate_med": 4.7,
+ "pull_rate_med": -7.1,
+ "ease": {
+  "ease-in-out": 13,
+  "ease-out": 37,
+  "ease-in": 12,
+  "n/a": 12,
+  "linear": 7
+ },
+ "fx": {
+  "flash": 3,
+  "punch": 20,
+  "whip": 51,
+  "shake": 78,
+  "hold": 2,
+  "fade": 0,
+  "dissolve": 7
+ },
+ "punch_med": 4.3,
+ "lum": 0.4231,
+ "sat": 0.4859,
+ "warm": -0.0417,
+ "con": 0.1451,
+ "vig": 0.4716,
+ "flat": 0.4877,
+ "ink": 0.0249,
+ "ncol": 441.6707,
+ "sharp": 596.6478,
+ "res": 2.3459,
+ "mov": 0.1603,
+ "shadow": [
+  12.3,
+  12.3,
+  -22.0
+ ],
+ "highlight": [
+  59.5,
+  13.3,
+  17.3
+ ],
+ "caps": 155,
+ "cap_words_mean": 2.82,
+ "cap_dur_mean": 0.7,
+ "cap_y": 0.74,
+ "cap_h": 0.031,
+ "cap_w": 0.457,
+ "cap_col": 0.36,
+ "cap_hue": 42,
+ "cap_pop": [
+  0.972,
+  0.997,
+  1.0,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "hook": "O OTAVIO ABSORVE | TUDO QUE COME | COMEU O MIOLO | DE UM OSSO | DE TIRANOSSAURO",
+ "tail": "O PODER NUNCA | FOI DELES | SEGUE AI PRA VER | QUEM TA ATRAS | EN DA MASCARA, | NA PARTE OITO",
+ "audio": {
+  "I": -14.1,
+  "LRA": 3.8,
+  "TP": -1.4,
+  "bass": 28.2,
+  "voice": 39.9,
+  "onsets_per_s": 1.72
+ },
+ "detail_t": [
+  6.98,
+  36.83,
+  48.03,
+  59.67,
+  84.6,
+  102.98
+ ],
+ "analysis_s": 1646
+}

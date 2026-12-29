@@ -1,0 +1,332 @@
+[
+ {
+  "id": "A01",
+  "ini": 0.0,
+  "fim": 1.92,
+  "entrada": null
+ },
+ {
+  "id": "A01b",
+  "ini": 1.92,
+  "fim": 3.03,
+  "entrada": "corte"
+ },
+ {
+  "id": "A02h",
+  "ini": 3.03,
+  "fim": 4.1,
+  "entrada": "corte"
+ },
+ {
+  "id": "A02j",
+  "ini": 4.1,
+  "fim": 4.8,
+  "entrada": "corte"
+ },
+ {
+  "id": "A03",
+  "ini": 4.8,
+  "fim": 6.07,
+  "entrada": "flash"
+ },
+ {
+  "id": "P03",
+  "ini": 6.07,
+  "fim": 8.3,
+  "entrada": "chicote"
+ },
+ {
+  "id": "P04",
+  "ini": 8.3,
+  "fim": 10.29,
+  "entrada": "chicote"
+ },
+ {
+  "id": "P05",
+  "ini": 10.29,
+  "fim": 11.94,
+  "entrada": "chicote"
+ },
+ {
+  "id": "N06",
+  "ini": 11.94,
+  "fim": 13.74,
+  "entrada": "corte"
+ },
+ {
+  "id": "V07",
+  "ini": 13.74,
+  "fim": 15.2,
+  "entrada": "chicote"
+ },
+ {
+  "id": "L21",
+  "ini": 15.2,
+  "fim": 16.69,
+  "entrada": "corte"
+ },
+ {
+  "id": "L21b",
+  "ini": 16.69,
+  "fim": 17.92,
+  "entrada": "corte"
+ },
+ {
+  "id": "L22",
+  "ini": 17.92,
+  "fim": 19.79,
+  "entrada": "flash"
+ },
+ {
+  "id": "L22b",
+  "ini": 19.79,
+  "fim": 21.16,
+  "entrada": "corte"
+ },
+ {
+  "id": "L23",
+  "ini": 21.16,
+  "fim": 22.64,
+  "entrada": "chicote"
+ },
+ {
+  "id": "L23b",
+  "ini": 22.64,
+  "fim": 24.28,
+  "entrada": "corte"
+ },
+ {
+  "id": "L24",
+  "ini": 24.28,
+  "fim": 26.02,
+  "entrada": "corte"
+ },
+ {
+  "id": "L24b",
+  "ini": 26.02,
+  "fim": 27.77,
+  "entrada": "corte"
+ },
+ {
+  "id": "L26",
+  "ini": 27.77,
+  "fim": 29.89,
+  "entrada": "chicote"
+ },
+ {
+  "id": "L26b",
+  "ini": 29.89,
+  "fim": 30.95,
+  "entrada": "corte"
+ },
+ {
+  "id": "L27",
+  "ini": 30.95,
+  "fim": 33.02,
+  "entrada": "corte"
+ },
+ {
+  "id": "C28",
+  "ini": 33.02,
+  "fim": 35.05,
+  "entrada": "flash"
+ },
+ {
+  "id": "C28b",
+  "ini": 35.05,
+  "fim": 35.65,
+  "entrada": "corte"
+ },
+ {
+  "id": "G28",
+  "ini": 35.65,
+  "fim": 38.08,
+  "entrada": "corte"
+ },
+ {
+  "id": "G29",
+  "ini": 38.08,
+  "fim": 39.62,
+  "entrada": "corte"
+ },
+ {
+  "id": "C29c",
+  "ini": 39.62,
+  "fim": 40.92,
+  "entrada": "corte"
+ },
+ {
+  "id": "C30",
+  "ini": 40.92,
+  "fim": 42.97,
+  "entrada": "chicote"
+ },
+ {
+  "id": "C30b",
+  "ini": 42.97,
+  "fim": 44.41,
+  "entrada": "corte"
+ },
+ {
+  "id": "H31",
+  "ini": 44.41,
+  "fim": 47.21,
+  "entrada": "corte"
+ },
+ {
+  "id": "H31b",
+  "ini": 47.21,
+  "fim": 49.35,
+  "entrada": "corte"
+ },
+ {
+  "id": "B32",
+  "ini": 49.35,
+  "fim": 51.21,
+  "entrada": "chicote"
+ },
+ {
+  "id": "B32b",
+  "ini": 51.21,
+  "fim": 52.11,
+  "entrada": "corte"
+ },
+ {
+  "id": "B33",
+  "ini": 52.11,
+  "fim": 53.88,
+  "entrada": "chicote"
+ },
+ {
+  "id": "B33b",
+  "ini": 53.88,
+  "fim": 55.42,
+  "entrada": "corte"
+ },
+ {
+  "id": "B34",
+  "ini": 55.42,
+  "fim": 56.56,
+  "entrada": "chicote"
+ },
+ {
+  "id": "B34b",
+  "ini": 56.56,
+  "fim": 57.96,
+  "entrada": "corte"
+ },
+ {
+  "id": "E35",
+  "ini": 57.96,
+  "fim": 60.73,
+  "entrada": "corte"
+ },
+ {
+  "id": "E35b",
+  "ini": 60.73,
+  "fim": 61.88,
+  "entrada": "corte"
+ },
+ {
+  "id": "E36",
+  "ini": 61.88,
+  "fim": 64.95,
+  "entrada": "chicote"
+ },
+ {
+  "id": "E36b",
+  "ini": 64.95,
+  "fim": 66.09,
+  "entrada": "corte"
+ },
+ {
+  "id": "E37",
+  "ini": 66.09,
+  "fim": 67.92,
+  "entrada": "flash"
+ },
+ {
+  "id": "D38",
+  "ini": 67.92,
+  "fim": 70.88,
+  "entrada": "corte"
+ },
+ {
+  "id": "D38b",
+  "ini": 70.88,
+  "fim": 72.74,
+  "entrada": "corte"
+ },
+ {
+  "id": "D39",
+  "ini": 72.74,
+  "fim": 74.84,
+  "entrada": "corte"
+ },
+ {
+  "id": "D39b",
+  "ini": 74.84,
+  "fim": 76.14,
+  "entrada": "corte"
+ },
+ {
+  "id": "D40",
+  "ini": 76.14,
+  "fim": 78.56,
+  "entrada": "flash"
+ },
+ {
+  "id": "D40b",
+  "ini": 78.56,
+  "fim": 80.37,
+  "entrada": "corte"
+ },
+ {
+  "id": "D41",
+  "ini": 80.37,
+  "fim": 81.99,
+  "entrada": "chicote"
+ },
+ {
+  "id": "D41b",
+  "ini": 81.99,
+  "fim": 84.26,
+  "entrada": "corte"
+ },
+ {
+  "id": "F42h",
+  "ini": 84.26,
+  "fim": 85.27,
+  "entrada": "flash"
+ },
+ {
+  "id": "F42j",
+  "ini": 85.27,
+  "fim": 85.91,
+  "entrada": "corte"
+ },
+ {
+  "id": "F42d",
+  "ini": 85.91,
+  "fim": 86.62,
+  "entrada": "corte"
+ },
+ {
+  "id": "F42",
+  "ini": 86.62,
+  "fim": 89.46,
+  "entrada": "corte"
+ },
+ {
+  "id": "F43",
+  "ini": 89.46,
+  "fim": 91.96,
+  "entrada": "corte"
+ },
+ {
+  "id": "F44",
+  "ini": 91.96,
+  "fim": 95.63,
+  "entrada": "flash"
+ }
+]

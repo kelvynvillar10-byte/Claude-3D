@@ -1,0 +1,310 @@
+[
+ {
+  "palavra": "PARTE",
+  "t": 0.15,
+  "plano": "P00",
+  "plano_no_instante": "P00",
+  "acao": "cartela PARTE 2 com a fenda roxa"
+ },
+ {
+  "palavra": "energia",
+  "t": 3.21,
+  "plano": "P01",
+  "plano_no_instante": "P01",
+  "acao": "a espiral roxa em volta dos três"
+ },
+ {
+  "palavra": "Heitor",
+  "t": 4.97,
+  "plano": "P01h",
+  "plano_no_instante": "P01h",
+  "acao": "close do Heitor na espiral"
+ },
+ {
+  "palavra": "Jubileu",
+  "t": 5.74,
+  "plano": "P01j",
+  "plano_no_instante": "P01j",
+  "acao": "close do Jubileu"
+ },
+ {
+  "palavra": "Davi",
+  "t": 6.65,
+  "plano": "P01d",
+  "plano_no_instante": "P01d",
+  "acao": "close do Davi"
+ },
+ {
+  "palavra": "arremessados",
+  "t": 9.38,
+  "plano": "P02",
+  "plano_no_instante": "P02",
+  "acao": "os três são arremessados e caem; quadro de impacto"
+ },
+ {
+  "palavra": "nada",
+  "t": 13.92,
+  "plano": "P03b",
+  "plano_no_instante": "P03b",
+  "acao": "a mão do Heitor só solta fumaça"
+ },
+ {
+  "palavra": "respondeu",
+  "t": 18.17,
+  "plano": "P04b",
+  "plano_no_instante": "P04b",
+  "acao": "a pedra treme e afunda"
+ },
+ {
+  "palavra": "perdeu",
+  "t": 20.67,
+  "plano": "P05b",
+  "plano_no_instante": "P05b",
+  "acao": "o Davi pula e cai sentado"
+ },
+ {
+  "palavra": "intensa",
+  "t": 27.19,
+  "plano": "V06b",
+  "plano_no_instante": "V06b",
+  "acao": "a aura roxa do vilão cresce"
+ },
+ {
+  "palavra": "experimento",
+  "t": 31.39,
+  "plano": "V07b",
+  "plano_no_instante": "V07b",
+  "acao": "o holograma do experimento"
+ },
+ {
+  "palavra": "segredo",
+  "t": 33.35,
+  "plano": "V08",
+  "plano_no_instante": "V08",
+  "acao": "os três se olham"
+ },
+ {
+  "palavra": "conectados",
+  "t": 36.89,
+  "plano": "V09",
+  "plano_no_instante": "V09",
+  "acao": "as três esferas ligadas"
+ },
+ {
+  "palavra": "juntos",
+  "t": 40.11,
+  "plano": "V10c",
+  "plano_no_instante": "V10c",
+  "acao": "os três se aproximam; as mãos acendem"
+ },
+ {
+  "palavra": "faíscas",
+  "t": 46.66,
+  "plano": "K11c",
+  "plano_no_instante": "K11c",
+  "acao": "as faíscas crescem nas mãos do Heitor"
+ },
+ {
+  "palavra": "chão",
+  "t": 50.38,
+  "plano": "K12",
+  "plano_no_instante": "K12",
+  "acao": "o Jubileu põe as mãos no chão"
+ },
+ {
+  "palavra": "rachadura",
+  "t": 51.81,
+  "plano": "K13",
+  "plano_no_instante": "K13",
+  "acao": "a rachadura corre até os pés do vilão"
+ },
+ {
+  "palavra": "voar",
+  "t": 57.76,
+  "plano": "K14b",
+  "plano_no_instante": "K14b",
+  "acao": "o Davi decola"
+ },
+ {
+  "palavra": "atacou",
+  "t": 58.48,
+  "plano": "K15",
+  "plano_no_instante": "K15",
+  "acao": "o mergulho e o golpe; quadro de impacto"
+ },
+ {
+  "palavra": "recuar",
+  "t": 62.5,
+  "plano": "K16b",
+  "plano_no_instante": "K16b",
+  "acao": "o vilão recua"
+ },
+ {
+  "palavra": "pouco",
+  "t": 64.06,
+  "plano": "K17",
+  "plano_no_instante": "K17",
+  "acao": "a comemoração; a luz roxa sobe"
+ },
+ {
+  "palavra": "explosão",
+  "t": 67.62,
+  "plano": "K18b",
+  "plano_no_instante": "K18b",
+  "acao": "braços para o alto; a explosão roxa"
+ },
+ {
+  "palavra": "longe",
+  "t": 71.1,
+  "plano": "K19",
+  "plano_no_instante": "K19",
+  "acao": "os três voam para longe"
+ },
+ {
+  "palavra": "plano",
+  "t": 73.83,
+  "plano": "L20",
+  "plano_no_instante": "L20",
+  "acao": "o vilão caminha até eles"
+ },
+ {
+  "palavra": "portal",
+  "t": 78.78,
+  "plano": "L21b",
+  "plano_no_instante": "L21b",
+  "acao": "ele suga a energia dos três"
+ },
+ {
+  "palavra": "milhares",
+  "t": 81.28,
+  "plano": "L22",
+  "plano_no_instante": "L22",
+  "acao": "a criatura presa; MILHARES DE ANOS"
+ },
+ {
+  "palavra": "escurecer",
+  "t": 84.68,
+  "plano": "L23b",
+  "plano_no_instante": "L23b",
+  "acao": "o céu escurece"
+ },
+ {
+  "palavra": "rachadura",
+  "t": 86.39,
+  "plano": "L24",
+  "plano_no_instante": "L24",
+  "acao": "a fenda roxa abre entre as nuvens"
+ },
+ {
+  "palavra": "cidade",
+  "t": 90.24,
+  "plano": "L24b",
+  "plano_no_instante": "L24b",
+  "acao": "a cidade tingida de roxo"
+ },
+ {
+  "palavra": "sombra",
+  "t": 91.29,
+  "plano": "L25",
+  "plano_no_instante": "L25",
+  "acao": "a silhueta surge na fenda"
+ },
+ {
+  "palavra": "queria",
+  "t": 97.49,
+  "plano": "L26b",
+  "plano_no_instante": "L26b",
+  "acao": "o vilão ri de braços abertos"
+ },
+ {
+  "palavra": "errado",
+  "t": 100.16,
+  "plano": "L27",
+  "plano_no_instante": "L27",
+  "acao": "os olhos vermelhos acendem"
+ },
+ {
+  "palavra": "mão",
+  "t": 101.13,
+  "plano": "G28",
+  "plano_no_instante": "G28",
+  "acao": "a mão gigante desce"
+ },
+ {
+  "palavra": "agarrou",
+  "t": 103.65,
+  "plano": "G28b",
+  "plano_no_instante": "G28b",
+  "acao": "a mão agarra o vilão"
+ },
+ {
+  "palavra": "rachar",
+  "t": 107.22,
+  "plano": "G29",
+  "plano_no_instante": "G29",
+  "acao": "a armadura racha"
+ },
+ {
+  "palavra": "arrastado",
+  "t": 108.82,
+  "plano": "G29b",
+  "plano_no_instante": "G29b",
+  "acao": "ele é puxado para dentro da fenda"
+ },
+ {
+  "palavra": "paralisados",
+  "t": 114.29,
+  "plano": "Z30c",
+  "plano_no_instante": "Z30c",
+  "acao": "os três paralisados"
+ },
+ {
+  "palavra": "diretamente",
+  "t": 118.35,
+  "plano": "Z31",
+  "plano_no_instante": "Z31",
+  "acao": "a criatura olha para eles"
+ },
+ {
+  "palavra": "vermelha",
+  "t": 125.81,
+  "plano": "Z32b",
+  "plano_no_instante": "Z32b",
+  "acao": "a luz vermelha no peito do Heitor"
+ },
+ {
+  "palavra": "assustador",
+  "t": 129.24,
+  "plano": "Z33",
+  "plano_no_instante": "Z33",
+  "acao": "o Jubileu e o Davi olham para o Heitor"
+ },
+ {
+  "palavra": "Jubileu",
+  "t": 133.27,
+  "plano": "Z34jb",
+  "plano_no_instante": "Z34jb",
+  "acao": "a luz no peito do Jubileu"
+ },
+ {
+  "palavra": "Davi",
+  "t": 134.01,
+  "plano": "Z34d",
+  "plano_no_instante": "Z34d",
+  "acao": "a luz no peito do Davi"
+ },
+ {
+  "palavra": "segredo",
+  "t": 136.52,
+  "plano": "Z35",
+  "plano_no_instante": "Z35",
+  "acao": "os três com a luz no peito; o portal no alto"
+ },
+ {
+  "palavra": "CONTINUA",
+  "t": 139.14,
+  "plano": "Z36",
+  "plano_no_instante": "Z36",
+  "acao": "cartela CONTINUA NA PARTE 3 / SEGUE O MODO CURIOSO"
+ }
+]

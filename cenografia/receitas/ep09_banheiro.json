@@ -1,0 +1,23 @@
+{
+ "nome": "ep09_banheiro",
+ "descricao": "EP09: banheiro de apartamento em escala humana (Lucas 1,75 m): azulejo até 1,45 m, gabinete com cuba de apoio, espelho com moldura (o reflexo, o número e a mensagem entram no compositor pelas âncoras do espelho), box com cortina, porta para o corredor, janela alta.",
+ "semente": 91,
+ "saida": {"largura": 1080, "altura": 1920, "overscan": 0.25, "amostras": 64,
+           "amostras_por_camada": {"ceu": 2, "longe": 32, "meio": 40, "perto": 32}},
+ "camera": {"pos": [0.42, -0.35, 1.62], "alvo": [0.0, 1.4, 1.45], "lente_mm": 24},
+ "luz": {"preset": "manha", "efeito": [{"pos": [0.0, 0.3, 1.6], "watts": 40, "cor": "#ffffff", "raio": 0.3}]},
+ "camadas": ["ceu", "longe", "meio", "perto"],
+ "ancoras": {"esp_se": [-0.32, 1.386, 2.0], "esp_sd": [0.32, 1.386, 2.0], "esp_id": [0.32, 1.386, 1.2], "esp_ie": [-0.32, 1.386, 1.2]},
+ "textos_permitidos": [],
+ "componentes": [
+  {"tipo": "camera_macro", "camada": "meio", "params": {"clip_inicio_m": 0.02}},
+  {"tipo": "quarto", "camada": "longe", "params": {"x0": -1.1, "x1": 1.1, "y0": -1.4, "y1": 1.4, "pe_direito": 2.6, "janela_x": [-0.35, 0.3], "janela_z": [1.65, 2.25],
+            "cor_parede": "#e4ece8", "cor_cortina": "#eef2f0", "janela_w": 140}},
+  {"tipo": "azulejos", "camada": "longe", "params": {"x0": -1.1, "x1": 1.1, "y0": -1.4, "y1": 1.4}},
+  {"tipo": "pia_espelho", "camada": "meio", "params": {"x": 0.0, "y_parede": 1.4}},
+  {"tipo": "cortina_box", "camada": "meio", "params": {"x_cortina": 0.45, "y0": -1.4, "y1": -0.45}},
+  {"tipo": "porta_corredor", "camada": "longe", "params": {"x_parede": -1.1, "y": -0.45, "cor_porta": "#e9e4da"}},
+  {"tipo": "tapete", "camada": "perto", "params": {"x0": -0.35, "y0": 0.45, "x1": 0.35, "y1": 0.88, "cor": "#5aa0a8", "cor_listra": "#f1e7d0"}},
+  {"tipo": "luminaria_teto", "camada": "longe", "params": {"x": 0.0, "y": 0.0, "z": 2.6, "watts": 45}}
+ ]
+}

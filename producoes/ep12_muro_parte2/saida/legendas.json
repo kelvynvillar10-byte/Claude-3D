@@ -1,0 +1,985 @@
+[
+ {
+  "ini": 0.15,
+  "fim": 1.17,
+  "txt": "DUDU ESTAVA OLHANDO",
+  "dest": [
+   "DUDU"
+  ]
+ },
+ {
+  "ini": 1.17,
+  "fim": 2.15,
+  "txt": "PELA JANELA DAQUELA",
+  "dest": [
+   "JANELA"
+  ]
+ },
+ {
+  "ini": 2.15,
+  "fim": 3.77,
+  "txt": "MANSÃO GIGANTESCA",
+  "dest": [
+   "MANSÃO",
+   "GIGANTESCA"
+  ]
+ },
+ {
+  "ini": 3.77,
+  "fim": 4.81,
+  "txt": "SEM ACREDITAR NO",
+  "dest": [
+   "ACREDITAR"
+  ]
+ },
+ {
+  "ini": 4.81,
+  "fim": 5.43,
+  "txt": "QUE SEUS OLHOS",
+  "dest": []
+ },
+ {
+  "ini": 5.43,
+  "fim": 6.67,
+  "txt": "ESTAVAM VENDO",
+  "dest": []
+ },
+ {
+  "ini": 6.67,
+  "fim": 7.87,
+  "txt": "SENTADO NO SOFÁ",
+  "dest": [
+   "SOFÁ"
+  ]
+ },
+ {
+  "ini": 7.87,
+  "fim": 9.07,
+  "txt": "TOMANDO TRANQUILAMENTE",
+  "dest": []
+ },
+ {
+  "ini": 9.07,
+  "fim": 9.89,
+  "txt": "UMA XÍCARA DE",
+  "dest": []
+ },
+ {
+  "ini": 9.89,
+  "fim": 10.75,
+  "txt": "CAFÉ",
+  "dest": [
+   "CAFÉ"
+  ]
+ },
+ {
+  "ini": 10.75,
+  "fim": 12.2,
+  "txt": "ESTAVA SEU SEBASTIÃO!",
+  "dest": [
+   "SEBASTIÃO"
+  ]
+ },
+ {
+  "ini": 12.2,
+  "fim": 13.58,
+  "txt": "O MESMO SENHOR",
+  "dest": []
+ },
+ {
+  "ini": 13.58,
+  "fim": 14.23,
+  "txt": "QUE TODOS OS",
+  "dest": []
+ },
+ {
+  "ini": 14.23,
+  "fim": 15.43,
+  "txt": "DIAS ATRAVESSAVA AQUELA",
+  "dest": []
+ },
+ {
+  "ini": 15.43,
+  "fim": 16.27,
+  "txt": "PEQUENA PORTA NO",
+  "dest": [
+   "PORTA"
+  ]
+ },
+ {
+  "ini": 16.27,
+  "fim": 17.1,
+  "txt": "MURO",
+  "dest": [
+   "MURO"
+  ]
+ },
+ {
+  "ini": 17.1,
+  "fim": 19.14,
+  "txt": "DUDU FICOU PARALISADO",
+  "dest": [
+   "DUDU",
+   "PARALISADO"
+  ]
+ },
+ {
+  "ini": 19.14,
+  "fim": 19.81,
+  "txt": "MAS",
+  "dest": []
+ },
+ {
+  "ini": 19.81,
+  "fim": 20.51,
+  "txt": "ANTES QUE PUDESSE",
+  "dest": []
+ },
+ {
+  "ini": 20.51,
+  "fim": 21.39,
+  "txt": "PERGUNTAR QUALQUER",
+  "dest": []
+ },
+ {
+  "ini": 21.39,
+  "fim": 22.01,
+  "txt": "COISA",
+  "dest": []
+ },
+ {
+  "ini": 22.01,
+  "fim": 23.01,
+  "txt": "SEU SEBASTIÃO OLHOU",
+  "dest": [
+   "SEBASTIÃO"
+  ]
+ },
+ {
+  "ini": 23.01,
+  "fim": 24.36,
+  "txt": "DIRETAMENTE PARA ELE",
+  "dest": []
+ },
+ {
+  "ini": 24.36,
+  "fim": 25.38,
+  "txt": "E DISSE",
+  "dest": []
+ },
+ {
+  "ini": 25.38,
+  "fim": 27.11,
+  "txt": "ENTÃO VOCÊ FINALMENTE",
+  "dest": []
+ },
+ {
+  "ini": 27.11,
+  "fim": 28.09,
+  "txt": "DESCOBRIU",
+  "dest": [
+   "DESCOBRIU"
+  ]
+ },
+ {
+  "ini": 28.09,
+  "fim": 29.25,
+  "txt": "DUDU PERGUNTOU",
+  "dest": [
+   "DUDU"
+  ]
+ },
+ {
+  "ini": 29.25,
+  "fim": 30.25,
+  "txt": "ASSUSTADO",
+  "dest": [
+   "ASSUSTADO"
+  ]
+ },
+ {
+  "ini": 30.25,
+  "fim": 31.07,
+  "txt": "FOI VOCÊ QUE",
+  "dest": []
+ },
+ {
+  "ini": 31.07,
+  "fim": 32.18,
+  "txt": "CRIOU ESSE MURO?",
+  "dest": [
+   "MURO"
+  ]
+ },
+ {
+  "ini": 32.18,
+  "fim": 32.95,
+  "txt": "VOCÊ SABIA QUE",
+  "dest": []
+ },
+ {
+  "ini": 32.95,
+  "fim": 33.55,
+  "txt": "OS DOIS LADOS",
+  "dest": []
+ },
+ {
+  "ini": 33.55,
+  "fim": 34.43,
+  "txt": "ERAM PRATICAMENTE",
+  "dest": []
+ },
+ {
+  "ini": 34.43,
+  "fim": 35.43,
+  "txt": "IGUAIS?",
+  "dest": [
+   "IGUAIS"
+  ]
+ },
+ {
+  "ini": 35.43,
+  "fim": 36.33,
+  "txt": "SEU SEBASTIÃO DEU",
+  "dest": [
+   "SEBASTIÃO"
+  ]
+ },
+ {
+  "ini": 36.33,
+  "fim": 37.26,
+  "txt": "UMA RISADA E",
+  "dest": [
+   "RISADA"
+  ]
+ },
+ {
+  "ini": 37.26,
+  "fim": 38.09,
+  "txt": "RESPONDEU",
+  "dest": []
+ },
+ {
+  "ini": 38.09,
+  "fim": 39.41,
+  "txt": "CLARO QUE SABIA!",
+  "dest": [
+   "CLARO"
+  ]
+ },
+ {
+  "ini": 39.41,
+  "fim": 40.45,
+  "txt": "DURANTE TODOS ESSES",
+  "dest": []
+ },
+ {
+  "ini": 40.45,
+  "fim": 41.01,
+  "txt": "ANOS",
+  "dest": []
+ },
+ {
+  "ini": 41.01,
+  "fim": 41.81,
+  "txt": "FIZ OS MORADORES",
+  "dest": []
+ },
+ {
+  "ini": 41.81,
+  "fim": 43.05,
+  "txt": "ACREDITAREM QUE EXISTIA",
+  "dest": []
+ },
+ {
+  "ini": 43.05,
+  "fim": 43.91,
+  "txt": "UM LADO RICO",
+  "dest": [
+   "RICO"
+  ]
+ },
+ {
+  "ini": 43.91,
+  "fim": 44.42,
+  "txt": "E UM LADO",
+  "dest": []
+ },
+ {
+  "ini": 44.42,
+  "fim": 45.31,
+  "txt": "POBRE",
+  "dest": [
+   "POBRE"
+  ]
+ },
+ {
+  "ini": 45.31,
+  "fim": 46.29,
+  "txt": "ENQUANTO ELES BRIGAVAM",
+  "dest": [
+   "BRIGAVAM"
+  ]
+ },
+ {
+  "ini": 46.29,
+  "fim": 47.29,
+  "txt": "E SE ODIAVAM",
+  "dest": [
+   "ODIAVAM"
+  ]
+ },
+ {
+  "ini": 47.29,
+  "fim": 48.51,
+  "txt": "EU CONTROLAVA TUDO",
+  "dest": [
+   "CONTROLAVA",
+   "TUDO"
+  ]
+ },
+ {
+  "ini": 48.51,
+  "fim": 49.75,
+  "txt": "DAQUI DE CIMA!",
+  "dest": [
+   "CIMA"
+  ]
+ },
+ {
+  "ini": 49.75,
+  "fim": 51.01,
+  "txt": "DUDU NÃO CONSEGUIA",
+  "dest": [
+   "DUDU"
+  ]
+ },
+ {
+  "ini": 51.01,
+  "fim": 51.84,
+  "txt": "ACREDITAR",
+  "dest": [
+   "ACREDITAR"
+  ]
+ },
+ {
+  "ini": 51.84,
+  "fim": 53.17,
+  "txt": "SEU SEBASTIÃO EXPLICOU",
+  "dest": [
+   "SEBASTIÃO"
+  ]
+ },
+ {
+  "ini": 53.17,
+  "fim": 53.89,
+  "txt": "QUE A MANSÃO",
+  "dest": [
+   "MANSÃO"
+  ]
+ },
+ {
+  "ini": 53.89,
+  "fim": 55.29,
+  "txt": "A ESCADA DOURADA",
+  "dest": [
+   "ESCADA",
+   "DOURADA"
+  ]
+ },
+ {
+  "ini": 55.29,
+  "fim": 55.85,
+  "txt": "E TODO AQUELE",
+  "dest": []
+ },
+ {
+  "ini": 55.85,
+  "fim": 57.41,
+  "txt": "LUXO ERAM SUSTENTADOS",
+  "dest": [
+   "LUXO"
+  ]
+ },
+ {
+  "ini": 57.41,
+  "fim": 58.41,
+  "txt": "PELO TRABALHO E",
+  "dest": [
+   "TRABALHO"
+  ]
+ },
+ {
+  "ini": 58.41,
+  "fim": 59.23,
+  "txt": "PELO DINHEIRO QUE",
+  "dest": [
+   "DINHEIRO"
+  ]
+ },
+ {
+  "ini": 59.23,
+  "fim": 59.94,
+  "txt": "ELE TIRAVA DOS",
+  "dest": []
+ },
+ {
+  "ini": 59.94,
+  "fim": 61.4,
+  "txt": "PRÓPRIOS MORADORES",
+  "dest": []
+ },
+ {
+  "ini": 61.4,
+  "fim": 62.57,
+  "txt": "REVOLTADO",
+  "dest": [
+   "REVOLTADO"
+  ]
+ },
+ {
+  "ini": 62.57,
+  "fim": 63.47,
+  "txt": "DUDU DEU MEIA-VOLTA",
+  "dest": [
+   "DUDU"
+  ]
+ },
+ {
+  "ini": 63.47,
+  "fim": 64.54,
+  "txt": "E SAIU CORRENDO",
+  "dest": [
+   "CORRENDO"
+  ]
+ },
+ {
+  "ini": 64.54,
+  "fim": 65.85,
+  "txt": "DESCEU AQUELA ESCADARIA",
+  "dest": [
+   "ESCADARIA"
+  ]
+ },
+ {
+  "ini": 65.85,
+  "fim": 66.75,
+  "txt": "DOURADA O MAIS",
+  "dest": [
+   "DOURADA"
+  ]
+ },
+ {
+  "ini": 66.75,
+  "fim": 68.07,
+  "txt": "RÁPIDO QUE CONSEGUIU",
+  "dest": []
+ },
+ {
+  "ini": 68.07,
+  "fim": 68.95,
+  "txt": "ATRAVESSOU O CAMINHO",
+  "dest": []
+ },
+ {
+  "ini": 68.95,
+  "fim": 69.71,
+  "txt": "ENTRE AS NUVENS",
+  "dest": [
+   "NUVENS"
+  ]
+ },
+ {
+  "ini": 69.71,
+  "fim": 70.99,
+  "txt": "E ESCALOU NOVAMENTE",
+  "dest": []
+ },
+ {
+  "ini": 70.99,
+  "fim": 71.77,
+  "txt": "O MURO USANDO",
+  "dest": [
+   "MURO"
+  ]
+ },
+ {
+  "ini": 71.77,
+  "fim": 73.36,
+  "txt": "SUAS DUAS CENOURAS",
+  "dest": [
+   "CENOURAS"
+  ]
+ },
+ {
+  "ini": 73.36,
+  "fim": 74.11,
+  "txt": "QUANDO CHEGOU AO",
+  "dest": []
+ },
+ {
+  "ini": 74.11,
+  "fim": 75.11,
+  "txt": "OUTRO LADO",
+  "dest": []
+ },
+ {
+  "ini": 75.11,
+  "fim": 75.77,
+  "txt": "CORREU PELAS RUAS",
+  "dest": []
+ },
+ {
+  "ini": 75.77,
+  "fim": 76.44,
+  "txt": "GRITANDO",
+  "dest": []
+ },
+ {
+  "ini": 76.44,
+  "fim": 77.65,
+  "txt": "ACORDEM!",
+  "dest": [
+   "ACORDEM"
+  ]
+ },
+ {
+  "ini": 77.65,
+  "fim": 78.47,
+  "txt": "EU DESCOBRI QUEM",
+  "dest": [
+   "DESCOBRI"
+  ]
+ },
+ {
+  "ini": 78.47,
+  "fim": 79.31,
+  "txt": "ESTÁ POR TRÁS",
+  "dest": []
+ },
+ {
+  "ini": 79.31,
+  "fim": 80.12,
+  "txt": "DE TUDO!",
+  "dest": [
+   "TUDO"
+  ]
+ },
+ {
+  "ini": 80.12,
+  "fim": 81.13,
+  "txt": "OS MORADORES SAÍRAM",
+  "dest": []
+ },
+ {
+  "ini": 81.13,
+  "fim": 81.77,
+  "txt": "DE SUAS CASAS",
+  "dest": []
+ },
+ {
+  "ini": 81.77,
+  "fim": 83.29,
+  "txt": "SEM ENTENDER NADA",
+  "dest": [
+   "NADA"
+  ]
+ },
+ {
+  "ini": 83.29,
+  "fim": 84.27,
+  "txt": "DUDU APONTOU PARA",
+  "dest": [
+   "DUDU"
+  ]
+ },
+ {
+  "ini": 84.27,
+  "fim": 85.03,
+  "txt": "A PEQUENA PORTA",
+  "dest": [
+   "PORTA"
+  ]
+ },
+ {
+  "ini": 85.03,
+  "fim": 85.83,
+  "txt": "NO MURO E",
+  "dest": [
+   "MURO"
+  ]
+ },
+ {
+  "ini": 85.83,
+  "fim": 86.63,
+  "txt": "REVELOU",
+  "dest": []
+ },
+ {
+  "ini": 86.63,
+  "fim": 87.13,
+  "txt": "É O SEU",
+  "dest": []
+ },
+ {
+  "ini": 87.13,
+  "fim": 88.21,
+  "txt": "SEBASTIÃO!",
+  "dest": [
+   "SEBASTIÃO"
+  ]
+ },
+ {
+  "ini": 88.21,
+  "fim": 89.05,
+  "txt": "ELE MENTIU PRA",
+  "dest": [
+   "MENTIU"
+  ]
+ },
+ {
+  "ini": 89.05,
+  "fim": 90.07,
+  "txt": "TODO MUNDO!",
+  "dest": [
+   "MUNDO"
+  ]
+ },
+ {
+  "ini": 90.07,
+  "fim": 90.91,
+  "txt": "OS DOIS LADOS",
+  "dest": []
+ },
+ {
+  "ini": 90.91,
+  "fim": 91.91,
+  "txt": "SÃO IGUAIS!",
+  "dest": [
+   "IGUAIS"
+  ]
+ },
+ {
+  "ini": 91.91,
+  "fim": 92.57,
+  "txt": "ELE FEZ A",
+  "dest": []
+ },
+ {
+  "ini": 92.57,
+  "fim": 93.43,
+  "txt": "GENTE ACREDITAR QUE",
+  "dest": [
+   "ACREDITAR"
+  ]
+ },
+ {
+  "ini": 93.43,
+  "fim": 94.29,
+  "txt": "ÉRAMOS DIFERENTES",
+  "dest": [
+   "DIFERENTES"
+  ]
+ },
+ {
+  "ini": 94.29,
+  "fim": 95.47,
+  "txt": "PARA CONTROLAR NOSSA",
+  "dest": []
+ },
+ {
+  "ini": 95.47,
+  "fim": 96.34,
+  "txt": "VIDA!",
+  "dest": [
+   "VIDA"
+  ]
+ },
+ {
+  "ini": 96.34,
+  "fim": 97.69,
+  "txt": "NAQUELE MOMENTO",
+  "dest": []
+ },
+ {
+  "ini": 97.69,
+  "fim": 98.41,
+  "txt": "TODOS FICARAM EM",
+  "dest": []
+ },
+ {
+  "ini": 98.41,
+  "fim": 99.3,
+  "txt": "SILÊNCIO",
+  "dest": [
+   "SILÊNCIO"
+  ]
+ },
+ {
+  "ini": 99.3,
+  "fim": 100.39,
+  "txt": "ALGUNS COMEÇARAM A",
+  "dest": []
+ },
+ {
+  "ini": 100.39,
+  "fim": 101.29,
+  "txt": "CHORAR",
+  "dest": [
+   "CHORAR"
+  ]
+ },
+ {
+  "ini": 101.29,
+  "fim": 102.98,
+  "txt": "OUTROS FICARAM FURIOSOS",
+  "dest": [
+   "FURIOSOS"
+  ]
+ },
+ {
+  "ini": 102.98,
+  "fim": 103.71,
+  "txt": "E QUANDO SEU",
+  "dest": []
+ },
+ {
+  "ini": 103.71,
+  "fim": 104.71,
+  "txt": "SEBASTIÃO APARECEU",
+  "dest": [
+   "SEBASTIÃO"
+  ]
+ },
+ {
+  "ini": 104.71,
+  "fim": 106.15,
+  "txt": "NA PEQUENA PORTA",
+  "dest": [
+   "PORTA"
+  ]
+ },
+ {
+  "ini": 106.15,
+  "fim": 107.11,
+  "txt": "ENCONTROU CENTENAS",
+  "dest": [
+   "CENTENAS"
+  ]
+ },
+ {
+  "ini": 107.11,
+  "fim": 108.19,
+  "txt": "DE MORADORES ESPERANDO",
+  "dest": []
+ },
+ {
+  "ini": 108.19,
+  "fim": 109.16,
+  "txt": "POR ELE",
+  "dest": []
+ },
+ {
+  "ini": 109.16,
+  "fim": 110.47,
+  "txt": "PELA PRIMEIRA VEZ",
+  "dest": []
+ },
+ {
+  "ini": 110.47,
+  "fim": 111.21,
+  "txt": "ELE NÃO TINHA",
+  "dest": []
+ },
+ {
+  "ini": 111.21,
+  "fim": 112.59,
+  "txt": "PARA ONDE FUGIR",
+  "dest": [
+   "FUGIR"
+  ]
+ },
+ {
+  "ini": 112.59,
+  "fim": 113.73,
+  "txt": "OS MORADORES DECIDIRAM",
+  "dest": []
+ },
+ {
+  "ini": 113.73,
+  "fim": 114.91,
+  "txt": "DERRUBAR O MURO",
+  "dest": [
+   "DERRUBAR",
+   "MURO"
+  ]
+ },
+ {
+  "ini": 114.91,
+  "fim": 115.53,
+  "txt": "E AS DUAS",
+  "dest": []
+ },
+ {
+  "ini": 115.53,
+  "fim": 116.43,
+  "txt": "PARTES DA CIDADE",
+  "dest": []
+ },
+ {
+  "ini": 116.43,
+  "fim": 118.33,
+  "txt": "FINALMENTE SE UNIRAM",
+  "dest": [
+   "UNIRAM"
+  ]
+ },
+ {
+  "ini": 118.33,
+  "fim": 119.13,
+  "txt": "E DUDU?",
+  "dest": [
+   "DUDU"
+  ]
+ },
+ {
+  "ini": 119.13,
+  "fim": 120.15,
+  "txt": "DUDU VIROU O",
+  "dest": [
+   "DUDU"
+  ]
+ },
+ {
+  "ini": 120.15,
+  "fim": 120.97,
+  "txt": "GAROTO QUE REVELOU",
+  "dest": []
+ },
+ {
+  "ini": 120.97,
+  "fim": 122.03,
+  "txt": "A MAIOR MENTIRA",
+  "dest": [
+   "MENTIRA"
+  ]
+ },
+ {
+  "ini": 122.03,
+  "fim": 122.81,
+  "txt": "QUE AQUELA CIDADE",
+  "dest": []
+ },
+ {
+  "ini": 122.81,
+  "fim": 124.25,
+  "txt": "JÁ TINHA CONHECIDO",
+  "dest": []
+ },
+ {
+  "ini": 124.25,
+  "fim": 124.89,
+  "txt": "PORQUE",
+  "dest": []
+ },
+ {
+  "ini": 124.89,
+  "fim": 125.45,
+  "txt": "NO FIM DAS",
+  "dest": []
+ },
+ {
+  "ini": 125.45,
+  "fim": 126.25,
+  "txt": "CONTAS",
+  "dest": []
+ },
+ {
+  "ini": 126.25,
+  "fim": 126.91,
+  "txt": "O MURO MAIS",
+  "dest": [
+   "MURO"
+  ]
+ },
+ {
+  "ini": 126.91,
+  "fim": 128.09,
+  "txt": "DIFÍCIL DE DERRUBAR",
+  "dest": [
+   "DERRUBAR"
+  ]
+ },
+ {
+  "ini": 128.09,
+  "fim": 128.93,
+  "txt": "NUNCA FOI FEITO",
+  "dest": []
+ },
+ {
+  "ini": 128.93,
+  "fim": 130.13,
+  "txt": "DE TIJOLOS",
+  "dest": [
+   "TIJOLOS"
+  ]
+ },
+ {
+  "ini": 130.13,
+  "fim": 130.79,
+  "txt": "FOI FEITO DE",
+  "dest": []
+ },
+ {
+  "ini": 130.79,
+  "fim": 132.17,
+  "txt": "MENTIRAS QUE FIZERAM",
+  "dest": [
+   "MENTIRAS"
+  ]
+ },
+ {
+  "ini": 132.17,
+  "fim": 133.41,
+  "txt": "AS PESSOAS ACREDITAREM",
+  "dest": []
+ },
+ {
+  "ini": 133.41,
+  "fim": 134.92,
+  "txt": "QUE ERAM INIMIGAS",
+  "dest": [
+   "INIMIGAS"
+  ]
+ },
+ {
+  "ini": 134.92,
+  "fim": 135.78,
+  "txt": "E TU",
+  "dest": []
+ },
+ {
+  "ini": 135.78,
+  "fim": 136.79,
+  "txt": "TERIA CORAGEM DE",
+  "dest": [
+   "CORAGEM"
+  ]
+ },
+ {
+  "ini": 136.79,
+  "fim": 137.97,
+  "txt": "ENFRENTAR SEU SEBASTIÃO",
+  "dest": [
+   "SEBASTIÃO"
+  ]
+ },
+ {
+  "ini": 137.97,
+  "fim": 139.23,
+  "txt": "COMO DUDU FEZ?",
+  "dest": [
+   "DUDU"
+  ]
+ }
+]

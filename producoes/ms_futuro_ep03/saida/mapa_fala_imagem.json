@@ -1,0 +1,443 @@
+[
+ {
+  "palavra": "visão",
+  "t": 2.23,
+  "plano": "P02",
+  "plano_no_instante": "P02",
+  "acao": "o reflexo azul passa pelo rosto"
+ },
+ {
+  "palavra": "próprio",
+  "t": 4.37,
+  "plano": "P03",
+  "plano_no_instante": "P03",
+  "acao": "a lupa: a silhueta é o próprio Matheus"
+ },
+ {
+  "palavra": "destruída",
+  "t": 6.55,
+  "plano": "P04",
+  "plano_no_instante": "P04",
+  "acao": "o centro destruído"
+ },
+ {
+  "palavra": "rafael",
+  "t": 9.11,
+  "plano": "P05",
+  "plano_no_instante": "P05",
+  "acao": "a foto dos dois amigos"
+ },
+ {
+  "palavra": "tragédia",
+  "t": 11.29,
+  "plano": "P06",
+  "plano_no_instante": "P06",
+  "acao": "a foto falha: o Rafael da visão"
+ },
+ {
+  "palavra": "desesperado",
+  "t": 12.24,
+  "plano": "P07",
+  "plano_no_instante": "P07",
+  "acao": "anda rápido olhando em volta"
+ },
+ {
+  "palavra": "procurar",
+  "t": 14.85,
+  "plano": "P08",
+  "plano_no_instante": "P08",
+  "acao": "olha para os dois lados"
+ },
+ {
+  "palavra": "rafael",
+  "t": 15.25,
+  "plano": "P09",
+  "plano_no_instante": "P09",
+  "acao": "o Rafael longe"
+ },
+ {
+  "palavra": "encontrou",
+  "t": 16.45,
+  "plano": "P10",
+  "plano_no_instante": "P10",
+  "acao": "o Rafael ergue a cabeça e acena"
+ },
+ {
+  "palavra": "normalmente",
+  "t": 18.21,
+  "plano": "P11",
+  "plano_no_instante": "P11",
+  "acao": "acena forçando um sorriso"
+ },
+ {
+  "palavra": "curiosidade",
+  "t": 20.41,
+  "plano": "P12",
+  "plano_no_instante": "P12",
+  "acao": "o olhar desce para o braço"
+ },
+ {
+  "palavra": "perguntou",
+  "t": 21.79,
+  "plano": "P13",
+  "plano_no_instante": "P13",
+  "acao": "respira fundo"
+ },
+ {
+  "palavra": "escondendo",
+  "t": 24.17,
+  "plano": "P14",
+  "plano_no_instante": "P14",
+  "acao": "pergunta"
+ },
+ {
+  "palavra": "confuso",
+  "t": 26.71,
+  "plano": "P15",
+  "plano_no_instante": "P15",
+  "acao": "dá de ombros, sem graça"
+ },
+ {
+  "palavra": "falando",
+  "t": 29.07,
+  "plano": "P16",
+  "plano_no_instante": "P16",
+  "acao": "o Rafael responde"
+ },
+ {
+  "palavra": "braço",
+  "t": 32.23,
+  "plano": "P17",
+  "plano_no_instante": "P17",
+  "acao": "a mão no antebraço"
+ },
+ {
+  "palavra": "vez",
+  "t": 33.79,
+  "plano": "P18",
+  "plano_no_instante": "P18",
+  "acao": "o anel abre branco"
+ },
+ {
+  "palavra": "diferente",
+  "t": 36.19,
+  "plano": "P19",
+  "plano_no_instante": "P19",
+  "acao": "o olho arregalado"
+ },
+ {
+  "palavra": "visão",
+  "t": 37.53,
+  "plano": "P20",
+  "plano_no_instante": "P20",
+  "acao": "a visão azul"
+ },
+ {
+  "palavra": "destruída",
+  "t": 40.05,
+  "plano": "P21",
+  "plano_no_instante": "P21",
+  "acao": "o centro em ruínas"
+ },
+ {
+  "palavra": "repente",
+  "t": 41.65,
+  "plano": "P22",
+  "plano_no_instante": "P22",
+  "acao": "tudo congela"
+ },
+ {
+  "palavra": "silêncio",
+  "t": 43.33,
+  "plano": "P23",
+  "plano_no_instante": "P23",
+  "acao": "olha em volta, partículas paradas"
+ },
+ {
+  "palavra": "fumaça",
+  "t": 44.45,
+  "plano": "P24",
+  "plano_no_instante": "P24",
+  "acao": "a fumaça recua"
+ },
+ {
+  "palavra": "prédios",
+  "t": 46.33,
+  "plano": "P25",
+  "plano_no_instante": "P25",
+  "acao": "os prédios se recompõem"
+ },
+ {
+  "palavra": "pessoa",
+  "t": 48.57,
+  "plano": "P26",
+  "plano_no_instante": "P26",
+  "acao": "alguém caminhando"
+ },
+ {
+  "palavra": "paralisado",
+  "t": 52.2,
+  "plano": "P27",
+  "plano_no_instante": "P27",
+  "acao": "o jovem imóvel"
+ },
+ {
+  "palavra": "ele",
+  "t": 53.73,
+  "plano": "P28",
+  "plano_no_instante": "P28",
+  "acao": "era ele mesmo"
+ },
+ {
+  "palavra": "agora",
+  "t": 56.13,
+  "plano": "P29",
+  "plano_no_instante": "P29",
+  "acao": "a tela dividida"
+ },
+ {
+  "palavra": "velha",
+  "t": 58.23,
+  "plano": "P30",
+  "plano_no_instante": "P30",
+  "acao": "o relógio rachado"
+ },
+ {
+  "palavra": "cansado",
+  "t": 59.27,
+  "plano": "P31",
+  "plano_no_instante": "P31",
+  "acao": "olheira"
+ },
+ {
+  "palavra": "perdido",
+  "t": 61.45,
+  "plano": "P32",
+  "plano_no_instante": "P32",
+  "acao": "olhos marejados"
+ },
+ {
+  "palavra": "diretamente",
+  "t": 63.51,
+  "plano": "P33",
+  "plano_no_instante": "P33",
+  "acao": "olha para a câmera"
+ },
+ {
+  "palavra": "encontrar",
+  "t": 67.51,
+  "plano": "P35",
+  "plano_no_instante": "P35",
+  "acao": "fala"
+ },
+ {
+  "palavra": "falar",
+  "t": 69.35,
+  "plano": "P36",
+  "plano_no_instante": "P36",
+  "acao": "a boca abre sem som"
+ },
+ {
+  "palavra": "mexer",
+  "t": 70.97,
+  "plano": "P37",
+  "plano_no_instante": "P37",
+  "acao": "o contorno branco o prende"
+ },
+ {
+  "palavra": "continuou",
+  "t": 72.95,
+  "plano": "P38",
+  "plano_no_instante": "P38",
+  "acao": "o velho dá dois passos"
+ },
+ {
+  "palavra": "atenção",
+  "t": 74.71,
+  "plano": "P39",
+  "plano_no_instante": "P39",
+  "acao": "o indicador erguido"
+ },
+ {
+  "palavra": "futuro",
+  "t": 77.83,
+  "plano": "P40",
+  "plano_no_instante": "P40",
+  "acao": "os toques se apagam"
+ },
+ {
+  "palavra": "poder",
+  "t": 79.69,
+  "plano": "P41",
+  "plano_no_instante": "P41",
+  "acao": "o relógio acende; rachadura"
+ },
+ {
+  "palavra": "provocar",
+  "t": 81.43,
+  "plano": "P42",
+  "plano_no_instante": "P42",
+  "acao": "os dominós vermelhos"
+ },
+ {
+  "palavra": "tragédia",
+  "t": 82.03,
+  "plano": "P43",
+  "plano_no_instante": "P43",
+  "acao": "o olho com a explosão"
+ },
+ {
+  "palavra": "desesperado",
+  "t": 85.02,
+  "plano": "P44",
+  "plano_no_instante": "P44",
+  "acao": "o contorno estoura"
+ },
+ {
+  "palavra": "impedir",
+  "t": 87.06,
+  "plano": "P45",
+  "plano_no_instante": "P45",
+  "acao": "lágrima"
+ },
+ {
+  "palavra": "aproximou",
+  "t": 88.92,
+  "plano": "P46",
+  "plano_no_instante": "P46",
+  "acao": "a mão no ombro"
+ },
+ {
+  "palavra": "maneira",
+  "t": 91.8,
+  "plano": "P47",
+  "plano_no_instante": "P47",
+  "acao": "olhar firme"
+ },
+ {
+  "palavra": "deu",
+  "t": 94.56,
+  "plano": "P48",
+  "plano_no_instante": "P48",
+  "acao": "as mãos e os dois relógios"
+ },
+ {
+  "palavra": "explicar",
+  "t": 96.6,
+  "plano": "P49",
+  "plano_no_instante": "P49",
+  "acao": "o rosto racha"
+ },
+ {
+  "palavra": "desaparecer",
+  "t": 98.4,
+  "plano": "P50",
+  "plano_no_instante": "P50",
+  "acao": "a rua se desfaz em cacos"
+ },
+ {
+  "palavra": "realidade",
+  "t": 100.44,
+  "plano": "P51",
+  "plano_no_instante": "P51",
+  "acao": "solta o braço e recua"
+ },
+ {
+  "palavra": "assustado",
+  "t": 101.84,
+  "plano": "P52",
+  "plano_no_instante": "P52",
+  "acao": "ofegante, suor"
+ },
+ {
+  "palavra": "detalhe",
+  "t": 103.59,
+  "plano": "P53",
+  "plano_no_instante": "P53",
+  "acao": "olha a mão tremendo"
+ },
+ {
+  "palavra": "olhando",
+  "t": 106.72,
+  "plano": "P54",
+  "plano_no_instante": "P54",
+  "acao": "o foco passa para o Rafael"
+ },
+ {
+  "palavra": "sorriso",
+  "t": 107.94,
+  "plano": "P55",
+  "plano_no_instante": "P55",
+  "acao": "o sorriso estranho"
+ },
+ {
+  "palavra": "disse",
+  "t": 109.7,
+  "plano": "P56",
+  "plano_no_instante": "P56",
+  "acao": "vira devagar"
+ },
+ {
+  "palavra": "encontrou",
+  "t": 111.38,
+  "plano": "P57",
+  "plano_no_instante": "P57",
+  "acao": "o Rafael fala sorrindo"
+ },
+ {
+  "palavra": "entender",
+  "t": 113.7,
+  "plano": "P58",
+  "plano_no_instante": "P58",
+  "acao": "recua o rosto"
+ },
+ {
+  "palavra": "visão",
+  "t": 116.34,
+  "plano": "P59",
+  "plano_no_instante": "P59",
+  "acao": "a lupa com o Matheus do futuro"
+ },
+ {
+  "palavra": "futuro",
+  "t": 119.8,
+  "plano": "P60",
+  "plano_no_instante": "P60",
+  "acao": "os dois relógios"
+ },
+ {
+  "palavra": "percebeu",
+  "t": 122.04,
+  "plano": "P61",
+  "plano_no_instante": "P61",
+  "acao": "a ficha cai"
+ },
+ {
+  "palavra": "escondia",
+  "t": 123.5,
+  "plano": "P62",
+  "plano_no_instante": "P62",
+  "acao": "o Rafael vai embora"
+ },
+ {
+  "palavra": "segredo",
+  "t": 124.18,
+  "plano": "P63",
+  "plano_no_instante": "P63",
+  "acao": "a sombra enorme na parede"
+ },
+ {
+  "palavra": "poder",
+  "t": 129.72,
+  "plano": "P64",
+  "plano_no_instante": "P64",
+  "acao": "o reflexo do Rafael no relógio"
+ },
+ {
+  "palavra": "continua",
+  "t": 130.55,
+  "plano": "P65",
+  "plano_no_instante": "P65",
+  "acao": "CONTINUA NO EPISÓDIO 4"
+ }
+]

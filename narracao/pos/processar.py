@@ -15,7 +15,7 @@ Pasta de cada narração: narracao/edicoes/<nome>/
   voz_final.wav (48 kHz, 24 bits) · voz_final.mp3 (320 kbps) · voz_palavras.json · marcacoes.json · qa.json · relatorio.md · imagens/
   conferencia_sincronia.mp4 (narração + legendas por palavra, para conferir a sincronia)
 """
-import json, shutil, sys
+import json, os, shutil, sys
 from pathlib import Path
 import numpy as np
 
@@ -63,6 +63,8 @@ def analisar(caminho_audio, texto, nome, base=EDICOES, metodo="whisper"):
         pal = AL.alinhar(texto, y, falas, sil)
     (pasta / "texto.txt").write_text(texto)
     d = DE.rascunho(texto, pal)
+    if TR.carregar_preset(os.environ.get("NARRACAO_PRESET") or TR.PRESET).get("direcao", {}).get("modo") == "expressivo":
+        d = DE.expressivo(d)
     por_frase = []
     for f in d["frases"]:
         a, b = pal[f["palavras"][0]]["ini"], pal[f["palavras"][1]]["fim"]
@@ -92,6 +94,21 @@ def analisar(caminho_audio, texto, nome, base=EDICOES, metodo="whisper"):
                           "palavras_baixa_confianca": [{"w": p["w"], "ini": p["ini"], "confianca": p.get("confianca")} for p in pal
                                                         if p.get("confianca") is not None and p["confianca"] < 0.6]},
           "picos": {"amostra_max": round(float(np.abs(y).max()), 4), "clipadas": int((np.abs(y) >= 0.999).sum())}}
+    if d.get("modo") == "expressivo":            # expressividade dirigida: mede cada grito/fala exclamada contra a mediana das frases
+        emo = []
+        for t in DE.trechos_emocao(texto, pal):
+            tr_ = y[int(pal[t["i0"]]["ini"] * SR):int(pal[t["i1"]]["fim"] * SR)]
+            e = AU.energia_db(tr_); e = e[e > e.max() - 30] if len(e) else e
+            niv = float(np.median(e)) if len(e) else None
+            fr_n = [AU.energia_db(y[int(p["ini"] * SR):int(p["fim"] * SR)]) for p in por_frase]
+            meds = [float(np.median(x[x > x.max() - 30])) for x in fr_n if len(x)]
+            rel = None if niv is None else round(niv - float(np.median(meds)), 1)
+            alvo = DE.EMOCAO_ALVO[t["tipo"]]
+            falta = 0.0 if rel is None else max(0.0, alvo - rel)
+            db = round(min(DE.GANHO_EMOCAO_MAX, falta + DE.MARGEM_LIMITADOR if falta > 0 else 0.0), 1)
+            emo.append(dict(t, nivel_rel_db=rel, alvo_db=alvo, db=db))
+        d["emocao"] = emo
+        an["emocao"] = emo
     _json(pasta / "analise.json", an)
     _json(pasta / "palavras_original.json", pal)
     if not (pasta / "direcao_edicao.json").exists() or not json.loads((pasta / "direcao_edicao.json").read_text()).get("revisado"):
@@ -118,14 +135,14 @@ def finalizar(nome, sem_revisao=False, base=EDICOES):
     editado, pf, ops, g = ED.editar(y, SR, texto, pal, d, an["respiracoes"], an["segmentacao"]["limiar_db"], an["silencios"])
     com_ganho = (y * (10 ** (g / 20))).astype(np.float32)
     medidas = {"cliques": an["cliques"], "piso_ruido_db": an["piso_ruido_db"], "bandas": an["bandas"]}
-    pr = TR.carregar_preset()
+    pr = TR.carregar_preset(os.environ.get("NARRACAO_PRESET") or TR.PRESET)   # preset por voz (opcional)
     final, trat = TR.tratar(editado, SR, medidas, pr)
     AU.gravar_wav(final, pasta / "voz_final.wav"); AU.gravar_mp3(final, pasta / "voz_final.mp3", kbps=pr["mp3_kbps"])
     _json(pasta / "voz_palavras.json", [{"w": p["w"], "ini": p["ini"], "fim": p["fim"]} for p in pf])
     _json(pasta / "palavras_final_detalhe.json", pf)
     mk = MK.gerar(pf, d, len(final) / SR)
     _json(pasta / "marcacoes.json", mk)
-    R, med = QA.verificar({"original": y, "com_ganho": com_ganho, "editado": editado, "final": final, "sr": SR, "palavras_orig": pal,
+    R, med = QA.verificar({"frases": d["frases"], "emocao": d.get("emocao", []), "original": y, "com_ganho": com_ganho, "editado": editado, "final": final, "sr": SR, "palavras_orig": pal,
                            "palavras_final": pf, "ops": ops, "preset": pr, "sha_registrado": an["sha256"], "caminho_original": orig, "trat": trat})
     _json(pasta / "qa.json", {"verificacoes": R, "medidas": med})
     AU.imagem_onda(pasta / "voz_final.wav", pasta / "imagens" / "final_onda.png")

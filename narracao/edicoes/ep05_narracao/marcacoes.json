@@ -1,0 +1,1705 @@
+{
+ "duracao_s": 129.67,
+ "frases": [
+  {
+   "n": 1,
+   "intencao": "suspense",
+   "nome": "Suspense",
+   "texto": "Tudo começou em uma manhã aparentemente normal...",
+   "ini": 0.15,
+   "fim": 2.73
+  },
+  {
+   "n": 2,
+   "intencao": "misterio",
+   "nome": "Mistério",
+   "texto": "Heitor, Jubileu e Davi acordaram sem imaginar que aquele seria o dia mais estranho de suas vidas.",
+   "ini": 3.54,
+   "fim": 9.13
+  },
+  {
+   "n": 3,
+   "intencao": "descoberta",
+   "nome": "Descoberta/revelação",
+   "texto": "Heitor foi o primeiro a perceber que algo estava diferente.",
+   "ini": 9.73,
+   "fim": 12.73
+  },
+  {
+   "n": 4,
+   "intencao": "entusiasmo",
+   "nome": "Entusiasmo",
+   "texto": "Ao tocar no celular, uma descarga elétrica saiu de suas mãos e apagou toda a energia da casa!",
+   "ini": 13.18,
+   "fim": 18.74
+  },
+  {
+   "n": 5,
+   "intencao": "suspense",
+   "nome": "Suspense",
+   "texto": "Ele tentou novamente...",
+   "ini": 19.19,
+   "fim": 21.46
+  },
+  {
+   "n": 6,
+   "intencao": "descoberta",
+   "nome": "Descoberta/revelação",
+   "texto": "e descobriu que conseguia controlar a eletricidade!",
+   "ini": 22.06,
+   "fim": 25.48
+  },
+  {
+   "n": 7,
+   "intencao": "descoberta",
+   "nome": "Descoberta/revelação",
+   "texto": "Enquanto isso, Jubileu levantou da cama e percebeu que o chão estava tremendo.",
+   "ini": 26.08,
+   "fim": 30.38
+  },
+  {
+   "n": 8,
+   "intencao": "entusiasmo",
+   "nome": "Entusiasmo",
+   "texto": "Ao estender as mãos, enormes pedras começaram a sair da terra!",
+   "ini": 30.83,
+   "fim": 34.63
+  },
+  {
+   "n": 9,
+   "intencao": "descoberta",
+   "nome": "Descoberta/revelação",
+   "texto": "Ele descobriu que podia controlar o solo, criar montanhas e até abrir crateras!",
+   "ini": 35.23,
+   "fim": 40.33
+  },
+  {
+   "n": 10,
+   "intencao": "descoberta",
+   "nome": "Descoberta/revelação",
+   "texto": "Mas Davi teve a descoberta mais impressionante.",
+   "ini": 40.93,
+   "fim": 43.32
+  },
+  {
+   "n": 11,
+   "intencao": "surpresa",
+   "nome": "Surpresa",
+   "texto": "Ao tentar sair da cama, seus pés simplesmente deixaram o chão.",
+   "ini": 43.82,
+   "fim": 47.35
+  },
+  {
+   "n": 12,
+   "intencao": "entusiasmo",
+   "nome": "Entusiasmo",
+   "texto": "Ele estava voando!",
+   "ini": 47.7,
+   "fim": 48.82
+  },
+  {
+   "n": 13,
+   "intencao": "descoberta",
+   "nome": "Descoberta/revelação",
+   "texto": "Em poucos minutos, os três perceberam que haviam ganhado superpoderes.",
+   "ini": 49.42,
+   "fim": 53.17
+  },
+  {
+   "n": 14,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Heitor controlava a eletricidade.",
+   "ini": 53.62,
+   "fim": 55.72
+  },
+  {
+   "n": 15,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Jubileu dominava a terra.",
+   "ini": 56.02,
+   "fim": 57.45
+  },
+  {
+   "n": 16,
+   "intencao": "entusiasmo",
+   "nome": "Entusiasmo",
+   "texto": "E Davi podia voar!",
+   "ini": 57.75,
+   "fim": 58.94
+  },
+  {
+   "n": 17,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Animados, decidiram testar suas habilidades.",
+   "ini": 59.19,
+   "fim": 61.96
+  },
+  {
+   "n": 18,
+   "intencao": "acao",
+   "nome": "Ação",
+   "texto": "Mas Heitor acabou provocando um apagão no bairro inteiro.",
+   "ini": 62.26,
+   "fim": 65.02
+  },
+  {
+   "n": 19,
+   "intencao": "acao",
+   "nome": "Ação",
+   "texto": "Jubileu abriu um buraco gigantesco no quintal.",
+   "ini": 65.17,
+   "fim": 67.48
+  },
+  {
+   "n": 20,
+   "intencao": "acao",
+   "nome": "Ação",
+   "texto": "E Davi subiu tão alto que precisou ser resgatado pelos próprios amigos!",
+   "ini": 67.63,
+   "fim": 71.58
+  },
+  {
+   "n": 21,
+   "intencao": "surpresa",
+   "nome": "Surpresa",
+   "texto": "Até que, de repente, todos os celulares começaram a receber a mesma mensagem:\n\"VOCÊS FORAM ESCOLHIDOS.",
+   "ini": 72.08,
+   "fim": 78.02
+  },
+  {
+   "n": 22,
+   "intencao": "suspense",
+   "nome": "Suspense",
+   "texto": "MAS NÃO SÃO OS ÚNICOS.",
+   "ini": 78.37,
+   "fim": 79.56
+  },
+  {
+   "n": 23,
+   "intencao": "acao",
+   "nome": "Ação",
+   "texto": "\"\nAntes que pudessem entender, uma enorme explosão aconteceu no centro da cidade.",
+   "ini": 79.86,
+   "fim": 83.9
+  },
+  {
+   "n": 24,
+   "intencao": "acao",
+   "nome": "Ação",
+   "texto": "Os três correram até o local e encontraram uma figura misteriosa usando uma armadura escura.",
+   "ini": 84.05,
+   "fim": 88.83
+  },
+  {
+   "n": 25,
+   "intencao": "misterio",
+   "nome": "Mistério",
+   "texto": "O desconhecido olhou diretamente para eles e disse:\n\"Finalmente encontrei vocês três!",
+   "ini": 89.23,
+   "fim": 93.67
+  },
+  {
+   "n": 26,
+   "intencao": "acao",
+   "nome": "Ação",
+   "texto": "\"\nHeitor preparou uma descarga elétrica.",
+   "ini": 94.07,
+   "fim": 96.06
+  },
+  {
+   "n": 27,
+   "intencao": "acao",
+   "nome": "Ação",
+   "texto": "Jubileu fez o chão começar a tremer.",
+   "ini": 96.21,
+   "fim": 97.92
+  },
+  {
+   "n": 28,
+   "intencao": "acao",
+   "nome": "Ação",
+   "texto": "E Davi começou a levantar voo.",
+   "ini": 98.07,
+   "fim": 99.67
+  },
+  {
+   "n": 29,
+   "intencao": "suspense",
+   "nome": "Suspense",
+   "texto": "Mas o homem apenas sorriu e revelou algo assustador:\n\"Vocês acham que ganharam esses poderes por acaso?",
+   "ini": 100.27,
+   "fim": 105.97
+  },
+  {
+   "n": 30,
+   "intencao": "descoberta",
+   "nome": "Descoberta/revelação",
+   "texto": "Fui eu quem deu esses poderes a vocês!",
+   "ini": 106.42,
+   "fim": 108.37
+  },
+  {
+   "n": 31,
+   "intencao": "misterio",
+   "nome": "Mistério",
+   "texto": "\"\nAntes que pudessem reagir, ele levantou a mão e uma energia misteriosa envolveu os três.",
+   "ini": 108.77,
+   "fim": 113.37
+  },
+  {
+   "n": 32,
+   "intencao": "suspense",
+   "nome": "Suspense",
+   "texto": "A tela escureceu.",
+   "ini": 113.77,
+   "fim": 114.9
+  },
+  {
+   "n": 33,
+   "intencao": "suspense",
+   "nome": "Suspense",
+   "texto": "E uma última frase apareceu:\n\"SE VOCÊS ACHAM QUE ISSO É UM JOGO...",
+   "ini": 115.35,
+   "fim": 118.65
+  },
+  {
+   "n": 34,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "ESPEREM ATÉ CONHECER O VERDADEIRO DONO DESSES PODERES.",
+   "ini": 119.55,
+   "fim": 122.15
+  },
+  {
+   "n": 35,
+   "intencao": "suspense",
+   "nome": "Suspense",
+   "texto": "\"\nMas essa história ainda não acabou...",
+   "ini": 122.6,
+   "fim": 124.0
+  },
+  {
+   "n": 36,
+   "intencao": "entusiasmo",
+   "nome": "Entusiasmo",
+   "texto": "Segue aí para não perder a Parte 2, porque a verdadeira batalha está apenas começando!",
+   "ini": 124.81,
+   "fim": 129.17
+  }
+ ],
+ "destaques": [
+  {
+   "frase": 1,
+   "palavra": "Tudo",
+   "i": 0,
+   "ini": 0.15,
+   "fim": 0.34,
+   "ganho_db": 1.5
+  },
+  {
+   "frase": 4,
+   "palavra": "aparentemente",
+   "i": 5,
+   "ini": 1.56,
+   "fim": 2.36,
+   "ganho_db": 1.5
+  },
+  {
+   "frase": 4,
+   "palavra": "normal",
+   "i": 6,
+   "ini": 2.36,
+   "fim": 2.73,
+   "ganho_db": 1.5
+  },
+  {
+   "frase": 6,
+   "palavra": "normal",
+   "i": 6,
+   "ini": 2.36,
+   "fim": 2.73,
+   "ganho_db": 1.5
+  },
+  {
+   "frase": 8,
+   "palavra": "aparentemente",
+   "i": 5,
+   "ini": 1.56,
+   "fim": 2.36,
+   "ganho_db": 1.5
+  },
+  {
+   "frase": 9,
+   "palavra": "Jubileu",
+   "i": 8,
+   "ini": 3.94,
+   "fim": 4.38,
+   "ganho_db": 1.5
+  },
+  {
+   "frase": 9,
+   "palavra": "sem",
+   "i": 12,
+   "ini": 5.84,
+   "fim": 6.12,
+   "ganho_db": 1.5
+  },
+  {
+   "frase": 12,
+   "palavra": "em",
+   "i": 2,
+   "ini": 0.76,
+   "fim": 0.96,
+   "ganho_db": 1.5
+  },
+  {
+   "frase": 13,
+   "palavra": "manhã",
+   "i": 4,
+   "ini": 1.14,
+   "fim": 1.43,
+   "ganho_db": 1.5
+  },
+  {
+   "frase": 13,
+   "palavra": "e",
+   "i": 9,
+   "ini": 4.38,
+   "fim": 4.5,
+   "ganho_db": 1.5
+  },
+  {
+   "frase": 14,
+   "palavra": "uma",
+   "i": 3,
+   "ini": 0.96,
+   "fim": 1.14,
+   "ganho_db": 1.5
+  },
+  {
+   "frase": 18,
+   "palavra": "aparentemente",
+   "i": 5,
+   "ini": 1.56,
+   "fim": 2.36,
+   "ganho_db": 1.5
+  },
+  {
+   "frase": 19,
+   "palavra": "uma",
+   "i": 3,
+   "ini": 0.96,
+   "fim": 1.14,
+   "ganho_db": 1.5
+  },
+  {
+   "frase": 19,
+   "palavra": "manhã",
+   "i": 4,
+   "ini": 1.14,
+   "fim": 1.43,
+   "ganho_db": 1.5
+  },
+  {
+   "frase": 20,
+   "palavra": "manhã",
+   "i": 4,
+   "ini": 1.14,
+   "fim": 1.43,
+   "ganho_db": 1.5
+  },
+  {
+   "frase": 23,
+   "palavra": "normal",
+   "i": 6,
+   "ini": 2.36,
+   "fim": 2.73,
+   "ganho_db": 1.5
+  },
+  {
+   "frase": 24,
+   "palavra": "começou",
+   "i": 1,
+   "ini": 0.34,
+   "fim": 0.76,
+   "ganho_db": 1.5
+  },
+  {
+   "frase": 24,
+   "palavra": "imaginar",
+   "i": 13,
+   "ini": 6.12,
+   "fim": 6.58,
+   "ganho_db": 1.5
+  },
+  {
+   "frase": 25,
+   "palavra": "acordaram",
+   "i": 11,
+   "ini": 5.12,
+   "fim": 5.84,
+   "ganho_db": 1.5
+  },
+  {
+   "frase": 26,
+   "palavra": "uma",
+   "i": 3,
+   "ini": 0.96,
+   "fim": 1.14,
+   "ganho_db": 1.5
+  },
+  {
+   "frase": 26,
+   "palavra": "manhã",
+   "i": 4,
+   "ini": 1.14,
+   "fim": 1.43,
+   "ganho_db": 1.5
+  },
+  {
+   "frase": 29,
+   "palavra": "manhã",
+   "i": 4,
+   "ini": 1.14,
+   "fim": 1.43,
+   "ganho_db": 1.5
+  },
+  {
+   "frase": 29,
+   "palavra": "Jubileu",
+   "i": 8,
+   "ini": 3.94,
+   "fim": 4.38,
+   "ganho_db": 1.5
+  },
+  {
+   "frase": 31,
+   "palavra": "que",
+   "i": 14,
+   "ini": 6.58,
+   "fim": 6.76,
+   "ganho_db": 1.5
+  },
+  {
+   "frase": 32,
+   "palavra": "em",
+   "i": 2,
+   "ini": 0.76,
+   "fim": 0.96,
+   "ganho_db": 1.5
+  },
+  {
+   "frase": 34,
+   "palavra": "aparentemente",
+   "i": 5,
+   "ini": 1.56,
+   "fim": 2.36,
+   "ganho_db": 1.5
+  },
+  {
+   "frase": 36,
+   "palavra": "Heitor",
+   "i": 7,
+   "ini": 3.54,
+   "fim": 3.76,
+   "ganho_db": 1.5
+  }
+ ],
+ "pausas": [
+  {
+   "ini": 2.73,
+   "fim": 3.54,
+   "dur": 0.81,
+   "depois_de": "normal",
+   "antes_de": "Heitor",
+   "funcao": "pausa de suspense"
+  },
+  {
+   "ini": 3.76,
+   "fim": 3.94,
+   "dur": 0.18,
+   "depois_de": "Heitor",
+   "antes_de": "Jubileu",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 4.9,
+   "fim": 5.12,
+   "dur": 0.22,
+   "depois_de": "Davi",
+   "antes_de": "acordaram",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 9.13,
+   "fim": 9.73,
+   "dur": 0.6,
+   "depois_de": "vidas",
+   "antes_de": "Heitor",
+   "funcao": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 10.2,
+   "fim": 10.45,
+   "dur": 0.25,
+   "depois_de": "Heitor",
+   "antes_de": "foi",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 12.73,
+   "fim": 13.18,
+   "dur": 0.45,
+   "depois_de": "diferente",
+   "antes_de": "Ao",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 14.21,
+   "fim": 14.39,
+   "dur": 0.18,
+   "depois_de": "celular",
+   "antes_de": "uma",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 16.41,
+   "fim": 16.66,
+   "dur": 0.25,
+   "depois_de": "mãos",
+   "antes_de": "e",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 17.2,
+   "fim": 17.38,
+   "dur": 0.18,
+   "depois_de": "apagou",
+   "antes_de": "toda",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 18.74,
+   "fim": 19.19,
+   "dur": 0.45,
+   "depois_de": "casa",
+   "antes_de": "Ele",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 19.82,
+   "fim": 21.17,
+   "dur": 1.35,
+   "depois_de": "tentou",
+   "antes_de": "novamente",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 21.46,
+   "fim": 22.06,
+   "dur": 0.6,
+   "depois_de": "novamente",
+   "antes_de": "e",
+   "funcao": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 22.88,
+   "fim": 23.1,
+   "dur": 0.22,
+   "depois_de": "descobriu",
+   "antes_de": "que",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 25.48,
+   "fim": 26.08,
+   "dur": 0.6,
+   "depois_de": "eletricidade",
+   "antes_de": "Enquanto",
+   "funcao": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 26.72,
+   "fim": 27.13,
+   "dur": 0.41,
+   "depois_de": "isso",
+   "antes_de": "Jubileu",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 30.38,
+   "fim": 30.83,
+   "dur": 0.45,
+   "depois_de": "tremendo",
+   "antes_de": "Ao",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 31.94,
+   "fim": 32.44,
+   "dur": 0.5,
+   "depois_de": "mãos",
+   "antes_de": "enormes",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 34.63,
+   "fim": 35.23,
+   "dur": 0.6,
+   "depois_de": "terra",
+   "antes_de": "Ele",
+   "funcao": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 37.49,
+   "fim": 37.93,
+   "dur": 0.44,
+   "depois_de": "solo",
+   "antes_de": "criar",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 40.33,
+   "fim": 40.93,
+   "dur": 0.6,
+   "depois_de": "crateras",
+   "antes_de": "Mas",
+   "funcao": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 43.32,
+   "fim": 43.82,
+   "dur": 0.5,
+   "depois_de": "impressionante",
+   "antes_de": "Ao",
+   "funcao": "pausa antes de surpresa"
+  },
+  {
+   "ini": 45.12,
+   "fim": 45.32,
+   "dur": 0.2,
+   "depois_de": "cama",
+   "antes_de": "seus",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 47.35,
+   "fim": 47.7,
+   "dur": 0.35,
+   "depois_de": "chão",
+   "antes_de": "Ele",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 48.82,
+   "fim": 49.42,
+   "dur": 0.6,
+   "depois_de": "voando",
+   "antes_de": "Em",
+   "funcao": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 50.31,
+   "fim": 50.55,
+   "dur": 0.24,
+   "depois_de": "minutos",
+   "antes_de": "os",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 53.17,
+   "fim": 53.62,
+   "dur": 0.45,
+   "depois_de": "superpoderes",
+   "antes_de": "Heitor",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 55.72,
+   "fim": 56.02,
+   "dur": 0.3,
+   "depois_de": "eletricidade",
+   "antes_de": "Jubileu",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 57.45,
+   "fim": 57.75,
+   "dur": 0.3,
+   "depois_de": "terra",
+   "antes_de": "E",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 58.94,
+   "fim": 59.19,
+   "dur": 0.25,
+   "depois_de": "voar",
+   "antes_de": "Animados",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 59.84,
+   "fim": 60.06,
+   "dur": 0.22,
+   "depois_de": "Animados",
+   "antes_de": "decidiram",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 61.96,
+   "fim": 62.26,
+   "dur": 0.3,
+   "depois_de": "habilidades",
+   "antes_de": "Mas",
+   "funcao": "pausa antes de ação"
+  },
+  {
+   "ini": 65.02,
+   "fim": 65.17,
+   "dur": 0.15,
+   "depois_de": "inteiro",
+   "antes_de": "Jubileu",
+   "funcao": "pausa antes de ação"
+  },
+  {
+   "ini": 71.58,
+   "fim": 72.08,
+   "dur": 0.5,
+   "depois_de": "amigos",
+   "antes_de": "Até",
+   "funcao": "pausa antes de surpresa"
+  },
+  {
+   "ini": 73.13,
+   "fim": 73.33,
+   "dur": 0.2,
+   "depois_de": "repente",
+   "antes_de": "todos",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 76.08,
+   "fim": 76.28,
+   "dur": 0.2,
+   "depois_de": "mensagem",
+   "antes_de": "VOCÊS",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 78.02,
+   "fim": 78.37,
+   "dur": 0.35,
+   "depois_de": "ESCOLHIDOS",
+   "antes_de": "MAS",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 79.56,
+   "fim": 79.86,
+   "dur": 0.3,
+   "depois_de": "ÚNICOS",
+   "antes_de": "Antes",
+   "funcao": "pausa antes de ação"
+  },
+  {
+   "ini": 81.04,
+   "fim": 81.43,
+   "dur": 0.39,
+   "depois_de": "entender",
+   "antes_de": "uma",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 87.25,
+   "fim": 87.49,
+   "dur": 0.24,
+   "depois_de": "misteriosa",
+   "antes_de": "usando",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 88.83,
+   "fim": 89.23,
+   "dur": 0.4,
+   "depois_de": "escura",
+   "antes_de": "O",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 91.8,
+   "fim": 92.08,
+   "dur": 0.28,
+   "depois_de": "disse",
+   "antes_de": "Finalmente",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 93.67,
+   "fim": 94.07,
+   "dur": 0.4,
+   "depois_de": "três",
+   "antes_de": "Heitor",
+   "funcao": "pausa antes de ação"
+  },
+  {
+   "ini": 99.67,
+   "fim": 100.27,
+   "dur": 0.6,
+   "depois_de": "voo",
+   "antes_de": "Mas",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 103.45,
+   "fim": 103.7,
+   "dur": 0.25,
+   "depois_de": "assustador",
+   "antes_de": "Vocês",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 105.97,
+   "fim": 106.42,
+   "dur": 0.45,
+   "depois_de": "acaso",
+   "antes_de": "Fui",
+   "funcao": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 108.37,
+   "fim": 108.77,
+   "dur": 0.4,
+   "depois_de": "vocês",
+   "antes_de": "Antes",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 109.92,
+   "fim": 110.2,
+   "dur": 0.28,
+   "depois_de": "reagir",
+   "antes_de": "ele",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 113.37,
+   "fim": 113.77,
+   "dur": 0.4,
+   "depois_de": "três",
+   "antes_de": "A",
+   "funcao": "pausa de suspense"
+  },
+  {
+   "ini": 114.9,
+   "fim": 115.35,
+   "dur": 0.45,
+   "depois_de": "escureceu",
+   "antes_de": "E",
+   "funcao": "pausa de suspense"
+  },
+  {
+   "ini": 116.73,
+   "fim": 117.05,
+   "dur": 0.32,
+   "depois_de": "apareceu",
+   "antes_de": "SE",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 118.65,
+   "fim": 119.55,
+   "dur": 0.9,
+   "depois_de": "JOGO",
+   "antes_de": "ESPEREM",
+   "funcao": "pausa de suspense"
+  },
+  {
+   "ini": 122.15,
+   "fim": 122.6,
+   "dur": 0.45,
+   "depois_de": "PODERES",
+   "antes_de": "Mas",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 124.0,
+   "fim": 124.81,
+   "dur": 0.81,
+   "depois_de": "acabou",
+   "antes_de": "Segue",
+   "funcao": "pausa de suspense"
+  },
+  {
+   "ini": 126.63,
+   "fim": 126.81,
+   "dur": 0.18,
+   "depois_de": "2",
+   "antes_de": "porque",
+   "funcao": "pausa interna"
+  }
+ ],
+ "cortes_visuais": [
+  {
+   "t": 3.135,
+   "tipo": "corte entre frases",
+   "motivo": "Suspense → Mistério"
+  },
+  {
+   "t": 5.01,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 2"
+  },
+  {
+   "t": 9.43,
+   "tipo": "corte entre frases",
+   "motivo": "Mistério → Descoberta/revelação"
+  },
+  {
+   "t": 12.955,
+   "tipo": "corte entre frases",
+   "motivo": "Descoberta/revelação → Entusiasmo"
+  },
+  {
+   "t": 16.535,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 4"
+  },
+  {
+   "t": 18.965,
+   "tipo": "corte entre frases",
+   "motivo": "Entusiasmo → Suspense"
+  },
+  {
+   "t": 21.76,
+   "tipo": "corte entre frases",
+   "motivo": "Suspense → Descoberta/revelação"
+  },
+  {
+   "t": 25.78,
+   "tipo": "corte entre frases",
+   "motivo": "Descoberta/revelação → Descoberta/revelação"
+  },
+  {
+   "t": 26.925,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 7"
+  },
+  {
+   "t": 30.605,
+   "tipo": "corte entre frases",
+   "motivo": "Descoberta/revelação → Entusiasmo"
+  },
+  {
+   "t": 32.19,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 8"
+  },
+  {
+   "t": 34.93,
+   "tipo": "corte entre frases",
+   "motivo": "Entusiasmo → Descoberta/revelação"
+  },
+  {
+   "t": 37.71,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 9"
+  },
+  {
+   "t": 40.63,
+   "tipo": "corte entre frases",
+   "motivo": "Descoberta/revelação → Descoberta/revelação"
+  },
+  {
+   "t": 43.57,
+   "tipo": "corte entre frases",
+   "motivo": "Descoberta/revelação → Surpresa"
+  },
+  {
+   "t": 45.22,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 11"
+  },
+  {
+   "t": 47.525,
+   "tipo": "corte entre frases",
+   "motivo": "Surpresa → Entusiasmo"
+  },
+  {
+   "t": 49.12,
+   "tipo": "corte entre frases",
+   "motivo": "Entusiasmo → Descoberta/revelação"
+  },
+  {
+   "t": 50.43,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 13"
+  },
+  {
+   "t": 53.395,
+   "tipo": "corte entre frases",
+   "motivo": "Descoberta/revelação → Explicação"
+  },
+  {
+   "t": 55.87,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 57.6,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Entusiasmo"
+  },
+  {
+   "t": 59.065,
+   "tipo": "corte entre frases",
+   "motivo": "Entusiasmo → Explicação"
+  },
+  {
+   "t": 62.11,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Ação"
+  },
+  {
+   "t": 65.095,
+   "tipo": "corte entre frases",
+   "motivo": "Ação → Ação"
+  },
+  {
+   "t": 67.555,
+   "tipo": "corte entre frases",
+   "motivo": "Ação → Ação"
+  },
+  {
+   "t": 71.83,
+   "tipo": "corte entre frases",
+   "motivo": "Ação → Surpresa"
+  },
+  {
+   "t": 76.18,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 21"
+  },
+  {
+   "t": 78.195,
+   "tipo": "corte entre frases",
+   "motivo": "Surpresa → Suspense"
+  },
+  {
+   "t": 79.71,
+   "tipo": "corte entre frases",
+   "motivo": "Suspense → Ação"
+  },
+  {
+   "t": 81.235,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 23"
+  },
+  {
+   "t": 83.975,
+   "tipo": "corte entre frases",
+   "motivo": "Ação → Ação"
+  },
+  {
+   "t": 87.37,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 24"
+  },
+  {
+   "t": 89.03,
+   "tipo": "corte entre frases",
+   "motivo": "Ação → Mistério"
+  },
+  {
+   "t": 91.94,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 25"
+  },
+  {
+   "t": 93.87,
+   "tipo": "corte entre frases",
+   "motivo": "Mistério → Ação"
+  },
+  {
+   "t": 96.135,
+   "tipo": "corte entre frases",
+   "motivo": "Ação → Ação"
+  },
+  {
+   "t": 97.995,
+   "tipo": "corte entre frases",
+   "motivo": "Ação → Ação"
+  },
+  {
+   "t": 99.97,
+   "tipo": "corte entre frases",
+   "motivo": "Ação → Suspense"
+  },
+  {
+   "t": 103.575,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 29"
+  },
+  {
+   "t": 106.195,
+   "tipo": "corte entre frases",
+   "motivo": "Suspense → Descoberta/revelação"
+  },
+  {
+   "t": 108.57,
+   "tipo": "corte entre frases",
+   "motivo": "Descoberta/revelação → Mistério"
+  },
+  {
+   "t": 110.06,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 31"
+  },
+  {
+   "t": 113.57,
+   "tipo": "corte entre frases",
+   "motivo": "Mistério → Suspense"
+  },
+  {
+   "t": 115.125,
+   "tipo": "corte entre frases",
+   "motivo": "Suspense → Suspense"
+  },
+  {
+   "t": 119.1,
+   "tipo": "corte entre frases",
+   "motivo": "Suspense → Explicação"
+  },
+  {
+   "t": 122.375,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Suspense"
+  },
+  {
+   "t": 124.405,
+   "tipo": "corte entre frases",
+   "motivo": "Suspense → Entusiasmo"
+  },
+  {
+   "t": 126.72,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 36"
+  }
+ ],
+ "impactos": [
+  {
+   "t": 0.15,
+   "frase": 1,
+   "motivo": "palavra de destaque: Tudo"
+  },
+  {
+   "t": 0.34,
+   "frase": 24,
+   "motivo": "palavra de destaque: começou"
+  },
+  {
+   "t": 0.76,
+   "frase": 12,
+   "motivo": "palavra de destaque: em"
+  },
+  {
+   "t": 0.76,
+   "frase": 32,
+   "motivo": "palavra de destaque: em"
+  },
+  {
+   "t": 0.96,
+   "frase": 14,
+   "motivo": "palavra de destaque: uma"
+  },
+  {
+   "t": 0.96,
+   "frase": 19,
+   "motivo": "palavra de destaque: uma"
+  },
+  {
+   "t": 0.96,
+   "frase": 26,
+   "motivo": "palavra de destaque: uma"
+  },
+  {
+   "t": 1.14,
+   "frase": 13,
+   "motivo": "palavra de destaque: manhã"
+  },
+  {
+   "t": 1.14,
+   "frase": 19,
+   "motivo": "palavra de destaque: manhã"
+  },
+  {
+   "t": 1.14,
+   "frase": 20,
+   "motivo": "palavra de destaque: manhã"
+  },
+  {
+   "t": 1.14,
+   "frase": 26,
+   "motivo": "palavra de destaque: manhã"
+  },
+  {
+   "t": 1.14,
+   "frase": 29,
+   "motivo": "palavra de destaque: manhã"
+  },
+  {
+   "t": 1.56,
+   "frase": 4,
+   "motivo": "palavra de destaque: aparentemente"
+  },
+  {
+   "t": 1.56,
+   "frase": 8,
+   "motivo": "palavra de destaque: aparentemente"
+  },
+  {
+   "t": 1.56,
+   "frase": 18,
+   "motivo": "palavra de destaque: aparentemente"
+  },
+  {
+   "t": 1.56,
+   "frase": 34,
+   "motivo": "palavra de destaque: aparentemente"
+  },
+  {
+   "t": 2.36,
+   "frase": 4,
+   "motivo": "palavra de destaque: normal"
+  },
+  {
+   "t": 2.36,
+   "frase": 6,
+   "motivo": "palavra de destaque: normal"
+  },
+  {
+   "t": 2.36,
+   "frase": 23,
+   "motivo": "palavra de destaque: normal"
+  },
+  {
+   "t": 3.54,
+   "frase": 36,
+   "motivo": "palavra de destaque: Heitor"
+  },
+  {
+   "t": 3.94,
+   "frase": 9,
+   "motivo": "palavra de destaque: Jubileu"
+  },
+  {
+   "t": 3.94,
+   "frase": 29,
+   "motivo": "palavra de destaque: Jubileu"
+  },
+  {
+   "t": 4.38,
+   "frase": 13,
+   "motivo": "palavra de destaque: e"
+  },
+  {
+   "t": 5.12,
+   "frase": 25,
+   "motivo": "palavra de destaque: acordaram"
+  },
+  {
+   "t": 5.84,
+   "frase": 9,
+   "motivo": "palavra de destaque: sem"
+  },
+  {
+   "t": 6.12,
+   "frase": 24,
+   "motivo": "palavra de destaque: imaginar"
+  },
+  {
+   "t": 6.58,
+   "frase": 31,
+   "motivo": "palavra de destaque: que"
+  },
+  {
+   "t": 9.73,
+   "frase": 3,
+   "motivo": "início de descoberta/revelação"
+  },
+  {
+   "t": 22.06,
+   "frase": 6,
+   "motivo": "início de descoberta/revelação"
+  },
+  {
+   "t": 26.08,
+   "frase": 7,
+   "motivo": "início de descoberta/revelação"
+  },
+  {
+   "t": 35.23,
+   "frase": 9,
+   "motivo": "início de descoberta/revelação"
+  },
+  {
+   "t": 40.93,
+   "frase": 10,
+   "motivo": "início de descoberta/revelação"
+  },
+  {
+   "t": 43.82,
+   "frase": 11,
+   "motivo": "início de surpresa"
+  },
+  {
+   "t": 49.42,
+   "frase": 13,
+   "motivo": "início de descoberta/revelação"
+  },
+  {
+   "t": 62.26,
+   "frase": 18,
+   "motivo": "início de ação"
+  },
+  {
+   "t": 65.17,
+   "frase": 19,
+   "motivo": "início de ação"
+  },
+  {
+   "t": 67.63,
+   "frase": 20,
+   "motivo": "início de ação"
+  },
+  {
+   "t": 72.08,
+   "frase": 21,
+   "motivo": "início de surpresa"
+  },
+  {
+   "t": 79.86,
+   "frase": 23,
+   "motivo": "início de ação"
+  },
+  {
+   "t": 84.05,
+   "frase": 24,
+   "motivo": "início de ação"
+  },
+  {
+   "t": 94.07,
+   "frase": 26,
+   "motivo": "início de ação"
+  },
+  {
+   "t": 96.21,
+   "frase": 27,
+   "motivo": "início de ação"
+  },
+  {
+   "t": 98.07,
+   "frase": 28,
+   "motivo": "início de ação"
+  },
+  {
+   "t": 106.42,
+   "frase": 30,
+   "motivo": "início de descoberta/revelação"
+  }
+ ],
+ "espacos_para_sfx": [
+  {
+   "ini": 2.73,
+   "fim": 3.54,
+   "sugestao": "ambiente grave/tensão baixa",
+   "motivo": "pausa de suspense"
+  },
+  {
+   "ini": 9.13,
+   "fim": 9.73,
+   "sugestao": "subida curta (riser) ou respiro de ambiente terminando na próxima palavra",
+   "motivo": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 21.46,
+   "fim": 22.06,
+   "sugestao": "subida curta (riser) ou respiro de ambiente terminando na próxima palavra",
+   "motivo": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 25.48,
+   "fim": 26.08,
+   "sugestao": "subida curta (riser) ou respiro de ambiente terminando na próxima palavra",
+   "motivo": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 34.63,
+   "fim": 35.23,
+   "sugestao": "subida curta (riser) ou respiro de ambiente terminando na próxima palavra",
+   "motivo": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 40.33,
+   "fim": 40.93,
+   "sugestao": "subida curta (riser) ou respiro de ambiente terminando na próxima palavra",
+   "motivo": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 43.32,
+   "fim": 43.82,
+   "sugestao": "subida curta (riser) ou respiro de ambiente terminando na próxima palavra",
+   "motivo": "pausa antes de surpresa"
+  },
+  {
+   "ini": 48.82,
+   "fim": 49.42,
+   "sugestao": "subida curta (riser) ou respiro de ambiente terminando na próxima palavra",
+   "motivo": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 61.96,
+   "fim": 62.26,
+   "sugestao": "subida curta (riser) ou respiro de ambiente terminando na próxima palavra",
+   "motivo": "pausa antes de ação"
+  },
+  {
+   "ini": 65.02,
+   "fim": 65.17,
+   "sugestao": "subida curta (riser) ou respiro de ambiente terminando na próxima palavra",
+   "motivo": "pausa antes de ação"
+  },
+  {
+   "ini": 71.58,
+   "fim": 72.08,
+   "sugestao": "subida curta (riser) ou respiro de ambiente terminando na próxima palavra",
+   "motivo": "pausa antes de surpresa"
+  },
+  {
+   "ini": 79.56,
+   "fim": 79.86,
+   "sugestao": "subida curta (riser) ou respiro de ambiente terminando na próxima palavra",
+   "motivo": "pausa antes de ação"
+  },
+  {
+   "ini": 93.67,
+   "fim": 94.07,
+   "sugestao": "subida curta (riser) ou respiro de ambiente terminando na próxima palavra",
+   "motivo": "pausa antes de ação"
+  },
+  {
+   "ini": 105.97,
+   "fim": 106.42,
+   "sugestao": "subida curta (riser) ou respiro de ambiente terminando na próxima palavra",
+   "motivo": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 113.37,
+   "fim": 113.77,
+   "sugestao": "ambiente grave/tensão baixa",
+   "motivo": "pausa de suspense"
+  },
+  {
+   "ini": 114.9,
+   "fim": 115.35,
+   "sugestao": "ambiente grave/tensão baixa",
+   "motivo": "pausa de suspense"
+  },
+  {
+   "ini": 118.65,
+   "fim": 119.55,
+   "sugestao": "ambiente grave/tensão baixa",
+   "motivo": "pausa de suspense"
+  },
+  {
+   "ini": 124.0,
+   "fim": 124.81,
+   "sugestao": "ambiente grave/tensão baixa",
+   "motivo": "pausa de suspense"
+  },
+  {
+   "ini": 62.26,
+   "fim": 65.02,
+   "sugestao": "impacto ou whoosh sincronizado à palavra de ação",
+   "motivo": "frase de ação"
+  },
+  {
+   "ini": 65.17,
+   "fim": 67.48,
+   "sugestao": "impacto ou whoosh sincronizado à palavra de ação",
+   "motivo": "frase de ação"
+  },
+  {
+   "ini": 67.63,
+   "fim": 71.58,
+   "sugestao": "impacto ou whoosh sincronizado à palavra de ação",
+   "motivo": "frase de ação"
+  },
+  {
+   "ini": 79.86,
+   "fim": 83.9,
+   "sugestao": "impacto ou whoosh sincronizado à palavra de ação",
+   "motivo": "frase de ação"
+  },
+  {
+   "ini": 84.05,
+   "fim": 88.83,
+   "sugestao": "impacto ou whoosh sincronizado à palavra de ação",
+   "motivo": "frase de ação"
+  },
+  {
+   "ini": 94.07,
+   "fim": 96.06,
+   "sugestao": "impacto ou whoosh sincronizado à palavra de ação",
+   "motivo": "frase de ação"
+  },
+  {
+   "ini": 96.21,
+   "fim": 97.92,
+   "sugestao": "impacto ou whoosh sincronizado à palavra de ação",
+   "motivo": "frase de ação"
+  },
+  {
+   "ini": 98.07,
+   "fim": 99.67,
+   "sugestao": "impacto ou whoosh sincronizado à palavra de ação",
+   "motivo": "frase de ação"
+  }
+ ],
+ "transicoes": [
+  {
+   "t": 3.135,
+   "de": "Suspense",
+   "para": "Mistério"
+  },
+  {
+   "t": 9.43,
+   "de": "Mistério",
+   "para": "Descoberta/revelação"
+  },
+  {
+   "t": 12.955,
+   "de": "Descoberta/revelação",
+   "para": "Entusiasmo"
+  },
+  {
+   "t": 18.965,
+   "de": "Entusiasmo",
+   "para": "Suspense"
+  },
+  {
+   "t": 21.76,
+   "de": "Suspense",
+   "para": "Descoberta/revelação"
+  },
+  {
+   "t": 30.605,
+   "de": "Descoberta/revelação",
+   "para": "Entusiasmo"
+  },
+  {
+   "t": 34.93,
+   "de": "Entusiasmo",
+   "para": "Descoberta/revelação"
+  },
+  {
+   "t": 43.57,
+   "de": "Descoberta/revelação",
+   "para": "Surpresa"
+  },
+  {
+   "t": 47.525,
+   "de": "Surpresa",
+   "para": "Entusiasmo"
+  },
+  {
+   "t": 49.12,
+   "de": "Entusiasmo",
+   "para": "Descoberta/revelação"
+  },
+  {
+   "t": 53.395,
+   "de": "Descoberta/revelação",
+   "para": "Explicação"
+  },
+  {
+   "t": 57.6,
+   "de": "Explicação",
+   "para": "Entusiasmo"
+  },
+  {
+   "t": 59.065,
+   "de": "Entusiasmo",
+   "para": "Explicação"
+  },
+  {
+   "t": 62.11,
+   "de": "Explicação",
+   "para": "Ação"
+  },
+  {
+   "t": 71.83,
+   "de": "Ação",
+   "para": "Surpresa"
+  },
+  {
+   "t": 78.195,
+   "de": "Surpresa",
+   "para": "Suspense"
+  },
+  {
+   "t": 79.71,
+   "de": "Suspense",
+   "para": "Ação"
+  },
+  {
+   "t": 89.03,
+   "de": "Ação",
+   "para": "Mistério"
+  },
+  {
+   "t": 93.87,
+   "de": "Mistério",
+   "para": "Ação"
+  },
+  {
+   "t": 99.97,
+   "de": "Ação",
+   "para": "Suspense"
+  },
+  {
+   "t": 106.195,
+   "de": "Suspense",
+   "para": "Descoberta/revelação"
+  },
+  {
+   "t": 108.57,
+   "de": "Descoberta/revelação",
+   "para": "Mistério"
+  },
+  {
+   "t": 113.57,
+   "de": "Mistério",
+   "para": "Suspense"
+  },
+  {
+   "t": 119.1,
+   "de": "Suspense",
+   "para": "Explicação"
+  },
+  {
+   "t": 122.375,
+   "de": "Explicação",
+   "para": "Suspense"
+  },
+  {
+   "t": 124.405,
+   "de": "Suspense",
+   "para": "Entusiasmo"
+  }
+ ],
+ "observacao": "Tempos do áudio final. Sugestões para a edição audiovisual; nenhum efeito sonoro foi adicionado."
+}

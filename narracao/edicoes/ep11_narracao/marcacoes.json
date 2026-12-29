@@ -1,0 +1,3964 @@
+{
+ "duracao_s": 648.74,
+ "frases": [
+  {
+   "n": 1,
+   "intencao": "curiosidade",
+   "nome": "Curiosidade",
+   "texto": "E se você voltasse 100 anos no passado no Brasil?",
+   "ini": 0.15,
+   "fim": 3.42
+  },
+  {
+   "n": 2,
+   "intencao": "descoberta",
+   "nome": "Descoberta/revelação",
+   "texto": "Imagine acordar amanhã e descobrir que voltou exatamente 100 anos no tempo.",
+   "ini": 3.9,
+   "fim": 7.9
+  },
+  {
+   "n": 3,
+   "intencao": "suspense",
+   "nome": "Suspense",
+   "texto": "Mas não é qualquer viagem...",
+   "ini": 8.07,
+   "fim": 9.47
+  },
+  {
+   "n": 4,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Você acordou no Brasil de 1926.",
+   "ini": 9.59,
+   "fim": 13.1
+  },
+  {
+   "n": 5,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Não existe internet, não existe celular, não existe televisão na sua casa e muito menos aplicativos para pedir comida.",
+   "ini": 13.43,
+   "fim": 21.48
+  },
+  {
+   "n": 6,
+   "intencao": "descoberta",
+   "nome": "Descoberta/revelação",
+   "texto": "E o pior: você não tem dinheiro, não conhece ninguém e precisa descobrir como sobreviver nesse mundo completamente diferente.",
+   "ini": 21.58,
+   "fim": 28.93
+  },
+  {
+   "n": 7,
+   "intencao": "suspense",
+   "nome": "Suspense",
+   "texto": "Mas calma...",
+   "ini": 29.27,
+   "fim": 30.04
+  },
+  {
+   "n": 8,
+   "intencao": "curiosidade",
+   "nome": "Curiosidade",
+   "texto": "porque o que você vai encontrar pode ser muito mais surpreendente do que imagina.",
+   "ini": 30.21,
+   "fim": 34.21
+  },
+  {
+   "n": 9,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Você abre os olhos esperando encontrar seu quarto de sempre.",
+   "ini": 34.43,
+   "fim": 37.63
+  },
+  {
+   "n": 10,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Mas alguma coisa está errada.",
+   "ini": 37.78,
+   "fim": 39.26
+  },
+  {
+   "n": 11,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "O colchão é diferente, o quarto é simples e a luz entra pela janela sem cortinas modernas.",
+   "ini": 39.41,
+   "fim": 44.57
+  },
+  {
+   "n": 12,
+   "intencao": "entusiasmo",
+   "nome": "Entusiasmo",
+   "texto": "Você olha para a parede procurando seu celular.",
+   "ini": 44.85,
+   "fim": 47.36
+  },
+  {
+   "n": 13,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Mas ele não está lá.",
+   "ini": 47.57,
+   "fim": 48.76
+  },
+  {
+   "n": 14,
+   "intencao": "descoberta",
+   "nome": "Descoberta/revelação",
+   "texto": "Na verdade, não existe celular.",
+   "ini": 48.87,
+   "fim": 50.86
+  },
+  {
+   "n": 15,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Você se levanta e percebe que está em uma casa brasileira de 1926.",
+   "ini": 51.08,
+   "fim": 55.68
+  },
+  {
+   "n": 16,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Ao sair na rua, a primeira coisa que chama sua atenção é o silêncio.",
+   "ini": 55.68,
+   "fim": 60.15
+  },
+  {
+   "n": 17,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Não existem carros passando a todo instante, motos fazendo barulho ou pessoas olhando para telas enquanto caminham.",
+   "ini": 60.44,
+   "fim": 67.0
+  },
+  {
+   "n": 18,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Em algumas cidades, você encontra bondes elétricos circulando pelos trilhos, carroças puxadas por animais e automóveis que ainda são novidade para muita gente.",
+   "ini": 67.27,
+   "fim": 76.94
+  },
+  {
+   "n": 19,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Nas cidades menores, a paisagem é ainda mais diferente.",
+   "ini": 77.31,
+   "fim": 80.58
+  },
+  {
+   "n": 20,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Ruas de terra, animais, casas simples e pessoas realizando praticamente todas as tarefas do dia a dia sem a tecnologia que conhecemos.",
+   "ini": 80.81,
+   "fim": 89.69
+  },
+  {
+   "n": 21,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "E você percebe uma coisa:\n\nVocê não está apenas em outro século.",
+   "ini": 89.96,
+   "fim": 93.85
+  },
+  {
+   "n": 22,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Você está em outro mundo.",
+   "ini": 94.09,
+   "fim": 95.51
+  },
+  {
+   "n": 23,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Você começa a caminhar pela cidade.",
+   "ini": 95.7,
+   "fim": 97.68
+  },
+  {
+   "n": 24,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Se estiver em uma grande capital, como São Paulo ou Rio de Janeiro, encontrará construções antigas, bondes, lojas, cafés e pessoas vestidas de maneira muito diferente.",
+   "ini": 97.8,
+   "fim": 108.35
+  },
+  {
+   "n": 25,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Os homens costumam usar chapéus, paletós e roupas sociais em diversas situações.",
+   "ini": 108.68,
+   "fim": 114.37
+  },
+  {
+   "n": 26,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "As mulheres também seguem padrões de vestimenta bastante diferentes dos atuais, com vestidos, saias e chapéus.",
+   "ini": 114.65,
+   "fim": 121.3
+  },
+  {
+   "n": 27,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Mas existe uma diferença ainda maior.",
+   "ini": 121.46,
+   "fim": 123.39
+  },
+  {
+   "n": 28,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "A vida era muito mais desigual.",
+   "ini": 123.6,
+   "fim": 125.28
+  },
+  {
+   "n": 29,
+   "intencao": "emocao",
+   "nome": "Emoção",
+   "texto": "Enquanto algumas famílias viviam em casas luxuosas, outras enfrentavam condições extremamente difíceis, com moradias precárias e pouco acesso a serviços básicos.",
+   "ini": 125.46,
+   "fim": 135.29
+  },
+  {
+   "n": 30,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "E não pense que todo mundo vivia como nos filmes antigos.",
+   "ini": 135.39,
+   "fim": 138.82
+  },
+  {
+   "n": 31,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "A realidade da maioria dos brasileiros era muito mais dura.",
+   "ini": 139.17,
+   "fim": 142.52
+  },
+  {
+   "n": 32,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "O Brasil ainda era predominantemente rural.",
+   "ini": 142.74,
+   "fim": 145.54
+  },
+  {
+   "n": 33,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Grande parte da população trabalhava na agricultura, especialmente nas regiões ligadas à produção de café.",
+   "ini": 145.94,
+   "fim": 151.66
+  },
+  {
+   "n": 34,
+   "intencao": "emocao",
+   "nome": "Emoção",
+   "texto": "E se você tivesse nascido em uma família pobre do campo, provavelmente teria uma vida de trabalho pesado desde muito cedo.",
+   "ini": 152.0,
+   "fim": 158.54
+  },
+  {
+   "n": 35,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Depois de caminhar bastante, seu estômago começa a reclamar.",
+   "ini": 158.75,
+   "fim": 162.02
+  },
+  {
+   "n": 36,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Você procura algum lugar para comer.",
+   "ini": 162.22,
+   "fim": 164.24
+  },
+  {
+   "n": 37,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "E encontra uma venda.",
+   "ini": 164.37,
+   "fim": 165.67
+  },
+  {
+   "n": 38,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Nada de aplicativo, entrega em poucos minutos ou pagamento por aproximação.",
+   "ini": 166.14,
+   "fim": 170.74
+  },
+  {
+   "n": 39,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Você precisa entrar, conversar com o comerciante e comprar o que precisa.",
+   "ini": 170.93,
+   "fim": 175.08
+  },
+  {
+   "n": 40,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "O arroz, o feijão, a farinha, o milho e outros alimentos já faziam parte da alimentação brasileira.",
+   "ini": 175.22,
+   "fim": 182.11
+  },
+  {
+   "n": 41,
+   "intencao": "emocao",
+   "nome": "Emoção",
+   "texto": "Dependendo da região e da condição financeira da família, também era comum consumir carne, ovos, legumes e frutas.",
+   "ini": 182.37,
+   "fim": 189.72
+  },
+  {
+   "n": 42,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Mas existe um detalhe importante.",
+   "ini": 189.91,
+   "fim": 191.44
+  },
+  {
+   "n": 43,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "A conservação dos alimentos era muito mais difícil.",
+   "ini": 191.88,
+   "fim": 194.41
+  },
+  {
+   "n": 44,
+   "intencao": "emocao",
+   "nome": "Emoção",
+   "texto": "Geladeiras domésticas ainda não faziam parte da realidade da maioria das famílias brasileiras.",
+   "ini": 194.7,
+   "fim": 199.77
+  },
+  {
+   "n": 45,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Muitos alimentos precisavam ser consumidos rapidamente, preparados na hora ou conservados por métodos tradicionais.",
+   "ini": 199.87,
+   "fim": 206.88
+  },
+  {
+   "n": 46,
+   "intencao": "curiosidade",
+   "nome": "Curiosidade",
+   "texto": "E se você quisesse uma bebida gelada?",
+   "ini": 207.02,
+   "fim": 208.98
+  },
+  {
+   "n": 47,
+   "intencao": "entusiasmo",
+   "nome": "Entusiasmo",
+   "texto": "Boa sorte!",
+   "ini": 209.3,
+   "fim": 209.94
+  },
+  {
+   "n": 48,
+   "intencao": "surpresa",
+   "nome": "Surpresa",
+   "texto": "Você não poderia simplesmente abrir a geladeira e pegar uma lata de refrigerante.",
+   "ini": 210.26,
+   "fim": 214.43
+  },
+  {
+   "n": 49,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Aliás, você provavelmente sentiria muita falta das facilidades mais simples da sua cozinha atual.",
+   "ini": 214.67,
+   "fim": 220.38
+  },
+  {
+   "n": 50,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Agora você precisa encontrar alguém.",
+   "ini": 220.88,
+   "fim": 222.78
+  },
+  {
+   "n": 51,
+   "intencao": "curiosidade",
+   "nome": "Curiosidade",
+   "texto": "Mas como vai fazer isso sem WhatsApp?",
+   "ini": 222.9,
+   "fim": 225.44
+  },
+  {
+   "n": 52,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Em 1926, as pessoas se comunicavam principalmente pessoalmente, por cartas e por telefone, quando tinham acesso a esse serviço.",
+   "ini": 225.76,
+   "fim": 235.03
+  },
+  {
+   "n": 53,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "O telefone já existia no Brasil, mas estava longe de ser algo disponível para todo mundo.",
+   "ini": 235.26,
+   "fim": 240.04
+  },
+  {
+   "n": 54,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Se você quisesse falar com alguém que morava em outra cidade, uma carta poderia ser a solução.",
+   "ini": 240.27,
+   "fim": 243.72
+  },
+  {
+   "n": 55,
+   "intencao": "descoberta",
+   "nome": "Descoberta/revelação",
+   "texto": "E não era só mandar uma mensagem.",
+   "ini": 243.72,
+   "fim": 246.4
+  },
+  {
+   "n": 56,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Era escrever, entregar aos serviços postais e esperar.",
+   "ini": 246.54,
+   "fim": 249.98
+  },
+  {
+   "n": 57,
+   "intencao": "emocao",
+   "nome": "Emoção",
+   "texto": "Imagine mandar uma mensagem para sua namorada dizendo:\n\n\"Amor, estou chegando.",
+   "ini": 250.46,
+   "fim": 255.21
+  },
+  {
+   "n": 58,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "\"\n\nE a resposta só aparecer vários dias depois.",
+   "ini": 255.31,
+   "fim": 258.11
+  },
+  {
+   "n": 59,
+   "intencao": "curiosidade",
+   "nome": "Curiosidade",
+   "texto": "Sem visualização, sem áudio de três minutos e sem aquele famoso:\n\n\"Você está online e não me responde por quê?",
+   "ini": 258.36,
+   "fim": 265.37
+  },
+  {
+   "n": 60,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "\"\n\nMas existe algo ainda mais curioso.",
+   "ini": 265.63,
+   "fim": 267.97
+  },
+  {
+   "n": 61,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "As notícias não chegavam em tempo real.",
+   "ini": 268.14,
+   "fim": 270.26
+  },
+  {
+   "n": 62,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Você poderia passar boa parte do dia sem saber o que estava acontecendo em outra região do país.",
+   "ini": 270.52,
+   "fim": 275.6
+  },
+  {
+   "n": 63,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Os jornais impressos e o rádio, que começava a ganhar espaço no Brasil, eram importantes meios de informação.",
+   "ini": 275.96,
+   "fim": 282.06
+  },
+  {
+   "n": 64,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Agora chegou a hora de conseguir dinheiro.",
+   "ini": 282.32,
+   "fim": 284.71
+  },
+  {
+   "n": 65,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Você procura um emprego.",
+   "ini": 284.92,
+   "fim": 286.62
+  },
+  {
+   "n": 66,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Mas esqueça currículo enviado pela internet, entrevista por videochamada ou carteira de trabalho digital.",
+   "ini": 286.95,
+   "fim": 292.97
+  },
+  {
+   "n": 67,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "A realidade era completamente diferente.",
+   "ini": 293.21,
+   "fim": 295.68
+  },
+  {
+   "n": 68,
+   "intencao": "entusiasmo",
+   "nome": "Entusiasmo",
+   "texto": "O Brasil ainda tinha uma economia muito ligada à agricultura, e o trabalho nas lavouras, fábricas, oficinas e comércios fazia parte da vida de milhões de pessoas.",
+   "ini": 296.04,
+   "fim": 305.69
+  },
+  {
+   "n": 69,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Nas cidades, a industrialização estava avançando, especialmente em São Paulo.",
+   "ini": 305.85,
+   "fim": 310.55
+  },
+  {
+   "n": 70,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Mas as condições de trabalho podiam ser muito difíceis.",
+   "ini": 310.81,
+   "fim": 313.78
+  },
+  {
+   "n": 71,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Jornadas longas, pouca proteção e direitos trabalhistas muito diferentes dos que conhecemos hoje.",
+   "ini": 314.05,
+   "fim": 320.08
+  },
+  {
+   "n": 72,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "E tem outro detalhe.",
+   "ini": 320.35,
+   "fim": 321.5
+  },
+  {
+   "n": 73,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "A Consolidação das Leis do Trabalho, a famosa CLT, ainda não existia.",
+   "ini": 321.65,
+   "fim": 325.78
+  },
+  {
+   "n": 74,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Ela só seria criada em 1943.",
+   "ini": 326.1,
+   "fim": 329.38
+  },
+  {
+   "n": 75,
+   "intencao": "descoberta",
+   "nome": "Descoberta/revelação",
+   "texto": "Ou seja, se você reclamasse que estava trabalhando demais, talvez descobrisse rapidamente que aquele mundo não era para quem gostava de direitos trabalhistas.",
+   "ini": 329.73,
+   "fim": 338.5
+  },
+  {
+   "n": 76,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Depois de um dia inteiro trabalhando, você finalmente quer descansar.",
+   "ini": 338.86,
+   "fim": 343.2
+  },
+  {
+   "n": 77,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Mas não existe Netflix, YouTube, TikTok ou videogame.",
+   "ini": 343.39,
+   "fim": 347.76
+  },
+  {
+   "n": 78,
+   "intencao": "curiosidade",
+   "nome": "Curiosidade",
+   "texto": "Então, o que as pessoas faziam?",
+   "ini": 347.95,
+   "fim": 349.92
+  },
+  {
+   "n": 79,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Muita gente frequentava praças, conversava com amigos, participava de festas, ia a teatros, bailes e cinemas.",
+   "ini": 350.17,
+   "fim": 356.76
+  },
+  {
+   "n": 80,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "O futebol já era uma paixão nacional em crescimento.",
+   "ini": 356.92,
+   "fim": 360.09
+  },
+  {
+   "n": 81,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Os cinemas também eram uma forma importante de entretenimento, e os filmes mudos ainda tinham grande presença nas salas de exibição.",
+   "ini": 360.29,
+   "fim": 366.98
+  },
+  {
+   "n": 82,
+   "intencao": "curiosidade",
+   "nome": "Curiosidade",
+   "texto": "Imagine entrar em um cinema e assistir a uma história sem os diálogos falados que estamos acostumados a ouvir.",
+   "ini": 367.31,
+   "fim": 373.8
+  },
+  {
+   "n": 83,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "A música era outra parte importante da vida brasileira.",
+   "ini": 374.04,
+   "fim": 377.06
+  },
+  {
+   "n": 84,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "O rádio começava a transformar a maneira como as pessoas ouviam notícias e música.",
+   "ini": 377.28,
+   "fim": 381.11
+  },
+  {
+   "n": 85,
+   "intencao": "curiosidade",
+   "nome": "Curiosidade",
+   "texto": "E se você tivesse dinheiro e acesso, poderia aproveitar algumas dessas novidades.",
+   "ini": 381.46,
+   "fim": 385.6
+  },
+  {
+   "n": 86,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Mas, se fosse uma pessoa pobre, suas opções seriam muito mais limitadas.",
+   "ini": 385.94,
+   "fim": 390.36
+  },
+  {
+   "n": 87,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "A diversão também dependia bastante de onde você morava e de quanto dinheiro tinha.",
+   "ini": 390.56,
+   "fim": 395.24
+  },
+  {
+   "n": 88,
+   "intencao": "curiosidade",
+   "nome": "Curiosidade",
+   "texto": "Agora imagine que você fica doente.",
+   "ini": 395.76,
+   "fim": 398.32
+  },
+  {
+   "n": 89,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Uma simples infecção que hoje poderia ser tratada com medicamentos e atendimento médico pode se tornar um problema muito sério.",
+   "ini": 398.63,
+   "fim": 405.64
+  },
+  {
+   "n": 90,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "A medicina já tinha avançado bastante em relação aos séculos anteriores, mas ainda não contava com muitos dos recursos atuais.",
+   "ini": 405.93,
+   "fim": 412.48
+  },
+  {
+   "n": 91,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Os antibióticos modernos, por exemplo, ainda não estavam disponíveis para o tratamento comum das infecções bacterianas.",
+   "ini": 412.76,
+   "fim": 419.13
+  },
+  {
+   "n": 92,
+   "intencao": "descoberta",
+   "nome": "Descoberta/revelação",
+   "texto": "A penicilina só seria descoberta em 1928 e seu uso terapêutico só se desenvolveria posteriormente.",
+   "ini": 419.41,
+   "fim": 427.89
+  },
+  {
+   "n": 93,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Vacinas e medidas de saúde pública já existiam, mas o acesso ao atendimento era muito desigual.",
+   "ini": 428.3,
+   "fim": 433.65
+  },
+  {
+   "n": 94,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Em muitas regiões, a população enfrentava dificuldades para conseguir médicos, medicamentos e condições adequadas de higiene.",
+   "ini": 433.93,
+   "fim": 442.45
+  },
+  {
+   "n": 95,
+   "intencao": "descoberta",
+   "nome": "Descoberta/revelação",
+   "texto": "E é aqui que você começa a perceber que nem tudo era mais simples antigamente.",
+   "ini": 442.54,
+   "fim": 447.29
+  },
+  {
+   "n": 96,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Algumas coisas eram até mais tranquilas.",
+   "ini": 447.74,
+   "fim": 450.04
+  },
+  {
+   "n": 97,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Mas outras poderiam colocar sua vida em risco.",
+   "ini": 450.3,
+   "fim": 452.61
+  },
+  {
+   "n": 98,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Enquanto você tenta se adaptar, descobre que o Brasil era governado pelo presidente Artur Bernardes.",
+   "ini": 452.9,
+   "fim": 459.46
+  },
+  {
+   "n": 99,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "O país vivia um período de grande instabilidade política.",
+   "ini": 459.66,
+   "fim": 463.13
+  },
+  {
+   "n": 100,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "O governo enfrentava tensões e movimentos de oposição, e o estado de sítio estava em vigor em boa parte daquele período.",
+   "ini": 463.43,
+   "fim": 469.67
+  },
+  {
+   "n": 101,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "A República Velha ainda não tinha chegado ao fim.",
+   "ini": 469.83,
+   "fim": 472.61
+  },
+  {
+   "n": 102,
+   "intencao": "descoberta",
+   "nome": "Descoberta/revelação",
+   "texto": "O voto era muito diferente do atual: mulheres não tinham direito ao voto nacional, e grande parte da população masculina também ficava excluída do processo eleitoral.",
+   "ini": 472.87,
+   "fim": 482.78
+  },
+  {
+   "n": 103,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "O país ainda carregava profundas desigualdades sociais e raciais.",
+   "ini": 482.94,
+   "fim": 487.3
+  },
+  {
+   "n": 104,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "A escravidão havia sido abolida em 1888, mas a população negra continuava enfrentando discriminação e enormes barreiras sociais e econômicas.",
+   "ini": 487.59,
+   "fim": 498.64
+  },
+  {
+   "n": 105,
+   "intencao": "surpresa",
+   "nome": "Surpresa",
+   "texto": "E você começa a entender que voltar 100 anos no tempo não seria simplesmente conhecer roupas antigas, carros diferentes e construções históricas.",
+   "ini": 498.91,
+   "fim": 507.65
+  },
+  {
+   "n": 106,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Seria viver em uma sociedade com regras e oportunidades completamente diferentes.",
+   "ini": 507.78,
+   "fim": 512.57
+  },
+  {
+   "n": 107,
+   "intencao": "curiosidade",
+   "nome": "Curiosidade",
+   "texto": "Agora imagine chegar em casa depois de tudo isso.",
+   "ini": 512.95,
+   "fim": 516.01
+  },
+  {
+   "n": 108,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Você está cansado.",
+   "ini": 516.15,
+   "fim": 517.37
+  },
+  {
+   "n": 109,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Quer tomar um banho quente, assistir a um vídeo, conversar com seus amigos e pedir alguma coisa para comer.",
+   "ini": 517.59,
+   "fim": 523.26
+  },
+  {
+   "n": 110,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Mas nada disso funciona como você conhece.",
+   "ini": 523.44,
+   "fim": 526.04
+  },
+  {
+   "n": 111,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "O abastecimento de água, a eletricidade e o saneamento variavam muito de uma região para outra.",
+   "ini": 526.32,
+   "fim": 532.47
+  },
+  {
+   "n": 112,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Em algumas áreas urbanas, você encontraria iluminação elétrica e serviços modernos para a época.",
+   "ini": 532.58,
+   "fim": 538.19
+  },
+  {
+   "n": 113,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Em outras, a infraestrutura seria bastante limitada.",
+   "ini": 538.39,
+   "fim": 541.75
+  },
+  {
+   "n": 114,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Não existiria ar-condicionado para enfrentar o calor.",
+   "ini": 542.01,
+   "fim": 545.01
+  },
+  {
+   "n": 115,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Não existiria GPS para encontrar um endereço.",
+   "ini": 545.09,
+   "fim": 547.84
+  },
+  {
+   "n": 116,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Não existiria Google para responder suas dúvidas.",
+   "ini": 547.96,
+   "fim": 550.71
+  },
+  {
+   "n": 117,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "E, se você se perdesse, teria que pedir informação para alguém.",
+   "ini": 550.82,
+   "fim": 553.85
+  },
+  {
+   "n": 118,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Mas talvez a maior dificuldade fosse outra.",
+   "ini": 553.96,
+   "fim": 557.01
+  },
+  {
+   "n": 119,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Você teria que aprender a viver sem a quantidade absurda de informações e estímulos que recebe todos os dias.",
+   "ini": 557.16,
+   "fim": 564.16
+  },
+  {
+   "n": 120,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Sem notificações.",
+   "ini": 564.31,
+   "fim": 565.51
+  },
+  {
+   "n": 121,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Sem redes sociais.",
+   "ini": 566.02,
+   "fim": 567.23
+  },
+  {
+   "n": 122,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Sem vídeos curtos.",
+   "ini": 567.39,
+   "fim": 568.71
+  },
+  {
+   "n": 123,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Sem ficar olhando para uma tela a cada cinco minutos.",
+   "ini": 568.79,
+   "fim": 571.31
+  },
+  {
+   "n": 124,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Depois de passar alguns dias no Brasil de 1926, você começa a sentir falta da sua vida.",
+   "ini": 571.58,
+   "fim": 576.8
+  },
+  {
+   "n": 125,
+   "intencao": "emocao",
+   "nome": "Emoção",
+   "texto": "Sente falta da sua família, da sua casa, da comida, da tecnologia e de todas aquelas pequenas coisas que antes pareciam tão comuns.",
+   "ini": 577.14,
+   "fim": 586.22
+  },
+  {
+   "n": 126,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Mas também percebe algo curioso.",
+   "ini": 586.48,
+   "fim": 588.47
+  },
+  {
+   "n": 127,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "As pessoas daquela época tinham suas próprias formas de felicidade.",
+   "ini": 588.67,
+   "fim": 591.84
+  },
+  {
+   "n": 128,
+   "intencao": "emocao",
+   "nome": "Emoção",
+   "texto": "Conversavam, encontravam amigos, construíam famílias e aproveitavam os momentos de acordo com as possibilidades daquele mundo.",
+   "ini": 592.4,
+   "fim": 599.83
+  },
+  {
+   "n": 129,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Não significa que a vida fosse melhor.",
+   "ini": 600.02,
+   "fim": 602.49
+  },
+  {
+   "n": 130,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Nem que fosse pior em todos os aspectos.",
+   "ini": 602.79,
+   "fim": 605.34
+  },
+  {
+   "n": 131,
+   "intencao": "entusiasmo",
+   "nome": "Entusiasmo",
+   "texto": "Significa que o mundo mudou de uma maneira gigantesca em apenas 100 anos.",
+   "ini": 606.06,
+   "fim": 610.69
+  },
+  {
+   "n": 132,
+   "intencao": "curiosidade",
+   "nome": "Curiosidade",
+   "texto": "E agora imagine uma última coisa.",
+   "ini": 611.06,
+   "fim": 613.28
+  },
+  {
+   "n": 133,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Você finalmente encontra uma máquina do tempo e recebe a oportunidade de voltar para 2026.",
+   "ini": 613.47,
+   "fim": 619.14
+  },
+  {
+   "n": 134,
+   "intencao": "curiosidade",
+   "nome": "Curiosidade",
+   "texto": "Mas, antes de entrar, alguém pergunta:\n\n\"Se você pudesse escolher, gostaria de viver em 1926 ou continuar vivendo em 2026?",
+   "ini": 619.43,
+   "fim": 628.51
+  },
+  {
+   "n": 135,
+   "intencao": "tensao",
+   "nome": "Tensão",
+   "texto": "\"\n\nPorque, depois de conhecer aquele Brasil, talvez você nunca mais olhasse para as coisas simples da sua vida da mesma maneira.",
+   "ini": 629.0,
+   "fim": 635.15
+  },
+  {
+   "n": 136,
+   "intencao": "curiosidade",
+   "nome": "Curiosidade",
+   "texto": "E agora eu quero saber de você:\n\nSe pudesse passar uma semana no Brasil de 1926, você teria coragem?",
+   "ini": 635.32,
+   "fim": 642.27
+  },
+  {
+   "n": 137,
+   "intencao": "conclusao",
+   "nome": "Conclusão",
+   "texto": "Comenta aqui embaixo e segue o Modo Curioso, porque a próxima viagem pode ser ainda mais surpreendente.",
+   "ini": 642.48,
+   "fim": 648.24
+  }
+ ],
+ "destaques": [],
+ "pausas": [
+  {
+   "ini": 1.93,
+   "fim": 2.17,
+   "dur": 0.24,
+   "depois_de": "anos",
+   "antes_de": "no",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 3.42,
+   "fim": 3.9,
+   "dur": 0.48,
+   "depois_de": "Brasil",
+   "antes_de": "Imagine",
+   "funcao": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 7.9,
+   "fim": 8.07,
+   "dur": 0.17,
+   "depois_de": "tempo",
+   "antes_de": "Mas",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 13.1,
+   "fim": 13.43,
+   "dur": 0.33,
+   "depois_de": "1926",
+   "antes_de": "Não",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 14.92,
+   "fim": 15.13,
+   "dur": 0.21,
+   "depois_de": "internet",
+   "antes_de": "não",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 16.45,
+   "fim": 16.66,
+   "dur": 0.21,
+   "depois_de": "celular",
+   "antes_de": "não",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 28.93,
+   "fim": 29.27,
+   "dur": 0.34,
+   "depois_de": "diferente",
+   "antes_de": "Mas",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 30.04,
+   "fim": 30.21,
+   "dur": 0.17,
+   "depois_de": "calma",
+   "antes_de": "porque",
+   "funcao": "pausa de suspense"
+  },
+  {
+   "ini": 34.21,
+   "fim": 34.43,
+   "dur": 0.22,
+   "depois_de": "imagina",
+   "antes_de": "Você",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 44.57,
+   "fim": 44.85,
+   "dur": 0.28,
+   "depois_de": "modernas",
+   "antes_de": "Você",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 47.36,
+   "fim": 47.57,
+   "dur": 0.21,
+   "depois_de": "celular",
+   "antes_de": "Mas",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 49.54,
+   "fim": 49.82,
+   "dur": 0.28,
+   "depois_de": "verdade",
+   "antes_de": "não",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 50.86,
+   "fim": 51.08,
+   "dur": 0.22,
+   "depois_de": "celular",
+   "antes_de": "Você",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 55.96,
+   "fim": 56.12,
+   "dur": 0.16,
+   "depois_de": "Ao",
+   "antes_de": "sair",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 57.08,
+   "fim": 57.32,
+   "dur": 0.24,
+   "depois_de": "rua",
+   "antes_de": "a",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 60.15,
+   "fim": 60.44,
+   "dur": 0.29,
+   "depois_de": "silêncio",
+   "antes_de": "Não",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 62.98,
+   "fim": 63.24,
+   "dur": 0.26,
+   "depois_de": "instante",
+   "antes_de": "motos",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 67.0,
+   "fim": 67.27,
+   "dur": 0.27,
+   "depois_de": "caminham",
+   "antes_de": "Em",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 68.38,
+   "fim": 68.66,
+   "dur": 0.28,
+   "depois_de": "cidades",
+   "antes_de": "você",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 71.7,
+   "fim": 71.98,
+   "dur": 0.28,
+   "depois_de": "trilhos",
+   "antes_de": "carroças",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 76.94,
+   "fim": 77.31,
+   "dur": 0.37,
+   "depois_de": "gente",
+   "antes_de": "Nas",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 80.58,
+   "fim": 80.81,
+   "dur": 0.23,
+   "depois_de": "diferente",
+   "antes_de": "Ruas",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 81.74,
+   "fim": 82.12,
+   "dur": 0.38,
+   "depois_de": "terra",
+   "antes_de": "animais",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 82.54,
+   "fim": 82.74,
+   "dur": 0.2,
+   "depois_de": "animais",
+   "antes_de": "casas",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 83.69,
+   "fim": 83.9,
+   "dur": 0.21,
+   "depois_de": "simples",
+   "antes_de": "e",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 89.69,
+   "fim": 89.96,
+   "dur": 0.27,
+   "depois_de": "conhecemos",
+   "antes_de": "E",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 93.85,
+   "fim": 94.09,
+   "dur": 0.24,
+   "depois_de": "século",
+   "antes_de": "Você",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 95.51,
+   "fim": 95.7,
+   "dur": 0.19,
+   "depois_de": "mundo",
+   "antes_de": "Você",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 99.5,
+   "fim": 99.74,
+   "dur": 0.24,
+   "depois_de": "capital",
+   "antes_de": "como",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 101.54,
+   "fim": 101.92,
+   "dur": 0.38,
+   "depois_de": "Janeiro",
+   "antes_de": "encontrará",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 103.66,
+   "fim": 104.04,
+   "dur": 0.38,
+   "depois_de": "antigas",
+   "antes_de": "bondes",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 104.49,
+   "fim": 104.74,
+   "dur": 0.25,
+   "depois_de": "bondes",
+   "antes_de": "lojas",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 105.12,
+   "fim": 105.46,
+   "dur": 0.34,
+   "depois_de": "lojas",
+   "antes_de": "cafés",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 108.35,
+   "fim": 108.68,
+   "dur": 0.33,
+   "depois_de": "diferente",
+   "antes_de": "Os",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 114.37,
+   "fim": 114.65,
+   "dur": 0.28,
+   "depois_de": "situações",
+   "antes_de": "As",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 118.6,
+   "fim": 118.81,
+   "dur": 0.21,
+   "depois_de": "atuais",
+   "antes_de": "com",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 119.64,
+   "fim": 120.08,
+   "dur": 0.44,
+   "depois_de": "vestidos",
+   "antes_de": "saias",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 121.3,
+   "fim": 121.46,
+   "dur": 0.16,
+   "depois_de": "chapéus",
+   "antes_de": "Mas",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 123.39,
+   "fim": 123.6,
+   "dur": 0.21,
+   "depois_de": "maior",
+   "antes_de": "A",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 125.28,
+   "fim": 125.46,
+   "dur": 0.18,
+   "depois_de": "desigual",
+   "antes_de": "Enquanto",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 128.31,
+   "fim": 128.82,
+   "dur": 0.51,
+   "depois_de": "luxuosas",
+   "antes_de": "outras",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 131.73,
+   "fim": 131.88,
+   "dur": 0.15,
+   "depois_de": "difíceis",
+   "antes_de": "com",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 138.82,
+   "fim": 139.17,
+   "dur": 0.35,
+   "depois_de": "antigos",
+   "antes_de": "A",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 142.52,
+   "fim": 142.74,
+   "dur": 0.22,
+   "depois_de": "dura",
+   "antes_de": "O",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 145.54,
+   "fim": 145.94,
+   "dur": 0.4,
+   "depois_de": "rural",
+   "antes_de": "Grande",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 148.58,
+   "fim": 148.92,
+   "dur": 0.34,
+   "depois_de": "agricultura",
+   "antes_de": "especialmente",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 151.66,
+   "fim": 152.0,
+   "dur": 0.34,
+   "depois_de": "café",
+   "antes_de": "E",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 154.82,
+   "fim": 155.18,
+   "dur": 0.36,
+   "depois_de": "campo",
+   "antes_de": "provavelmente",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 158.54,
+   "fim": 158.75,
+   "dur": 0.21,
+   "depois_de": "cedo",
+   "antes_de": "Depois",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 160.28,
+   "fim": 160.56,
+   "dur": 0.28,
+   "depois_de": "bastante",
+   "antes_de": "seu",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 162.02,
+   "fim": 162.22,
+   "dur": 0.2,
+   "depois_de": "reclamar",
+   "antes_de": "Você",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 165.67,
+   "fim": 166.14,
+   "dur": 0.47,
+   "depois_de": "venda",
+   "antes_de": "Nada",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 167.28,
+   "fim": 167.58,
+   "dur": 0.3,
+   "depois_de": "aplicativo",
+   "antes_de": "entrega",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 170.74,
+   "fim": 170.93,
+   "dur": 0.19,
+   "depois_de": "aproximação",
+   "antes_de": "Você",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 172.02,
+   "fim": 172.46,
+   "dur": 0.44,
+   "depois_de": "entrar",
+   "antes_de": "conversar",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 182.11,
+   "fim": 182.37,
+   "dur": 0.26,
+   "depois_de": "brasileira",
+   "antes_de": "Dependendo",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 188.28,
+   "fim": 188.56,
+   "dur": 0.28,
+   "depois_de": "ovos",
+   "antes_de": "legumes",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 189.72,
+   "fim": 189.91,
+   "dur": 0.19,
+   "depois_de": "frutas",
+   "antes_de": "Mas",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 191.44,
+   "fim": 191.88,
+   "dur": 0.44,
+   "depois_de": "importante",
+   "antes_de": "A",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 194.41,
+   "fim": 194.7,
+   "dur": 0.29,
+   "depois_de": "difícil",
+   "antes_de": "Geladeiras",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 203.14,
+   "fim": 203.48,
+   "dur": 0.34,
+   "depois_de": "rapidamente",
+   "antes_de": "preparados",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 208.98,
+   "fim": 209.3,
+   "dur": 0.32,
+   "depois_de": "gelada",
+   "antes_de": "Boa",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 209.94,
+   "fim": 210.26,
+   "dur": 0.32,
+   "depois_de": "sorte",
+   "antes_de": "Você",
+   "funcao": "pausa antes de surpresa"
+  },
+  {
+   "ini": 214.43,
+   "fim": 214.67,
+   "dur": 0.24,
+   "depois_de": "refrigerante",
+   "antes_de": "Aliás",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 220.38,
+   "fim": 220.88,
+   "dur": 0.5,
+   "depois_de": "atual",
+   "antes_de": "Agora",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 224.8,
+   "fim": 224.98,
+   "dur": 0.18,
+   "depois_de": "sem",
+   "antes_de": "WhatsApp",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 225.44,
+   "fim": 225.76,
+   "dur": 0.32,
+   "depois_de": "WhatsApp",
+   "antes_de": "Em",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 231.13,
+   "fim": 231.32,
+   "dur": 0.19,
+   "depois_de": "pessoalmente",
+   "antes_de": "por",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 235.03,
+   "fim": 235.26,
+   "dur": 0.23,
+   "depois_de": "serviço",
+   "antes_de": "O",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 240.04,
+   "fim": 240.27,
+   "dur": 0.23,
+   "depois_de": "mundo",
+   "antes_de": "Se",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 242.78,
+   "fim": 242.94,
+   "dur": 0.16,
+   "depois_de": "cidade",
+   "antes_de": "uma",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 244.49,
+   "fim": 244.76,
+   "dur": 0.27,
+   "depois_de": "E",
+   "antes_de": "não",
+   "funcao": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 247.32,
+   "fim": 247.7,
+   "dur": 0.38,
+   "depois_de": "escrever",
+   "antes_de": "entregar",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 249.98,
+   "fim": 250.46,
+   "dur": 0.48,
+   "depois_de": "esperar",
+   "antes_de": "Imagine",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 258.11,
+   "fim": 258.36,
+   "dur": 0.25,
+   "depois_de": "depois",
+   "antes_de": "Sem",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 259.46,
+   "fim": 259.78,
+   "dur": 0.32,
+   "depois_de": "visualização",
+   "antes_de": "sem",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 262.4,
+   "fim": 262.86,
+   "dur": 0.46,
+   "depois_de": "famoso",
+   "antes_de": "Você",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 265.37,
+   "fim": 265.63,
+   "dur": 0.26,
+   "depois_de": "quê",
+   "antes_de": "Mas",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 267.97,
+   "fim": 268.14,
+   "dur": 0.17,
+   "depois_de": "curioso",
+   "antes_de": "As",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 270.26,
+   "fim": 270.52,
+   "dur": 0.26,
+   "depois_de": "real",
+   "antes_de": "Você",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 275.6,
+   "fim": 275.96,
+   "dur": 0.36,
+   "depois_de": "país",
+   "antes_de": "Os",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 280.04,
+   "fim": 280.26,
+   "dur": 0.22,
+   "depois_de": "Brasil",
+   "antes_de": "eram",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 282.06,
+   "fim": 282.32,
+   "dur": 0.26,
+   "depois_de": "informação",
+   "antes_de": "Agora",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 284.71,
+   "fim": 284.92,
+   "dur": 0.21,
+   "depois_de": "dinheiro",
+   "antes_de": "Você",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 286.62,
+   "fim": 286.95,
+   "dur": 0.33,
+   "depois_de": "emprego",
+   "antes_de": "Mas",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 287.6,
+   "fim": 287.82,
+   "dur": 0.22,
+   "depois_de": "esqueça",
+   "antes_de": "currículo",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 289.22,
+   "fim": 289.38,
+   "dur": 0.16,
+   "depois_de": "internet",
+   "antes_de": "entrevista",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 292.97,
+   "fim": 293.21,
+   "dur": 0.24,
+   "depois_de": "digital",
+   "antes_de": "A",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 295.68,
+   "fim": 296.04,
+   "dur": 0.36,
+   "depois_de": "diferente",
+   "antes_de": "O",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 299.27,
+   "fim": 299.46,
+   "dur": 0.19,
+   "depois_de": "agricultura",
+   "antes_de": "e",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 303.26,
+   "fim": 303.47,
+   "dur": 0.21,
+   "depois_de": "comércios",
+   "antes_de": "fazia",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 305.69,
+   "fim": 305.85,
+   "dur": 0.16,
+   "depois_de": "pessoas",
+   "antes_de": "Nas",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 308.82,
+   "fim": 309.02,
+   "dur": 0.2,
+   "depois_de": "avançando",
+   "antes_de": "especialmente",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 310.55,
+   "fim": 310.81,
+   "dur": 0.26,
+   "depois_de": "Paulo",
+   "antes_de": "Mas",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 313.78,
+   "fim": 314.05,
+   "dur": 0.27,
+   "depois_de": "difíceis",
+   "antes_de": "Jornadas",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 315.14,
+   "fim": 315.37,
+   "dur": 0.23,
+   "depois_de": "longas",
+   "antes_de": "pouca",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 320.08,
+   "fim": 320.35,
+   "dur": 0.27,
+   "depois_de": "hoje",
+   "antes_de": "E",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 323.32,
+   "fim": 323.54,
+   "dur": 0.22,
+   "depois_de": "Trabalho",
+   "antes_de": "a",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 324.62,
+   "fim": 324.78,
+   "dur": 0.16,
+   "depois_de": "CLT",
+   "antes_de": "ainda",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 325.78,
+   "fim": 326.1,
+   "dur": 0.32,
+   "depois_de": "existia",
+   "antes_de": "Ela",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 329.38,
+   "fim": 329.73,
+   "dur": 0.35,
+   "depois_de": "1943",
+   "antes_de": "Ou",
+   "funcao": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 333.16,
+   "fim": 333.62,
+   "dur": 0.46,
+   "depois_de": "demais",
+   "antes_de": "talvez",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 338.5,
+   "fim": 338.86,
+   "dur": 0.36,
+   "depois_de": "trabalhistas",
+   "antes_de": "Depois",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 340.82,
+   "fim": 341.06,
+   "dur": 0.24,
+   "depois_de": "trabalhando",
+   "antes_de": "você",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 343.2,
+   "fim": 343.39,
+   "dur": 0.19,
+   "depois_de": "descansar",
+   "antes_de": "Mas",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 345.06,
+   "fim": 345.52,
+   "dur": 0.46,
+   "depois_de": "Netflix",
+   "antes_de": "YouTube",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 347.76,
+   "fim": 347.95,
+   "dur": 0.19,
+   "depois_de": "videogame",
+   "antes_de": "Então",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 349.92,
+   "fim": 350.17,
+   "dur": 0.25,
+   "depois_de": "faziam",
+   "antes_de": "Muita",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 351.95,
+   "fim": 352.4,
+   "dur": 0.45,
+   "depois_de": "praças",
+   "antes_de": "conversava",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 353.28,
+   "fim": 353.74,
+   "dur": 0.46,
+   "depois_de": "amigos",
+   "antes_de": "participava",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 355.66,
+   "fim": 355.84,
+   "dur": 0.18,
+   "depois_de": "teatros",
+   "antes_de": "bailes",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 356.76,
+   "fim": 356.92,
+   "dur": 0.16,
+   "depois_de": "cinemas",
+   "antes_de": "O",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 360.09,
+   "fim": 360.29,
+   "dur": 0.2,
+   "depois_de": "crescimento",
+   "antes_de": "Os",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 366.98,
+   "fim": 367.31,
+   "dur": 0.33,
+   "depois_de": "exibição",
+   "antes_de": "Imagine",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 371.9,
+   "fim": 372.09,
+   "dur": 0.19,
+   "depois_de": "falados",
+   "antes_de": "que",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 373.8,
+   "fim": 374.04,
+   "dur": 0.24,
+   "depois_de": "ouvir",
+   "antes_de": "A",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 377.06,
+   "fim": 377.28,
+   "dur": 0.22,
+   "depois_de": "brasileira",
+   "antes_de": "O",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 381.11,
+   "fim": 381.46,
+   "dur": 0.35,
+   "depois_de": "música",
+   "antes_de": "E",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 383.36,
+   "fim": 383.66,
+   "dur": 0.3,
+   "depois_de": "acesso",
+   "antes_de": "poderia",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 385.6,
+   "fim": 385.94,
+   "dur": 0.34,
+   "depois_de": "novidades",
+   "antes_de": "Mas",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 386.4,
+   "fim": 386.74,
+   "dur": 0.34,
+   "depois_de": "Mas",
+   "antes_de": "se",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 387.94,
+   "fim": 388.24,
+   "dur": 0.3,
+   "depois_de": "pobre",
+   "antes_de": "suas",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 390.36,
+   "fim": 390.56,
+   "dur": 0.2,
+   "depois_de": "limitadas",
+   "antes_de": "A",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 395.24,
+   "fim": 395.76,
+   "dur": 0.52,
+   "depois_de": "tinha",
+   "antes_de": "Agora",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 398.32,
+   "fim": 398.63,
+   "dur": 0.31,
+   "depois_de": "doente",
+   "antes_de": "Uma",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 405.64,
+   "fim": 405.93,
+   "dur": 0.29,
+   "depois_de": "sério",
+   "antes_de": "A",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 409.5,
+   "fim": 409.74,
+   "dur": 0.24,
+   "depois_de": "anteriores",
+   "antes_de": "mas",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 412.48,
+   "fim": 412.76,
+   "dur": 0.28,
+   "depois_de": "atuais",
+   "antes_de": "Os",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 414.88,
+   "fim": 415.14,
+   "dur": 0.26,
+   "depois_de": "exemplo",
+   "antes_de": "ainda",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 419.13,
+   "fim": 419.41,
+   "dur": 0.28,
+   "depois_de": "bacterianas",
+   "antes_de": "A",
+   "funcao": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 427.89,
+   "fim": 428.3,
+   "dur": 0.41,
+   "depois_de": "posteriormente",
+   "antes_de": "Vacinas",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 433.65,
+   "fim": 433.93,
+   "dur": 0.28,
+   "depois_de": "desigual",
+   "antes_de": "Em",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 435.11,
+   "fim": 435.32,
+   "dur": 0.21,
+   "depois_de": "regiões",
+   "antes_de": "a",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 439.06,
+   "fim": 439.44,
+   "dur": 0.38,
+   "depois_de": "médicos",
+   "antes_de": "medicamentos",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 447.29,
+   "fim": 447.74,
+   "dur": 0.45,
+   "depois_de": "antigamente",
+   "antes_de": "Algumas",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 450.04,
+   "fim": 450.3,
+   "dur": 0.26,
+   "depois_de": "tranquilas",
+   "antes_de": "Mas",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 452.61,
+   "fim": 452.9,
+   "dur": 0.29,
+   "depois_de": "risco",
+   "antes_de": "Enquanto",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 454.56,
+   "fim": 454.78,
+   "dur": 0.22,
+   "depois_de": "adaptar",
+   "antes_de": "descobre",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 459.46,
+   "fim": 459.66,
+   "dur": 0.2,
+   "depois_de": "Bernardes",
+   "antes_de": "O",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 463.13,
+   "fim": 463.43,
+   "dur": 0.3,
+   "depois_de": "política",
+   "antes_de": "O",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 469.67,
+   "fim": 469.83,
+   "dur": 0.16,
+   "depois_de": "período",
+   "antes_de": "A",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 472.61,
+   "fim": 472.87,
+   "dur": 0.26,
+   "depois_de": "fim",
+   "antes_de": "O",
+   "funcao": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 475.1,
+   "fim": 475.28,
+   "dur": 0.18,
+   "depois_de": "atual",
+   "antes_de": "mulheres",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 482.78,
+   "fim": 482.94,
+   "dur": 0.16,
+   "depois_de": "eleitoral",
+   "antes_de": "O",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 487.3,
+   "fim": 487.59,
+   "dur": 0.29,
+   "depois_de": "raciais",
+   "antes_de": "A",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 495.81,
+   "fim": 496.0,
+   "dur": 0.19,
+   "depois_de": "discriminação",
+   "antes_de": "e",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 498.64,
+   "fim": 498.91,
+   "dur": 0.27,
+   "depois_de": "econômicas",
+   "antes_de": "E",
+   "funcao": "pausa antes de surpresa"
+  },
+  {
+   "ini": 501.78,
+   "fim": 501.98,
+   "dur": 0.2,
+   "depois_de": "tempo",
+   "antes_de": "não",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 504.59,
+   "fim": 504.85,
+   "dur": 0.26,
+   "depois_de": "antigas",
+   "antes_de": "carros",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 505.95,
+   "fim": 506.15,
+   "dur": 0.2,
+   "depois_de": "diferentes",
+   "antes_de": "e",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 512.57,
+   "fim": 512.95,
+   "dur": 0.38,
+   "depois_de": "diferentes",
+   "antes_de": "Agora",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 513.32,
+   "fim": 513.54,
+   "dur": 0.22,
+   "depois_de": "Agora",
+   "antes_de": "imagine",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 517.37,
+   "fim": 517.59,
+   "dur": 0.22,
+   "depois_de": "cansado",
+   "antes_de": "Quer",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 518.84,
+   "fim": 519.18,
+   "dur": 0.34,
+   "depois_de": "quente",
+   "antes_de": "assistir",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 520.05,
+   "fim": 520.2,
+   "dur": 0.15,
+   "depois_de": "vídeo",
+   "antes_de": "conversar",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 523.26,
+   "fim": 523.44,
+   "dur": 0.18,
+   "depois_de": "comer",
+   "antes_de": "Mas",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 526.04,
+   "fim": 526.32,
+   "dur": 0.28,
+   "depois_de": "conhece",
+   "antes_de": "O",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 533.97,
+   "fim": 534.24,
+   "dur": 0.27,
+   "depois_de": "urbanas",
+   "antes_de": "você",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 538.19,
+   "fim": 538.39,
+   "dur": 0.2,
+   "depois_de": "época",
+   "antes_de": "Em",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 539.05,
+   "fim": 539.25,
+   "dur": 0.2,
+   "depois_de": "outras",
+   "antes_de": "a",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 541.75,
+   "fim": 542.01,
+   "dur": 0.26,
+   "depois_de": "limitada",
+   "antes_de": "Não",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 562.18,
+   "fim": 562.36,
+   "dur": 0.18,
+   "depois_de": "estímulos",
+   "antes_de": "que",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 565.51,
+   "fim": 566.02,
+   "dur": 0.51,
+   "depois_de": "notificações",
+   "antes_de": "Sem",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 567.23,
+   "fim": 567.39,
+   "dur": 0.16,
+   "depois_de": "sociais",
+   "antes_de": "Sem",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 571.31,
+   "fim": 571.58,
+   "dur": 0.27,
+   "depois_de": "minutos",
+   "antes_de": "Depois",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 574.67,
+   "fim": 574.83,
+   "dur": 0.16,
+   "depois_de": "1926",
+   "antes_de": "você",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 576.8,
+   "fim": 577.14,
+   "dur": 0.34,
+   "depois_de": "vida",
+   "antes_de": "Sente",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 578.54,
+   "fim": 578.9,
+   "dur": 0.36,
+   "depois_de": "família",
+   "antes_de": "da",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 579.66,
+   "fim": 579.92,
+   "dur": 0.26,
+   "depois_de": "casa",
+   "antes_de": "da",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 584.03,
+   "fim": 584.26,
+   "dur": 0.23,
+   "depois_de": "coisas",
+   "antes_de": "que",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 586.22,
+   "fim": 586.48,
+   "dur": 0.26,
+   "depois_de": "comuns",
+   "antes_de": "Mas",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 588.47,
+   "fim": 588.67,
+   "dur": 0.2,
+   "depois_de": "curioso",
+   "antes_de": "As",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 591.84,
+   "fim": 592.4,
+   "dur": 0.56,
+   "depois_de": "felicidade",
+   "antes_de": "Conversavam",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 592.98,
+   "fim": 593.42,
+   "dur": 0.44,
+   "depois_de": "Conversavam",
+   "antes_de": "encontravam",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 594.22,
+   "fim": 594.84,
+   "dur": 0.62,
+   "depois_de": "amigos",
+   "antes_de": "construíam",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 595.77,
+   "fim": 595.94,
+   "dur": 0.17,
+   "depois_de": "famílias",
+   "antes_de": "e",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 599.83,
+   "fim": 600.02,
+   "dur": 0.19,
+   "depois_de": "mundo",
+   "antes_de": "Não",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 602.49,
+   "fim": 602.79,
+   "dur": 0.3,
+   "depois_de": "melhor",
+   "antes_de": "Nem",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 605.34,
+   "fim": 606.06,
+   "dur": 0.72,
+   "depois_de": "aspectos",
+   "antes_de": "Significa",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 610.69,
+   "fim": 611.06,
+   "dur": 0.37,
+   "depois_de": "anos",
+   "antes_de": "E",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 613.28,
+   "fim": 613.47,
+   "dur": 0.19,
+   "depois_de": "coisa",
+   "antes_de": "Você",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 619.14,
+   "fim": 619.43,
+   "dur": 0.29,
+   "depois_de": "2026",
+   "antes_de": "Mas",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 620.61,
+   "fim": 620.86,
+   "dur": 0.25,
+   "depois_de": "entrar",
+   "antes_de": "alguém",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 623.17,
+   "fim": 623.46,
+   "dur": 0.29,
+   "depois_de": "escolher",
+   "antes_de": "gostaria",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 625.88,
+   "fim": 626.27,
+   "dur": 0.39,
+   "depois_de": "1926",
+   "antes_de": "ou",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 628.51,
+   "fim": 629.0,
+   "dur": 0.49,
+   "depois_de": "2026",
+   "antes_de": "Porque",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 629.22,
+   "fim": 629.42,
+   "dur": 0.2,
+   "depois_de": "Porque",
+   "antes_de": "depois",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 635.15,
+   "fim": 635.32,
+   "dur": 0.17,
+   "depois_de": "maneira",
+   "antes_de": "E",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 636.91,
+   "fim": 637.24,
+   "dur": 0.33,
+   "depois_de": "você",
+   "antes_de": "Se",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 640.88,
+   "fim": 641.28,
+   "dur": 0.4,
+   "depois_de": "1926",
+   "antes_de": "você",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 642.27,
+   "fim": 642.48,
+   "dur": 0.21,
+   "depois_de": "coragem",
+   "antes_de": "Comenta",
+   "funcao": "respiro entre frases"
+  }
+ ],
+ "cortes_visuais": [
+  {
+   "t": 3.66,
+   "tipo": "corte entre frases",
+   "motivo": "Curiosidade → Descoberta/revelação"
+  },
+  {
+   "t": 7.985,
+   "tipo": "corte entre frases",
+   "motivo": "Descoberta/revelação → Suspense"
+  },
+  {
+   "t": 9.53,
+   "tipo": "corte entre frases",
+   "motivo": "Suspense → Explicação"
+  },
+  {
+   "t": 13.265,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 16.555,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 5"
+  },
+  {
+   "t": 21.53,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Descoberta/revelação"
+  },
+  {
+   "t": 29.1,
+   "tipo": "corte entre frases",
+   "motivo": "Descoberta/revelação → Suspense"
+  },
+  {
+   "t": 30.125,
+   "tipo": "corte entre frases",
+   "motivo": "Suspense → Curiosidade"
+  },
+  {
+   "t": 34.32,
+   "tipo": "corte entre frases",
+   "motivo": "Curiosidade → Explicação"
+  },
+  {
+   "t": 37.705,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 39.335,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 44.71,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Entusiasmo"
+  },
+  {
+   "t": 47.465,
+   "tipo": "corte entre frases",
+   "motivo": "Entusiasmo → Explicação"
+  },
+  {
+   "t": 48.815,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Descoberta/revelação"
+  },
+  {
+   "t": 50.97,
+   "tipo": "corte entre frases",
+   "motivo": "Descoberta/revelação → Explicação"
+  },
+  {
+   "t": 55.68,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 57.2,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 16"
+  },
+  {
+   "t": 60.295,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 63.11,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 17"
+  },
+  {
+   "t": 67.135,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 71.84,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 18"
+  },
+  {
+   "t": 77.125,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 80.695,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 83.795,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 20"
+  },
+  {
+   "t": 89.825,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 93.97,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 95.605,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 97.74,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 103.85,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 24"
+  },
+  {
+   "t": 108.515,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 114.51,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 118.705,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 26"
+  },
+  {
+   "t": 121.38,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 123.495,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 125.37,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Emoção"
+  },
+  {
+   "t": 131.805,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 29"
+  },
+  {
+   "t": 135.34,
+   "tipo": "corte entre frases",
+   "motivo": "Emoção → Explicação"
+  },
+  {
+   "t": 138.995,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 142.63,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 145.74,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 148.75,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 33"
+  },
+  {
+   "t": 151.83,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Emoção"
+  },
+  {
+   "t": 155.0,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 34"
+  },
+  {
+   "t": 158.645,
+   "tipo": "corte entre frases",
+   "motivo": "Emoção → Explicação"
+  },
+  {
+   "t": 162.12,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 164.305,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 165.905,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 167.43,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 38"
+  },
+  {
+   "t": 170.835,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 172.24,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 39"
+  },
+  {
+   "t": 175.15,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 182.24,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Emoção"
+  },
+  {
+   "t": 188.42,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 41"
+  },
+  {
+   "t": 189.815,
+   "tipo": "corte entre frases",
+   "motivo": "Emoção → Explicação"
+  },
+  {
+   "t": 191.66,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 194.555,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Emoção"
+  },
+  {
+   "t": 199.82,
+   "tipo": "corte entre frases",
+   "motivo": "Emoção → Explicação"
+  },
+  {
+   "t": 203.31,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 45"
+  },
+  {
+   "t": 206.95,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Curiosidade"
+  },
+  {
+   "t": 209.14,
+   "tipo": "corte entre frases",
+   "motivo": "Curiosidade → Entusiasmo"
+  },
+  {
+   "t": 210.1,
+   "tipo": "corte entre frases",
+   "motivo": "Entusiasmo → Surpresa"
+  },
+  {
+   "t": 214.55,
+   "tipo": "corte entre frases",
+   "motivo": "Surpresa → Explicação"
+  },
+  {
+   "t": 220.63,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 222.84,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Curiosidade"
+  },
+  {
+   "t": 225.6,
+   "tipo": "corte entre frases",
+   "motivo": "Curiosidade → Explicação"
+  },
+  {
+   "t": 231.225,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 52"
+  },
+  {
+   "t": 235.145,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 240.155,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 243.72,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Descoberta/revelação"
+  },
+  {
+   "t": 246.47,
+   "tipo": "corte entre frases",
+   "motivo": "Descoberta/revelação → Explicação"
+  },
+  {
+   "t": 250.22,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Emoção"
+  },
+  {
+   "t": 255.26,
+   "tipo": "corte entre frases",
+   "motivo": "Emoção → Explicação"
+  },
+  {
+   "t": 258.235,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Curiosidade"
+  },
+  {
+   "t": 262.63,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 59"
+  },
+  {
+   "t": 265.5,
+   "tipo": "corte entre frases",
+   "motivo": "Curiosidade → Explicação"
+  },
+  {
+   "t": 268.055,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 270.39,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 275.78,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 280.15,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 63"
+  },
+  {
+   "t": 282.19,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 284.815,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 286.785,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 289.3,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 66"
+  },
+  {
+   "t": 293.09,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 295.86,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Entusiasmo"
+  },
+  {
+   "t": 299.365,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 68"
+  },
+  {
+   "t": 305.77,
+   "tipo": "corte entre frases",
+   "motivo": "Entusiasmo → Explicação"
+  },
+  {
+   "t": 308.92,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 69"
+  },
+  {
+   "t": 310.68,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 313.915,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 315.255,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 71"
+  },
+  {
+   "t": 320.215,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 321.575,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 323.43,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 73"
+  },
+  {
+   "t": 325.94,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 329.555,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Descoberta/revelação"
+  },
+  {
+   "t": 333.39,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 75"
+  },
+  {
+   "t": 338.68,
+   "tipo": "corte entre frases",
+   "motivo": "Descoberta/revelação → Explicação"
+  },
+  {
+   "t": 340.94,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 76"
+  },
+  {
+   "t": 343.295,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 345.29,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 77"
+  },
+  {
+   "t": 347.855,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Curiosidade"
+  },
+  {
+   "t": 350.045,
+   "tipo": "corte entre frases",
+   "motivo": "Curiosidade → Explicação"
+  },
+  {
+   "t": 353.51,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 79"
+  },
+  {
+   "t": 356.84,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 360.19,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 367.145,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Curiosidade"
+  },
+  {
+   "t": 371.995,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 82"
+  },
+  {
+   "t": 373.92,
+   "tipo": "corte entre frases",
+   "motivo": "Curiosidade → Explicação"
+  },
+  {
+   "t": 377.17,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 381.285,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Curiosidade"
+  },
+  {
+   "t": 383.51,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 85"
+  },
+  {
+   "t": 385.77,
+   "tipo": "corte entre frases",
+   "motivo": "Curiosidade → Explicação"
+  },
+  {
+   "t": 388.09,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 86"
+  },
+  {
+   "t": 390.46,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 395.5,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Curiosidade"
+  },
+  {
+   "t": 398.475,
+   "tipo": "corte entre frases",
+   "motivo": "Curiosidade → Explicação"
+  },
+  {
+   "t": 405.785,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 409.62,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 90"
+  },
+  {
+   "t": 412.62,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 415.01,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 91"
+  },
+  {
+   "t": 419.27,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Descoberta/revelação"
+  },
+  {
+   "t": 428.095,
+   "tipo": "corte entre frases",
+   "motivo": "Descoberta/revelação → Explicação"
+  },
+  {
+   "t": 433.79,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 439.25,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 94"
+  },
+  {
+   "t": 442.495,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Descoberta/revelação"
+  },
+  {
+   "t": 447.515,
+   "tipo": "corte entre frases",
+   "motivo": "Descoberta/revelação → Explicação"
+  },
+  {
+   "t": 450.17,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 452.755,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 454.67,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 98"
+  },
+  {
+   "t": 459.56,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 463.28,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 469.75,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 472.74,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Descoberta/revelação"
+  },
+  {
+   "t": 475.19,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 102"
+  },
+  {
+   "t": 482.86,
+   "tipo": "corte entre frases",
+   "motivo": "Descoberta/revelação → Explicação"
+  },
+  {
+   "t": 487.445,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 495.905,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 104"
+  },
+  {
+   "t": 498.775,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Surpresa"
+  },
+  {
+   "t": 504.72,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 105"
+  },
+  {
+   "t": 507.715,
+   "tipo": "corte entre frases",
+   "motivo": "Surpresa → Explicação"
+  },
+  {
+   "t": 512.76,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Curiosidade"
+  },
+  {
+   "t": 516.08,
+   "tipo": "corte entre frases",
+   "motivo": "Curiosidade → Explicação"
+  },
+  {
+   "t": 517.48,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 520.125,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 109"
+  },
+  {
+   "t": 523.35,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 526.18,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 532.525,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 534.105,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 112"
+  },
+  {
+   "t": 538.29,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 541.88,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 545.05,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 547.9,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 550.765,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 553.905,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 557.085,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 562.27,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 119"
+  },
+  {
+   "t": 564.235,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 565.765,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 567.31,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 568.75,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 571.445,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 574.75,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 124"
+  },
+  {
+   "t": 576.97,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Emoção"
+  },
+  {
+   "t": 579.79,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 125"
+  },
+  {
+   "t": 586.35,
+   "tipo": "corte entre frases",
+   "motivo": "Emoção → Explicação"
+  },
+  {
+   "t": 588.57,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 592.12,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Emoção"
+  },
+  {
+   "t": 595.855,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 128"
+  },
+  {
+   "t": 599.925,
+   "tipo": "corte entre frases",
+   "motivo": "Emoção → Explicação"
+  },
+  {
+   "t": 602.64,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 605.7,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Entusiasmo"
+  },
+  {
+   "t": 610.875,
+   "tipo": "corte entre frases",
+   "motivo": "Entusiasmo → Curiosidade"
+  },
+  {
+   "t": 613.375,
+   "tipo": "corte entre frases",
+   "motivo": "Curiosidade → Explicação"
+  },
+  {
+   "t": 619.285,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Curiosidade"
+  },
+  {
+   "t": 623.315,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 134"
+  },
+  {
+   "t": 628.755,
+   "tipo": "corte entre frases",
+   "motivo": "Curiosidade → Tensão"
+  },
+  {
+   "t": 629.32,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 135"
+  },
+  {
+   "t": 635.235,
+   "tipo": "corte entre frases",
+   "motivo": "Tensão → Curiosidade"
+  },
+  {
+   "t": 637.075,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 136"
+  },
+  {
+   "t": 642.375,
+   "tipo": "corte entre frases",
+   "motivo": "Curiosidade → Conclusão"
+  }
+ ],
+ "impactos": [
+  {
+   "t": 3.9,
+   "frase": 2,
+   "motivo": "início de descoberta/revelação"
+  },
+  {
+   "t": 21.58,
+   "frase": 6,
+   "motivo": "início de descoberta/revelação"
+  },
+  {
+   "t": 48.87,
+   "frase": 14,
+   "motivo": "início de descoberta/revelação"
+  },
+  {
+   "t": 210.26,
+   "frase": 48,
+   "motivo": "início de surpresa"
+  },
+  {
+   "t": 243.72,
+   "frase": 55,
+   "motivo": "início de descoberta/revelação"
+  },
+  {
+   "t": 329.73,
+   "frase": 75,
+   "motivo": "início de descoberta/revelação"
+  },
+  {
+   "t": 419.41,
+   "frase": 92,
+   "motivo": "início de descoberta/revelação"
+  },
+  {
+   "t": 442.54,
+   "frase": 95,
+   "motivo": "início de descoberta/revelação"
+  },
+  {
+   "t": 472.87,
+   "frase": 102,
+   "motivo": "início de descoberta/revelação"
+  },
+  {
+   "t": 498.91,
+   "frase": 105,
+   "motivo": "início de surpresa"
+  }
+ ],
+ "espacos_para_sfx": [
+  {
+   "ini": 3.42,
+   "fim": 3.9,
+   "sugestao": "subida curta (riser) ou respiro de ambiente terminando na próxima palavra",
+   "motivo": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 30.04,
+   "fim": 30.21,
+   "sugestao": "ambiente grave/tensão baixa",
+   "motivo": "pausa de suspense"
+  },
+  {
+   "ini": 209.94,
+   "fim": 210.26,
+   "sugestao": "subida curta (riser) ou respiro de ambiente terminando na próxima palavra",
+   "motivo": "pausa antes de surpresa"
+  },
+  {
+   "ini": 244.49,
+   "fim": 244.76,
+   "sugestao": "subida curta (riser) ou respiro de ambiente terminando na próxima palavra",
+   "motivo": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 329.38,
+   "fim": 329.73,
+   "sugestao": "subida curta (riser) ou respiro de ambiente terminando na próxima palavra",
+   "motivo": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 419.13,
+   "fim": 419.41,
+   "sugestao": "subida curta (riser) ou respiro de ambiente terminando na próxima palavra",
+   "motivo": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 472.61,
+   "fim": 472.87,
+   "sugestao": "subida curta (riser) ou respiro de ambiente terminando na próxima palavra",
+   "motivo": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 498.64,
+   "fim": 498.91,
+   "sugestao": "subida curta (riser) ou respiro de ambiente terminando na próxima palavra",
+   "motivo": "pausa antes de surpresa"
+  }
+ ],
+ "transicoes": [
+  {
+   "t": 3.66,
+   "de": "Curiosidade",
+   "para": "Descoberta/revelação"
+  },
+  {
+   "t": 7.985,
+   "de": "Descoberta/revelação",
+   "para": "Suspense"
+  },
+  {
+   "t": 9.53,
+   "de": "Suspense",
+   "para": "Explicação"
+  },
+  {
+   "t": 21.53,
+   "de": "Explicação",
+   "para": "Descoberta/revelação"
+  },
+  {
+   "t": 29.1,
+   "de": "Descoberta/revelação",
+   "para": "Suspense"
+  },
+  {
+   "t": 30.125,
+   "de": "Suspense",
+   "para": "Curiosidade"
+  },
+  {
+   "t": 34.32,
+   "de": "Curiosidade",
+   "para": "Explicação"
+  },
+  {
+   "t": 44.71,
+   "de": "Explicação",
+   "para": "Entusiasmo"
+  },
+  {
+   "t": 47.465,
+   "de": "Entusiasmo",
+   "para": "Explicação"
+  },
+  {
+   "t": 48.815,
+   "de": "Explicação",
+   "para": "Descoberta/revelação"
+  },
+  {
+   "t": 50.97,
+   "de": "Descoberta/revelação",
+   "para": "Explicação"
+  },
+  {
+   "t": 125.37,
+   "de": "Explicação",
+   "para": "Emoção"
+  },
+  {
+   "t": 135.34,
+   "de": "Emoção",
+   "para": "Explicação"
+  },
+  {
+   "t": 151.83,
+   "de": "Explicação",
+   "para": "Emoção"
+  },
+  {
+   "t": 158.645,
+   "de": "Emoção",
+   "para": "Explicação"
+  },
+  {
+   "t": 182.24,
+   "de": "Explicação",
+   "para": "Emoção"
+  },
+  {
+   "t": 189.815,
+   "de": "Emoção",
+   "para": "Explicação"
+  },
+  {
+   "t": 194.555,
+   "de": "Explicação",
+   "para": "Emoção"
+  },
+  {
+   "t": 199.82,
+   "de": "Emoção",
+   "para": "Explicação"
+  },
+  {
+   "t": 206.95,
+   "de": "Explicação",
+   "para": "Curiosidade"
+  },
+  {
+   "t": 209.14,
+   "de": "Curiosidade",
+   "para": "Entusiasmo"
+  },
+  {
+   "t": 210.1,
+   "de": "Entusiasmo",
+   "para": "Surpresa"
+  },
+  {
+   "t": 214.55,
+   "de": "Surpresa",
+   "para": "Explicação"
+  },
+  {
+   "t": 222.84,
+   "de": "Explicação",
+   "para": "Curiosidade"
+  },
+  {
+   "t": 225.6,
+   "de": "Curiosidade",
+   "para": "Explicação"
+  },
+  {
+   "t": 243.72,
+   "de": "Explicação",
+   "para": "Descoberta/revelação"
+  },
+  {
+   "t": 246.47,
+   "de": "Descoberta/revelação",
+   "para": "Explicação"
+  },
+  {
+   "t": 250.22,
+   "de": "Explicação",
+   "para": "Emoção"
+  },
+  {
+   "t": 255.26,
+   "de": "Emoção",
+   "para": "Explicação"
+  },
+  {
+   "t": 258.235,
+   "de": "Explicação",
+   "para": "Curiosidade"
+  },
+  {
+   "t": 265.5,
+   "de": "Curiosidade",
+   "para": "Explicação"
+  },
+  {
+   "t": 295.86,
+   "de": "Explicação",
+   "para": "Entusiasmo"
+  },
+  {
+   "t": 305.77,
+   "de": "Entusiasmo",
+   "para": "Explicação"
+  },
+  {
+   "t": 329.555,
+   "de": "Explicação",
+   "para": "Descoberta/revelação"
+  },
+  {
+   "t": 338.68,
+   "de": "Descoberta/revelação",
+   "para": "Explicação"
+  },
+  {
+   "t": 347.855,
+   "de": "Explicação",
+   "para": "Curiosidade"
+  },
+  {
+   "t": 350.045,
+   "de": "Curiosidade",
+   "para": "Explicação"
+  },
+  {
+   "t": 367.145,
+   "de": "Explicação",
+   "para": "Curiosidade"
+  },
+  {
+   "t": 373.92,
+   "de": "Curiosidade",
+   "para": "Explicação"
+  },
+  {
+   "t": 381.285,
+   "de": "Explicação",
+   "para": "Curiosidade"
+  },
+  {
+   "t": 385.77,
+   "de": "Curiosidade",
+   "para": "Explicação"
+  },
+  {
+   "t": 395.5,
+   "de": "Explicação",
+   "para": "Curiosidade"
+  },
+  {
+   "t": 398.475,
+   "de": "Curiosidade",
+   "para": "Explicação"
+  },
+  {
+   "t": 419.27,
+   "de": "Explicação",
+   "para": "Descoberta/revelação"
+  },
+  {
+   "t": 428.095,
+   "de": "Descoberta/revelação",
+   "para": "Explicação"
+  },
+  {
+   "t": 442.495,
+   "de": "Explicação",
+   "para": "Descoberta/revelação"
+  },
+  {
+   "t": 447.515,
+   "de": "Descoberta/revelação",
+   "para": "Explicação"
+  },
+  {
+   "t": 472.74,
+   "de": "Explicação",
+   "para": "Descoberta/revelação"
+  },
+  {
+   "t": 482.86,
+   "de": "Descoberta/revelação",
+   "para": "Explicação"
+  },
+  {
+   "t": 498.775,
+   "de": "Explicação",
+   "para": "Surpresa"
+  },
+  {
+   "t": 507.715,
+   "de": "Surpresa",
+   "para": "Explicação"
+  },
+  {
+   "t": 512.76,
+   "de": "Explicação",
+   "para": "Curiosidade"
+  },
+  {
+   "t": 516.08,
+   "de": "Curiosidade",
+   "para": "Explicação"
+  },
+  {
+   "t": 576.97,
+   "de": "Explicação",
+   "para": "Emoção"
+  },
+  {
+   "t": 586.35,
+   "de": "Emoção",
+   "para": "Explicação"
+  },
+  {
+   "t": 592.12,
+   "de": "Explicação",
+   "para": "Emoção"
+  },
+  {
+   "t": 599.925,
+   "de": "Emoção",
+   "para": "Explicação"
+  },
+  {
+   "t": 605.7,
+   "de": "Explicação",
+   "para": "Entusiasmo"
+  },
+  {
+   "t": 610.875,
+   "de": "Entusiasmo",
+   "para": "Curiosidade"
+  },
+  {
+   "t": 613.375,
+   "de": "Curiosidade",
+   "para": "Explicação"
+  },
+  {
+   "t": 619.285,
+   "de": "Explicação",
+   "para": "Curiosidade"
+  },
+  {
+   "t": 628.755,
+   "de": "Curiosidade",
+   "para": "Tensão"
+  },
+  {
+   "t": 635.235,
+   "de": "Tensão",
+   "para": "Curiosidade"
+  },
+  {
+   "t": 642.375,
+   "de": "Curiosidade",
+   "para": "Conclusão"
+  }
+ ],
+ "observacao": "Tempos do áudio final. Sugestões para a edição audiovisual; nenhum efeito sonoro foi adicionado."
+}

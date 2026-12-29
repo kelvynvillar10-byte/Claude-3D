@@ -1,0 +1,513 @@
+[
+ {
+  "palavra": "olhando",
+  "t": 0.85,
+  "plano": "P01",
+  "plano_no_instante": "P01",
+  "acao": "o Matheus olha o Rafael"
+ },
+ {
+  "palavra": "visão",
+  "t": 4.53,
+  "plano": "P02",
+  "plano_no_instante": "P02",
+  "acao": "a lupa branca com o Matheus do futuro"
+ },
+ {
+  "palavra": "perguntou",
+  "t": 5.73,
+  "plano": "P03",
+  "plano_no_instante": "P03",
+  "acao": "um passo à frente"
+ },
+ {
+  "palavra": "encontrei",
+  "t": 7.85,
+  "plano": "P04",
+  "plano_no_instante": "P04",
+  "acao": "pergunta"
+ },
+ {
+  "palavra": "escondendo",
+  "t": 9.25,
+  "plano": "P05",
+  "plano_no_instante": "P05",
+  "acao": "abre a mão"
+ },
+ {
+  "palavra": "abaixou",
+  "t": 10.97,
+  "plano": "P06",
+  "plano_no_instante": "P06",
+  "acao": "a cabeça baixa"
+ },
+ {
+  "palavra": "respirou",
+  "t": 12.42,
+  "plano": "P07",
+  "plano_no_instante": "P07",
+  "acao": "os ombros sobem e descem"
+ },
+ {
+  "palavra": "revelou",
+  "t": 14.78,
+  "plano": "P08",
+  "plano_no_instante": "P08",
+  "acao": "os dois parados na calçada"
+ },
+ {
+  "palavra": "passei",
+  "t": 16.51,
+  "plano": "P09",
+  "plano_no_instante": "P09",
+  "acao": "o Rafael fala, sério"
+ },
+ {
+  "palavra": "confuso",
+  "t": 20.32,
+  "plano": "P10",
+  "plano_no_instante": "P10",
+  "acao": "recua o rosto"
+ },
+ {
+  "palavra": "antes",
+  "t": 23.26,
+  "plano": "P11",
+  "plano_no_instante": "P11",
+  "acao": "ALGUNS ANOS ANTES: a lembrança em âmbar"
+ },
+ {
+  "palavra": "misteriosa",
+  "t": 25.34,
+  "plano": "P12",
+  "plano_no_instante": "P12",
+  "acao": "a figura de capuz contra o sol"
+ },
+ {
+  "palavra": "prever",
+  "t": 26.72,
+  "plano": "P13",
+  "plano_no_instante": "P13",
+  "acao": "a mão ergue um anel ciano"
+ },
+ {
+  "palavra": "missão",
+  "t": 30.5,
+  "plano": "P14",
+  "plano_no_instante": "P14",
+  "acao": "a mão no ombro do Rafael"
+ },
+ {
+  "palavra": "encontrar",
+  "t": 31.29,
+  "plano": "P15",
+  "plano_no_instante": "P15",
+  "acao": "o olhar firme"
+ },
+ {
+  "palavra": "enxergar",
+  "t": 33.3,
+  "plano": "P16",
+  "plano_no_instante": "P16",
+  "acao": "a lupa: o garoto que se acende"
+ },
+ {
+  "palavra": "tragédia",
+  "t": 37.26,
+  "plano": "P17",
+  "plano_no_instante": "P17",
+  "acao": "a lupa: o centro destruído"
+ },
+ {
+  "palavra": "matheus",
+  "t": 39.16,
+  "plano": "P18",
+  "plano_no_instante": "P18",
+  "acao": "o corte casado: o Rafael de agora"
+ },
+ {
+  "palavra": "detalhe",
+  "t": 40.97,
+  "plano": "P19",
+  "plano_no_instante": "P19",
+  "acao": "coça a nuca"
+ },
+ {
+  "palavra": "poder",
+  "t": 44.18,
+  "plano": "P20",
+  "plano_no_instante": "P20",
+  "acao": "o relógio acende"
+ },
+ {
+  "palavra": "criança",
+  "t": 50.54,
+  "plano": "P23",
+  "plano_no_instante": "P23",
+  "acao": "a criança vira para os faróis"
+ },
+ {
+  "palavra": "acidente",
+  "t": 48.96,
+  "plano": "P22",
+  "plano_no_instante": "P22",
+  "acao": "a bola rola para a rua"
+ },
+ {
+  "palavra": "desconhecida",
+  "t": 53.18,
+  "plano": "P24",
+  "plano_no_instante": "P24",
+  "acao": "tudo congela; a figura entra"
+ },
+ {
+  "palavra": "salvou",
+  "t": 53.88,
+  "plano": "P25",
+  "plano_no_instante": "P25",
+  "acao": "a figura puxa a criança"
+ },
+ {
+  "palavra": "deixou",
+  "t": 55.58,
+  "plano": "P26",
+  "plano_no_instante": "P26",
+  "acao": "a mão na testa, a luz entra"
+ },
+ {
+  "palavra": "capacidade",
+  "t": 57.42,
+  "plano": "P27",
+  "plano_no_instante": "P27",
+  "acao": "a íris acende ciano"
+ },
+ {
+  "palavra": "possibilidades",
+  "t": 58.92,
+  "plano": "P28",
+  "plano_no_instante": "P28",
+  "acao": "o olho da criança vira o de hoje"
+ },
+ {
+  "palavra": "assustado",
+  "t": 61.93,
+  "plano": "P29",
+  "plano_no_instante": "P29",
+  "acao": "olha as mãos"
+ },
+ {
+  "palavra": "planejado",
+  "t": 65.29,
+  "plano": "P30",
+  "plano_no_instante": "P30",
+  "acao": "fala com as mãos abertas"
+ },
+ {
+  "palavra": "respondeu",
+  "t": 66.87,
+  "plano": "P31",
+  "plano_no_instante": "P31",
+  "acao": "balança a cabeça"
+ },
+ {
+  "palavra": "exatamente",
+  "t": 68.21,
+  "plano": "P32",
+  "plano_no_instante": "P32",
+  "acao": "o Rafael fala"
+ },
+ {
+  "palavra": "sabe",
+  "t": 71.84,
+  "plano": "P33",
+  "plano_no_instante": "P33",
+  "acao": "chega mais perto"
+ },
+ {
+  "palavra": "instante",
+  "t": 73.24,
+  "plano": "P34",
+  "plano_no_instante": "P34",
+  "acao": "o relógio acende"
+ },
+ {
+  "palavra": "visão",
+  "t": 75.4,
+  "plano": "P35",
+  "plano_no_instante": "P35",
+  "acao": "o olho e o anel"
+ },
+ {
+  "palavra": "destruída",
+  "t": 76.98,
+  "plano": "P36",
+  "plano_no_instante": "P36",
+  "acao": "a cidade destruída"
+ },
+ {
+  "palavra": "viu",
+  "t": 80.0,
+  "plano": "P37",
+  "plano_no_instante": "P37",
+  "acao": "o asfalto racha com luz ciano"
+ },
+ {
+  "palavra": "tragédia",
+  "t": 81.7,
+  "plano": "P38",
+  "plano_no_instante": "P38",
+  "acao": "atravessa o chão"
+ },
+ {
+  "palavra": "máquina",
+  "t": 83.42,
+  "plano": "P39",
+  "plano_no_instante": "P39",
+  "acao": "a máquina de baixo"
+ },
+ {
+  "palavra": "cidade",
+  "t": 85.02,
+  "plano": "P40",
+  "plano_no_instante": "P40",
+  "acao": "a câmara inteira"
+ },
+ {
+  "palavra": "causando",
+  "t": 86.16,
+  "plano": "P41",
+  "plano_no_instante": "P41",
+  "acao": "a energia sobe pelos cabos"
+ },
+ {
+  "palavra": "explosões",
+  "t": 86.7,
+  "plano": "P42",
+  "plano_no_instante": "P42",
+  "acao": "a explosão na cidade"
+ },
+ {
+  "palavra": "apagões",
+  "t": 87.42,
+  "plano": "P43",
+  "plano_no_instante": "P43",
+  "acao": "os bairros apagam"
+ },
+ {
+  "palavra": "diante",
+  "t": 88.76,
+  "plano": "P44",
+  "plano_no_instante": "P44",
+  "acao": "alguém de costas no console"
+ },
+ {
+  "palavra": "futuro",
+  "t": 91.77,
+  "plano": "P45",
+  "plano_no_instante": "P45",
+  "acao": "o Matheus do futuro vira"
+ },
+ {
+  "palavra": "entendeu",
+  "t": 93.1,
+  "plano": "P46",
+  "plano_no_instante": "P46",
+  "acao": "o susto do jovem"
+ },
+ {
+  "palavra": "controlar",
+  "t": 96.38,
+  "plano": "P47",
+  "plano_no_instante": "P47",
+  "acao": "mexe nos controles"
+ },
+ {
+  "palavra": "acontecimento",
+  "t": 97.28,
+  "plano": "P48",
+  "plano_no_instante": "P48",
+  "acao": "as telas com os futuros"
+ },
+ {
+  "palavra": "destino",
+  "t": 99.32,
+  "plano": "P49",
+  "plano_no_instante": "P49",
+  "acao": "a alavanca; uma oval troca de cor"
+ },
+ {
+  "palavra": "impedir",
+  "t": 100.21,
+  "plano": "P50",
+  "plano_no_instante": "P50",
+  "acao": "o núcleo pulsa"
+ },
+ {
+  "palavra": "provocando",
+  "t": 105.27,
+  "plano": "P51",
+  "plano_no_instante": "P51",
+  "acao": "sobrecarga vermelha"
+ },
+ {
+  "palavra": "destruição",
+  "t": 106.87,
+  "plano": "P52",
+  "plano_no_instante": "P52",
+  "acao": "a onda vira o centro destruído"
+ },
+ {
+  "palavra": "percebeu",
+  "t": 109.11,
+  "plano": "P53",
+  "plano_no_instante": "P53",
+  "acao": "de volta: olha o relógio"
+ },
+ {
+  "palavra": "prever",
+  "t": 112.43,
+  "plano": "P54",
+  "plano_no_instante": "P54",
+  "acao": "cobre o relógio"
+ },
+ {
+  "palavra": "escolhas",
+  "t": 115.33,
+  "plano": "P55",
+  "plano_no_instante": "P55",
+  "acao": "acena com a cabeça"
+ },
+ {
+  "palavra": "desligar",
+  "t": 116.69,
+  "plano": "P56",
+  "plano_no_instante": "P56",
+  "acao": "os dois correm; a cidade em perigo"
+ },
+ {
+  "palavra": "rafael",
+  "t": 118.85,
+  "plano": "P57",
+  "plano_no_instante": "P57",
+  "acao": "o Rafael puxa a tampa"
+ },
+ {
+  "palavra": "secreta",
+  "t": 120.51,
+  "plano": "P58",
+  "plano_no_instante": "P58",
+  "acao": "a tampa abre; descem"
+ },
+ {
+  "palavra": "desligá-la",
+  "t": 122.26,
+  "plano": "P59",
+  "plano_no_instante": "P59",
+  "acao": "a alavanca e o volante"
+ },
+ {
+  "palavra": "segundos",
+  "t": 122.86,
+  "plano": "P60",
+  "plano_no_instante": "P60",
+  "acao": "o núcleo racha"
+ },
+ {
+  "palavra": "grande",
+  "t": 124.17,
+  "plano": "P61",
+  "plano_no_instante": "P61",
+  "acao": "as quatro mãos na alavanca"
+ },
+ {
+  "palavra": "explosão",
+  "t": 124.47,
+  "plano": "P62",
+  "plano_no_instante": "P62",
+  "acao": "a implosão"
+ },
+ {
+  "palavra": "salva",
+  "t": 126.35,
+  "plano": "P63",
+  "plano_no_instante": "P63",
+  "acao": "as pessoas comemoram"
+ },
+ {
+  "palavra": "tudo",
+  "t": 128.05,
+  "plano": "P64",
+  "plano_no_instante": "P64",
+  "acao": "os dois caminham, cansados"
+ },
+ {
+  "palavra": "brilhavam",
+  "t": 130.45,
+  "plano": "P65",
+  "plano_no_instante": "P65",
+  "acao": "o último brilho sai do olho"
+ },
+ {
+  "palavra": "tocar",
+  "t": 132.49,
+  "plano": "P66",
+  "plano_no_instante": "P66",
+  "acao": "o anel tenta abrir e se desfaz"
+ },
+ {
+  "palavra": "nada",
+  "t": 137.44,
+  "plano": "P67",
+  "plano_no_instante": "P67",
+  "acao": "nada acontece"
+ },
+ {
+  "palavra": "desaparecido",
+  "t": 140.3,
+  "plano": "P68",
+  "plano_no_instante": "P68",
+  "acao": "o relógio vira comum"
+ },
+ {
+  "palavra": "tranquilo",
+  "t": 144.29,
+  "plano": "P69",
+  "plano_no_instante": "P69",
+  "acao": "o sorriso tranquilo"
+ },
+ {
+  "palavra": "seguinte",
+  "t": 146.73,
+  "plano": "P70",
+  "plano_no_instante": "P70",
+  "acao": "caminham entre os passantes"
+ },
+ {
+  "palavra": "futuro",
+  "t": 149.81,
+  "plano": "P71",
+  "plano_no_instante": "P71",
+  "acao": "o Matheus fala com o amigo"
+ },
+ {
+  "palavra": "controlado",
+  "t": 151.39,
+  "plano": "P72",
+  "plano_no_instante": "P72",
+  "acao": "ele diz a frase"
+ },
+ {
+  "palavra": "construído",
+  "t": 153.79,
+  "plano": "P73",
+  "plano_no_instante": "P73",
+  "acao": "ele continua a frase; a câmera sobe"
+ },
+ {
+  "palavra": "fim",
+  "t": 156.58,
+  "plano": "P74",
+  "plano_no_instante": "P74",
+  "acao": "FIM DA MINISSÉRIE"
+ }
+]

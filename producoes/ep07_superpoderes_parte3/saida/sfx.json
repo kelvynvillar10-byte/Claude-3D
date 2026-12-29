@@ -1,0 +1,562 @@
+[
+ {
+  "t": 0.0,
+  "tipo": "energia",
+  "dur": 4.8
+ },
+ {
+  "t": 1.92,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 3.03,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 3.13,
+  "tipo": "apaga",
+  "dur": 0
+ },
+ {
+  "t": 4.1,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 4.2,
+  "tipo": "apaga",
+  "dur": 0
+ },
+ {
+  "t": 4.8,
+  "tipo": "explosao",
+  "dur": 0
+ },
+ {
+  "t": 4.8,
+  "tipo": "impacto_grave",
+  "dur": 0.25
+ },
+ {
+  "t": 5.4,
+  "tipo": "baque",
+  "dur": 0
+ },
+ {
+  "t": 5.95,
+  "tipo": "whoosh",
+  "dur": 0.25
+ },
+ {
+  "t": 7.8,
+  "tipo": "zap",
+  "dur": 0
+ },
+ {
+  "t": 7.9,
+  "tipo": "fracasso",
+  "dur": 0
+ },
+ {
+  "t": 8.18,
+  "tipo": "whoosh",
+  "dur": 0.25
+ },
+ {
+  "t": 8.6,
+  "tipo": "tremor",
+  "dur": 1.4
+ },
+ {
+  "t": 10.17,
+  "tipo": "whoosh",
+  "dur": 0.25
+ },
+ {
+  "t": 10.18,
+  "tipo": "fracasso",
+  "dur": 0
+ },
+ {
+  "t": 10.64,
+  "tipo": "decola",
+  "dur": 0
+ },
+ {
+  "t": 11.24,
+  "tipo": "baque",
+  "dur": 0
+ },
+ {
+  "t": 11.94,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 13.62,
+  "tipo": "whoosh",
+  "dur": 0.25
+ },
+ {
+  "t": 15.2,
+  "tipo": "energia",
+  "dur": 2.6
+ },
+ {
+  "t": 15.2,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 16.69,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 17.92,
+  "tipo": "drone",
+  "dur": 3.2
+ },
+ {
+  "t": 17.92,
+  "tipo": "impacto_grave",
+  "dur": 0.25
+ },
+ {
+  "t": 18.762,
+  "tipo": "pancada",
+  "dur": 0
+ },
+ {
+  "t": 19.79,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 21.04,
+  "tipo": "whoosh",
+  "dur": 0.25
+ },
+ {
+  "t": 21.16,
+  "tipo": "trovao",
+  "dur": 0
+ },
+ {
+  "t": 22.64,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 24.28,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 24.38,
+  "tipo": "raio",
+  "dur": 0
+ },
+ {
+  "t": 24.48,
+  "tipo": "tremor",
+  "dur": 2.5
+ },
+ {
+  "t": 26.02,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 27.65,
+  "tipo": "whoosh",
+  "dur": 0.25
+ },
+ {
+  "t": 28.07,
+  "tipo": "riser",
+  "dur": 2.5
+ },
+ {
+  "t": 29.89,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 30.95,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 31.2,
+  "tipo": "impacto_grave",
+  "dur": 0
+ },
+ {
+  "t": 33.02,
+  "tipo": "impacto_grave",
+  "dur": 0.25
+ },
+ {
+  "t": 33.02,
+  "tipo": "tremor",
+  "dur": 2.4
+ },
+ {
+  "t": 34.65,
+  "tipo": "rugido",
+  "dur": 1.5
+ },
+ {
+  "t": 35.05,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 35.65,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 36.19,
+  "tipo": "impacto_grave",
+  "dur": 0
+ },
+ {
+  "t": 36.19,
+  "tipo": "pancada",
+  "dur": 0
+ },
+ {
+  "t": 38.08,
+  "tipo": "crepitar",
+  "dur": 1.6
+ },
+ {
+  "t": 38.08,
+  "tipo": "energia",
+  "dur": 1.6
+ },
+ {
+  "t": 38.08,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 38.48,
+  "tipo": "pedra",
+  "dur": 0
+ },
+ {
+  "t": 39.62,
+  "tipo": "brilho",
+  "dur": 0
+ },
+ {
+  "t": 39.62,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 40.8,
+  "tipo": "whoosh",
+  "dur": 0.25
+ },
+ {
+  "t": 42.97,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 42.97,
+  "tipo": "rugido",
+  "dur": 1.4
+ },
+ {
+  "t": 42.97,
+  "tipo": "tremor",
+  "dur": 1.2
+ },
+ {
+  "t": 44.41,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 47.21,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 47.61,
+  "tipo": "brilho",
+  "dur": 0
+ },
+ {
+  "t": 47.61,
+  "tipo": "crepitar",
+  "dur": 1.5
+ },
+ {
+  "t": 49.23,
+  "tipo": "whoosh",
+  "dur": 0.25
+ },
+ {
+  "t": 49.65,
+  "tipo": "crepitar",
+  "dur": 1.6
+ },
+ {
+  "t": 49.65,
+  "tipo": "raio",
+  "dur": 0
+ },
+ {
+  "t": 51.21,
+  "tipo": "impacto_grave",
+  "dur": 0
+ },
+ {
+  "t": 51.21,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 51.21,
+  "tipo": "raio",
+  "dur": 0
+ },
+ {
+  "t": 51.99,
+  "tipo": "whoosh",
+  "dur": 0.25
+ },
+ {
+  "t": 52.76,
+  "tipo": "pancada",
+  "dur": 0
+ },
+ {
+  "t": 52.76,
+  "tipo": "tremor",
+  "dur": 1.2
+ },
+ {
+  "t": 53.88,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 53.88,
+  "tipo": "tremor",
+  "dur": 1.5
+ },
+ {
+  "t": 53.98,
+  "tipo": "pedra",
+  "dur": 0
+ },
+ {
+  "t": 54.28,
+  "tipo": "pedra",
+  "dur": 0
+ },
+ {
+  "t": 54.58,
+  "tipo": "pedra",
+  "dur": 0
+ },
+ {
+  "t": 55.3,
+  "tipo": "whoosh",
+  "dur": 0.25
+ },
+ {
+  "t": 55.42,
+  "tipo": "vento",
+  "dur": 2.4
+ },
+ {
+  "t": 56.56,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 56.56,
+  "tipo": "rugido",
+  "dur": 1.2
+ },
+ {
+  "t": 57.96,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 58.26,
+  "tipo": "energia",
+  "dur": 2.8
+ },
+ {
+  "t": 60.73,
+  "tipo": "brilho",
+  "dur": 0
+ },
+ {
+  "t": 60.73,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 61.76,
+  "tipo": "whoosh",
+  "dur": 0.25
+ },
+ {
+  "t": 61.88,
+  "tipo": "decola",
+  "dur": 0
+ },
+ {
+  "t": 63.79,
+  "tipo": "explosao",
+  "dur": 0
+ },
+ {
+  "t": 63.79,
+  "tipo": "impacto_grave",
+  "dur": 0
+ },
+ {
+  "t": 64.95,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 64.95,
+  "tipo": "riser",
+  "dur": 1.0
+ },
+ {
+  "t": 65.85,
+  "tipo": "impacto_grave",
+  "dur": 0
+ },
+ {
+  "t": 66.09,
+  "tipo": "impacto_grave",
+  "dur": 0.25
+ },
+ {
+  "t": 66.19,
+  "tipo": "palmas",
+  "dur": 0
+ },
+ {
+  "t": 66.44,
+  "tipo": "palmas",
+  "dur": 0
+ },
+ {
+  "t": 67.92,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 70.88,
+  "tipo": "brilho",
+  "dur": 0
+ },
+ {
+  "t": 70.88,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 72.74,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 73.79,
+  "tipo": "notifica",
+  "dur": 0
+ },
+ {
+  "t": 74.84,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 76.14,
+  "tipo": "brilho",
+  "dur": 0
+ },
+ {
+  "t": 76.14,
+  "tipo": "impacto_grave",
+  "dur": 0.25
+ },
+ {
+  "t": 78.56,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 80.25,
+  "tipo": "whoosh",
+  "dur": 0.25
+ },
+ {
+  "t": 80.37,
+  "tipo": "drone",
+  "dur": 3.2
+ },
+ {
+  "t": 81.99,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 84.26,
+  "tipo": "impacto_grave",
+  "dur": 0.25
+ },
+ {
+  "t": 85.27,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 85.91,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 86.62,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 89.46,
+  "tipo": "pop",
+  "dur": 0.25
+ },
+ {
+  "t": 90.42,
+  "tipo": "vibra",
+  "dur": 0
+ },
+ {
+  "t": 91.96,
+  "tipo": "impacto_grave",
+  "dur": 0
+ },
+ {
+  "t": 91.96,
+  "tipo": "impacto_grave",
+  "dur": 0.25
+ }
+]

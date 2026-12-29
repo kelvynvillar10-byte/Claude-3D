@@ -1,0 +1,3049 @@
+{
+ "versao": 1,
+ "revisado": true,
+ "frases": [
+  {
+   "n": 1,
+   "texto": "E se você voltasse 100 anos no passado no Brasil?",
+   "c0": 0,
+   "c1": 49,
+   "palavras": [
+    0,
+    9
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "rascunho por regra (^\\s*e se\\b)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 2,
+   "texto": "Imagine acordar amanhã e descobrir que voltou exatamente 100 anos no tempo.",
+   "c0": 51,
+   "c1": 126,
+   "palavras": [
+    10,
+    21
+   ],
+   "intencao": "descoberta",
+   "justificativa": "rascunho por regra (\\bdescobri)",
+   "pausa_antes_s": 0.6,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 3,
+   "texto": "Mas não é qualquer viagem...",
+   "c0": 128,
+   "c1": 156,
+   "palavras": [
+    22,
+    26
+   ],
+   "intencao": "suspense",
+   "justificativa": "rascunho por regra (\\.\\.\\.|…)",
+   "pausa_antes_s": 0.45,
+   "pausa_depois_s": 0.6,
+   "virgula_s": [
+    0.16,
+    0.32
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 4,
+   "texto": "Você acordou no Brasil de 1926.",
+   "c0": 158,
+   "c1": 189,
+   "palavras": [
+    27,
+    32
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 5,
+   "texto": "Não existe internet, não existe celular, não existe televisão na sua casa e muito menos aplicativos para pedir comida.",
+   "c0": 191,
+   "c1": 309,
+   "palavras": [
+    33,
+    51
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 6,
+   "texto": "E o pior: você não tem dinheiro, não conhece ninguém e precisa descobrir como sobreviver nesse mundo completamente diferente.",
+   "c0": 311,
+   "c1": 436,
+   "palavras": [
+    52,
+    70
+   ],
+   "intencao": "descoberta",
+   "justificativa": "rascunho por regra (\\bdescobri)",
+   "pausa_antes_s": 0.6,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 7,
+   "texto": "Mas calma...",
+   "c0": 438,
+   "c1": 450,
+   "palavras": [
+    71,
+    72
+   ],
+   "intencao": "suspense",
+   "justificativa": "rascunho por regra (\\.\\.\\.|…)",
+   "pausa_antes_s": 0.45,
+   "pausa_depois_s": 0.6,
+   "virgula_s": [
+    0.16,
+    0.32
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 8,
+   "texto": "porque o que você vai encontrar pode ser muito mais surpreendente do que imagina.",
+   "c0": 451,
+   "c1": 532,
+   "palavras": [
+    73,
+    86
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "rascunho por regra (\\bimagin)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 9,
+   "texto": "Você abre os olhos esperando encontrar seu quarto de sempre.",
+   "c0": 534,
+   "c1": 594,
+   "palavras": [
+    87,
+    96
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 10,
+   "texto": "Mas alguma coisa está errada.",
+   "c0": 596,
+   "c1": 625,
+   "palavras": [
+    97,
+    101
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 11,
+   "texto": "O colchão é diferente, o quarto é simples e a luz entra pela janela sem cortinas modernas.",
+   "c0": 627,
+   "c1": 717,
+   "palavras": [
+    102,
+    118
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 12,
+   "texto": "Você olha para a parede procurando seu celular.",
+   "c0": 719,
+   "c1": 766,
+   "palavras": [
+    119,
+    126
+   ],
+   "intencao": "entusiasmo",
+   "justificativa": "rascunho por regra (\\bolha\\b)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 13,
+   "texto": "Mas ele não está lá.",
+   "c0": 768,
+   "c1": 788,
+   "palavras": [
+    127,
+    131
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 14,
+   "texto": "Na verdade, não existe celular.",
+   "c0": 790,
+   "c1": 821,
+   "palavras": [
+    132,
+    136
+   ],
+   "intencao": "descoberta",
+   "justificativa": "rascunho por regra (\\bna verdade\\b)",
+   "pausa_antes_s": 0.6,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 15,
+   "texto": "Você se levanta e percebe que está em uma casa brasileira de 1926.",
+   "c0": 823,
+   "c1": 889,
+   "palavras": [
+    137,
+    149
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 16,
+   "texto": "Ao sair na rua, a primeira coisa que chama sua atenção é o silêncio.",
+   "c0": 891,
+   "c1": 959,
+   "palavras": [
+    150,
+    163
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 17,
+   "texto": "Não existem carros passando a todo instante, motos fazendo barulho ou pessoas olhando para telas enquanto caminham.",
+   "c0": 961,
+   "c1": 1076,
+   "palavras": [
+    164,
+    180
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 18,
+   "texto": "Em algumas cidades, você encontra bondes elétricos circulando pelos trilhos, carroças puxadas por animais e automóveis que ainda são novidade para muita gente.",
+   "c0": 1078,
+   "c1": 1237,
+   "palavras": [
+    181,
+    203
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 19,
+   "texto": "Nas cidades menores, a paisagem é ainda mais diferente.",
+   "c0": 1239,
+   "c1": 1294,
+   "palavras": [
+    204,
+    212
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 20,
+   "texto": "Ruas de terra, animais, casas simples e pessoas realizando praticamente todas as tarefas do dia a dia sem a tecnologia que conhecemos.",
+   "c0": 1296,
+   "c1": 1430,
+   "palavras": [
+    213,
+    234
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 21,
+   "texto": "E você percebe uma coisa:\n\nVocê não está apenas em outro século.",
+   "c0": 1432,
+   "c1": 1496,
+   "palavras": [
+    235,
+    246
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 22,
+   "texto": "Você está em outro mundo.",
+   "c0": 1498,
+   "c1": 1523,
+   "palavras": [
+    247,
+    251
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 23,
+   "texto": "Você começa a caminhar pela cidade.",
+   "c0": 1525,
+   "c1": 1560,
+   "palavras": [
+    252,
+    257
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 24,
+   "texto": "Se estiver em uma grande capital, como São Paulo ou Rio de Janeiro, encontrará construções antigas, bondes, lojas, cafés e pessoas vestidas de maneira muito diferente.",
+   "c0": 1562,
+   "c1": 1729,
+   "palavras": [
+    258,
+    283
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 25,
+   "texto": "Os homens costumam usar chapéus, paletós e roupas sociais em diversas situações.",
+   "c0": 1731,
+   "c1": 1811,
+   "palavras": [
+    284,
+    295
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 26,
+   "texto": "As mulheres também seguem padrões de vestimenta bastante diferentes dos atuais, com vestidos, saias e chapéus.",
+   "c0": 1813,
+   "c1": 1923,
+   "palavras": [
+    296,
+    311
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 27,
+   "texto": "Mas existe uma diferença ainda maior.",
+   "c0": 1925,
+   "c1": 1962,
+   "palavras": [
+    312,
+    317
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 28,
+   "texto": "A vida era muito mais desigual.",
+   "c0": 1964,
+   "c1": 1995,
+   "palavras": [
+    318,
+    323
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 29,
+   "texto": "Enquanto algumas famílias viviam em casas luxuosas, outras enfrentavam condições extremamente difíceis, com moradias precárias e pouco acesso a serviços básicos.",
+   "c0": 1997,
+   "c1": 2158,
+   "palavras": [
+    324,
+    344
+   ],
+   "intencao": "emocao",
+   "justificativa": "rascunho por regra (\\bfam[ií]lia)",
+   "pausa_antes_s": 0.4,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.14,
+    0.28
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 30,
+   "texto": "E não pense que todo mundo vivia como nos filmes antigos.",
+   "c0": 2160,
+   "c1": 2217,
+   "palavras": [
+    345,
+    355
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 31,
+   "texto": "A realidade da maioria dos brasileiros era muito mais dura.",
+   "c0": 2219,
+   "c1": 2278,
+   "palavras": [
+    356,
+    365
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 32,
+   "texto": "O Brasil ainda era predominantemente rural.",
+   "c0": 2280,
+   "c1": 2323,
+   "palavras": [
+    366,
+    371
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 33,
+   "texto": "Grande parte da população trabalhava na agricultura, especialmente nas regiões ligadas à produção de café.",
+   "c0": 2325,
+   "c1": 2431,
+   "palavras": [
+    372,
+    386
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 34,
+   "texto": "E se você tivesse nascido em uma família pobre do campo, provavelmente teria uma vida de trabalho pesado desde muito cedo.",
+   "c0": 2433,
+   "c1": 2555,
+   "palavras": [
+    387,
+    407
+   ],
+   "intencao": "emocao",
+   "justificativa": "rascunho por regra (\\bfam[ií]lia)",
+   "pausa_antes_s": 0.4,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.14,
+    0.28
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 35,
+   "texto": "Depois de caminhar bastante, seu estômago começa a reclamar.",
+   "c0": 2557,
+   "c1": 2617,
+   "palavras": [
+    408,
+    416
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 36,
+   "texto": "Você procura algum lugar para comer.",
+   "c0": 2619,
+   "c1": 2655,
+   "palavras": [
+    417,
+    422
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 37,
+   "texto": "E encontra uma venda.",
+   "c0": 2657,
+   "c1": 2678,
+   "palavras": [
+    423,
+    426
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 38,
+   "texto": "Nada de aplicativo, entrega em poucos minutos ou pagamento por aproximação.",
+   "c0": 2680,
+   "c1": 2755,
+   "palavras": [
+    427,
+    437
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 39,
+   "texto": "Você precisa entrar, conversar com o comerciante e comprar o que precisa.",
+   "c0": 2757,
+   "c1": 2830,
+   "palavras": [
+    438,
+    449
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 40,
+   "texto": "O arroz, o feijão, a farinha, o milho e outros alimentos já faziam parte da alimentação brasileira.",
+   "c0": 2832,
+   "c1": 2931,
+   "palavras": [
+    450,
+    466
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 41,
+   "texto": "Dependendo da região e da condição financeira da família, também era comum consumir carne, ovos, legumes e frutas.",
+   "c0": 2933,
+   "c1": 3047,
+   "palavras": [
+    467,
+    484
+   ],
+   "intencao": "emocao",
+   "justificativa": "rascunho por regra (\\bfam[ií]lia)",
+   "pausa_antes_s": 0.4,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.14,
+    0.28
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 42,
+   "texto": "Mas existe um detalhe importante.",
+   "c0": 3049,
+   "c1": 3082,
+   "palavras": [
+    485,
+    489
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 43,
+   "texto": "A conservação dos alimentos era muito mais difícil.",
+   "c0": 3084,
+   "c1": 3135,
+   "palavras": [
+    490,
+    497
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 44,
+   "texto": "Geladeiras domésticas ainda não faziam parte da realidade da maioria das famílias brasileiras.",
+   "c0": 3137,
+   "c1": 3231,
+   "palavras": [
+    498,
+    510
+   ],
+   "intencao": "emocao",
+   "justificativa": "rascunho por regra (\\bfam[ií]lia)",
+   "pausa_antes_s": 0.4,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.14,
+    0.28
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 45,
+   "texto": "Muitos alimentos precisavam ser consumidos rapidamente, preparados na hora ou conservados por métodos tradicionais.",
+   "c0": 3233,
+   "c1": 3348,
+   "palavras": [
+    511,
+    524
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 46,
+   "texto": "E se você quisesse uma bebida gelada?",
+   "c0": 3350,
+   "c1": 3387,
+   "palavras": [
+    525,
+    531
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "rascunho por regra (^\\s*e se\\b)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 47,
+   "texto": "Boa sorte!",
+   "c0": 3389,
+   "c1": 3399,
+   "palavras": [
+    532,
+    533
+   ],
+   "intencao": "entusiasmo",
+   "justificativa": "rascunho por regra (!\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 48,
+   "texto": "Você não poderia simplesmente abrir a geladeira e pegar uma lata de refrigerante.",
+   "c0": 3401,
+   "c1": 3482,
+   "palavras": [
+    534,
+    546
+   ],
+   "intencao": "surpresa",
+   "justificativa": "rascunho por regra (\\bsimplesmente\\b)",
+   "pausa_antes_s": 0.5,
+   "pausa_depois_s": 0.35,
+   "virgula_s": [
+    0.1,
+    0.2
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 49,
+   "texto": "Aliás, você provavelmente sentiria muita falta das facilidades mais simples da sua cozinha atual.",
+   "c0": 3484,
+   "c1": 3581,
+   "palavras": [
+    547,
+    560
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 50,
+   "texto": "Agora você precisa encontrar alguém.",
+   "c0": 3583,
+   "c1": 3619,
+   "palavras": [
+    561,
+    565
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 51,
+   "texto": "Mas como vai fazer isso sem WhatsApp?",
+   "c0": 3621,
+   "c1": 3658,
+   "palavras": [
+    566,
+    572
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "rascunho por regra (\\?\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 52,
+   "texto": "Em 1926, as pessoas se comunicavam principalmente pessoalmente, por cartas e por telefone, quando tinham acesso a esse serviço.",
+   "c0": 3660,
+   "c1": 3787,
+   "palavras": [
+    573,
+    591
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 53,
+   "texto": "O telefone já existia no Brasil, mas estava longe de ser algo disponível para todo mundo.",
+   "c0": 3789,
+   "c1": 3878,
+   "palavras": [
+    592,
+    607
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 54,
+   "texto": "Se você quisesse falar com alguém que morava em outra cidade, uma carta poderia ser a solução.",
+   "c0": 3880,
+   "c1": 3974,
+   "palavras": [
+    608,
+    624
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 55,
+   "texto": "E não era só mandar uma mensagem.",
+   "c0": 3976,
+   "c1": 4009,
+   "palavras": [
+    625,
+    631
+   ],
+   "intencao": "descoberta",
+   "justificativa": "rascunho por regra (\\bnão era\\b)",
+   "pausa_antes_s": 0.6,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 56,
+   "texto": "Era escrever, entregar aos serviços postais e esperar.",
+   "c0": 4011,
+   "c1": 4065,
+   "palavras": [
+    632,
+    639
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 57,
+   "texto": "Imagine mandar uma mensagem para sua namorada dizendo:\n\n\"Amor, estou chegando.",
+   "c0": 4067,
+   "c1": 4145,
+   "palavras": [
+    640,
+    650
+   ],
+   "intencao": "emocao",
+   "justificativa": "rascunho por regra (\\bamor\\b)",
+   "pausa_antes_s": 0.4,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.14,
+    0.28
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 58,
+   "texto": "\"\n\nE a resposta só aparecer vários dias depois.",
+   "c0": 4145,
+   "c1": 4192,
+   "palavras": [
+    651,
+    658
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 59,
+   "texto": "Sem visualização, sem áudio de três minutos e sem aquele famoso:\n\n\"Você está online e não me responde por quê?",
+   "c0": 4194,
+   "c1": 4304,
+   "palavras": [
+    659,
+    678
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "rascunho por regra (\\?\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 60,
+   "texto": "\"\n\nMas existe algo ainda mais curioso.",
+   "c0": 4304,
+   "c1": 4342,
+   "palavras": [
+    679,
+    684
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 61,
+   "texto": "As notícias não chegavam em tempo real.",
+   "c0": 4344,
+   "c1": 4383,
+   "palavras": [
+    685,
+    691
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 62,
+   "texto": "Você poderia passar boa parte do dia sem saber o que estava acontecendo em outra região do país.",
+   "c0": 4385,
+   "c1": 4481,
+   "palavras": [
+    692,
+    709
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 63,
+   "texto": "Os jornais impressos e o rádio, que começava a ganhar espaço no Brasil, eram importantes meios de informação.",
+   "c0": 4483,
+   "c1": 4592,
+   "palavras": [
+    710,
+    727
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 64,
+   "texto": "Agora chegou a hora de conseguir dinheiro.",
+   "c0": 4594,
+   "c1": 4636,
+   "palavras": [
+    728,
+    734
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 65,
+   "texto": "Você procura um emprego.",
+   "c0": 4638,
+   "c1": 4662,
+   "palavras": [
+    735,
+    738
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 66,
+   "texto": "Mas esqueça currículo enviado pela internet, entrevista por videochamada ou carteira de trabalho digital.",
+   "c0": 4664,
+   "c1": 4769,
+   "palavras": [
+    739,
+    752
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 67,
+   "texto": "A realidade era completamente diferente.",
+   "c0": 4771,
+   "c1": 4811,
+   "palavras": [
+    753,
+    757
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 68,
+   "texto": "O Brasil ainda tinha uma economia muito ligada à agricultura, e o trabalho nas lavouras, fábricas, oficinas e comércios fazia parte da vida de milhões de pessoas.",
+   "c0": 4813,
+   "c1": 4975,
+   "palavras": [
+    758,
+    784
+   ],
+   "intencao": "entusiasmo",
+   "justificativa": "rascunho por regra (\\bmilh[õo]es\\b)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 69,
+   "texto": "Nas cidades, a industrialização estava avançando, especialmente em São Paulo.",
+   "c0": 4977,
+   "c1": 5054,
+   "palavras": [
+    785,
+    794
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 70,
+   "texto": "Mas as condições de trabalho podiam ser muito difíceis.",
+   "c0": 5056,
+   "c1": 5111,
+   "palavras": [
+    795,
+    803
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 71,
+   "texto": "Jornadas longas, pouca proteção e direitos trabalhistas muito diferentes dos que conhecemos hoje.",
+   "c0": 5113,
+   "c1": 5210,
+   "palavras": [
+    804,
+    816
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 72,
+   "texto": "E tem outro detalhe.",
+   "c0": 5212,
+   "c1": 5232,
+   "palavras": [
+    817,
+    820
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 73,
+   "texto": "A Consolidação das Leis do Trabalho, a famosa CLT, ainda não existia.",
+   "c0": 5234,
+   "c1": 5303,
+   "palavras": [
+    821,
+    832
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 74,
+   "texto": "Ela só seria criada em 1943.",
+   "c0": 5305,
+   "c1": 5333,
+   "palavras": [
+    833,
+    838
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 75,
+   "texto": "Ou seja, se você reclamasse que estava trabalhando demais, talvez descobrisse rapidamente que aquele mundo não era para quem gostava de direitos trabalhistas.",
+   "c0": 5335,
+   "c1": 5493,
+   "palavras": [
+    839,
+    861
+   ],
+   "intencao": "descoberta",
+   "justificativa": "rascunho por regra (\\bdescobri)",
+   "pausa_antes_s": 0.6,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 76,
+   "texto": "Depois de um dia inteiro trabalhando, você finalmente quer descansar.",
+   "c0": 5495,
+   "c1": 5564,
+   "palavras": [
+    862,
+    871
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 77,
+   "texto": "Mas não existe Netflix, YouTube, TikTok ou videogame.",
+   "c0": 5566,
+   "c1": 5619,
+   "palavras": [
+    872,
+    879
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 78,
+   "texto": "Então, o que as pessoas faziam?",
+   "c0": 5621,
+   "c1": 5652,
+   "palavras": [
+    880,
+    885
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "rascunho por regra (\\?\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 79,
+   "texto": "Muita gente frequentava praças, conversava com amigos, participava de festas, ia a teatros, bailes e cinemas.",
+   "c0": 5654,
+   "c1": 5763,
+   "palavras": [
+    886,
+    901
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 80,
+   "texto": "O futebol já era uma paixão nacional em crescimento.",
+   "c0": 5765,
+   "c1": 5817,
+   "palavras": [
+    902,
+    910
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 81,
+   "texto": "Os cinemas também eram uma forma importante de entretenimento, e os filmes mudos ainda tinham grande presença nas salas de exibição.",
+   "c0": 5819,
+   "c1": 5951,
+   "palavras": [
+    911,
+    931
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 82,
+   "texto": "Imagine entrar em um cinema e assistir a uma história sem os diálogos falados que estamos acostumados a ouvir.",
+   "c0": 5953,
+   "c1": 6063,
+   "palavras": [
+    932,
+    950
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "rascunho por regra (\\bimagin)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 83,
+   "texto": "A música era outra parte importante da vida brasileira.",
+   "c0": 6065,
+   "c1": 6120,
+   "palavras": [
+    951,
+    959
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 84,
+   "texto": "O rádio começava a transformar a maneira como as pessoas ouviam notícias e música.",
+   "c0": 6122,
+   "c1": 6204,
+   "palavras": [
+    960,
+    973
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 85,
+   "texto": "E se você tivesse dinheiro e acesso, poderia aproveitar algumas dessas novidades.",
+   "c0": 6206,
+   "c1": 6287,
+   "palavras": [
+    974,
+    985
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "rascunho por regra (^\\s*e se\\b)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 86,
+   "texto": "Mas, se fosse uma pessoa pobre, suas opções seriam muito mais limitadas.",
+   "c0": 6289,
+   "c1": 6361,
+   "palavras": [
+    986,
+    997
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 87,
+   "texto": "A diversão também dependia bastante de onde você morava e de quanto dinheiro tinha.",
+   "c0": 6363,
+   "c1": 6446,
+   "palavras": [
+    998,
+    1011
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 88,
+   "texto": "Agora imagine que você fica doente.",
+   "c0": 6448,
+   "c1": 6483,
+   "palavras": [
+    1012,
+    1017
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "rascunho por regra (\\bimagin)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 89,
+   "texto": "Uma simples infecção que hoje poderia ser tratada com medicamentos e atendimento médico pode se tornar um problema muito sério.",
+   "c0": 6485,
+   "c1": 6612,
+   "palavras": [
+    1018,
+    1037
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 90,
+   "texto": "A medicina já tinha avançado bastante em relação aos séculos anteriores, mas ainda não contava com muitos dos recursos atuais.",
+   "c0": 6614,
+   "c1": 6740,
+   "palavras": [
+    1038,
+    1057
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 91,
+   "texto": "Os antibióticos modernos, por exemplo, ainda não estavam disponíveis para o tratamento comum das infecções bacterianas.",
+   "c0": 6742,
+   "c1": 6861,
+   "palavras": [
+    1058,
+    1073
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 92,
+   "texto": "A penicilina só seria descoberta em 1928 e seu uso terapêutico só se desenvolveria posteriormente.",
+   "c0": 6863,
+   "c1": 6961,
+   "palavras": [
+    1074,
+    1088
+   ],
+   "intencao": "descoberta",
+   "justificativa": "rascunho por regra (\\bdescobert)",
+   "pausa_antes_s": 0.6,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 93,
+   "texto": "Vacinas e medidas de saúde pública já existiam, mas o acesso ao atendimento era muito desigual.",
+   "c0": 6963,
+   "c1": 7058,
+   "palavras": [
+    1089,
+    1104
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 94,
+   "texto": "Em muitas regiões, a população enfrentava dificuldades para conseguir médicos, medicamentos e condições adequadas de higiene.",
+   "c0": 7060,
+   "c1": 7185,
+   "palavras": [
+    1105,
+    1120
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 95,
+   "texto": "E é aqui que você começa a perceber que nem tudo era mais simples antigamente.",
+   "c0": 7187,
+   "c1": 7265,
+   "palavras": [
+    1121,
+    1135
+   ],
+   "intencao": "descoberta",
+   "justificativa": "rascunho por regra (\\bpercebe[ur])",
+   "pausa_antes_s": 0.6,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 96,
+   "texto": "Algumas coisas eram até mais tranquilas.",
+   "c0": 7267,
+   "c1": 7307,
+   "palavras": [
+    1136,
+    1141
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 97,
+   "texto": "Mas outras poderiam colocar sua vida em risco.",
+   "c0": 7309,
+   "c1": 7355,
+   "palavras": [
+    1142,
+    1149
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 98,
+   "texto": "Enquanto você tenta se adaptar, descobre que o Brasil era governado pelo presidente Artur Bernardes.",
+   "c0": 7357,
+   "c1": 7457,
+   "palavras": [
+    1150,
+    1164
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 99,
+   "texto": "O país vivia um período de grande instabilidade política.",
+   "c0": 7459,
+   "c1": 7516,
+   "palavras": [
+    1165,
+    1173
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 100,
+   "texto": "O governo enfrentava tensões e movimentos de oposição, e o estado de sítio estava em vigor em boa parte daquele período.",
+   "c0": 7518,
+   "c1": 7638,
+   "palavras": [
+    1174,
+    1194
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 101,
+   "texto": "A República Velha ainda não tinha chegado ao fim.",
+   "c0": 7640,
+   "c1": 7689,
+   "palavras": [
+    1195,
+    1203
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 102,
+   "texto": "O voto era muito diferente do atual: mulheres não tinham direito ao voto nacional, e grande parte da população masculina também ficava excluída do processo eleitoral.",
+   "c0": 7691,
+   "c1": 7857,
+   "palavras": [
+    1204,
+    1229
+   ],
+   "intencao": "descoberta",
+   "justificativa": "rascunho por regra (\\bera\\b.*\\bnão\\b)",
+   "pausa_antes_s": 0.6,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 103,
+   "texto": "O país ainda carregava profundas desigualdades sociais e raciais.",
+   "c0": 7859,
+   "c1": 7924,
+   "palavras": [
+    1230,
+    1238
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 104,
+   "texto": "A escravidão havia sido abolida em 1888, mas a população negra continuava enfrentando discriminação e enormes barreiras sociais e econômicas.",
+   "c0": 7926,
+   "c1": 8067,
+   "palavras": [
+    1239,
+    1258
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 105,
+   "texto": "E você começa a entender que voltar 100 anos no tempo não seria simplesmente conhecer roupas antigas, carros diferentes e construções históricas.",
+   "c0": 8069,
+   "c1": 8214,
+   "palavras": [
+    1259,
+    1280
+   ],
+   "intencao": "surpresa",
+   "justificativa": "rascunho por regra (\\bsimplesmente\\b)",
+   "pausa_antes_s": 0.5,
+   "pausa_depois_s": 0.35,
+   "virgula_s": [
+    0.1,
+    0.2
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 106,
+   "texto": "Seria viver em uma sociedade com regras e oportunidades completamente diferentes.",
+   "c0": 8216,
+   "c1": 8297,
+   "palavras": [
+    1281,
+    1291
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 107,
+   "texto": "Agora imagine chegar em casa depois de tudo isso.",
+   "c0": 8299,
+   "c1": 8348,
+   "palavras": [
+    1292,
+    1300
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "rascunho por regra (\\bimagin)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 108,
+   "texto": "Você está cansado.",
+   "c0": 8350,
+   "c1": 8368,
+   "palavras": [
+    1301,
+    1303
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 109,
+   "texto": "Quer tomar um banho quente, assistir a um vídeo, conversar com seus amigos e pedir alguma coisa para comer.",
+   "c0": 8370,
+   "c1": 8477,
+   "palavras": [
+    1304,
+    1322
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 110,
+   "texto": "Mas nada disso funciona como você conhece.",
+   "c0": 8479,
+   "c1": 8521,
+   "palavras": [
+    1323,
+    1329
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 111,
+   "texto": "O abastecimento de água, a eletricidade e o saneamento variavam muito de uma região para outra.",
+   "c0": 8523,
+   "c1": 8618,
+   "palavras": [
+    1330,
+    1345
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 112,
+   "texto": "Em algumas áreas urbanas, você encontraria iluminação elétrica e serviços modernos para a época.",
+   "c0": 8620,
+   "c1": 8716,
+   "palavras": [
+    1346,
+    1359
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 113,
+   "texto": "Em outras, a infraestrutura seria bastante limitada.",
+   "c0": 8718,
+   "c1": 8770,
+   "palavras": [
+    1360,
+    1366
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 114,
+   "texto": "Não existiria ar-condicionado para enfrentar o calor.",
+   "c0": 8772,
+   "c1": 8825,
+   "palavras": [
+    1367,
+    1373
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 115,
+   "texto": "Não existiria GPS para encontrar um endereço.",
+   "c0": 8827,
+   "c1": 8872,
+   "palavras": [
+    1374,
+    1380
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 116,
+   "texto": "Não existiria Google para responder suas dúvidas.",
+   "c0": 8874,
+   "c1": 8923,
+   "palavras": [
+    1381,
+    1387
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 117,
+   "texto": "E, se você se perdesse, teria que pedir informação para alguém.",
+   "c0": 8925,
+   "c1": 8988,
+   "palavras": [
+    1388,
+    1398
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 118,
+   "texto": "Mas talvez a maior dificuldade fosse outra.",
+   "c0": 8990,
+   "c1": 9033,
+   "palavras": [
+    1399,
+    1405
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 119,
+   "texto": "Você teria que aprender a viver sem a quantidade absurda de informações e estímulos que recebe todos os dias.",
+   "c0": 9035,
+   "c1": 9144,
+   "palavras": [
+    1406,
+    1424
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 120,
+   "texto": "Sem notificações.",
+   "c0": 9146,
+   "c1": 9163,
+   "palavras": [
+    1425,
+    1426
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 121,
+   "texto": "Sem redes sociais.",
+   "c0": 9165,
+   "c1": 9183,
+   "palavras": [
+    1427,
+    1429
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 122,
+   "texto": "Sem vídeos curtos.",
+   "c0": 9185,
+   "c1": 9203,
+   "palavras": [
+    1430,
+    1432
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 123,
+   "texto": "Sem ficar olhando para uma tela a cada cinco minutos.",
+   "c0": 9205,
+   "c1": 9258,
+   "palavras": [
+    1433,
+    1442
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 124,
+   "texto": "Depois de passar alguns dias no Brasil de 1926, você começa a sentir falta da sua vida.",
+   "c0": 9260,
+   "c1": 9347,
+   "palavras": [
+    1443,
+    1459
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 125,
+   "texto": "Sente falta da sua família, da sua casa, da comida, da tecnologia e de todas aquelas pequenas coisas que antes pareciam tão comuns.",
+   "c0": 9349,
+   "c1": 9480,
+   "palavras": [
+    1460,
+    1482
+   ],
+   "intencao": "emocao",
+   "justificativa": "rascunho por regra (\\bfam[ií]lia)",
+   "pausa_antes_s": 0.4,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.14,
+    0.28
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 126,
+   "texto": "Mas também percebe algo curioso.",
+   "c0": 9482,
+   "c1": 9514,
+   "palavras": [
+    1483,
+    1487
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 127,
+   "texto": "As pessoas daquela época tinham suas próprias formas de felicidade.",
+   "c0": 9516,
+   "c1": 9583,
+   "palavras": [
+    1488,
+    1497
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 128,
+   "texto": "Conversavam, encontravam amigos, construíam famílias e aproveitavam os momentos de acordo com as possibilidades daquele mundo.",
+   "c0": 9585,
+   "c1": 9711,
+   "palavras": [
+    1498,
+    1513
+   ],
+   "intencao": "emocao",
+   "justificativa": "rascunho por regra (\\bfam[ií]lia)",
+   "pausa_antes_s": 0.4,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.14,
+    0.28
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 129,
+   "texto": "Não significa que a vida fosse melhor.",
+   "c0": 9713,
+   "c1": 9751,
+   "palavras": [
+    1514,
+    1520
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 130,
+   "texto": "Nem que fosse pior em todos os aspectos.",
+   "c0": 9753,
+   "c1": 9793,
+   "palavras": [
+    1521,
+    1528
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 131,
+   "texto": "Significa que o mundo mudou de uma maneira gigantesca em apenas 100 anos.",
+   "c0": 9795,
+   "c1": 9868,
+   "palavras": [
+    1529,
+    1541
+   ],
+   "intencao": "entusiasmo",
+   "justificativa": "rascunho por regra (\\bgigante)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 132,
+   "texto": "E agora imagine uma última coisa.",
+   "c0": 9870,
+   "c1": 9903,
+   "palavras": [
+    1542,
+    1547
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "rascunho por regra (\\bimagin)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 133,
+   "texto": "Você finalmente encontra uma máquina do tempo e recebe a oportunidade de voltar para 2026.",
+   "c0": 9905,
+   "c1": 9995,
+   "palavras": [
+    1548,
+    1562
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 134,
+   "texto": "Mas, antes de entrar, alguém pergunta:\n\n\"Se você pudesse escolher, gostaria de viver em 1926 ou continuar vivendo em 2026?",
+   "c0": 9997,
+   "c1": 10119,
+   "palavras": [
+    1563,
+    1582
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "rascunho por regra (\\?\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 135,
+   "texto": "\"\n\nPorque, depois de conhecer aquele Brasil, talvez você nunca mais olhasse para as coisas simples da sua vida da mesma maneira.",
+   "c0": 10119,
+   "c1": 10247,
+   "palavras": [
+    1583,
+    1603
+   ],
+   "intencao": "tensao",
+   "justificativa": "rascunho por regra (\\bnunca mais\\b)",
+   "pausa_antes_s": 0.15,
+   "pausa_depois_s": 0.2,
+   "virgula_s": [
+    0.06,
+    0.15
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 136,
+   "texto": "E agora eu quero saber de você:\n\nSe pudesse passar uma semana no Brasil de 1926, você teria coragem?",
+   "c0": 10249,
+   "c1": 10349,
+   "palavras": [
+    1604,
+    1622
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "rascunho por regra (\\?\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 137,
+   "texto": "Comenta aqui embaixo e segue o Modo Curioso, porque a próxima viagem pode ser ainda mais surpreendente.",
+   "c0": 10351,
+   "c1": 10454,
+   "palavras": [
+    1623,
+    1639
+   ],
+   "intencao": "conclusao",
+   "justificativa": "rascunho por regra (última frase)",
+   "pausa_antes_s": 0.5,
+   "pausa_depois_s": 0.0,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  }
+ ],
+ "ajustes_pausa": {
+  "625": {
+   "alvo_s": null,
+   "motivo": "alinhamento: é a pausa do ponto depois de 'ser a solução' (energia: fala até 244,35 s, silêncio até 244,65 s); manter natural"
+  },
+  "1269": {
+   "alvo_s": 0.2,
+   "motivo": "respiro curto natural entre o sujeito longo ('voltar 100 anos no tempo') e o verbo"
+  },
+  "1577": {
+   "alvo_s": null,
+   "motivo": "pausa dramática da escolha: '1926... ou continuar vivendo em 2026?'; manter"
+  }
+ },
+ "regras": {
+  "teto_geral_s": 0.7,
+  "tetos_por_intencao_s": {
+   "suspense": 0.7,
+   "descoberta": 0.7,
+   "surpresa": 0.5,
+   "acao": 0.15
+  },
+  "pausa_inicio_s": 0.15,
+  "pausa_final_s": 0.5,
+  "pausa_sem_pontuacao_inadequada_s": 0.25,
+  "pausa_sem_pontuacao_alvo_s": 0.1
+ },
+ "modo": "expressivo",
+ "emocao": []
+}

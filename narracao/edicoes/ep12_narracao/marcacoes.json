@@ -1,0 +1,1123 @@
+{
+ "duracao_s": 139.38,
+ "frases": [
+  {
+   "n": 1,
+   "intencao": "suspense",
+   "nome": "Suspense",
+   "texto": "Dudu estava olhando pela janela daquela mansão gigantesca, sem acreditar no que seus olhos estavam vendo...",
+   "ini": 0.15,
+   "fim": 6.11
+  },
+  {
+   "n": 2,
+   "intencao": "descoberta",
+   "nome": "Descoberta/revelação",
+   "texto": "Sentado no sofá, tomando tranquilamente uma xícara de café, estava Seu Sebastião!",
+   "ini": 6.67,
+   "fim": 11.92
+  },
+  {
+   "n": 3,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "O mesmo senhor que todos os dias atravessava aquela pequena porta no muro.",
+   "ini": 12.2,
+   "fim": 16.52
+  },
+  {
+   "n": 4,
+   "intencao": "suspense",
+   "nome": "Suspense",
+   "texto": "Dudu ficou paralisado.",
+   "ini": 17.1,
+   "fim": 18.66
+  },
+  {
+   "n": 5,
+   "intencao": "descoberta",
+   "nome": "Descoberta/revelação",
+   "texto": "Mas, antes que pudesse perguntar qualquer coisa, Seu Sebastião olhou diretamente para ele e disse:\n\n\"Então você finalmente descobriu...",
+   "ini": 19.14,
+   "fim": 27.65
+  },
+  {
+   "n": 6,
+   "intencao": "curiosidade",
+   "nome": "Curiosidade",
+   "texto": "\"\n\nDudu perguntou, assustado:\n\n\"Foi você que criou esse muro?",
+   "ini": 28.09,
+   "fim": 31.84
+  },
+  {
+   "n": 7,
+   "intencao": "curiosidade",
+   "nome": "Curiosidade",
+   "texto": "Você sabia que os dois lados eram praticamente iguais?",
+   "ini": 32.18,
+   "fim": 34.95
+  },
+  {
+   "n": 8,
+   "intencao": "entusiasmo",
+   "nome": "Entusiasmo",
+   "texto": "\"\n\nSeu Sebastião deu uma risada e respondeu:\n\n\"Claro que sabia!",
+   "ini": 35.43,
+   "fim": 38.92
+  },
+  {
+   "n": 9,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Durante todos esses anos, fiz os moradores acreditarem que existia um lado rico e um lado pobre.",
+   "ini": 39.41,
+   "fim": 44.75
+  },
+  {
+   "n": 10,
+   "intencao": "entusiasmo",
+   "nome": "Entusiasmo",
+   "texto": "Enquanto eles brigavam e se odiavam, eu controlava tudo daqui de cima!",
+   "ini": 45.31,
+   "fim": 49.34
+  },
+  {
+   "n": 11,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "\"\n\nDudu não conseguia acreditar.",
+   "ini": 49.75,
+   "fim": 51.5
+  },
+  {
+   "n": 12,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Seu Sebastião explicou que a mansão, a escada dourada e todo aquele luxo eram sustentados pelo trabalho e pelo dinheiro que ele tirava dos próprios moradores.",
+   "ini": 51.84,
+   "fim": 60.98
+  },
+  {
+   "n": 13,
+   "intencao": "acao",
+   "nome": "Ação",
+   "texto": "Revoltado, Dudu deu meia-volta e saiu correndo.",
+   "ini": 61.4,
+   "fim": 64.34
+  },
+  {
+   "n": 14,
+   "intencao": "tensao",
+   "nome": "Tensão",
+   "texto": "Desceu aquela escadaria dourada o mais rápido que conseguiu, atravessou o caminho entre as nuvens e escalou novamente o muro usando suas duas cenouras.",
+   "ini": 64.54,
+   "fim": 72.91
+  },
+  {
+   "n": 15,
+   "intencao": "acao",
+   "nome": "Ação",
+   "texto": "Quando chegou ao outro lado, correu pelas ruas gritando:\n\n\"ACORDEM!",
+   "ini": 73.36,
+   "fim": 77.38
+  },
+  {
+   "n": 16,
+   "intencao": "descoberta",
+   "nome": "Descoberta/revelação",
+   "texto": "EU DESCOBRI QUEM ESTÁ POR TRÁS DE TUDO!",
+   "ini": 77.65,
+   "fim": 79.75
+  },
+  {
+   "n": 17,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "\"\n\nOs moradores saíram de suas casas, sem entender nada.",
+   "ini": 80.12,
+   "fim": 82.91
+  },
+  {
+   "n": 18,
+   "intencao": "descoberta",
+   "nome": "Descoberta/revelação",
+   "texto": "Dudu apontou para a pequena porta no muro e revelou:\n\n\"É O SEU SEBASTIÃO!",
+   "ini": 83.29,
+   "fim": 88.03
+  },
+  {
+   "n": 19,
+   "intencao": "entusiasmo",
+   "nome": "Entusiasmo",
+   "texto": "ELE MENTIU PRA TODO MUNDO!",
+   "ini": 88.21,
+   "fim": 89.79
+  },
+  {
+   "n": 20,
+   "intencao": "entusiasmo",
+   "nome": "Entusiasmo",
+   "texto": "OS DOIS LADOS SÃO IGUAIS!",
+   "ini": 90.07,
+   "fim": 91.75
+  },
+  {
+   "n": 21,
+   "intencao": "entusiasmo",
+   "nome": "Entusiasmo",
+   "texto": "ELE FEZ A GENTE ACREDITAR QUE ÉRAMOS DIFERENTES PARA CONTROLAR NOSSA VIDA!",
+   "ini": 91.91,
+   "fim": 95.9
+  },
+  {
+   "n": 22,
+   "intencao": "suspense",
+   "nome": "Suspense",
+   "texto": "\"\n\nNaquele momento, todos ficaram em silêncio.",
+   "ini": 96.34,
+   "fim": 98.8
+  },
+  {
+   "n": 23,
+   "intencao": "emocao",
+   "nome": "Emoção",
+   "texto": "Alguns começaram a chorar.",
+   "ini": 99.3,
+   "fim": 100.69
+  },
+  {
+   "n": 24,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Outros ficaram furiosos.",
+   "ini": 101.29,
+   "fim": 102.7
+  },
+  {
+   "n": 25,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "E quando Seu Sebastião apareceu na pequena porta, encontrou centenas de moradores esperando por ele.",
+   "ini": 102.98,
+   "fim": 108.65
+  },
+  {
+   "n": 26,
+   "intencao": "suspense",
+   "nome": "Suspense",
+   "texto": "Pela primeira vez, ele não tinha para onde fugir.",
+   "ini": 109.16,
+   "fim": 112.01
+  },
+  {
+   "n": 27,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Os moradores decidiram derrubar o muro, e as duas partes da cidade finalmente se uniram.",
+   "ini": 112.59,
+   "fim": 117.82
+  },
+  {
+   "n": 28,
+   "intencao": "curiosidade",
+   "nome": "Curiosidade",
+   "texto": "E Dudu?",
+   "ini": 118.33,
+   "fim": 118.81
+  },
+  {
+   "n": 29,
+   "intencao": "descoberta",
+   "nome": "Descoberta/revelação",
+   "texto": "Dudu virou o garoto que revelou a maior mentira que aquela cidade já tinha conhecido.",
+   "ini": 119.13,
+   "fim": 123.81
+  },
+  {
+   "n": 30,
+   "intencao": "suspense",
+   "nome": "Suspense",
+   "texto": "Porque, no fim das contas, o muro mais difícil de derrubar nunca foi feito de tijolos...",
+   "ini": 124.25,
+   "fim": 129.68
+  },
+  {
+   "n": 31,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Foi feito de mentiras que fizeram as pessoas acreditarem que eram inimigas.",
+   "ini": 130.13,
+   "fim": 134.42
+  },
+  {
+   "n": 32,
+   "intencao": "curiosidade",
+   "nome": "Curiosidade",
+   "texto": "E tu, teria coragem de enfrentar Seu Sebastião como Dudu fez?",
+   "ini": 134.92,
+   "fim": 138.88
+  }
+ ],
+ "destaques": [],
+ "pausas": [
+  {
+   "ini": 6.11,
+   "fim": 6.67,
+   "dur": 0.56,
+   "depois_de": "vendo",
+   "antes_de": "Sentado",
+   "funcao": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 7.71,
+   "fim": 7.87,
+   "dur": 0.16,
+   "depois_de": "sofá",
+   "antes_de": "tomando",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 10.15,
+   "fim": 10.75,
+   "dur": 0.6,
+   "depois_de": "café",
+   "antes_de": "estava",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 11.92,
+   "fim": 12.2,
+   "dur": 0.28,
+   "depois_de": "Sebastião",
+   "antes_de": "O",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 16.52,
+   "fim": 17.1,
+   "dur": 0.58,
+   "depois_de": "muro",
+   "antes_de": "Dudu",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 18.66,
+   "fim": 19.14,
+   "dur": 0.48,
+   "depois_de": "paralisado",
+   "antes_de": "Mas",
+   "funcao": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 21.72,
+   "fim": 22.01,
+   "dur": 0.29,
+   "depois_de": "coisa",
+   "antes_de": "Seu",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 24.89,
+   "fim": 25.38,
+   "dur": 0.49,
+   "depois_de": "disse",
+   "antes_de": "Então",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 27.65,
+   "fim": 28.09,
+   "dur": 0.44,
+   "depois_de": "descobriu",
+   "antes_de": "Dudu",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 29.78,
+   "fim": 30.25,
+   "dur": 0.47,
+   "depois_de": "assustado",
+   "antes_de": "Foi",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 31.84,
+   "fim": 32.18,
+   "dur": 0.34,
+   "depois_de": "muro",
+   "antes_de": "Você",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 34.95,
+   "fim": 35.43,
+   "dur": 0.48,
+   "depois_de": "iguais",
+   "antes_de": "Seu",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 37.61,
+   "fim": 38.09,
+   "dur": 0.48,
+   "depois_de": "respondeu",
+   "antes_de": "Claro",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 38.92,
+   "fim": 39.41,
+   "dur": 0.49,
+   "depois_de": "sabia",
+   "antes_de": "Durante",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 44.75,
+   "fim": 45.31,
+   "dur": 0.56,
+   "depois_de": "pobre",
+   "antes_de": "Enquanto",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 47.07,
+   "fim": 47.29,
+   "dur": 0.22,
+   "depois_de": "odiavam",
+   "antes_de": "eu",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 48.02,
+   "fim": 48.2,
+   "dur": 0.18,
+   "depois_de": "controlava",
+   "antes_de": "tudo",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 49.34,
+   "fim": 49.75,
+   "dur": 0.41,
+   "depois_de": "cima",
+   "antes_de": "Dudu",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 51.5,
+   "fim": 51.84,
+   "dur": 0.34,
+   "depois_de": "acreditar",
+   "antes_de": "Seu",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 60.98,
+   "fim": 61.4,
+   "dur": 0.42,
+   "depois_de": "moradores",
+   "antes_de": "Revoltado",
+   "funcao": "pausa antes de ação"
+  },
+  {
+   "ini": 62.31,
+   "fim": 62.57,
+   "dur": 0.26,
+   "depois_de": "Revoltado",
+   "antes_de": "Dudu",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 62.85,
+   "fim": 63.06,
+   "dur": 0.21,
+   "depois_de": "deu",
+   "antes_de": "meia-volta",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 64.34,
+   "fim": 64.54,
+   "dur": 0.2,
+   "depois_de": "correndo",
+   "antes_de": "Desceu",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 67.89,
+   "fim": 68.07,
+   "dur": 0.18,
+   "depois_de": "conseguiu",
+   "antes_de": "atravessou",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 72.91,
+   "fim": 73.36,
+   "dur": 0.45,
+   "depois_de": "cenouras",
+   "antes_de": "Quando",
+   "funcao": "pausa antes de ação"
+  },
+  {
+   "ini": 74.71,
+   "fim": 75.11,
+   "dur": 0.4,
+   "depois_de": "lado",
+   "antes_de": "correu",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 76.27,
+   "fim": 76.44,
+   "dur": 0.17,
+   "depois_de": "gritando",
+   "antes_de": "ACORDEM",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 77.38,
+   "fim": 77.65,
+   "dur": 0.27,
+   "depois_de": "ACORDEM",
+   "antes_de": "EU",
+   "funcao": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 79.75,
+   "fim": 80.12,
+   "dur": 0.37,
+   "depois_de": "TUDO",
+   "antes_de": "Os",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 82.91,
+   "fim": 83.29,
+   "dur": 0.38,
+   "depois_de": "nada",
+   "antes_de": "Dudu",
+   "funcao": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 86.16,
+   "fim": 86.63,
+   "dur": 0.47,
+   "depois_de": "revelou",
+   "antes_de": "É",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 88.03,
+   "fim": 88.21,
+   "dur": 0.18,
+   "depois_de": "SEBASTIÃO",
+   "antes_de": "ELE",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 89.79,
+   "fim": 90.07,
+   "dur": 0.28,
+   "depois_de": "MUNDO",
+   "antes_de": "OS",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 91.75,
+   "fim": 91.91,
+   "dur": 0.16,
+   "depois_de": "IGUAIS",
+   "antes_de": "ELE",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 95.9,
+   "fim": 96.34,
+   "dur": 0.44,
+   "depois_de": "VIDA",
+   "antes_de": "Naquele",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 97.21,
+   "fim": 97.69,
+   "dur": 0.48,
+   "depois_de": "momento",
+   "antes_de": "todos",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 98.8,
+   "fim": 99.3,
+   "dur": 0.5,
+   "depois_de": "silêncio",
+   "antes_de": "Alguns",
+   "funcao": "pausa de suspense"
+  },
+  {
+   "ini": 100.69,
+   "fim": 101.29,
+   "dur": 0.6,
+   "depois_de": "chorar",
+   "antes_de": "Outros",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 102.7,
+   "fim": 102.98,
+   "dur": 0.28,
+   "depois_de": "furiosos",
+   "antes_de": "E",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 105.66,
+   "fim": 106.15,
+   "dur": 0.49,
+   "depois_de": "porta",
+   "antes_de": "encontrou",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 108.65,
+   "fim": 109.16,
+   "dur": 0.51,
+   "depois_de": "ele",
+   "antes_de": "Pela",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 110.22,
+   "fim": 110.47,
+   "dur": 0.25,
+   "depois_de": "vez",
+   "antes_de": "ele",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 112.01,
+   "fim": 112.59,
+   "dur": 0.58,
+   "depois_de": "fugir",
+   "antes_de": "Os",
+   "funcao": "pausa de suspense"
+  },
+  {
+   "ini": 117.82,
+   "fim": 118.33,
+   "dur": 0.51,
+   "depois_de": "uniram",
+   "antes_de": "E",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 118.81,
+   "fim": 119.13,
+   "dur": 0.32,
+   "depois_de": "Dudu",
+   "antes_de": "Dudu",
+   "funcao": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 123.81,
+   "fim": 124.25,
+   "dur": 0.44,
+   "depois_de": "conhecido",
+   "antes_de": "Porque",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 124.67,
+   "fim": 124.89,
+   "dur": 0.22,
+   "depois_de": "Porque",
+   "antes_de": "no",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 125.84,
+   "fim": 126.25,
+   "dur": 0.41,
+   "depois_de": "contas",
+   "antes_de": "o",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 129.68,
+   "fim": 130.13,
+   "dur": 0.45,
+   "depois_de": "tijolos",
+   "antes_de": "Foi",
+   "funcao": "pausa de suspense"
+  },
+  {
+   "ini": 134.42,
+   "fim": 134.92,
+   "dur": 0.5,
+   "depois_de": "inimigas",
+   "antes_de": "E",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 135.28,
+   "fim": 135.78,
+   "dur": 0.5,
+   "depois_de": "tu",
+   "antes_de": "teria",
+   "funcao": "pausa interna"
+  }
+ ],
+ "cortes_visuais": [
+  {
+   "t": 6.39,
+   "tipo": "corte entre frases",
+   "motivo": "Suspense → Descoberta/revelação"
+  },
+  {
+   "t": 10.45,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 2"
+  },
+  {
+   "t": 12.06,
+   "tipo": "corte entre frases",
+   "motivo": "Descoberta/revelação → Explicação"
+  },
+  {
+   "t": 16.81,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Suspense"
+  },
+  {
+   "t": 18.9,
+   "tipo": "corte entre frases",
+   "motivo": "Suspense → Descoberta/revelação"
+  },
+  {
+   "t": 25.135,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 5"
+  },
+  {
+   "t": 27.87,
+   "tipo": "corte entre frases",
+   "motivo": "Descoberta/revelação → Curiosidade"
+  },
+  {
+   "t": 30.015,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 6"
+  },
+  {
+   "t": 32.01,
+   "tipo": "corte entre frases",
+   "motivo": "Curiosidade → Curiosidade"
+  },
+  {
+   "t": 35.19,
+   "tipo": "corte entre frases",
+   "motivo": "Curiosidade → Entusiasmo"
+  },
+  {
+   "t": 39.165,
+   "tipo": "corte entre frases",
+   "motivo": "Entusiasmo → Explicação"
+  },
+  {
+   "t": 45.03,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Entusiasmo"
+  },
+  {
+   "t": 47.18,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 10"
+  },
+  {
+   "t": 49.545,
+   "tipo": "corte entre frases",
+   "motivo": "Entusiasmo → Explicação"
+  },
+  {
+   "t": 51.67,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 61.19,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Ação"
+  },
+  {
+   "t": 64.44,
+   "tipo": "corte entre frases",
+   "motivo": "Ação → Tensão"
+  },
+  {
+   "t": 67.98,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 14"
+  },
+  {
+   "t": 73.135,
+   "tipo": "corte entre frases",
+   "motivo": "Tensão → Ação"
+  },
+  {
+   "t": 74.91,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 15"
+  },
+  {
+   "t": 77.515,
+   "tipo": "corte entre frases",
+   "motivo": "Ação → Descoberta/revelação"
+  },
+  {
+   "t": 79.935,
+   "tipo": "corte entre frases",
+   "motivo": "Descoberta/revelação → Explicação"
+  },
+  {
+   "t": 83.1,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Descoberta/revelação"
+  },
+  {
+   "t": 86.395,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 18"
+  },
+  {
+   "t": 88.12,
+   "tipo": "corte entre frases",
+   "motivo": "Descoberta/revelação → Entusiasmo"
+  },
+  {
+   "t": 89.93,
+   "tipo": "corte entre frases",
+   "motivo": "Entusiasmo → Entusiasmo"
+  },
+  {
+   "t": 91.83,
+   "tipo": "corte entre frases",
+   "motivo": "Entusiasmo → Entusiasmo"
+  },
+  {
+   "t": 96.12,
+   "tipo": "corte entre frases",
+   "motivo": "Entusiasmo → Suspense"
+  },
+  {
+   "t": 99.05,
+   "tipo": "corte entre frases",
+   "motivo": "Suspense → Emoção"
+  },
+  {
+   "t": 100.99,
+   "tipo": "corte entre frases",
+   "motivo": "Emoção → Explicação"
+  },
+  {
+   "t": 102.84,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 105.905,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 25"
+  },
+  {
+   "t": 108.905,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Suspense"
+  },
+  {
+   "t": 112.3,
+   "tipo": "corte entre frases",
+   "motivo": "Suspense → Explicação"
+  },
+  {
+   "t": 118.075,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Curiosidade"
+  },
+  {
+   "t": 118.97,
+   "tipo": "corte entre frases",
+   "motivo": "Curiosidade → Descoberta/revelação"
+  },
+  {
+   "t": 124.03,
+   "tipo": "corte entre frases",
+   "motivo": "Descoberta/revelação → Suspense"
+  },
+  {
+   "t": 126.045,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 30"
+  },
+  {
+   "t": 129.905,
+   "tipo": "corte entre frases",
+   "motivo": "Suspense → Explicação"
+  },
+  {
+   "t": 134.67,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Curiosidade"
+  },
+  {
+   "t": 135.53,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 32"
+  }
+ ],
+ "impactos": [
+  {
+   "t": 6.67,
+   "frase": 2,
+   "motivo": "início de descoberta/revelação"
+  },
+  {
+   "t": 19.14,
+   "frase": 5,
+   "motivo": "início de descoberta/revelação"
+  },
+  {
+   "t": 61.4,
+   "frase": 13,
+   "motivo": "início de ação"
+  },
+  {
+   "t": 73.36,
+   "frase": 15,
+   "motivo": "início de ação"
+  },
+  {
+   "t": 77.65,
+   "frase": 16,
+   "motivo": "início de descoberta/revelação"
+  },
+  {
+   "t": 83.29,
+   "frase": 18,
+   "motivo": "início de descoberta/revelação"
+  },
+  {
+   "t": 119.13,
+   "frase": 29,
+   "motivo": "início de descoberta/revelação"
+  }
+ ],
+ "espacos_para_sfx": [
+  {
+   "ini": 6.11,
+   "fim": 6.67,
+   "sugestao": "subida curta (riser) ou respiro de ambiente terminando na próxima palavra",
+   "motivo": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 18.66,
+   "fim": 19.14,
+   "sugestao": "subida curta (riser) ou respiro de ambiente terminando na próxima palavra",
+   "motivo": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 60.98,
+   "fim": 61.4,
+   "sugestao": "subida curta (riser) ou respiro de ambiente terminando na próxima palavra",
+   "motivo": "pausa antes de ação"
+  },
+  {
+   "ini": 72.91,
+   "fim": 73.36,
+   "sugestao": "subida curta (riser) ou respiro de ambiente terminando na próxima palavra",
+   "motivo": "pausa antes de ação"
+  },
+  {
+   "ini": 77.38,
+   "fim": 77.65,
+   "sugestao": "subida curta (riser) ou respiro de ambiente terminando na próxima palavra",
+   "motivo": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 82.91,
+   "fim": 83.29,
+   "sugestao": "subida curta (riser) ou respiro de ambiente terminando na próxima palavra",
+   "motivo": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 98.8,
+   "fim": 99.3,
+   "sugestao": "ambiente grave/tensão baixa",
+   "motivo": "pausa de suspense"
+  },
+  {
+   "ini": 112.01,
+   "fim": 112.59,
+   "sugestao": "ambiente grave/tensão baixa",
+   "motivo": "pausa de suspense"
+  },
+  {
+   "ini": 118.81,
+   "fim": 119.13,
+   "sugestao": "subida curta (riser) ou respiro de ambiente terminando na próxima palavra",
+   "motivo": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 129.68,
+   "fim": 130.13,
+   "sugestao": "ambiente grave/tensão baixa",
+   "motivo": "pausa de suspense"
+  },
+  {
+   "ini": 61.4,
+   "fim": 64.34,
+   "sugestao": "impacto ou whoosh sincronizado à palavra de ação",
+   "motivo": "frase de ação"
+  },
+  {
+   "ini": 73.36,
+   "fim": 77.38,
+   "sugestao": "impacto ou whoosh sincronizado à palavra de ação",
+   "motivo": "frase de ação"
+  }
+ ],
+ "transicoes": [
+  {
+   "t": 6.39,
+   "de": "Suspense",
+   "para": "Descoberta/revelação"
+  },
+  {
+   "t": 12.06,
+   "de": "Descoberta/revelação",
+   "para": "Explicação"
+  },
+  {
+   "t": 16.81,
+   "de": "Explicação",
+   "para": "Suspense"
+  },
+  {
+   "t": 18.9,
+   "de": "Suspense",
+   "para": "Descoberta/revelação"
+  },
+  {
+   "t": 27.87,
+   "de": "Descoberta/revelação",
+   "para": "Curiosidade"
+  },
+  {
+   "t": 35.19,
+   "de": "Curiosidade",
+   "para": "Entusiasmo"
+  },
+  {
+   "t": 39.165,
+   "de": "Entusiasmo",
+   "para": "Explicação"
+  },
+  {
+   "t": 45.03,
+   "de": "Explicação",
+   "para": "Entusiasmo"
+  },
+  {
+   "t": 49.545,
+   "de": "Entusiasmo",
+   "para": "Explicação"
+  },
+  {
+   "t": 61.19,
+   "de": "Explicação",
+   "para": "Ação"
+  },
+  {
+   "t": 64.44,
+   "de": "Ação",
+   "para": "Tensão"
+  },
+  {
+   "t": 73.135,
+   "de": "Tensão",
+   "para": "Ação"
+  },
+  {
+   "t": 77.515,
+   "de": "Ação",
+   "para": "Descoberta/revelação"
+  },
+  {
+   "t": 79.935,
+   "de": "Descoberta/revelação",
+   "para": "Explicação"
+  },
+  {
+   "t": 83.1,
+   "de": "Explicação",
+   "para": "Descoberta/revelação"
+  },
+  {
+   "t": 88.12,
+   "de": "Descoberta/revelação",
+   "para": "Entusiasmo"
+  },
+  {
+   "t": 96.12,
+   "de": "Entusiasmo",
+   "para": "Suspense"
+  },
+  {
+   "t": 99.05,
+   "de": "Suspense",
+   "para": "Emoção"
+  },
+  {
+   "t": 100.99,
+   "de": "Emoção",
+   "para": "Explicação"
+  },
+  {
+   "t": 108.905,
+   "de": "Explicação",
+   "para": "Suspense"
+  },
+  {
+   "t": 112.3,
+   "de": "Suspense",
+   "para": "Explicação"
+  },
+  {
+   "t": 118.075,
+   "de": "Explicação",
+   "para": "Curiosidade"
+  },
+  {
+   "t": 118.97,
+   "de": "Curiosidade",
+   "para": "Descoberta/revelação"
+  },
+  {
+   "t": 124.03,
+   "de": "Descoberta/revelação",
+   "para": "Suspense"
+  },
+  {
+   "t": 129.905,
+   "de": "Suspense",
+   "para": "Explicação"
+  },
+  {
+   "t": 134.67,
+   "de": "Explicação",
+   "para": "Curiosidade"
+  }
+ ],
+ "observacao": "Tempos do áudio final. Sugestões para a edição audiovisual; nenhum efeito sonoro foi adicionado."
+}

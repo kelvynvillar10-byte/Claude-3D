@@ -1,0 +1,310 @@
+{
+ "_nota": "EP05 (02/12/2026) — PROPOSTA. Crianças no rig adulto v1.1 com proporções do Heitor (4 H) e membros fortes (pedido do diretor). Vilão no rig adulto com armadura.",
+ "jubileu": {
+  "nome": "Jubileu",
+  "crianca": true,
+  "versao": "EP05 — PROPOSTA (02/12/2026): rig adulto v1.1 com proporções de criança (4 H) e membros fortes",
+  "descricao": "10–12 anos, pele negra, cabelo crespo com volume no alto, mais baixo e forte que o Heitor, camiseta verde-musgo 'Modo Curioso', calça cáqui, tênis branco com faixa verde; 1,32 m em cena (poder: terra)",
+  "cabelo": "crespo_alto",
+  "cilios": false,
+  "queixo": 0.0,
+  "calca": "jeans",
+  "calcado": "tenis",
+  "multiplicar_sombra": "#b9c4b0",
+  "paleta": {
+   "pele": "#8a5a3c",
+   "pele_s": "#6c4229",
+   "cabelo": "#1b1210",
+   "cabelo_s": "#0d0807",
+   "cabelo_b": "#3a2a22",
+   "olho": "#3a2214",
+   "pupila": "#170c06",
+   "camisa": "#4f7a3a",
+   "camisa_s": "#3a5c2a",
+   "gola": "#2f4a22",
+   "jeans": "#8a7a5a",
+   "jeans_s": "#6c5e42",
+   "barra": "#9d8d6c",
+   "tenis": "#f6f4f0",
+   "tenis_s": "#d9d4cc",
+   "tenis_faixa": "#4f7a3a",
+   "sola": "#c9c3b8",
+   "boca": "#4e2219",
+   "boca_interna": "#2e100c"
+  },
+  "proporcoes_H": {
+   "topo_cabeca": 4.0,
+   "centro_cabeca": 3.5,
+   "linha_olhos": 3.44,
+   "queixo": 3.0,
+   "pescoco": 2.92,
+   "largura_cabeca": 0.92,
+   "ombro": 2.76,
+   "largura_ombros": 0.88,
+   "barra_camisa": 1.72,
+   "quadril_junta": 1.7,
+   "joelho": 0.96,
+   "tornozelo": 0.22,
+   "chao": 0.0,
+   "ombro_braco": 2.68
+  },
+  "ossos_H": {
+   "braco": 0.56,
+   "antebraco": 0.5,
+   "coxa": 0.76,
+   "canela": 0.76,
+   "pe": 0.3
+  },
+  "larguras_H": {
+   "ombro": 0.52,
+   "cintura": 0.52,
+   "barra": 0.45,
+   "braco_x": 0.5,
+   "coxa_x": 0.2,
+   "quadril": 0.43,
+   "braco": [
+    0.25,
+    0.22
+   ],
+   "antebraco": [
+    0.22,
+    0.17
+   ],
+   "coxa": [
+    0.42,
+    0.36
+   ],
+   "canela": [
+    0.35,
+    0.32
+   ],
+   "perfil_frente": [
+    0.235,
+    0.29,
+    0.24
+   ],
+   "perfil_costas": [
+    0.225,
+    0.26,
+    0.22
+   ],
+   "estampa_y": 0.5,
+   "escala_mao": 1.06,
+   "gola": 0.13,
+   "trapezio": [
+    0.075,
+    0.2
+   ],
+   "pescoco_baixo": 0.04,
+   "pescoco_largura": 0.105
+  },
+  "manga_barra": {
+   "manga_r": 0.18,
+   "barra": 0.2
+  }
+ },
+ "davi": {
+  "nome": "Davi",
+  "crianca": true,
+  "versao": "EP05 — PROPOSTA (02/12/2026): rig adulto v1.1 com proporções de criança (4 H) e membros fortes",
+  "descricao": "10–12 anos, pele clara com sardas leves, cabelo loiro-escuro espetado, o mais alto dos três, camiseta vermelha 'Modo Curioso', jeans escuro, tênis branco com faixa vermelha; 1,46 m em cena (poder: voo)",
+  "cabelo": "espetado",
+  "cilios": false,
+  "queixo": 0.0,
+  "calca": "jeans",
+  "calcado": "tenis",
+  "multiplicar_sombra": "#d0b8b8",
+  "paleta": {
+   "pele": "#ffe0cc",
+   "pele_s": "#f0b99a",
+   "cabelo": "#b8823a",
+   "cabelo_s": "#8a5c22",
+   "cabelo_b": "#e0b061",
+   "olho": "#3f6b3a",
+   "pupila": "#1b2a17",
+   "camisa": "#cf3f3a",
+   "camisa_s": "#a82e2a",
+   "gola": "#8d2420",
+   "jeans": "#3f4558",
+   "jeans_s": "#2c3140",
+   "barra": "#555c72",
+   "tenis": "#f6f4f0",
+   "tenis_s": "#d9d4cc",
+   "tenis_faixa": "#cf3f3a",
+   "sola": "#c9c3b8",
+   "boca": "#8a3d34",
+   "boca_interna": "#4a1f18"
+  },
+  "proporcoes_H": {
+   "topo_cabeca": 4.0,
+   "centro_cabeca": 3.5,
+   "linha_olhos": 3.44,
+   "queixo": 3.0,
+   "pescoco": 2.92,
+   "largura_cabeca": 0.92,
+   "ombro": 2.76,
+   "largura_ombros": 0.88,
+   "barra_camisa": 1.72,
+   "quadril_junta": 1.7,
+   "joelho": 0.96,
+   "tornozelo": 0.22,
+   "chao": 0.0,
+   "ombro_braco": 2.68
+  },
+  "ossos_H": {
+   "braco": 0.56,
+   "antebraco": 0.5,
+   "coxa": 0.76,
+   "canela": 0.76,
+   "pe": 0.3
+  },
+  "larguras_H": {
+   "ombro": 0.47,
+   "cintura": 0.45,
+   "barra": 0.42,
+   "braco_x": 0.47,
+   "coxa_x": 0.19,
+   "quadril": 0.4,
+   "braco": [
+    0.235,
+    0.205
+   ],
+   "antebraco": [
+    0.205,
+    0.16
+   ],
+   "coxa": [
+    0.39,
+    0.335
+   ],
+   "canela": [
+    0.335,
+    0.305
+   ],
+   "perfil_frente": [
+    0.235,
+    0.29,
+    0.24
+   ],
+   "perfil_costas": [
+    0.225,
+    0.26,
+    0.22
+   ],
+   "estampa_y": 0.5,
+   "escala_mao": 1.06,
+   "gola": 0.13,
+   "trapezio": [
+    0.075,
+    0.2
+   ],
+   "pescoco_baixo": 0.04,
+   "pescoco_largura": 0.105
+  },
+  "manga_barra": {
+   "manga_r": 0.172,
+   "barra": 0.19
+  }
+ },
+ "vilao": {
+  "nome": "Vilão",
+  "versao": "EP05 — PROPOSTA (02/12/2026): rig adulto v1.1 com armadura, capacete aberto e manoplas",
+  "descricao": "adulto, ~40 anos, 1,95 m, armadura escura de placas com núcleo e linhas de luz roxa, capacete com o rosto aberto, manoplas e botas, patch bordado 'Modo Curioso' no peito; rosto anguloso, olhar frio",
+  "cabelo": "capacete",
+  "cilios": false,
+  "queixo": 0.16,
+  "calca": "social",
+  "calcado": "tenis",
+  "roupa": "armadura",
+  "manga_longa": true,
+  "multiplicar_sombra": "#b4b0c8",
+  "barba_base": 0.25,
+  "barba_alpha": 0.35,
+  "paleta": {
+   "pele": "#c99272",
+   "pele_s": "#a8735a",
+   "cabelo": "#14121a",
+   "cabelo_s": "#0a090e",
+   "cabelo_b": "#2a2633",
+   "olho": "#2a1a12",
+   "pupila": "#120a06",
+   "camisa": "#2b2d3a",
+   "camisa_s": "#1b1c26",
+   "gola": "#121219",
+   "jeans": "#24262f",
+   "jeans_s": "#17181e",
+   "barra": "#24262f",
+   "tenis": "#1a1b22",
+   "tenis_s": "#0f1014",
+   "tenis_faixa": "#1a1b22",
+   "sola": "#0a0a0d",
+   "boca": "#5a2a22",
+   "boca_interna": "#2e100c",
+   "barba": "#3a2a24",
+   "luz_armadura": "#a86bff",
+   "luva": "#22242e",
+   "luva_s": "#14151b",
+   "camisa_social": "#a86bff"
+  },
+  "proporcoes_H": {
+   "topo_cabeca": 5.0,
+   "centro_cabeca": 4.5,
+   "linha_olhos": 4.44,
+   "queixo": 3.96,
+   "pescoco": 3.92,
+   "largura_cabeca": 0.92,
+   "ombro": 3.72,
+   "largura_ombros": 1.3,
+   "barra_camisa": 2.25,
+   "quadril_junta": 2.23,
+   "joelho": 1.23,
+   "tornozelo": 0.22,
+   "chao": 0.0,
+   "ombro_braco": 3.62
+  },
+  "ossos_H": {
+   "braco": 0.78,
+   "antebraco": 0.7,
+   "coxa": 1.0,
+   "canela": 1.01,
+   "pe": 0.3
+  },
+  "larguras_H": {
+   "ombro": 0.74,
+   "cintura": 0.6,
+   "barra": 0.58,
+   "braco_x": 0.7,
+   "coxa_x": 0.25,
+   "quadril": 0.54,
+   "braco": [
+    0.3,
+    0.26
+   ],
+   "antebraco": [
+    0.27,
+    0.22
+   ],
+   "coxa": [
+    0.44,
+    0.38
+   ],
+   "canela": [
+    0.38,
+    0.34
+   ],
+   "perfil_frente": [
+    0.34,
+    0.34,
+    0.3
+   ],
+   "perfil_costas": [
+    0.3,
+    0.27,
+    0.28
+   ],
+   "estampa_y": 0.5,
+   "escala_mao": 1.3,
+   "pescoco_largura": 0.15
+  }
+ }
+}

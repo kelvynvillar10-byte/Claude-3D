@@ -1,0 +1,4131 @@
+[
+ {
+  "ini": 0.15,
+  "fim": 0.78,
+  "txt": "E SE VOCÊ",
+  "dest": []
+ },
+ {
+  "ini": 0.78,
+  "fim": 2.17,
+  "txt": "VOLTASSE 100 ANOS",
+  "dest": [
+   "100",
+   "ANOS"
+  ]
+ },
+ {
+  "ini": 2.17,
+  "fim": 2.98,
+  "txt": "NO PASSADO NO",
+  "dest": []
+ },
+ {
+  "ini": 2.98,
+  "fim": 3.9,
+  "txt": "BRASIL?",
+  "dest": [
+   "BRASIL"
+  ]
+ },
+ {
+  "ini": 3.9,
+  "fim": 5.1,
+  "txt": "IMAGINE ACORDAR AMANHÃ",
+  "dest": []
+ },
+ {
+  "ini": 5.1,
+  "fim": 5.88,
+  "txt": "E DESCOBRIR QUE",
+  "dest": []
+ },
+ {
+  "ini": 5.88,
+  "fim": 6.68,
+  "txt": "VOLTOU EXATAMENTE",
+  "dest": []
+ },
+ {
+  "ini": 6.68,
+  "fim": 7.56,
+  "txt": "100 ANOS NO",
+  "dest": [
+   "100",
+   "ANOS"
+  ]
+ },
+ {
+  "ini": 7.56,
+  "fim": 8.07,
+  "txt": "TEMPO",
+  "dest": []
+ },
+ {
+  "ini": 8.07,
+  "fim": 8.58,
+  "txt": "MAS NÃO É",
+  "dest": []
+ },
+ {
+  "ini": 8.58,
+  "fim": 9.59,
+  "txt": "QUALQUER VIAGEM",
+  "dest": []
+ },
+ {
+  "ini": 9.59,
+  "fim": 10.5,
+  "txt": "VOCÊ ACORDOU NO",
+  "dest": []
+ },
+ {
+  "ini": 10.5,
+  "fim": 13.43,
+  "txt": "BRASIL DE 1926",
+  "dest": [
+   "BRASIL",
+   "1926"
+  ]
+ },
+ {
+  "ini": 13.43,
+  "fim": 15.13,
+  "txt": "NÃO EXISTE INTERNET",
+  "dest": [
+   "INTERNET"
+  ]
+ },
+ {
+  "ini": 15.13,
+  "fim": 16.66,
+  "txt": "NÃO EXISTE CELULAR",
+  "dest": [
+   "CELULAR"
+  ]
+ },
+ {
+  "ini": 16.66,
+  "fim": 17.84,
+  "txt": "NÃO EXISTE TELEVISÃO",
+  "dest": [
+   "TELEVISÃO"
+  ]
+ },
+ {
+  "ini": 17.84,
+  "fim": 18.83,
+  "txt": "NA SUA CASA",
+  "dest": []
+ },
+ {
+  "ini": 18.83,
+  "fim": 19.64,
+  "txt": "E MUITO MENOS",
+  "dest": []
+ },
+ {
+  "ini": 19.64,
+  "fim": 20.9,
+  "txt": "APLICATIVOS PARA PEDIR",
+  "dest": [
+   "APLICATIVOS"
+  ]
+ },
+ {
+  "ini": 20.9,
+  "fim": 21.58,
+  "txt": "COMIDA",
+  "dest": [
+   "COMIDA"
+  ]
+ },
+ {
+  "ini": 21.58,
+  "fim": 22.35,
+  "txt": "E O PIOR",
+  "dest": [
+   "PIOR"
+  ]
+ },
+ {
+  "ini": 22.35,
+  "fim": 23.0,
+  "txt": "VOCÊ NÃO TEM",
+  "dest": []
+ },
+ {
+  "ini": 23.0,
+  "fim": 23.67,
+  "txt": "DINHEIRO",
+  "dest": [
+   "DINHEIRO"
+  ]
+ },
+ {
+  "ini": 23.67,
+  "fim": 24.7,
+  "txt": "NÃO CONHECE NINGUÉM",
+  "dest": [
+   "NINGUÉM"
+  ]
+ },
+ {
+  "ini": 24.7,
+  "fim": 25.88,
+  "txt": "E PRECISA DESCOBRIR",
+  "dest": []
+ },
+ {
+  "ini": 25.88,
+  "fim": 27.12,
+  "txt": "COMO SOBREVIVER NESSE",
+  "dest": [
+   "SOBREVIVER"
+  ]
+ },
+ {
+  "ini": 27.12,
+  "fim": 28.36,
+  "txt": "MUNDO COMPLETAMENTE",
+  "dest": [
+   "MUNDO"
+  ]
+ },
+ {
+  "ini": 28.36,
+  "fim": 29.27,
+  "txt": "DIFERENTE",
+  "dest": []
+ },
+ {
+  "ini": 29.27,
+  "fim": 30.21,
+  "txt": "MAS CALMA",
+  "dest": [
+   "CALMA"
+  ]
+ },
+ {
+  "ini": 30.21,
+  "fim": 30.68,
+  "txt": "PORQUE O QUE",
+  "dest": []
+ },
+ {
+  "ini": 30.68,
+  "fim": 31.62,
+  "txt": "VOCÊ VAI ENCONTRAR",
+  "dest": []
+ },
+ {
+  "ini": 31.62,
+  "fim": 32.54,
+  "txt": "PODE SER MUITO",
+  "dest": []
+ },
+ {
+  "ini": 32.54,
+  "fim": 33.38,
+  "txt": "MAIS SURPREENDENTE",
+  "dest": [
+   "SURPREENDENTE"
+  ]
+ },
+ {
+  "ini": 33.38,
+  "fim": 34.43,
+  "txt": "DO QUE IMAGINA",
+  "dest": []
+ },
+ {
+  "ini": 34.43,
+  "fim": 35.2,
+  "txt": "VOCÊ ABRE OS",
+  "dest": []
+ },
+ {
+  "ini": 35.2,
+  "fim": 36.52,
+  "txt": "OLHOS ESPERANDO ENCONTRAR",
+  "dest": []
+ },
+ {
+  "ini": 36.52,
+  "fim": 37.32,
+  "txt": "SEU QUARTO DE",
+  "dest": []
+ },
+ {
+  "ini": 37.32,
+  "fim": 37.78,
+  "txt": "SEMPRE",
+  "dest": []
+ },
+ {
+  "ini": 37.78,
+  "fim": 38.54,
+  "txt": "MAS ALGUMA COISA",
+  "dest": []
+ },
+ {
+  "ini": 38.54,
+  "fim": 39.41,
+  "txt": "ESTÁ ERRADA",
+  "dest": []
+ },
+ {
+  "ini": 39.41,
+  "fim": 40.1,
+  "txt": "O COLCHÃO É",
+  "dest": [
+   "COLCHÃO"
+  ]
+ },
+ {
+  "ini": 40.1,
+  "fim": 40.67,
+  "txt": "DIFERENTE",
+  "dest": []
+ },
+ {
+  "ini": 40.67,
+  "fim": 41.3,
+  "txt": "O QUARTO É",
+  "dest": []
+ },
+ {
+  "ini": 41.3,
+  "fim": 42.02,
+  "txt": "SIMPLES E A",
+  "dest": [
+   "SIMPLES"
+  ]
+ },
+ {
+  "ini": 42.02,
+  "fim": 42.62,
+  "txt": "LUZ ENTRA PELA",
+  "dest": []
+ },
+ {
+  "ini": 42.62,
+  "fim": 44.0,
+  "txt": "JANELA SEM CORTINAS",
+  "dest": [
+   "JANELA"
+  ]
+ },
+ {
+  "ini": 44.0,
+  "fim": 44.85,
+  "txt": "MODERNAS",
+  "dest": []
+ },
+ {
+  "ini": 44.85,
+  "fim": 45.48,
+  "txt": "VOCÊ OLHA PARA",
+  "dest": []
+ },
+ {
+  "ini": 45.48,
+  "fim": 46.7,
+  "txt": "A PAREDE PROCURANDO",
+  "dest": []
+ },
+ {
+  "ini": 46.7,
+  "fim": 47.57,
+  "txt": "SEU CELULAR",
+  "dest": [
+   "CELULAR"
+  ]
+ },
+ {
+  "ini": 47.57,
+  "fim": 48.24,
+  "txt": "MAS ELE NÃO",
+  "dest": []
+ },
+ {
+  "ini": 48.24,
+  "fim": 48.87,
+  "txt": "ESTÁ LÁ",
+  "dest": []
+ },
+ {
+  "ini": 48.87,
+  "fim": 49.82,
+  "txt": "NA VERDADE",
+  "dest": []
+ },
+ {
+  "ini": 49.82,
+  "fim": 51.08,
+  "txt": "NÃO EXISTE CELULAR",
+  "dest": [
+   "CELULAR"
+  ]
+ },
+ {
+  "ini": 51.08,
+  "fim": 52.1,
+  "txt": "VOCÊ SE LEVANTA",
+  "dest": []
+ },
+ {
+  "ini": 52.1,
+  "fim": 52.84,
+  "txt": "E PERCEBE QUE",
+  "dest": []
+ },
+ {
+  "ini": 52.84,
+  "fim": 53.16,
+  "txt": "ESTÁ EM UMA",
+  "dest": []
+ },
+ {
+  "ini": 53.16,
+  "fim": 54.22,
+  "txt": "CASA BRASILEIRA DE",
+  "dest": []
+ },
+ {
+  "ini": 54.22,
+  "fim": 55.68,
+  "txt": "1926",
+  "dest": [
+   "1926"
+  ]
+ },
+ {
+  "ini": 55.68,
+  "fim": 56.86,
+  "txt": "AO SAIR NA",
+  "dest": []
+ },
+ {
+  "ini": 56.86,
+  "fim": 57.32,
+  "txt": "RUA",
+  "dest": []
+ },
+ {
+  "ini": 57.32,
+  "fim": 58.04,
+  "txt": "A PRIMEIRA COISA",
+  "dest": []
+ },
+ {
+  "ini": 58.04,
+  "fim": 58.68,
+  "txt": "QUE CHAMA SUA",
+  "dest": []
+ },
+ {
+  "ini": 58.68,
+  "fim": 59.66,
+  "txt": "ATENÇÃO É O",
+  "dest": []
+ },
+ {
+  "ini": 59.66,
+  "fim": 60.44,
+  "txt": "SILÊNCIO",
+  "dest": [
+   "SILÊNCIO"
+  ]
+ },
+ {
+  "ini": 60.44,
+  "fim": 61.62,
+  "txt": "NÃO EXISTEM CARROS",
+  "dest": [
+   "CARROS"
+  ]
+ },
+ {
+  "ini": 61.62,
+  "fim": 62.34,
+  "txt": "PASSANDO A TODO",
+  "dest": []
+ },
+ {
+  "ini": 62.34,
+  "fim": 63.24,
+  "txt": "INSTANTE",
+  "dest": []
+ },
+ {
+  "ini": 63.24,
+  "fim": 64.5,
+  "txt": "MOTOS FAZENDO BARULHO",
+  "dest": [
+   "MOTOS"
+  ]
+ },
+ {
+  "ini": 64.5,
+  "fim": 65.46,
+  "txt": "OU PESSOAS OLHANDO",
+  "dest": []
+ },
+ {
+  "ini": 65.46,
+  "fim": 66.46,
+  "txt": "PARA TELAS ENQUANTO",
+  "dest": [
+   "TELAS"
+  ]
+ },
+ {
+  "ini": 66.46,
+  "fim": 67.27,
+  "txt": "CAMINHAM",
+  "dest": []
+ },
+ {
+  "ini": 67.27,
+  "fim": 68.66,
+  "txt": "EM ALGUMAS CIDADES",
+  "dest": []
+ },
+ {
+  "ini": 68.66,
+  "fim": 69.72,
+  "txt": "VOCÊ ENCONTRA BONDES",
+  "dest": [
+   "BONDES"
+  ]
+ },
+ {
+  "ini": 69.72,
+  "fim": 70.86,
+  "txt": "ELÉTRICOS CIRCULANDO",
+  "dest": []
+ },
+ {
+  "ini": 70.86,
+  "fim": 71.98,
+  "txt": "PELOS TRILHOS",
+  "dest": []
+ },
+ {
+  "ini": 71.98,
+  "fim": 73.2,
+  "txt": "CARROÇAS PUXADAS POR",
+  "dest": [
+   "CARROÇAS"
+  ]
+ },
+ {
+  "ini": 73.2,
+  "fim": 74.68,
+  "txt": "ANIMAIS E AUTOMÓVEIS",
+  "dest": [
+   "AUTOMÓVEIS"
+  ]
+ },
+ {
+  "ini": 74.68,
+  "fim": 75.44,
+  "txt": "QUE AINDA SÃO",
+  "dest": []
+ },
+ {
+  "ini": 75.44,
+  "fim": 76.54,
+  "txt": "NOVIDADE PARA MUITA",
+  "dest": [
+   "NOVIDADE"
+  ]
+ },
+ {
+  "ini": 76.54,
+  "fim": 77.31,
+  "txt": "GENTE",
+  "dest": []
+ },
+ {
+  "ini": 77.31,
+  "fim": 78.53,
+  "txt": "NAS CIDADES MENORES",
+  "dest": []
+ },
+ {
+  "ini": 78.53,
+  "fim": 79.32,
+  "txt": "A PAISAGEM É",
+  "dest": []
+ },
+ {
+  "ini": 79.32,
+  "fim": 80.81,
+  "txt": "AINDA MAIS DIFERENTE",
+  "dest": []
+ },
+ {
+  "ini": 80.81,
+  "fim": 82.12,
+  "txt": "RUAS DE TERRA",
+  "dest": [
+   "TERRA"
+  ]
+ },
+ {
+  "ini": 82.12,
+  "fim": 82.74,
+  "txt": "ANIMAIS",
+  "dest": []
+ },
+ {
+  "ini": 82.74,
+  "fim": 84.08,
+  "txt": "CASAS SIMPLES E",
+  "dest": [
+   "SIMPLES"
+  ]
+ },
+ {
+  "ini": 84.08,
+  "fim": 85.16,
+  "txt": "PESSOAS REALIZANDO",
+  "dest": []
+ },
+ {
+  "ini": 85.16,
+  "fim": 86.34,
+  "txt": "PRATICAMENTE TODAS",
+  "dest": []
+ },
+ {
+  "ini": 86.34,
+  "fim": 87.16,
+  "txt": "AS TAREFAS DO",
+  "dest": []
+ },
+ {
+  "ini": 87.16,
+  "fim": 87.74,
+  "txt": "DIA A DIA",
+  "dest": []
+ },
+ {
+  "ini": 87.74,
+  "fim": 88.72,
+  "txt": "SEM A TECNOLOGIA",
+  "dest": []
+ },
+ {
+  "ini": 88.72,
+  "fim": 89.96,
+  "txt": "QUE CONHECEMOS",
+  "dest": []
+ },
+ {
+  "ini": 89.96,
+  "fim": 90.74,
+  "txt": "E VOCÊ PERCEBE",
+  "dest": []
+ },
+ {
+  "ini": 90.74,
+  "fim": 91.68,
+  "txt": "UMA COISA",
+  "dest": []
+ },
+ {
+  "ini": 91.68,
+  "fim": 92.48,
+  "txt": "VOCÊ NÃO ESTÁ",
+  "dest": []
+ },
+ {
+  "ini": 92.48,
+  "fim": 93.32,
+  "txt": "APENAS EM OUTRO",
+  "dest": []
+ },
+ {
+  "ini": 93.32,
+  "fim": 94.09,
+  "txt": "SÉCULO",
+  "dest": []
+ },
+ {
+  "ini": 94.09,
+  "fim": 94.84,
+  "txt": "VOCÊ ESTÁ EM",
+  "dest": []
+ },
+ {
+  "ini": 94.84,
+  "fim": 95.7,
+  "txt": "OUTRO MUNDO",
+  "dest": [
+   "MUNDO"
+  ]
+ },
+ {
+  "ini": 95.7,
+  "fim": 96.5,
+  "txt": "VOCÊ COMEÇA A",
+  "dest": []
+ },
+ {
+  "ini": 96.5,
+  "fim": 97.8,
+  "txt": "CAMINHAR PELA CIDADE",
+  "dest": []
+ },
+ {
+  "ini": 97.8,
+  "fim": 98.48,
+  "txt": "SE ESTIVER EM",
+  "dest": []
+ },
+ {
+  "ini": 98.48,
+  "fim": 99.74,
+  "txt": "UMA GRANDE CAPITAL",
+  "dest": [
+   "CAPITAL"
+  ]
+ },
+ {
+  "ini": 99.74,
+  "fim": 100.56,
+  "txt": "COMO SÃO PAULO",
+  "dest": []
+ },
+ {
+  "ini": 100.56,
+  "fim": 101.18,
+  "txt": "OU RIO DE",
+  "dest": []
+ },
+ {
+  "ini": 101.18,
+  "fim": 101.92,
+  "txt": "JANEIRO",
+  "dest": []
+ },
+ {
+  "ini": 101.92,
+  "fim": 103.02,
+  "txt": "ENCONTRARÁ CONSTRUÇÕES",
+  "dest": []
+ },
+ {
+  "ini": 103.02,
+  "fim": 104.04,
+  "txt": "ANTIGAS",
+  "dest": []
+ },
+ {
+  "ini": 104.04,
+  "fim": 104.74,
+  "txt": "BONDES",
+  "dest": [
+   "BONDES"
+  ]
+ },
+ {
+  "ini": 104.74,
+  "fim": 105.46,
+  "txt": "LOJAS",
+  "dest": []
+ },
+ {
+  "ini": 105.46,
+  "fim": 106.56,
+  "txt": "CAFÉS E PESSOAS",
+  "dest": []
+ },
+ {
+  "ini": 106.56,
+  "fim": 107.46,
+  "txt": "VESTIDAS DE MANEIRA",
+  "dest": []
+ },
+ {
+  "ini": 107.46,
+  "fim": 108.68,
+  "txt": "MUITO DIFERENTE",
+  "dest": []
+ },
+ {
+  "ini": 108.68,
+  "fim": 109.84,
+  "txt": "OS HOMENS COSTUMAM",
+  "dest": []
+ },
+ {
+  "ini": 109.84,
+  "fim": 110.99,
+  "txt": "USAR CHAPÉUS",
+  "dest": [
+   "CHAPÉUS"
+  ]
+ },
+ {
+  "ini": 110.99,
+  "fim": 112.32,
+  "txt": "PALETÓS E ROUPAS",
+  "dest": [
+   "PALETÓS"
+  ]
+ },
+ {
+  "ini": 112.32,
+  "fim": 113.78,
+  "txt": "SOCIAIS EM DIVERSAS",
+  "dest": []
+ },
+ {
+  "ini": 113.78,
+  "fim": 114.65,
+  "txt": "SITUAÇÕES",
+  "dest": []
+ },
+ {
+  "ini": 114.65,
+  "fim": 115.52,
+  "txt": "AS MULHERES TAMBÉM",
+  "dest": [
+   "MULHERES"
+  ]
+ },
+ {
+  "ini": 115.52,
+  "fim": 116.34,
+  "txt": "SEGUEM PADRÕES DE",
+  "dest": []
+ },
+ {
+  "ini": 116.34,
+  "fim": 117.34,
+  "txt": "VESTIMENTA BASTANTE",
+  "dest": []
+ },
+ {
+  "ini": 117.34,
+  "fim": 118.81,
+  "txt": "DIFERENTES DOS ATUAIS",
+  "dest": []
+ },
+ {
+  "ini": 118.81,
+  "fim": 120.08,
+  "txt": "COM VESTIDOS",
+  "dest": [
+   "VESTIDOS"
+  ]
+ },
+ {
+  "ini": 120.08,
+  "fim": 121.46,
+  "txt": "SAIAS E CHAPÉUS",
+  "dest": [
+   "SAIAS",
+   "CHAPÉUS"
+  ]
+ },
+ {
+  "ini": 121.46,
+  "fim": 122.06,
+  "txt": "MAS EXISTE UMA",
+  "dest": []
+ },
+ {
+  "ini": 122.06,
+  "fim": 123.6,
+  "txt": "DIFERENÇA AINDA MAIOR",
+  "dest": []
+ },
+ {
+  "ini": 123.6,
+  "fim": 124.12,
+  "txt": "A VIDA ERA",
+  "dest": []
+ },
+ {
+  "ini": 124.12,
+  "fim": 125.46,
+  "txt": "MUITO MAIS DESIGUAL",
+  "dest": [
+   "DESIGUAL"
+  ]
+ },
+ {
+  "ini": 125.46,
+  "fim": 126.74,
+  "txt": "ENQUANTO ALGUMAS FAMÍLIAS",
+  "dest": []
+ },
+ {
+  "ini": 126.74,
+  "fim": 127.52,
+  "txt": "VIVIAM EM CASAS",
+  "dest": []
+ },
+ {
+  "ini": 127.52,
+  "fim": 128.82,
+  "txt": "LUXUOSAS",
+  "dest": [
+   "LUXUOSAS"
+  ]
+ },
+ {
+  "ini": 128.82,
+  "fim": 129.86,
+  "txt": "OUTRAS ENFRENTAVAM",
+  "dest": []
+ },
+ {
+  "ini": 129.86,
+  "fim": 131.06,
+  "txt": "CONDIÇÕES EXTREMAMENTE",
+  "dest": []
+ },
+ {
+  "ini": 131.06,
+  "fim": 131.88,
+  "txt": "DIFÍCEIS",
+  "dest": []
+ },
+ {
+  "ini": 131.88,
+  "fim": 133.12,
+  "txt": "COM MORADIAS PRECÁRIAS",
+  "dest": [
+   "PRECÁRIAS"
+  ]
+ },
+ {
+  "ini": 133.12,
+  "fim": 134.1,
+  "txt": "E POUCO ACESSO",
+  "dest": []
+ },
+ {
+  "ini": 134.1,
+  "fim": 135.39,
+  "txt": "A SERVIÇOS BÁSICOS",
+  "dest": []
+ },
+ {
+  "ini": 135.39,
+  "fim": 136.16,
+  "txt": "E NÃO PENSE",
+  "dest": []
+ },
+ {
+  "ini": 136.16,
+  "fim": 137.06,
+  "txt": "QUE TODO MUNDO",
+  "dest": [
+   "MUNDO"
+  ]
+ },
+ {
+  "ini": 137.06,
+  "fim": 137.84,
+  "txt": "VIVIA COMO NOS",
+  "dest": []
+ },
+ {
+  "ini": 137.84,
+  "fim": 139.17,
+  "txt": "FILMES ANTIGOS",
+  "dest": []
+ },
+ {
+  "ini": 139.17,
+  "fim": 140.06,
+  "txt": "A REALIDADE DA",
+  "dest": []
+ },
+ {
+  "ini": 140.06,
+  "fim": 141.2,
+  "txt": "MAIORIA DOS BRASILEIROS",
+  "dest": []
+ },
+ {
+  "ini": 141.2,
+  "fim": 142.22,
+  "txt": "ERA MUITO MAIS",
+  "dest": []
+ },
+ {
+  "ini": 142.22,
+  "fim": 142.74,
+  "txt": "DURA",
+  "dest": [
+   "DURA"
+  ]
+ },
+ {
+  "ini": 142.74,
+  "fim": 143.88,
+  "txt": "O BRASIL AINDA",
+  "dest": [
+   "BRASIL"
+  ]
+ },
+ {
+  "ini": 143.88,
+  "fim": 145.06,
+  "txt": "ERA PREDOMINANTEMENTE",
+  "dest": []
+ },
+ {
+  "ini": 145.06,
+  "fim": 145.94,
+  "txt": "RURAL",
+  "dest": [
+   "RURAL"
+  ]
+ },
+ {
+  "ini": 145.94,
+  "fim": 146.64,
+  "txt": "GRANDE PARTE DA",
+  "dest": []
+ },
+ {
+  "ini": 146.64,
+  "fim": 147.72,
+  "txt": "POPULAÇÃO TRABALHAVA",
+  "dest": []
+ },
+ {
+  "ini": 147.72,
+  "fim": 148.92,
+  "txt": "NA AGRICULTURA",
+  "dest": []
+ },
+ {
+  "ini": 148.92,
+  "fim": 149.76,
+  "txt": "ESPECIALMENTE NAS",
+  "dest": []
+ },
+ {
+  "ini": 149.76,
+  "fim": 150.8,
+  "txt": "REGIÕES LIGADAS À",
+  "dest": []
+ },
+ {
+  "ini": 150.8,
+  "fim": 152.0,
+  "txt": "PRODUÇÃO DE CAFÉ",
+  "dest": [
+   "CAFÉ"
+  ]
+ },
+ {
+  "ini": 152.0,
+  "fim": 152.54,
+  "txt": "E SE VOCÊ",
+  "dest": []
+ },
+ {
+  "ini": 152.54,
+  "fim": 153.36,
+  "txt": "TIVESSE NASCIDO EM",
+  "dest": []
+ },
+ {
+  "ini": 153.36,
+  "fim": 154.22,
+  "txt": "UMA FAMÍLIA POBRE",
+  "dest": [
+   "POBRE"
+  ]
+ },
+ {
+  "ini": 154.22,
+  "fim": 155.18,
+  "txt": "DO CAMPO",
+  "dest": []
+ },
+ {
+  "ini": 155.18,
+  "fim": 155.8,
+  "txt": "PROVAVELMENTE TERIA",
+  "dest": []
+ },
+ {
+  "ini": 155.8,
+  "fim": 156.42,
+  "txt": "UMA VIDA DE",
+  "dest": []
+ },
+ {
+  "ini": 156.42,
+  "fim": 157.8,
+  "txt": "TRABALHO PESADO DESDE",
+  "dest": []
+ },
+ {
+  "ini": 157.8,
+  "fim": 158.75,
+  "txt": "MUITO CEDO",
+  "dest": []
+ },
+ {
+  "ini": 158.75,
+  "fim": 159.66,
+  "txt": "DEPOIS DE CAMINHAR",
+  "dest": []
+ },
+ {
+  "ini": 159.66,
+  "fim": 160.56,
+  "txt": "BASTANTE",
+  "dest": []
+ },
+ {
+  "ini": 160.56,
+  "fim": 161.42,
+  "txt": "SEU ESTÔMAGO COMEÇA",
+  "dest": []
+ },
+ {
+  "ini": 161.42,
+  "fim": 162.22,
+  "txt": "A RECLAMAR",
+  "dest": []
+ },
+ {
+  "ini": 162.22,
+  "fim": 163.2,
+  "txt": "VOCÊ PROCURA ALGUM",
+  "dest": []
+ },
+ {
+  "ini": 163.2,
+  "fim": 164.37,
+  "txt": "LUGAR PARA COMER",
+  "dest": []
+ },
+ {
+  "ini": 164.37,
+  "fim": 165.22,
+  "txt": "E ENCONTRA UMA",
+  "dest": []
+ },
+ {
+  "ini": 165.22,
+  "fim": 166.14,
+  "txt": "VENDA",
+  "dest": [
+   "VENDA"
+  ]
+ },
+ {
+  "ini": 166.14,
+  "fim": 167.58,
+  "txt": "NADA DE APLICATIVO",
+  "dest": []
+ },
+ {
+  "ini": 167.58,
+  "fim": 168.32,
+  "txt": "ENTREGA EM POUCOS",
+  "dest": []
+ },
+ {
+  "ini": 168.32,
+  "fim": 169.78,
+  "txt": "MINUTOS OU PAGAMENTO",
+  "dest": []
+ },
+ {
+  "ini": 169.78,
+  "fim": 170.93,
+  "txt": "POR APROXIMAÇÃO",
+  "dest": []
+ },
+ {
+  "ini": 170.93,
+  "fim": 172.46,
+  "txt": "VOCÊ PRECISA ENTRAR",
+  "dest": []
+ },
+ {
+  "ini": 172.46,
+  "fim": 173.08,
+  "txt": "CONVERSAR COM O",
+  "dest": []
+ },
+ {
+  "ini": 173.08,
+  "fim": 174.2,
+  "txt": "COMERCIANTE E COMPRAR",
+  "dest": []
+ },
+ {
+  "ini": 174.2,
+  "fim": 175.22,
+  "txt": "O QUE PRECISA",
+  "dest": []
+ },
+ {
+  "ini": 175.22,
+  "fim": 176.07,
+  "txt": "O ARROZ",
+  "dest": [
+   "ARROZ"
+  ]
+ },
+ {
+  "ini": 176.07,
+  "fim": 176.92,
+  "txt": "O FEIJÃO",
+  "dest": [
+   "FEIJÃO"
+  ]
+ },
+ {
+  "ini": 176.92,
+  "fim": 177.76,
+  "txt": "A FARINHA",
+  "dest": [
+   "FARINHA"
+  ]
+ },
+ {
+  "ini": 177.76,
+  "fim": 178.66,
+  "txt": "O MILHO E",
+  "dest": [
+   "MILHO"
+  ]
+ },
+ {
+  "ini": 178.66,
+  "fim": 180.02,
+  "txt": "OUTROS ALIMENTOS JÁ",
+  "dest": []
+ },
+ {
+  "ini": 180.02,
+  "fim": 180.94,
+  "txt": "FAZIAM PARTE DA",
+  "dest": []
+ },
+ {
+  "ini": 180.94,
+  "fim": 182.37,
+  "txt": "ALIMENTAÇÃO BRASILEIRA",
+  "dest": []
+ },
+ {
+  "ini": 182.37,
+  "fim": 183.74,
+  "txt": "DEPENDENDO DA REGIÃO",
+  "dest": []
+ },
+ {
+  "ini": 183.74,
+  "fim": 184.42,
+  "txt": "E DA CONDIÇÃO",
+  "dest": []
+ },
+ {
+  "ini": 184.42,
+  "fim": 185.73,
+  "txt": "FINANCEIRA DA FAMÍLIA",
+  "dest": []
+ },
+ {
+  "ini": 185.73,
+  "fim": 186.56,
+  "txt": "TAMBÉM ERA COMUM",
+  "dest": []
+ },
+ {
+  "ini": 186.56,
+  "fim": 187.72,
+  "txt": "CONSUMIR CARNE",
+  "dest": []
+ },
+ {
+  "ini": 187.72,
+  "fim": 188.56,
+  "txt": "OVOS",
+  "dest": []
+ },
+ {
+  "ini": 188.56,
+  "fim": 189.91,
+  "txt": "LEGUMES E FRUTAS",
+  "dest": []
+ },
+ {
+  "ini": 189.91,
+  "fim": 190.52,
+  "txt": "MAS EXISTE UM",
+  "dest": []
+ },
+ {
+  "ini": 190.52,
+  "fim": 191.88,
+  "txt": "DETALHE IMPORTANTE",
+  "dest": []
+ },
+ {
+  "ini": 191.88,
+  "fim": 192.74,
+  "txt": "A CONSERVAÇÃO DOS",
+  "dest": []
+ },
+ {
+  "ini": 192.74,
+  "fim": 193.66,
+  "txt": "ALIMENTOS ERA MUITO",
+  "dest": []
+ },
+ {
+  "ini": 193.66,
+  "fim": 194.7,
+  "txt": "MAIS DIFÍCIL",
+  "dest": []
+ },
+ {
+  "ini": 194.7,
+  "fim": 196.12,
+  "txt": "GELADEIRAS DOMÉSTICAS",
+  "dest": [
+   "GELADEIRAS"
+  ]
+ },
+ {
+  "ini": 196.12,
+  "fim": 196.94,
+  "txt": "AINDA NÃO FAZIAM",
+  "dest": []
+ },
+ {
+  "ini": 196.94,
+  "fim": 198.02,
+  "txt": "PARTE DA REALIDADE",
+  "dest": []
+ },
+ {
+  "ini": 198.02,
+  "fim": 198.8,
+  "txt": "DA MAIORIA DAS",
+  "dest": []
+ },
+ {
+  "ini": 198.8,
+  "fim": 199.87,
+  "txt": "FAMÍLIAS BRASILEIRAS",
+  "dest": []
+ },
+ {
+  "ini": 199.87,
+  "fim": 201.4,
+  "txt": "MUITOS ALIMENTOS PRECISAVAM",
+  "dest": []
+ },
+ {
+  "ini": 201.4,
+  "fim": 203.48,
+  "txt": "SER CONSUMIDOS RAPIDAMENTE",
+  "dest": []
+ },
+ {
+  "ini": 203.48,
+  "fim": 204.32,
+  "txt": "PREPARADOS NA HORA",
+  "dest": []
+ },
+ {
+  "ini": 204.32,
+  "fim": 205.62,
+  "txt": "OU CONSERVADOS POR",
+  "dest": []
+ },
+ {
+  "ini": 205.62,
+  "fim": 207.02,
+  "txt": "MÉTODOS TRADICIONAIS",
+  "dest": []
+ },
+ {
+  "ini": 207.02,
+  "fim": 207.54,
+  "txt": "E SE VOCÊ",
+  "dest": []
+ },
+ {
+  "ini": 207.54,
+  "fim": 208.44,
+  "txt": "QUISESSE UMA BEBIDA",
+  "dest": []
+ },
+ {
+  "ini": 208.44,
+  "fim": 209.3,
+  "txt": "GELADA?",
+  "dest": [
+   "GELADA"
+  ]
+ },
+ {
+  "ini": 209.3,
+  "fim": 210.26,
+  "txt": "BOA SORTE!",
+  "dest": []
+ },
+ {
+  "ini": 210.26,
+  "fim": 211.16,
+  "txt": "VOCÊ NÃO PODERIA",
+  "dest": []
+ },
+ {
+  "ini": 211.16,
+  "fim": 211.96,
+  "txt": "SIMPLESMENTE ABRIR",
+  "dest": []
+ },
+ {
+  "ini": 211.96,
+  "fim": 212.82,
+  "txt": "A GELADEIRA E",
+  "dest": []
+ },
+ {
+  "ini": 212.82,
+  "fim": 213.5,
+  "txt": "PEGAR UMA LATA",
+  "dest": []
+ },
+ {
+  "ini": 213.5,
+  "fim": 214.67,
+  "txt": "DE REFRIGERANTE",
+  "dest": [
+   "REFRIGERANTE"
+  ]
+ },
+ {
+  "ini": 214.67,
+  "fim": 215.45,
+  "txt": "ALIÁS",
+  "dest": []
+ },
+ {
+  "ini": 215.45,
+  "fim": 216.48,
+  "txt": "VOCÊ PROVAVELMENTE",
+  "dest": []
+ },
+ {
+  "ini": 216.48,
+  "fim": 217.68,
+  "txt": "SENTIRIA MUITA FALTA",
+  "dest": [
+   "FALTA"
+  ]
+ },
+ {
+  "ini": 217.68,
+  "fim": 219.0,
+  "txt": "DAS FACILIDADES MAIS",
+  "dest": []
+ },
+ {
+  "ini": 219.0,
+  "fim": 219.7,
+  "txt": "SIMPLES DA SUA",
+  "dest": [
+   "SIMPLES"
+  ]
+ },
+ {
+  "ini": 219.7,
+  "fim": 220.88,
+  "txt": "COZINHA ATUAL",
+  "dest": []
+ },
+ {
+  "ini": 220.88,
+  "fim": 221.7,
+  "txt": "AGORA VOCÊ PRECISA",
+  "dest": []
+ },
+ {
+  "ini": 221.7,
+  "fim": 222.9,
+  "txt": "ENCONTRAR ALGUÉM",
+  "dest": []
+ },
+ {
+  "ini": 222.9,
+  "fim": 223.64,
+  "txt": "MAS COMO VAI",
+  "dest": []
+ },
+ {
+  "ini": 223.64,
+  "fim": 224.98,
+  "txt": "FAZER ISSO SEM",
+  "dest": []
+ },
+ {
+  "ini": 224.98,
+  "fim": 225.76,
+  "txt": "WHATSAPP?",
+  "dest": [
+   "WHATSAPP"
+  ]
+ },
+ {
+  "ini": 225.76,
+  "fim": 227.94,
+  "txt": "EM 1926",
+  "dest": [
+   "1926"
+  ]
+ },
+ {
+  "ini": 227.94,
+  "fim": 228.8,
+  "txt": "AS PESSOAS SE",
+  "dest": []
+ },
+ {
+  "ini": 228.8,
+  "fim": 230.24,
+  "txt": "COMUNICAVAM PRINCIPALMENTE",
+  "dest": []
+ },
+ {
+  "ini": 230.24,
+  "fim": 231.32,
+  "txt": "PESSOALMENTE",
+  "dest": []
+ },
+ {
+  "ini": 231.32,
+  "fim": 232.2,
+  "txt": "POR CARTAS E",
+  "dest": [
+   "CARTAS"
+  ]
+ },
+ {
+  "ini": 232.2,
+  "fim": 233.15,
+  "txt": "POR TELEFONE",
+  "dest": [
+   "TELEFONE"
+  ]
+ },
+ {
+  "ini": 233.15,
+  "fim": 234.16,
+  "txt": "QUANDO TINHAM ACESSO",
+  "dest": []
+ },
+ {
+  "ini": 234.16,
+  "fim": 235.26,
+  "txt": "A ESSE SERVIÇO",
+  "dest": []
+ },
+ {
+  "ini": 235.26,
+  "fim": 236.14,
+  "txt": "O TELEFONE JÁ",
+  "dest": [
+   "TELEFONE"
+  ]
+ },
+ {
+  "ini": 236.14,
+  "fim": 237.25,
+  "txt": "EXISTIA NO BRASIL",
+  "dest": [
+   "BRASIL"
+  ]
+ },
+ {
+  "ini": 237.25,
+  "fim": 238.08,
+  "txt": "MAS ESTAVA LONGE",
+  "dest": []
+ },
+ {
+  "ini": 238.08,
+  "fim": 238.68,
+  "txt": "DE SER ALGO",
+  "dest": []
+ },
+ {
+  "ini": 238.68,
+  "fim": 239.68,
+  "txt": "DISPONÍVEL PARA TODO",
+  "dest": []
+ },
+ {
+  "ini": 239.68,
+  "fim": 240.27,
+  "txt": "MUNDO",
+  "dest": [
+   "MUNDO"
+  ]
+ },
+ {
+  "ini": 240.27,
+  "fim": 240.98,
+  "txt": "SE VOCÊ QUISESSE",
+  "dest": []
+ },
+ {
+  "ini": 240.98,
+  "fim": 241.6,
+  "txt": "FALAR COM ALGUÉM",
+  "dest": []
+ },
+ {
+  "ini": 241.6,
+  "fim": 242.16,
+  "txt": "QUE MORAVA EM",
+  "dest": []
+ },
+ {
+  "ini": 242.16,
+  "fim": 242.94,
+  "txt": "OUTRA CIDADE",
+  "dest": []
+ },
+ {
+  "ini": 242.94,
+  "fim": 243.465,
+  "txt": "UMA CARTA PODERIA",
+  "dest": []
+ },
+ {
+  "ini": 243.465,
+  "fim": 243.72,
+  "txt": "SER A SOLUÇÃO",
+  "dest": []
+ },
+ {
+  "ini": 243.72,
+  "fim": 244.76,
+  "txt": "E",
+  "dest": []
+ },
+ {
+  "ini": 244.76,
+  "fim": 245.38,
+  "txt": "NÃO ERA SÓ",
+  "dest": []
+ },
+ {
+  "ini": 245.38,
+  "fim": 246.54,
+  "txt": "MANDAR UMA MENSAGEM",
+  "dest": []
+ },
+ {
+  "ini": 246.54,
+  "fim": 247.7,
+  "txt": "ERA ESCREVER",
+  "dest": []
+ },
+ {
+  "ini": 247.7,
+  "fim": 248.74,
+  "txt": "ENTREGAR AOS SERVIÇOS",
+  "dest": []
+ },
+ {
+  "ini": 248.74,
+  "fim": 250.46,
+  "txt": "POSTAIS E ESPERAR",
+  "dest": [
+   "ESPERAR"
+  ]
+ },
+ {
+  "ini": 250.46,
+  "fim": 251.3,
+  "txt": "IMAGINE MANDAR UMA",
+  "dest": []
+ },
+ {
+  "ini": 251.3,
+  "fim": 252.2,
+  "txt": "MENSAGEM PARA SUA",
+  "dest": []
+ },
+ {
+  "ini": 252.2,
+  "fim": 253.42,
+  "txt": "NAMORADA DIZENDO",
+  "dest": []
+ },
+ {
+  "ini": 253.42,
+  "fim": 254.13,
+  "txt": "AMOR",
+  "dest": [
+   "AMOR"
+  ]
+ },
+ {
+  "ini": 254.13,
+  "fim": 255.31,
+  "txt": "ESTOU CHEGANDO",
+  "dest": []
+ },
+ {
+  "ini": 255.31,
+  "fim": 256.1,
+  "txt": "E A RESPOSTA",
+  "dest": []
+ },
+ {
+  "ini": 256.1,
+  "fim": 257.26,
+  "txt": "SÓ APARECER VÁRIOS",
+  "dest": []
+ },
+ {
+  "ini": 257.26,
+  "fim": 258.36,
+  "txt": "DIAS DEPOIS",
+  "dest": []
+ },
+ {
+  "ini": 258.36,
+  "fim": 259.78,
+  "txt": "SEM VISUALIZAÇÃO",
+  "dest": []
+ },
+ {
+  "ini": 259.78,
+  "fim": 260.48,
+  "txt": "SEM ÁUDIO DE",
+  "dest": []
+ },
+ {
+  "ini": 260.48,
+  "fim": 261.44,
+  "txt": "TRÊS MINUTOS E",
+  "dest": []
+ },
+ {
+  "ini": 261.44,
+  "fim": 262.86,
+  "txt": "SEM AQUELE FAMOSO",
+  "dest": []
+ },
+ {
+  "ini": 262.86,
+  "fim": 263.9,
+  "txt": "VOCÊ ESTÁ ONLINE",
+  "dest": [
+   "ONLINE"
+  ]
+ },
+ {
+  "ini": 263.9,
+  "fim": 264.5,
+  "txt": "E NÃO ME",
+  "dest": []
+ },
+ {
+  "ini": 264.5,
+  "fim": 265.63,
+  "txt": "RESPONDE POR QUÊ?",
+  "dest": []
+ },
+ {
+  "ini": 265.63,
+  "fim": 266.7,
+  "txt": "MAS EXISTE ALGO",
+  "dest": []
+ },
+ {
+  "ini": 266.7,
+  "fim": 268.14,
+  "txt": "AINDA MAIS CURIOSO",
+  "dest": [
+   "CURIOSO"
+  ]
+ },
+ {
+  "ini": 268.14,
+  "fim": 269.08,
+  "txt": "AS NOTÍCIAS NÃO",
+  "dest": [
+   "NOTÍCIAS"
+  ]
+ },
+ {
+  "ini": 269.08,
+  "fim": 269.88,
+  "txt": "CHEGAVAM EM TEMPO",
+  "dest": []
+ },
+ {
+  "ini": 269.88,
+  "fim": 270.52,
+  "txt": "REAL",
+  "dest": []
+ },
+ {
+  "ini": 270.52,
+  "fim": 271.56,
+  "txt": "VOCÊ PODERIA PASSAR",
+  "dest": []
+ },
+ {
+  "ini": 271.56,
+  "fim": 272.42,
+  "txt": "BOA PARTE DO",
+  "dest": []
+ },
+ {
+  "ini": 272.42,
+  "fim": 273.28,
+  "txt": "DIA SEM SABER",
+  "dest": []
+ },
+ {
+  "ini": 273.28,
+  "fim": 273.68,
+  "txt": "O QUE ESTAVA",
+  "dest": []
+ },
+ {
+  "ini": 273.68,
+  "fim": 274.64,
+  "txt": "ACONTECENDO EM OUTRA",
+  "dest": []
+ },
+ {
+  "ini": 274.64,
+  "fim": 275.96,
+  "txt": "REGIÃO DO PAÍS",
+  "dest": []
+ },
+ {
+  "ini": 275.96,
+  "fim": 277.27,
+  "txt": "OS JORNAIS IMPRESSOS",
+  "dest": [
+   "JORNAIS"
+  ]
+ },
+ {
+  "ini": 277.27,
+  "fim": 278.04,
+  "txt": "E O RÁDIO",
+  "dest": [
+   "RÁDIO"
+  ]
+ },
+ {
+  "ini": 278.04,
+  "fim": 278.8,
+  "txt": "QUE COMEÇAVA A",
+  "dest": []
+ },
+ {
+  "ini": 278.8,
+  "fim": 279.62,
+  "txt": "GANHAR ESPAÇO NO",
+  "dest": []
+ },
+ {
+  "ini": 279.62,
+  "fim": 280.26,
+  "txt": "BRASIL",
+  "dest": [
+   "BRASIL"
+  ]
+ },
+ {
+  "ini": 280.26,
+  "fim": 281.28,
+  "txt": "ERAM IMPORTANTES MEIOS",
+  "dest": []
+ },
+ {
+  "ini": 281.28,
+  "fim": 282.32,
+  "txt": "DE INFORMAÇÃO",
+  "dest": []
+ },
+ {
+  "ini": 282.32,
+  "fim": 283.36,
+  "txt": "AGORA CHEGOU A",
+  "dest": []
+ },
+ {
+  "ini": 283.36,
+  "fim": 284.14,
+  "txt": "HORA DE CONSEGUIR",
+  "dest": []
+ },
+ {
+  "ini": 284.14,
+  "fim": 284.92,
+  "txt": "DINHEIRO",
+  "dest": [
+   "DINHEIRO"
+  ]
+ },
+ {
+  "ini": 284.92,
+  "fim": 286.12,
+  "txt": "VOCÊ PROCURA UM",
+  "dest": []
+ },
+ {
+  "ini": 286.12,
+  "fim": 286.95,
+  "txt": "EMPREGO",
+  "dest": [
+   "EMPREGO"
+  ]
+ },
+ {
+  "ini": 286.95,
+  "fim": 288.06,
+  "txt": "MAS ESQUEÇA CURRÍCULO",
+  "dest": []
+ },
+ {
+  "ini": 288.06,
+  "fim": 289.38,
+  "txt": "ENVIADO PELA INTERNET",
+  "dest": [
+   "INTERNET"
+  ]
+ },
+ {
+  "ini": 289.38,
+  "fim": 291.2,
+  "txt": "ENTREVISTA POR VIDEOCHAMADA",
+  "dest": []
+ },
+ {
+  "ini": 291.2,
+  "fim": 292.12,
+  "txt": "OU CARTEIRA DE",
+  "dest": []
+ },
+ {
+  "ini": 292.12,
+  "fim": 293.21,
+  "txt": "TRABALHO DIGITAL",
+  "dest": []
+ },
+ {
+  "ini": 293.21,
+  "fim": 294.42,
+  "txt": "A REALIDADE ERA",
+  "dest": []
+ },
+ {
+  "ini": 294.42,
+  "fim": 296.04,
+  "txt": "COMPLETAMENTE DIFERENTE",
+  "dest": []
+ },
+ {
+  "ini": 296.04,
+  "fim": 297.12,
+  "txt": "O BRASIL AINDA",
+  "dest": [
+   "BRASIL"
+  ]
+ },
+ {
+  "ini": 297.12,
+  "fim": 297.84,
+  "txt": "TINHA UMA ECONOMIA",
+  "dest": []
+ },
+ {
+  "ini": 297.84,
+  "fim": 298.66,
+  "txt": "MUITO LIGADA À",
+  "dest": []
+ },
+ {
+  "ini": 298.66,
+  "fim": 299.46,
+  "txt": "AGRICULTURA",
+  "dest": []
+ },
+ {
+  "ini": 299.46,
+  "fim": 300.0,
+  "txt": "E O TRABALHO",
+  "dest": []
+ },
+ {
+  "ini": 300.0,
+  "fim": 301.03,
+  "txt": "NAS LAVOURAS",
+  "dest": []
+ },
+ {
+  "ini": 301.03,
+  "fim": 301.87,
+  "txt": "FÁBRICAS",
+  "dest": [
+   "FÁBRICAS"
+  ]
+ },
+ {
+  "ini": 301.87,
+  "fim": 303.47,
+  "txt": "OFICINAS E COMÉRCIOS",
+  "dest": []
+ },
+ {
+  "ini": 303.47,
+  "fim": 304.28,
+  "txt": "FAZIA PARTE DA",
+  "dest": []
+ },
+ {
+  "ini": 304.28,
+  "fim": 304.94,
+  "txt": "VIDA DE MILHÕES",
+  "dest": []
+ },
+ {
+  "ini": 304.94,
+  "fim": 305.85,
+  "txt": "DE PESSOAS",
+  "dest": []
+ },
+ {
+  "ini": 305.85,
+  "fim": 306.87,
+  "txt": "NAS CIDADES",
+  "dest": []
+ },
+ {
+  "ini": 306.87,
+  "fim": 307.78,
+  "txt": "A INDUSTRIALIZAÇÃO",
+  "dest": []
+ },
+ {
+  "ini": 307.78,
+  "fim": 309.02,
+  "txt": "ESTAVA AVANÇANDO",
+  "dest": []
+ },
+ {
+  "ini": 309.02,
+  "fim": 310.18,
+  "txt": "ESPECIALMENTE EM SÃO",
+  "dest": []
+ },
+ {
+  "ini": 310.18,
+  "fim": 310.81,
+  "txt": "PAULO",
+  "dest": []
+ },
+ {
+  "ini": 310.81,
+  "fim": 311.64,
+  "txt": "MAS AS CONDIÇÕES",
+  "dest": []
+ },
+ {
+  "ini": 311.64,
+  "fim": 312.6,
+  "txt": "DE TRABALHO PODIAM",
+  "dest": []
+ },
+ {
+  "ini": 312.6,
+  "fim": 314.05,
+  "txt": "SER MUITO DIFÍCEIS",
+  "dest": []
+ },
+ {
+  "ini": 314.05,
+  "fim": 315.37,
+  "txt": "JORNADAS LONGAS",
+  "dest": []
+ },
+ {
+  "ini": 315.37,
+  "fim": 316.64,
+  "txt": "POUCA PROTEÇÃO E",
+  "dest": []
+ },
+ {
+  "ini": 316.64,
+  "fim": 317.82,
+  "txt": "DIREITOS TRABALHISTAS",
+  "dest": [
+   "DIREITOS"
+  ]
+ },
+ {
+  "ini": 317.82,
+  "fim": 319.08,
+  "txt": "MUITO DIFERENTES DOS",
+  "dest": []
+ },
+ {
+  "ini": 319.08,
+  "fim": 320.35,
+  "txt": "QUE CONHECEMOS HOJE",
+  "dest": []
+ },
+ {
+  "ini": 320.35,
+  "fim": 320.94,
+  "txt": "E TEM OUTRO",
+  "dest": []
+ },
+ {
+  "ini": 320.94,
+  "fim": 321.65,
+  "txt": "DETALHE",
+  "dest": []
+ },
+ {
+  "ini": 321.65,
+  "fim": 322.54,
+  "txt": "A CONSOLIDAÇÃO DAS",
+  "dest": []
+ },
+ {
+  "ini": 322.54,
+  "fim": 323.54,
+  "txt": "LEIS DO TRABALHO",
+  "dest": []
+ },
+ {
+  "ini": 323.54,
+  "fim": 324.78,
+  "txt": "A FAMOSA CLT",
+  "dest": [
+   "CLT"
+  ]
+ },
+ {
+  "ini": 324.78,
+  "fim": 326.1,
+  "txt": "AINDA NÃO EXISTIA",
+  "dest": []
+ },
+ {
+  "ini": 326.1,
+  "fim": 326.84,
+  "txt": "ELA SÓ SERIA",
+  "dest": []
+ },
+ {
+  "ini": 326.84,
+  "fim": 329.73,
+  "txt": "CRIADA EM 1943",
+  "dest": [
+   "1943"
+  ]
+ },
+ {
+  "ini": 329.73,
+  "fim": 330.53,
+  "txt": "OU SEJA",
+  "dest": []
+ },
+ {
+  "ini": 330.53,
+  "fim": 331.62,
+  "txt": "SE VOCÊ RECLAMASSE",
+  "dest": []
+ },
+ {
+  "ini": 331.62,
+  "fim": 332.56,
+  "txt": "QUE ESTAVA TRABALHANDO",
+  "dest": []
+ },
+ {
+  "ini": 332.56,
+  "fim": 333.62,
+  "txt": "DEMAIS",
+  "dest": []
+ },
+ {
+  "ini": 333.62,
+  "fim": 334.48,
+  "txt": "TALVEZ DESCOBRISSE",
+  "dest": []
+ },
+ {
+  "ini": 334.48,
+  "fim": 335.72,
+  "txt": "RAPIDAMENTE QUE AQUELE",
+  "dest": []
+ },
+ {
+  "ini": 335.72,
+  "fim": 336.46,
+  "txt": "MUNDO NÃO ERA",
+  "dest": [
+   "MUNDO"
+  ]
+ },
+ {
+  "ini": 336.46,
+  "fim": 337.22,
+  "txt": "PARA QUEM GOSTAVA",
+  "dest": []
+ },
+ {
+  "ini": 337.22,
+  "fim": 338.86,
+  "txt": "DE DIREITOS TRABALHISTAS",
+  "dest": [
+   "DIREITOS"
+  ]
+ },
+ {
+  "ini": 338.86,
+  "fim": 339.6,
+  "txt": "DEPOIS DE UM",
+  "dest": []
+ },
+ {
+  "ini": 339.6,
+  "fim": 341.06,
+  "txt": "DIA INTEIRO TRABALHANDO",
+  "dest": []
+ },
+ {
+  "ini": 341.06,
+  "fim": 342.4,
+  "txt": "VOCÊ FINALMENTE QUER",
+  "dest": []
+ },
+ {
+  "ini": 342.4,
+  "fim": 343.39,
+  "txt": "DESCANSAR",
+  "dest": []
+ },
+ {
+  "ini": 343.39,
+  "fim": 344.34,
+  "txt": "MAS NÃO EXISTE",
+  "dest": []
+ },
+ {
+  "ini": 344.34,
+  "fim": 345.52,
+  "txt": "NETFLIX",
+  "dest": [
+   "NETFLIX"
+  ]
+ },
+ {
+  "ini": 345.52,
+  "fim": 346.18,
+  "txt": "YOUTUBE",
+  "dest": [
+   "YOUTUBE"
+  ]
+ },
+ {
+  "ini": 346.18,
+  "fim": 347.95,
+  "txt": "TIKTOK OU VIDEOGAME",
+  "dest": [
+   "TIKTOK",
+   "VIDEOGAME"
+  ]
+ },
+ {
+  "ini": 347.95,
+  "fim": 348.52,
+  "txt": "ENTÃO",
+  "dest": []
+ },
+ {
+  "ini": 348.52,
+  "fim": 349.1,
+  "txt": "O QUE AS",
+  "dest": []
+ },
+ {
+  "ini": 349.1,
+  "fim": 350.17,
+  "txt": "PESSOAS FAZIAM?",
+  "dest": []
+ },
+ {
+  "ini": 350.17,
+  "fim": 351.46,
+  "txt": "MUITA GENTE FREQUENTAVA",
+  "dest": []
+ },
+ {
+  "ini": 351.46,
+  "fim": 352.4,
+  "txt": "PRAÇAS",
+  "dest": []
+ },
+ {
+  "ini": 352.4,
+  "fim": 353.74,
+  "txt": "CONVERSAVA COM AMIGOS",
+  "dest": []
+ },
+ {
+  "ini": 353.74,
+  "fim": 354.77,
+  "txt": "PARTICIPAVA DE FESTAS",
+  "dest": []
+ },
+ {
+  "ini": 354.77,
+  "fim": 355.84,
+  "txt": "IA A TEATROS",
+  "dest": []
+ },
+ {
+  "ini": 355.84,
+  "fim": 356.92,
+  "txt": "BAILES E CINEMAS",
+  "dest": [
+   "CINEMAS"
+  ]
+ },
+ {
+  "ini": 356.92,
+  "fim": 358.08,
+  "txt": "O FUTEBOL JÁ",
+  "dest": [
+   "FUTEBOL"
+  ]
+ },
+ {
+  "ini": 358.08,
+  "fim": 358.8,
+  "txt": "ERA UMA PAIXÃO",
+  "dest": []
+ },
+ {
+  "ini": 358.8,
+  "fim": 360.29,
+  "txt": "NACIONAL EM CRESCIMENTO",
+  "dest": []
+ },
+ {
+  "ini": 360.29,
+  "fim": 361.22,
+  "txt": "OS CINEMAS TAMBÉM",
+  "dest": [
+   "CINEMAS"
+  ]
+ },
+ {
+  "ini": 361.22,
+  "fim": 361.82,
+  "txt": "ERAM UMA FORMA",
+  "dest": []
+ },
+ {
+  "ini": 361.82,
+  "fim": 363.33,
+  "txt": "IMPORTANTE DE ENTRETENIMENTO",
+  "dest": []
+ },
+ {
+  "ini": 363.33,
+  "fim": 364.0,
+  "txt": "E OS FILMES",
+  "dest": []
+ },
+ {
+  "ini": 364.0,
+  "fim": 365.02,
+  "txt": "MUDOS AINDA TINHAM",
+  "dest": [
+   "MUDOS"
+  ]
+ },
+ {
+  "ini": 365.02,
+  "fim": 366.06,
+  "txt": "GRANDE PRESENÇA NAS",
+  "dest": []
+ },
+ {
+  "ini": 366.06,
+  "fim": 367.31,
+  "txt": "SALAS DE EXIBIÇÃO",
+  "dest": []
+ },
+ {
+  "ini": 367.31,
+  "fim": 368.22,
+  "txt": "IMAGINE ENTRAR EM",
+  "dest": []
+ },
+ {
+  "ini": 368.22,
+  "fim": 369.18,
+  "txt": "UM CINEMA E",
+  "dest": []
+ },
+ {
+  "ini": 369.18,
+  "fim": 369.8,
+  "txt": "ASSISTIR A UMA",
+  "dest": []
+ },
+ {
+  "ini": 369.8,
+  "fim": 370.94,
+  "txt": "HISTÓRIA SEM OS",
+  "dest": []
+ },
+ {
+  "ini": 370.94,
+  "fim": 372.3,
+  "txt": "DIÁLOGOS FALADOS QUE",
+  "dest": []
+ },
+ {
+  "ini": 372.3,
+  "fim": 373.26,
+  "txt": "ESTAMOS ACOSTUMADOS",
+  "dest": []
+ },
+ {
+  "ini": 373.26,
+  "fim": 374.04,
+  "txt": "A OUVIR",
+  "dest": []
+ },
+ {
+  "ini": 374.04,
+  "fim": 374.8,
+  "txt": "A MÚSICA ERA",
+  "dest": [
+   "MÚSICA"
+  ]
+ },
+ {
+  "ini": 374.8,
+  "fim": 376.08,
+  "txt": "OUTRA PARTE IMPORTANTE",
+  "dest": []
+ },
+ {
+  "ini": 376.08,
+  "fim": 377.28,
+  "txt": "DA VIDA BRASILEIRA",
+  "dest": []
+ },
+ {
+  "ini": 377.28,
+  "fim": 378.12,
+  "txt": "O RÁDIO COMEÇAVA",
+  "dest": [
+   "RÁDIO"
+  ]
+ },
+ {
+  "ini": 378.12,
+  "fim": 378.82,
+  "txt": "A TRANSFORMAR A",
+  "dest": []
+ },
+ {
+  "ini": 378.82,
+  "fim": 379.46,
+  "txt": "MANEIRA COMO AS",
+  "dest": []
+ },
+ {
+  "ini": 379.46,
+  "fim": 380.5,
+  "txt": "PESSOAS OUVIAM NOTÍCIAS",
+  "dest": [
+   "NOTÍCIAS"
+  ]
+ },
+ {
+  "ini": 380.5,
+  "fim": 381.46,
+  "txt": "E MÚSICA",
+  "dest": [
+   "MÚSICA"
+  ]
+ },
+ {
+  "ini": 381.46,
+  "fim": 381.96,
+  "txt": "E SE VOCÊ",
+  "dest": []
+ },
+ {
+  "ini": 381.96,
+  "fim": 382.88,
+  "txt": "TIVESSE DINHEIRO E",
+  "dest": [
+   "DINHEIRO"
+  ]
+ },
+ {
+  "ini": 382.88,
+  "fim": 383.66,
+  "txt": "ACESSO",
+  "dest": []
+ },
+ {
+  "ini": 383.66,
+  "fim": 384.3,
+  "txt": "PODERIA APROVEITAR",
+  "dest": []
+ },
+ {
+  "ini": 384.3,
+  "fim": 385.94,
+  "txt": "ALGUMAS DESSAS NOVIDADES",
+  "dest": []
+ },
+ {
+  "ini": 385.94,
+  "fim": 386.74,
+  "txt": "MAS",
+  "dest": []
+ },
+ {
+  "ini": 386.74,
+  "fim": 387.18,
+  "txt": "SE FOSSE UMA",
+  "dest": []
+ },
+ {
+  "ini": 387.18,
+  "fim": 388.24,
+  "txt": "PESSOA POBRE",
+  "dest": [
+   "POBRE"
+  ]
+ },
+ {
+  "ini": 388.24,
+  "fim": 389.14,
+  "txt": "SUAS OPÇÕES SERIAM",
+  "dest": []
+ },
+ {
+  "ini": 389.14,
+  "fim": 390.56,
+  "txt": "MUITO MAIS LIMITADAS",
+  "dest": []
+ },
+ {
+  "ini": 390.56,
+  "fim": 391.52,
+  "txt": "A DIVERSÃO TAMBÉM",
+  "dest": []
+ },
+ {
+  "ini": 391.52,
+  "fim": 392.56,
+  "txt": "DEPENDIA BASTANTE",
+  "dest": []
+ },
+ {
+  "ini": 392.56,
+  "fim": 393.26,
+  "txt": "DE ONDE VOCÊ",
+  "dest": []
+ },
+ {
+  "ini": 393.26,
+  "fim": 394.3,
+  "txt": "MORAVA E DE",
+  "dest": []
+ },
+ {
+  "ini": 394.3,
+  "fim": 395.76,
+  "txt": "QUANTO DINHEIRO TINHA",
+  "dest": [
+   "DINHEIRO"
+  ]
+ },
+ {
+  "ini": 395.76,
+  "fim": 397.08,
+  "txt": "AGORA IMAGINE QUE",
+  "dest": []
+ },
+ {
+  "ini": 397.08,
+  "fim": 398.63,
+  "txt": "VOCÊ FICA DOENTE",
+  "dest": [
+   "DOENTE"
+  ]
+ },
+ {
+  "ini": 398.63,
+  "fim": 400.0,
+  "txt": "UMA SIMPLES INFECÇÃO",
+  "dest": [
+   "SIMPLES",
+   "INFECÇÃO"
+  ]
+ },
+ {
+  "ini": 400.0,
+  "fim": 400.78,
+  "txt": "QUE HOJE PODERIA",
+  "dest": []
+ },
+ {
+  "ini": 400.78,
+  "fim": 401.7,
+  "txt": "SER TRATADA COM",
+  "dest": []
+ },
+ {
+  "ini": 401.7,
+  "fim": 402.96,
+  "txt": "MEDICAMENTOS E ATENDIMENTO",
+  "dest": []
+ },
+ {
+  "ini": 402.96,
+  "fim": 404.02,
+  "txt": "MÉDICO PODE SE",
+  "dest": []
+ },
+ {
+  "ini": 404.02,
+  "fim": 404.82,
+  "txt": "TORNAR UM PROBLEMA",
+  "dest": []
+ },
+ {
+  "ini": 404.82,
+  "fim": 405.93,
+  "txt": "MUITO SÉRIO",
+  "dest": []
+ },
+ {
+  "ini": 405.93,
+  "fim": 406.74,
+  "txt": "A MEDICINA JÁ",
+  "dest": []
+ },
+ {
+  "ini": 406.74,
+  "fim": 407.82,
+  "txt": "TINHA AVANÇADO BASTANTE",
+  "dest": []
+ },
+ {
+  "ini": 407.82,
+  "fim": 408.48,
+  "txt": "EM RELAÇÃO AOS",
+  "dest": []
+ },
+ {
+  "ini": 408.48,
+  "fim": 409.74,
+  "txt": "SÉCULOS ANTERIORES",
+  "dest": []
+ },
+ {
+  "ini": 409.74,
+  "fim": 410.44,
+  "txt": "MAS AINDA NÃO",
+  "dest": []
+ },
+ {
+  "ini": 410.44,
+  "fim": 411.24,
+  "txt": "CONTAVA COM MUITOS",
+  "dest": []
+ },
+ {
+  "ini": 411.24,
+  "fim": 412.76,
+  "txt": "DOS RECURSOS ATUAIS",
+  "dest": []
+ },
+ {
+  "ini": 412.76,
+  "fim": 414.3,
+  "txt": "OS ANTIBIÓTICOS MODERNOS",
+  "dest": [
+   "ANTIBIÓTICOS"
+  ]
+ },
+ {
+  "ini": 414.3,
+  "fim": 415.14,
+  "txt": "POR EXEMPLO",
+  "dest": []
+ },
+ {
+  "ini": 415.14,
+  "fim": 415.84,
+  "txt": "AINDA NÃO ESTAVAM",
+  "dest": []
+ },
+ {
+  "ini": 415.84,
+  "fim": 416.78,
+  "txt": "DISPONÍVEIS PARA O",
+  "dest": []
+ },
+ {
+  "ini": 416.78,
+  "fim": 417.8,
+  "txt": "TRATAMENTO COMUM DAS",
+  "dest": []
+ },
+ {
+  "ini": 417.8,
+  "fim": 419.41,
+  "txt": "INFECÇÕES BACTERIANAS",
+  "dest": []
+ },
+ {
+  "ini": 419.41,
+  "fim": 420.7,
+  "txt": "A PENICILINA SÓ",
+  "dest": [
+   "PENICILINA"
+  ]
+ },
+ {
+  "ini": 420.7,
+  "fim": 422.18,
+  "txt": "SERIA DESCOBERTA EM",
+  "dest": []
+ },
+ {
+  "ini": 422.18,
+  "fim": 424.32,
+  "txt": "1928 E SEU",
+  "dest": [
+   "1928"
+  ]
+ },
+ {
+  "ini": 424.32,
+  "fim": 425.74,
+  "txt": "USO TERAPÊUTICO SÓ",
+  "dest": []
+ },
+ {
+  "ini": 425.74,
+  "fim": 428.3,
+  "txt": "SE DESENVOLVERIA POSTERIORMENTE",
+  "dest": []
+ },
+ {
+  "ini": 428.3,
+  "fim": 429.06,
+  "txt": "VACINAS E MEDIDAS",
+  "dest": [
+   "VACINAS"
+  ]
+ },
+ {
+  "ini": 429.06,
+  "fim": 429.94,
+  "txt": "DE SAÚDE PÚBLICA",
+  "dest": []
+ },
+ {
+  "ini": 429.94,
+  "fim": 431.03,
+  "txt": "JÁ EXISTIAM",
+  "dest": []
+ },
+ {
+  "ini": 431.03,
+  "fim": 431.72,
+  "txt": "MAS O ACESSO",
+  "dest": []
+ },
+ {
+  "ini": 431.72,
+  "fim": 432.82,
+  "txt": "AO ATENDIMENTO ERA",
+  "dest": []
+ },
+ {
+  "ini": 432.82,
+  "fim": 433.93,
+  "txt": "MUITO DESIGUAL",
+  "dest": [
+   "DESIGUAL"
+  ]
+ },
+ {
+  "ini": 433.93,
+  "fim": 435.32,
+  "txt": "EM MUITAS REGIÕES",
+  "dest": []
+ },
+ {
+  "ini": 435.32,
+  "fim": 436.56,
+  "txt": "A POPULAÇÃO ENFRENTAVA",
+  "dest": []
+ },
+ {
+  "ini": 436.56,
+  "fim": 437.94,
+  "txt": "DIFICULDADES PARA",
+  "dest": []
+ },
+ {
+  "ini": 437.94,
+  "fim": 439.44,
+  "txt": "CONSEGUIR MÉDICOS",
+  "dest": []
+ },
+ {
+  "ini": 439.44,
+  "fim": 441.02,
+  "txt": "MEDICAMENTOS E CONDIÇÕES",
+  "dest": []
+ },
+ {
+  "ini": 441.02,
+  "fim": 442.54,
+  "txt": "ADEQUADAS DE HIGIENE",
+  "dest": []
+ },
+ {
+  "ini": 442.54,
+  "fim": 443.22,
+  "txt": "E É AQUI",
+  "dest": []
+ },
+ {
+  "ini": 443.22,
+  "fim": 444.02,
+  "txt": "QUE VOCÊ COMEÇA",
+  "dest": []
+ },
+ {
+  "ini": 444.02,
+  "fim": 445.14,
+  "txt": "A PERCEBER QUE",
+  "dest": []
+ },
+ {
+  "ini": 445.14,
+  "fim": 445.84,
+  "txt": "NEM TUDO ERA",
+  "dest": []
+ },
+ {
+  "ini": 445.84,
+  "fim": 447.74,
+  "txt": "MAIS SIMPLES ANTIGAMENTE",
+  "dest": [
+   "SIMPLES"
+  ]
+ },
+ {
+  "ini": 447.74,
+  "fim": 448.9,
+  "txt": "ALGUMAS COISAS ERAM",
+  "dest": []
+ },
+ {
+  "ini": 448.9,
+  "fim": 450.3,
+  "txt": "ATÉ MAIS TRANQUILAS",
+  "dest": []
+ },
+ {
+  "ini": 450.3,
+  "fim": 451.3,
+  "txt": "MAS OUTRAS PODERIAM",
+  "dest": []
+ },
+ {
+  "ini": 451.3,
+  "fim": 452.0,
+  "txt": "COLOCAR SUA VIDA",
+  "dest": []
+ },
+ {
+  "ini": 452.0,
+  "fim": 452.9,
+  "txt": "EM RISCO",
+  "dest": [
+   "RISCO"
+  ]
+ },
+ {
+  "ini": 452.9,
+  "fim": 453.78,
+  "txt": "ENQUANTO VOCÊ TENTA",
+  "dest": []
+ },
+ {
+  "ini": 453.78,
+  "fim": 454.78,
+  "txt": "SE ADAPTAR",
+  "dest": []
+ },
+ {
+  "ini": 454.78,
+  "fim": 455.62,
+  "txt": "DESCOBRE QUE O",
+  "dest": []
+ },
+ {
+  "ini": 455.62,
+  "fim": 456.98,
+  "txt": "BRASIL ERA GOVERNADO",
+  "dest": [
+   "BRASIL"
+  ]
+ },
+ {
+  "ini": 456.98,
+  "fim": 458.62,
+  "txt": "PELO PRESIDENTE ARTUR",
+  "dest": []
+ },
+ {
+  "ini": 458.62,
+  "fim": 459.66,
+  "txt": "BERNARDES",
+  "dest": [
+   "BERNARDES"
+  ]
+ },
+ {
+  "ini": 459.66,
+  "fim": 460.74,
+  "txt": "O PAÍS VIVIA",
+  "dest": []
+ },
+ {
+  "ini": 460.74,
+  "fim": 461.58,
+  "txt": "UM PERÍODO DE",
+  "dest": []
+ },
+ {
+  "ini": 461.58,
+  "fim": 462.58,
+  "txt": "GRANDE INSTABILIDADE",
+  "dest": []
+ },
+ {
+  "ini": 462.58,
+  "fim": 463.43,
+  "txt": "POLÍTICA",
+  "dest": []
+ },
+ {
+  "ini": 463.43,
+  "fim": 464.5,
+  "txt": "O GOVERNO ENFRENTAVA",
+  "dest": []
+ },
+ {
+  "ini": 464.5,
+  "fim": 465.68,
+  "txt": "TENSÕES E MOVIMENTOS",
+  "dest": []
+ },
+ {
+  "ini": 465.68,
+  "fim": 466.47,
+  "txt": "DE OPOSIÇÃO",
+  "dest": []
+ },
+ {
+  "ini": 466.47,
+  "fim": 467.06,
+  "txt": "E O ESTADO",
+  "dest": []
+ },
+ {
+  "ini": 467.06,
+  "fim": 467.82,
+  "txt": "DE SÍTIO ESTAVA",
+  "dest": [
+   "SÍTIO"
+  ]
+ },
+ {
+  "ini": 467.82,
+  "fim": 468.4,
+  "txt": "EM VIGOR EM",
+  "dest": []
+ },
+ {
+  "ini": 468.4,
+  "fim": 469.26,
+  "txt": "BOA PARTE DAQUELE",
+  "dest": []
+ },
+ {
+  "ini": 469.26,
+  "fim": 469.83,
+  "txt": "PERÍODO",
+  "dest": []
+ },
+ {
+  "ini": 469.83,
+  "fim": 470.99,
+  "txt": "A REPÚBLICA VELHA",
+  "dest": []
+ },
+ {
+  "ini": 470.99,
+  "fim": 471.8,
+  "txt": "AINDA NÃO TINHA",
+  "dest": []
+ },
+ {
+  "ini": 471.8,
+  "fim": 472.87,
+  "txt": "CHEGADO AO FIM",
+  "dest": []
+ },
+ {
+  "ini": 472.87,
+  "fim": 473.74,
+  "txt": "O VOTO ERA",
+  "dest": [
+   "VOTO"
+  ]
+ },
+ {
+  "ini": 473.74,
+  "fim": 474.66,
+  "txt": "MUITO DIFERENTE DO",
+  "dest": []
+ },
+ {
+  "ini": 474.66,
+  "fim": 475.28,
+  "txt": "ATUAL",
+  "dest": []
+ },
+ {
+  "ini": 475.28,
+  "fim": 476.5,
+  "txt": "MULHERES NÃO TINHAM",
+  "dest": [
+   "MULHERES"
+  ]
+ },
+ {
+  "ini": 476.5,
+  "fim": 477.32,
+  "txt": "DIREITO AO VOTO",
+  "dest": [
+   "VOTO"
+  ]
+ },
+ {
+  "ini": 477.32,
+  "fim": 477.92,
+  "txt": "NACIONAL",
+  "dest": []
+ },
+ {
+  "ini": 477.92,
+  "fim": 478.74,
+  "txt": "E GRANDE PARTE",
+  "dest": []
+ },
+ {
+  "ini": 478.74,
+  "fim": 480.17,
+  "txt": "DA POPULAÇÃO MASCULINA",
+  "dest": []
+ },
+ {
+  "ini": 480.17,
+  "fim": 481.56,
+  "txt": "TAMBÉM FICAVA EXCLUÍDA",
+  "dest": []
+ },
+ {
+  "ini": 481.56,
+  "fim": 482.94,
+  "txt": "DO PROCESSO ELEITORAL",
+  "dest": []
+ },
+ {
+  "ini": 482.94,
+  "fim": 484.02,
+  "txt": "O PAÍS AINDA",
+  "dest": []
+ },
+ {
+  "ini": 484.02,
+  "fim": 485.12,
+  "txt": "CARREGAVA PROFUNDAS",
+  "dest": []
+ },
+ {
+  "ini": 485.12,
+  "fim": 486.4,
+  "txt": "DESIGUALDADES SOCIAIS",
+  "dest": []
+ },
+ {
+  "ini": 486.4,
+  "fim": 487.59,
+  "txt": "E RACIAIS",
+  "dest": []
+ },
+ {
+  "ini": 487.59,
+  "fim": 488.76,
+  "txt": "A ESCRAVIDÃO HAVIA",
+  "dest": [
+   "ESCRAVIDÃO"
+  ]
+ },
+ {
+  "ini": 488.76,
+  "fim": 489.86,
+  "txt": "SIDO ABOLIDA EM",
+  "dest": []
+ },
+ {
+  "ini": 489.86,
+  "fim": 492.1,
+  "txt": "1888",
+  "dest": [
+   "1888"
+  ]
+ },
+ {
+  "ini": 492.1,
+  "fim": 493.06,
+  "txt": "MAS A POPULAÇÃO",
+  "dest": []
+ },
+ {
+  "ini": 493.06,
+  "fim": 494.82,
+  "txt": "NEGRA CONTINUAVA ENFRENTANDO",
+  "dest": []
+ },
+ {
+  "ini": 494.82,
+  "fim": 496.68,
+  "txt": "DISCRIMINAÇÃO E ENORMES",
+  "dest": []
+ },
+ {
+  "ini": 496.68,
+  "fim": 497.72,
+  "txt": "BARREIRAS SOCIAIS",
+  "dest": [
+   "BARREIRAS"
+  ]
+ },
+ {
+  "ini": 497.72,
+  "fim": 498.91,
+  "txt": "E ECONÔMICAS",
+  "dest": []
+ },
+ {
+  "ini": 498.91,
+  "fim": 499.6,
+  "txt": "E VOCÊ COMEÇA",
+  "dest": []
+ },
+ {
+  "ini": 499.6,
+  "fim": 500.3,
+  "txt": "A ENTENDER QUE",
+  "dest": []
+ },
+ {
+  "ini": 500.3,
+  "fim": 501.16,
+  "txt": "VOLTAR 100 ANOS",
+  "dest": [
+   "100",
+   "ANOS"
+  ]
+ },
+ {
+  "ini": 501.16,
+  "fim": 502.2,
+  "txt": "NO TEMPO NÃO",
+  "dest": []
+ },
+ {
+  "ini": 502.2,
+  "fim": 503.14,
+  "txt": "SERIA SIMPLESMENTE",
+  "dest": []
+ },
+ {
+  "ini": 503.14,
+  "fim": 504.85,
+  "txt": "CONHECER ROUPAS ANTIGAS",
+  "dest": []
+ },
+ {
+  "ini": 504.85,
+  "fim": 506.15,
+  "txt": "CARROS DIFERENTES",
+  "dest": [
+   "CARROS"
+  ]
+ },
+ {
+  "ini": 506.15,
+  "fim": 507.78,
+  "txt": "E CONSTRUÇÕES HISTÓRICAS",
+  "dest": []
+ },
+ {
+  "ini": 507.78,
+  "fim": 508.52,
+  "txt": "SERIA VIVER EM",
+  "dest": []
+ },
+ {
+  "ini": 508.52,
+  "fim": 509.64,
+  "txt": "UMA SOCIEDADE COM",
+  "dest": []
+ },
+ {
+  "ini": 509.64,
+  "fim": 511.14,
+  "txt": "REGRAS E OPORTUNIDADES",
+  "dest": []
+ },
+ {
+  "ini": 511.14,
+  "fim": 512.95,
+  "txt": "COMPLETAMENTE DIFERENTES",
+  "dest": []
+ },
+ {
+  "ini": 512.95,
+  "fim": 514.24,
+  "txt": "AGORA IMAGINE CHEGAR",
+  "dest": []
+ },
+ {
+  "ini": 514.24,
+  "fim": 515.08,
+  "txt": "EM CASA DEPOIS",
+  "dest": []
+ },
+ {
+  "ini": 515.08,
+  "fim": 516.15,
+  "txt": "DE TUDO ISSO",
+  "dest": []
+ },
+ {
+  "ini": 516.15,
+  "fim": 517.59,
+  "txt": "VOCÊ ESTÁ CANSADO",
+  "dest": [
+   "CANSADO"
+  ]
+ },
+ {
+  "ini": 517.59,
+  "fim": 518.26,
+  "txt": "QUER TOMAR UM",
+  "dest": []
+ },
+ {
+  "ini": 518.26,
+  "fim": 519.18,
+  "txt": "BANHO QUENTE",
+  "dest": []
+ },
+ {
+  "ini": 519.18,
+  "fim": 519.74,
+  "txt": "ASSISTIR A UM",
+  "dest": []
+ },
+ {
+  "ini": 519.74,
+  "fim": 520.2,
+  "txt": "VÍDEO",
+  "dest": []
+ },
+ {
+  "ini": 520.2,
+  "fim": 521.12,
+  "txt": "CONVERSAR COM SEUS",
+  "dest": []
+ },
+ {
+  "ini": 521.12,
+  "fim": 522.06,
+  "txt": "AMIGOS E PEDIR",
+  "dest": []
+ },
+ {
+  "ini": 522.06,
+  "fim": 522.86,
+  "txt": "ALGUMA COISA PARA",
+  "dest": []
+ },
+ {
+  "ini": 522.86,
+  "fim": 523.44,
+  "txt": "COMER",
+  "dest": []
+ },
+ {
+  "ini": 523.44,
+  "fim": 524.44,
+  "txt": "MAS NADA DISSO",
+  "dest": []
+ },
+ {
+  "ini": 524.44,
+  "fim": 525.68,
+  "txt": "FUNCIONA COMO VOCÊ",
+  "dest": []
+ },
+ {
+  "ini": 525.68,
+  "fim": 526.32,
+  "txt": "CONHECE",
+  "dest": []
+ },
+ {
+  "ini": 526.32,
+  "fim": 527.46,
+  "txt": "O ABASTECIMENTO DE",
+  "dest": []
+ },
+ {
+  "ini": 527.46,
+  "fim": 527.84,
+  "txt": "ÁGUA",
+  "dest": []
+ },
+ {
+  "ini": 527.84,
+  "fim": 529.2,
+  "txt": "A ELETRICIDADE E",
+  "dest": []
+ },
+ {
+  "ini": 529.2,
+  "fim": 530.86,
+  "txt": "O SANEAMENTO VARIAVAM",
+  "dest": []
+ },
+ {
+  "ini": 530.86,
+  "fim": 531.52,
+  "txt": "MUITO DE UMA",
+  "dest": []
+ },
+ {
+  "ini": 531.52,
+  "fim": 532.58,
+  "txt": "REGIÃO PARA OUTRA",
+  "dest": []
+ },
+ {
+  "ini": 532.58,
+  "fim": 533.42,
+  "txt": "EM ALGUMAS ÁREAS",
+  "dest": []
+ },
+ {
+  "ini": 533.42,
+  "fim": 534.24,
+  "txt": "URBANAS",
+  "dest": []
+ },
+ {
+  "ini": 534.24,
+  "fim": 535.68,
+  "txt": "VOCÊ ENCONTRARIA ILUMINAÇÃO",
+  "dest": []
+ },
+ {
+  "ini": 535.68,
+  "fim": 537.0,
+  "txt": "ELÉTRICA E SERVIÇOS",
+  "dest": []
+ },
+ {
+  "ini": 537.0,
+  "fim": 538.0,
+  "txt": "MODERNOS PARA A",
+  "dest": []
+ },
+ {
+  "ini": 538.0,
+  "fim": 538.39,
+  "txt": "ÉPOCA",
+  "dest": []
+ },
+ {
+  "ini": 538.39,
+  "fim": 539.25,
+  "txt": "EM OUTRAS",
+  "dest": []
+ },
+ {
+  "ini": 539.25,
+  "fim": 540.52,
+  "txt": "A INFRAESTRUTURA SERIA",
+  "dest": []
+ },
+ {
+  "ini": 540.52,
+  "fim": 542.01,
+  "txt": "BASTANTE LIMITADA",
+  "dest": []
+ },
+ {
+  "ini": 542.01,
+  "fim": 543.78,
+  "txt": "NÃO EXISTIRIA AR-CONDICIONADO",
+  "dest": []
+ },
+ {
+  "ini": 543.78,
+  "fim": 544.52,
+  "txt": "PARA ENFRENTAR O",
+  "dest": []
+ },
+ {
+  "ini": 544.52,
+  "fim": 545.09,
+  "txt": "CALOR",
+  "dest": []
+ },
+ {
+  "ini": 545.09,
+  "fim": 546.36,
+  "txt": "NÃO EXISTIRIA GPS",
+  "dest": [
+   "GPS"
+  ]
+ },
+ {
+  "ini": 546.36,
+  "fim": 547.24,
+  "txt": "PARA ENCONTRAR UM",
+  "dest": []
+ },
+ {
+  "ini": 547.24,
+  "fim": 547.96,
+  "txt": "ENDEREÇO",
+  "dest": []
+ },
+ {
+  "ini": 547.96,
+  "fim": 549.12,
+  "txt": "NÃO EXISTIRIA GOOGLE",
+  "dest": [
+   "GOOGLE"
+  ]
+ },
+ {
+  "ini": 549.12,
+  "fim": 550.06,
+  "txt": "PARA RESPONDER SUAS",
+  "dest": []
+ },
+ {
+  "ini": 550.06,
+  "fim": 550.82,
+  "txt": "DÚVIDAS",
+  "dest": []
+ },
+ {
+  "ini": 550.82,
+  "fim": 550.98,
+  "txt": "E",
+  "dest": []
+ },
+ {
+  "ini": 550.98,
+  "fim": 551.64,
+  "txt": "SE VOCÊ SE",
+  "dest": []
+ },
+ {
+  "ini": 551.64,
+  "fim": 552.1,
+  "txt": "PERDESSE",
+  "dest": []
+ },
+ {
+  "ini": 552.1,
+  "fim": 552.72,
+  "txt": "TERIA QUE PEDIR",
+  "dest": []
+ },
+ {
+  "ini": 552.72,
+  "fim": 553.96,
+  "txt": "INFORMAÇÃO PARA ALGUÉM",
+  "dest": []
+ },
+ {
+  "ini": 553.96,
+  "fim": 555.14,
+  "txt": "MAS TALVEZ A",
+  "dest": []
+ },
+ {
+  "ini": 555.14,
+  "fim": 556.24,
+  "txt": "MAIOR DIFICULDADE",
+  "dest": []
+ },
+ {
+  "ini": 556.24,
+  "fim": 557.16,
+  "txt": "FOSSE OUTRA",
+  "dest": []
+ },
+ {
+  "ini": 557.16,
+  "fim": 557.84,
+  "txt": "VOCÊ TERIA QUE",
+  "dest": []
+ },
+ {
+  "ini": 557.84,
+  "fim": 558.82,
+  "txt": "APRENDER A VIVER",
+  "dest": []
+ },
+ {
+  "ini": 558.82,
+  "fim": 559.72,
+  "txt": "SEM A QUANTIDADE",
+  "dest": []
+ },
+ {
+  "ini": 559.72,
+  "fim": 561.34,
+  "txt": "ABSURDA DE INFORMAÇÕES",
+  "dest": []
+ },
+ {
+  "ini": 561.34,
+  "fim": 562.6,
+  "txt": "E ESTÍMULOS QUE",
+  "dest": []
+ },
+ {
+  "ini": 562.6,
+  "fim": 563.84,
+  "txt": "RECEBE TODOS OS",
+  "dest": []
+ },
+ {
+  "ini": 563.84,
+  "fim": 564.31,
+  "txt": "DIAS",
+  "dest": []
+ },
+ {
+  "ini": 564.31,
+  "fim": 566.02,
+  "txt": "SEM NOTIFICAÇÕES",
+  "dest": [
+   "NOTIFICAÇÕES"
+  ]
+ },
+ {
+  "ini": 566.02,
+  "fim": 567.39,
+  "txt": "SEM REDES SOCIAIS",
+  "dest": []
+ },
+ {
+  "ini": 567.39,
+  "fim": 568.79,
+  "txt": "SEM VÍDEOS CURTOS",
+  "dest": []
+ },
+ {
+  "ini": 568.79,
+  "fim": 569.68,
+  "txt": "SEM FICAR OLHANDO",
+  "dest": []
+ },
+ {
+  "ini": 569.68,
+  "fim": 570.2,
+  "txt": "PARA UMA TELA",
+  "dest": []
+ },
+ {
+  "ini": 570.2,
+  "fim": 570.84,
+  "txt": "A CADA CINCO",
+  "dest": []
+ },
+ {
+  "ini": 570.84,
+  "fim": 571.58,
+  "txt": "MINUTOS",
+  "dest": []
+ },
+ {
+  "ini": 571.58,
+  "fim": 572.26,
+  "txt": "DEPOIS DE PASSAR",
+  "dest": []
+ },
+ {
+  "ini": 572.26,
+  "fim": 572.84,
+  "txt": "ALGUNS DIAS NO",
+  "dest": []
+ },
+ {
+  "ini": 572.84,
+  "fim": 574.83,
+  "txt": "BRASIL DE 1926",
+  "dest": [
+   "BRASIL",
+   "1926"
+  ]
+ },
+ {
+  "ini": 574.83,
+  "fim": 575.58,
+  "txt": "VOCÊ COMEÇA A",
+  "dest": []
+ },
+ {
+  "ini": 575.58,
+  "fim": 576.34,
+  "txt": "SENTIR FALTA DA",
+  "dest": [
+   "FALTA"
+  ]
+ },
+ {
+  "ini": 576.34,
+  "fim": 577.14,
+  "txt": "SUA VIDA",
+  "dest": []
+ },
+ {
+  "ini": 577.14,
+  "fim": 577.92,
+  "txt": "SENTE FALTA DA",
+  "dest": [
+   "FALTA"
+  ]
+ },
+ {
+  "ini": 577.92,
+  "fim": 578.9,
+  "txt": "SUA FAMÍLIA",
+  "dest": []
+ },
+ {
+  "ini": 578.9,
+  "fim": 579.92,
+  "txt": "DA SUA CASA",
+  "dest": []
+ },
+ {
+  "ini": 579.92,
+  "fim": 580.75,
+  "txt": "DA COMIDA",
+  "dest": [
+   "COMIDA"
+  ]
+ },
+ {
+  "ini": 580.75,
+  "fim": 582.16,
+  "txt": "DA TECNOLOGIA E",
+  "dest": []
+ },
+ {
+  "ini": 582.16,
+  "fim": 583.06,
+  "txt": "DE TODAS AQUELAS",
+  "dest": []
+ },
+ {
+  "ini": 583.06,
+  "fim": 584.48,
+  "txt": "PEQUENAS COISAS QUE",
+  "dest": []
+ },
+ {
+  "ini": 584.48,
+  "fim": 585.68,
+  "txt": "ANTES PARECIAM TÃO",
+  "dest": []
+ },
+ {
+  "ini": 585.68,
+  "fim": 586.48,
+  "txt": "COMUNS",
+  "dest": []
+ },
+ {
+  "ini": 586.48,
+  "fim": 587.5,
+  "txt": "MAS TAMBÉM PERCEBE",
+  "dest": []
+ },
+ {
+  "ini": 587.5,
+  "fim": 588.67,
+  "txt": "ALGO CURIOSO",
+  "dest": [
+   "CURIOSO"
+  ]
+ },
+ {
+  "ini": 588.67,
+  "fim": 589.56,
+  "txt": "AS PESSOAS DAQUELA",
+  "dest": []
+ },
+ {
+  "ini": 589.56,
+  "fim": 590.38,
+  "txt": "ÉPOCA TINHAM SUAS",
+  "dest": []
+ },
+ {
+  "ini": 590.38,
+  "fim": 591.3,
+  "txt": "PRÓPRIAS FORMAS DE",
+  "dest": []
+ },
+ {
+  "ini": 591.3,
+  "fim": 592.4,
+  "txt": "FELICIDADE",
+  "dest": [
+   "FELICIDADE"
+  ]
+ },
+ {
+  "ini": 592.4,
+  "fim": 593.42,
+  "txt": "CONVERSAVAM",
+  "dest": []
+ },
+ {
+  "ini": 593.42,
+  "fim": 594.82,
+  "txt": "ENCONTRAVAM AMIGOS",
+  "dest": []
+ },
+ {
+  "ini": 594.84,
+  "fim": 595.94,
+  "txt": "CONSTRUÍAM FAMÍLIAS",
+  "dest": []
+ },
+ {
+  "ini": 595.94,
+  "fim": 597.02,
+  "txt": "E APROVEITAVAM OS",
+  "dest": []
+ },
+ {
+  "ini": 597.02,
+  "fim": 597.88,
+  "txt": "MOMENTOS DE ACORDO",
+  "dest": []
+ },
+ {
+  "ini": 597.88,
+  "fim": 599.0,
+  "txt": "COM AS POSSIBILIDADES",
+  "dest": []
+ },
+ {
+  "ini": 599.0,
+  "fim": 600.02,
+  "txt": "DAQUELE MUNDO",
+  "dest": [
+   "MUNDO"
+  ]
+ },
+ {
+  "ini": 600.02,
+  "fim": 601.26,
+  "txt": "NÃO SIGNIFICA QUE",
+  "dest": []
+ },
+ {
+  "ini": 601.26,
+  "fim": 601.98,
+  "txt": "A VIDA FOSSE",
+  "dest": []
+ },
+ {
+  "ini": 601.98,
+  "fim": 602.79,
+  "txt": "MELHOR",
+  "dest": [
+   "MELHOR"
+  ]
+ },
+ {
+  "ini": 602.79,
+  "fim": 603.4,
+  "txt": "NEM QUE FOSSE",
+  "dest": []
+ },
+ {
+  "ini": 603.4,
+  "fim": 604.52,
+  "txt": "PIOR EM TODOS",
+  "dest": [
+   "PIOR"
+  ]
+ },
+ {
+  "ini": 604.52,
+  "fim": 605.94,
+  "txt": "OS ASPECTOS",
+  "dest": []
+ },
+ {
+  "ini": 606.06,
+  "fim": 607.06,
+  "txt": "SIGNIFICA QUE O",
+  "dest": []
+ },
+ {
+  "ini": 607.06,
+  "fim": 608.0,
+  "txt": "MUNDO MUDOU DE",
+  "dest": [
+   "MUNDO"
+  ]
+ },
+ {
+  "ini": 608.0,
+  "fim": 609.36,
+  "txt": "UMA MANEIRA GIGANTESCA",
+  "dest": [
+   "GIGANTESCA"
+  ]
+ },
+ {
+  "ini": 609.36,
+  "fim": 610.24,
+  "txt": "EM APENAS 100",
+  "dest": [
+   "100"
+  ]
+ },
+ {
+  "ini": 610.24,
+  "fim": 611.06,
+  "txt": "ANOS",
+  "dest": [
+   "ANOS"
+  ]
+ },
+ {
+  "ini": 611.06,
+  "fim": 612.12,
+  "txt": "E AGORA IMAGINE",
+  "dest": []
+ },
+ {
+  "ini": 612.12,
+  "fim": 613.47,
+  "txt": "UMA ÚLTIMA COISA",
+  "dest": []
+ },
+ {
+  "ini": 613.47,
+  "fim": 614.78,
+  "txt": "VOCÊ FINALMENTE ENCONTRA",
+  "dest": []
+ },
+ {
+  "ini": 614.78,
+  "fim": 615.56,
+  "txt": "UMA MÁQUINA DO",
+  "dest": [
+   "MÁQUINA"
+  ]
+ },
+ {
+  "ini": 615.56,
+  "fim": 616.52,
+  "txt": "TEMPO E RECEBE",
+  "dest": []
+ },
+ {
+  "ini": 616.52,
+  "fim": 617.42,
+  "txt": "A OPORTUNIDADE DE",
+  "dest": []
+ },
+ {
+  "ini": 617.42,
+  "fim": 619.43,
+  "txt": "VOLTAR PARA 2026",
+  "dest": [
+   "2026"
+  ]
+ },
+ {
+  "ini": 619.43,
+  "fim": 619.7,
+  "txt": "MAS",
+  "dest": []
+ },
+ {
+  "ini": 619.7,
+  "fim": 620.86,
+  "txt": "ANTES DE ENTRAR",
+  "dest": []
+ },
+ {
+  "ini": 620.86,
+  "fim": 621.83,
+  "txt": "ALGUÉM PERGUNTA",
+  "dest": []
+ },
+ {
+  "ini": 621.83,
+  "fim": 622.62,
+  "txt": "SE VOCÊ PUDESSE",
+  "dest": []
+ },
+ {
+  "ini": 622.62,
+  "fim": 623.46,
+  "txt": "ESCOLHER",
+  "dest": []
+ },
+ {
+  "ini": 623.46,
+  "fim": 624.34,
+  "txt": "GOSTARIA DE VIVER",
+  "dest": []
+ },
+ {
+  "ini": 624.34,
+  "fim": 626.27,
+  "txt": "EM 1926",
+  "dest": [
+   "1926"
+  ]
+ },
+ {
+  "ini": 626.27,
+  "fim": 627.3,
+  "txt": "OU CONTINUAR VIVENDO",
+  "dest": []
+ },
+ {
+  "ini": 627.3,
+  "fim": 629.0,
+  "txt": "EM 2026?",
+  "dest": [
+   "2026"
+  ]
+ },
+ {
+  "ini": 629.0,
+  "fim": 629.42,
+  "txt": "PORQUE",
+  "dest": []
+ },
+ {
+  "ini": 629.42,
+  "fim": 630.3,
+  "txt": "DEPOIS DE CONHECER",
+  "dest": []
+ },
+ {
+  "ini": 630.3,
+  "fim": 631.26,
+  "txt": "AQUELE BRASIL",
+  "dest": [
+   "BRASIL"
+  ]
+ },
+ {
+  "ini": 631.26,
+  "fim": 632.04,
+  "txt": "TALVEZ VOCÊ NUNCA",
+  "dest": []
+ },
+ {
+  "ini": 632.04,
+  "fim": 632.78,
+  "txt": "MAIS OLHASSE PARA",
+  "dest": []
+ },
+ {
+  "ini": 632.78,
+  "fim": 633.54,
+  "txt": "AS COISAS SIMPLES",
+  "dest": [
+   "SIMPLES"
+  ]
+ },
+ {
+  "ini": 633.54,
+  "fim": 634.12,
+  "txt": "DA SUA VIDA",
+  "dest": []
+ },
+ {
+  "ini": 634.12,
+  "fim": 635.32,
+  "txt": "DA MESMA MANEIRA",
+  "dest": []
+ },
+ {
+  "ini": 635.32,
+  "fim": 635.84,
+  "txt": "E AGORA EU",
+  "dest": []
+ },
+ {
+  "ini": 635.84,
+  "fim": 636.5,
+  "txt": "QUERO SABER DE",
+  "dest": []
+ },
+ {
+  "ini": 636.5,
+  "fim": 637.24,
+  "txt": "VOCÊ",
+  "dest": []
+ },
+ {
+  "ini": 637.24,
+  "fim": 638.16,
+  "txt": "SE PUDESSE PASSAR",
+  "dest": []
+ },
+ {
+  "ini": 638.16,
+  "fim": 638.86,
+  "txt": "UMA SEMANA NO",
+  "dest": []
+ },
+ {
+  "ini": 638.86,
+  "fim": 641.28,
+  "txt": "BRASIL DE 1926",
+  "dest": [
+   "BRASIL",
+   "1926"
+  ]
+ },
+ {
+  "ini": 641.28,
+  "fim": 642.48,
+  "txt": "VOCÊ TERIA CORAGEM?",
+  "dest": [
+   "CORAGEM"
+  ]
+ },
+ {
+  "ini": 642.48,
+  "fim": 643.62,
+  "txt": "COMENTA AQUI EMBAIXO",
+  "dest": [
+   "COMENTA"
+  ]
+ },
+ {
+  "ini": 643.62,
+  "fim": 644.26,
+  "txt": "E SEGUE O",
+  "dest": []
+ },
+ {
+  "ini": 644.26,
+  "fim": 645.11,
+  "txt": "MODO CURIOSO",
+  "dest": [
+   "CURIOSO"
+  ]
+ },
+ {
+  "ini": 645.11,
+  "fim": 645.84,
+  "txt": "PORQUE A PRÓXIMA",
+  "dest": []
+ },
+ {
+  "ini": 645.84,
+  "fim": 646.92,
+  "txt": "VIAGEM PODE SER",
+  "dest": []
+ },
+ {
+  "ini": 646.92,
+  "fim": 648.59,
+  "txt": "AINDA MAIS SURPREENDENTE",
+  "dest": [
+   "SURPREENDENTE"
+  ]
+ }
+]

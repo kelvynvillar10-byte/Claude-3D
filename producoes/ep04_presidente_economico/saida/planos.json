@@ -1,0 +1,458 @@
+[
+ {
+  "id": "J01",
+  "ini": 0.0,
+  "fim": 0.96,
+  "entrada": null
+ },
+ {
+  "id": "J01b",
+  "ini": 0.96,
+  "fim": 2.46,
+  "entrada": "corte"
+ },
+ {
+  "id": "J02",
+  "ini": 2.46,
+  "fim": 4.64,
+  "entrada": "chicote"
+ },
+ {
+  "id": "J03",
+  "ini": 4.64,
+  "fim": 5.94,
+  "entrada": "corte"
+ },
+ {
+  "id": "J04",
+  "ini": 5.94,
+  "fim": 7.62,
+  "entrada": "flash"
+ },
+ {
+  "id": "J05",
+  "ini": 7.62,
+  "fim": 8.8,
+  "entrada": "corte"
+ },
+ {
+  "id": "J05b",
+  "ini": 8.8,
+  "fim": 10.32,
+  "entrada": "corte"
+ },
+ {
+  "id": "J06",
+  "ini": 10.32,
+  "fim": 12.01,
+  "entrada": "chicote"
+ },
+ {
+  "id": "J06b",
+  "ini": 12.01,
+  "fim": 13.47,
+  "entrada": "corte"
+ },
+ {
+  "id": "J07",
+  "ini": 13.47,
+  "fim": 15.35,
+  "entrada": "corte"
+ },
+ {
+  "id": "J08",
+  "ini": 15.35,
+  "fim": 16.58,
+  "entrada": "corte"
+ },
+ {
+  "id": "J08b",
+  "ini": 16.58,
+  "fim": 19.14,
+  "entrada": "corte"
+ },
+ {
+  "id": "J09",
+  "ini": 19.14,
+  "fim": 21.48,
+  "entrada": "chicote"
+ },
+ {
+  "id": "J10",
+  "ini": 21.48,
+  "fim": 23.24,
+  "entrada": "corte"
+ },
+ {
+  "id": "J11",
+  "ini": 23.24,
+  "fim": 24.97,
+  "entrada": "corte"
+ },
+ {
+  "id": "J11b",
+  "ini": 24.97,
+  "fim": 26.29,
+  "entrada": "corte"
+ },
+ {
+  "id": "J12",
+  "ini": 26.29,
+  "fim": 27.58,
+  "entrada": "corte"
+ },
+ {
+  "id": "J13",
+  "ini": 27.58,
+  "fim": 29.71,
+  "entrada": "corte"
+ },
+ {
+  "id": "J14",
+  "ini": 29.71,
+  "fim": 31.82,
+  "entrada": "chicote"
+ },
+ {
+  "id": "J14b",
+  "ini": 31.82,
+  "fim": 34.55,
+  "entrada": "corte"
+ },
+ {
+  "id": "J15",
+  "ini": 34.55,
+  "fim": 36.22,
+  "entrada": "corte"
+ },
+ {
+  "id": "J16",
+  "ini": 36.22,
+  "fim": 38.07,
+  "entrada": "flash"
+ },
+ {
+  "id": "J17",
+  "ini": 38.07,
+  "fim": 39.49,
+  "entrada": "chicote"
+ },
+ {
+  "id": "J17b",
+  "ini": 39.49,
+  "fim": 41.53,
+  "entrada": "corte"
+ },
+ {
+  "id": "J18",
+  "ini": 41.53,
+  "fim": 42.97,
+  "entrada": "corte"
+ },
+ {
+  "id": "J19",
+  "ini": 42.97,
+  "fim": 44.96,
+  "entrada": "corte"
+ },
+ {
+  "id": "J20",
+  "ini": 44.96,
+  "fim": 47.04,
+  "entrada": "chicote"
+ },
+ {
+  "id": "J20b",
+  "ini": 47.04,
+  "fim": 48.28,
+  "entrada": "corte"
+ },
+ {
+  "id": "J21",
+  "ini": 48.28,
+  "fim": 50.63,
+  "entrada": "flash"
+ },
+ {
+  "id": "J22",
+  "ini": 50.63,
+  "fim": 52.33,
+  "entrada": "corte"
+ },
+ {
+  "id": "J22b",
+  "ini": 52.33,
+  "fim": 54.04,
+  "entrada": "corte"
+ },
+ {
+  "id": "J23",
+  "ini": 54.04,
+  "fim": 56.1,
+  "entrada": "chicote"
+ },
+ {
+  "id": "J23b",
+  "ini": 56.1,
+  "fim": 57.07,
+  "entrada": "corte"
+ },
+ {
+  "id": "J24",
+  "ini": 57.07,
+  "fim": 58.99,
+  "entrada": "flash"
+ },
+ {
+  "id": "J25a",
+  "ini": 58.99,
+  "fim": 61.46,
+  "entrada": "corte"
+ },
+ {
+  "id": "J25b",
+  "ini": 61.46,
+  "fim": 64.17,
+  "entrada": "corte"
+ },
+ {
+  "id": "J27",
+  "ini": 64.17,
+  "fim": 66.33,
+  "entrada": "chicote"
+ },
+ {
+  "id": "J28",
+  "ini": 66.33,
+  "fim": 67.55,
+  "entrada": "flash"
+ },
+ {
+  "id": "J29",
+  "ini": 67.55,
+  "fim": 68.87,
+  "entrada": "chicote"
+ },
+ {
+  "id": "J29b",
+  "ini": 68.87,
+  "fim": 71.08,
+  "entrada": "corte"
+ },
+ {
+  "id": "J30",
+  "ini": 71.08,
+  "fim": 73.68,
+  "entrada": "corte"
+ },
+ {
+  "id": "J31",
+  "ini": 73.68,
+  "fim": 74.85,
+  "entrada": "corte"
+ },
+ {
+  "id": "J32",
+  "ini": 74.85,
+  "fim": 76.03,
+  "entrada": "corte"
+ },
+ {
+  "id": "J32b",
+  "ini": 76.03,
+  "fim": 77.91,
+  "entrada": "corte"
+ },
+ {
+  "id": "J33",
+  "ini": 77.91,
+  "fim": 79.12,
+  "entrada": "chicote"
+ },
+ {
+  "id": "J33b",
+  "ini": 79.12,
+  "fim": 80.67,
+  "entrada": "corte"
+ },
+ {
+  "id": "J34",
+  "ini": 80.67,
+  "fim": 81.76,
+  "entrada": "corte"
+ },
+ {
+  "id": "J35",
+  "ini": 81.76,
+  "fim": 84.22,
+  "entrada": "corte"
+ },
+ {
+  "id": "J36",
+  "ini": 84.22,
+  "fim": 86.21,
+  "entrada": "chicote"
+ },
+ {
+  "id": "J37",
+  "ini": 86.21,
+  "fim": 87.83,
+  "entrada": "corte"
+ },
+ {
+  "id": "J38",
+  "ini": 87.83,
+  "fim": 89.41,
+  "entrada": "chicote"
+ },
+ {
+  "id": "J39",
+  "ini": 89.41,
+  "fim": 91.28,
+  "entrada": "corte"
+ },
+ {
+  "id": "J39b",
+  "ini": 91.28,
+  "fim": 93.87,
+  "entrada": "corte"
+ },
+ {
+  "id": "J40",
+  "ini": 93.87,
+  "fim": 95.39,
+  "entrada": "corte"
+ },
+ {
+  "id": "J41",
+  "ini": 95.39,
+  "fim": 97.96,
+  "entrada": "corte"
+ },
+ {
+  "id": "J42",
+  "ini": 97.96,
+  "fim": 100.09,
+  "entrada": "corte"
+ },
+ {
+  "id": "J42b",
+  "ini": 100.09,
+  "fim": 101.17,
+  "entrada": "corte"
+ },
+ {
+  "id": "J43",
+  "ini": 101.17,
+  "fim": 103.17,
+  "entrada": "flash"
+ },
+ {
+  "id": "J43b",
+  "ini": 103.17,
+  "fim": 104.94,
+  "entrada": "corte"
+ },
+ {
+  "id": "J44",
+  "ini": 104.94,
+  "fim": 106.81,
+  "entrada": "chicote"
+ },
+ {
+  "id": "J45",
+  "ini": 106.81,
+  "fim": 107.93,
+  "entrada": "corte"
+ },
+ {
+  "id": "J45b",
+  "ini": 107.93,
+  "fim": 110.57,
+  "entrada": "corte"
+ },
+ {
+  "id": "J46",
+  "ini": 110.57,
+  "fim": 112.72,
+  "entrada": "corte"
+ },
+ {
+  "id": "J47",
+  "ini": 112.72,
+  "fim": 115.14,
+  "entrada": "corte"
+ },
+ {
+  "id": "J48",
+  "ini": 115.14,
+  "fim": 117.72,
+  "entrada": "flash"
+ },
+ {
+  "id": "J49",
+  "ini": 117.72,
+  "fim": 119.4,
+  "entrada": "chicote"
+ },
+ {
+  "id": "J49b",
+  "ini": 119.4,
+  "fim": 121.01,
+  "entrada": "corte"
+ },
+ {
+  "id": "J50",
+  "ini": 121.01,
+  "fim": 123.03,
+  "entrada": "corte"
+ },
+ {
+  "id": "J51",
+  "ini": 123.03,
+  "fim": 125.24,
+  "entrada": "flash"
+ },
+ {
+  "id": "J52",
+  "ini": 125.24,
+  "fim": 127.03,
+  "entrada": "chicote"
+ },
+ {
+  "id": "J52b",
+  "ini": 127.03,
+  "fim": 128.04,
+  "entrada": "corte"
+ },
+ {
+  "id": "J53",
+  "ini": 128.04,
+  "fim": 130.24,
+  "entrada": "corte"
+ },
+ {
+  "id": "J54",
+  "ini": 130.24,
+  "fim": 133.4,
+  "entrada": "flash"
+ },
+ {
+  "id": "J55",
+  "ini": 133.4,
+  "fim": 134.24,
+  "entrada": "chicote"
+ },
+ {
+  "id": "J55b",
+  "ini": 134.24,
+  "fim": 136.93,
+  "entrada": "corte"
+ },
+ {
+  "id": "J56",
+  "ini": 136.93,
+  "fim": 139.93,
+  "entrada": "flash"
+ }
+]

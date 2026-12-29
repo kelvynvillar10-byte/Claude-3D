@@ -1,0 +1,24 @@
+{
+ "nome": "ep09_quarto",
+ "descricao": "EP09: quarto do Lucas em escala humana (o kit do E10 sem os itens do macro): cama de solteiro, criado-mudo com abajur e celular, estante, quadro, tapete, chinelos.",
+ "semente": 93,
+ "saida": {"largura": 1080, "altura": 1920, "overscan": 0.25, "amostras": 64,
+           "amostras_por_camada": {"ceu": 2, "longe": 32, "meio": 40, "perto": 32}},
+ "camera": {"pos": [-1.3, 0.75, 1.25], "alvo": [1.0, 0.85, 0.7], "lente_mm": 22},
+ "luz": {"preset": "manha"},
+ "camadas": ["ceu", "longe", "meio", "perto"],
+ "ancoras": {},
+ "textos_permitidos": [],
+ "componentes": [
+  {"tipo": "camera_macro", "camada": "meio", "params": {"clip_inicio_m": 0.02}},
+  {"tipo": "quarto", "camada": "longe", "params": {"cor_parede": "#cfdbe6"}},
+  {"tipo": "cama", "camada": "meio", "params": {"x0": 0.55, "x1": 1.5, "y0": -0.3, "y1": 1.85, "cor_edredom": "#5b8fd0", "dobra": true}},
+  {"tipo": "criado_mudo", "camada": "meio", "params": {"x": 0.2, "y": 1.6, "abajur_watts": 20, "lampada_forca": 3.0}},
+  {"tipo": "celular", "camada": "meio", "params": {"x": 0.12, "y": 1.5, "z": 0.55, "giro_graus": 45}},
+  {"tipo": "estante", "camada": "longe", "params": {"x0": -1.6, "x1": -0.7, "y": 1.9, "z0": 1.25}},
+  {"tipo": "quadro", "camada": "longe", "params": {"x": 1.0, "y": 1.9, "z": 1.55}},
+  {"tipo": "tapete", "camada": "perto", "params": {"x0": -0.6, "y0": -0.3, "x1": 0.45, "y1": 1.0}},
+  {"tipo": "chinelos", "camada": "perto", "params": {"x": 0.25, "y": 0.35, "giro_graus": 10}},
+  {"tipo": "luminaria_teto", "camada": "longe", "params": {"x": 0.0, "y": 0.0, "z": 2.6, "watts": 40}}
+ ]
+}

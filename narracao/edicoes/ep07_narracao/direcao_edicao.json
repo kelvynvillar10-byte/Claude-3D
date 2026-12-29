@@ -1,0 +1,556 @@
+{
+ "versao": 1,
+ "revisado": true,
+ "frases": [
+  {
+   "n": 1,
+   "texto": "A energia roxa envolveu os três amigos e, em segundos, seus poderes desapareceram!",
+   "c0": 0,
+   "c1": 82,
+   "palavras": [
+    0,
+    12
+   ],
+   "intencao": "acao",
+   "justificativa": "revisado pelo Claude: a energia envolve e apaga os poderes: ação contínua",
+   "pausa_antes_s": 0.12,
+   "pausa_depois_s": 0.15,
+   "virgula_s": [
+    0.05,
+    0.12
+   ],
+   "destaques": [
+    {
+     "i": 2,
+     "w": "roxa",
+     "db": 1.5
+    },
+    {
+     "i": 12,
+     "w": "desapareceram",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 2,
+   "texto": "Heitor tentou soltar eletricidade, Jubileu tentou controlar a terra e Davi tentou voar...",
+   "c0": 84,
+   "c1": 173,
+   "palavras": [
+    13,
+    25
+   ],
+   "intencao": "suspense",
+   "justificativa": "revisado pelo Claude: três tentativas com reticências: suspense antes do fracasso",
+   "pausa_antes_s": 0.45,
+   "pausa_depois_s": 0.6,
+   "virgula_s": [
+    0.16,
+    0.32
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 3,
+   "texto": "mas nada funcionava!",
+   "c0": 174,
+   "c1": 194,
+   "palavras": [
+    26,
+    28
+   ],
+   "intencao": "surpresa",
+   "justificativa": "revisado pelo Claude: o fracasso: surpresa curta",
+   "pausa_antes_s": 0.5,
+   "pausa_depois_s": 0.35,
+   "virgula_s": [
+    0.1,
+    0.2
+   ],
+   "destaques": [
+    {
+     "i": 27,
+     "w": "nada",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 4,
+   "texto": "O vilão revelou que precisava dos poderes dos três para abrir um portal e libertar uma criatura monstruosa!",
+   "c0": 196,
+   "c1": 303,
+   "palavras": [
+    29,
+    46
+   ],
+   "intencao": "descoberta",
+   "justificativa": "revisado pelo Claude: revelação do plano do vilão",
+   "pausa_antes_s": 0.6,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [
+    {
+     "i": 41,
+     "w": "portal",
+     "db": 1.5
+    },
+    {
+     "i": 46,
+     "w": "monstruosa",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 5,
+   "texto": "De repente, o céu ficou completamente escuro e uma enorme rachadura roxa surgiu entre as nuvens!",
+   "c0": 305,
+   "c1": 401,
+   "palavras": [
+    47,
+    62
+   ],
+   "intencao": "surpresa",
+   "justificativa": "revisado pelo Claude: de repente: o céu escurece",
+   "pausa_antes_s": 0.5,
+   "pausa_depois_s": 0.35,
+   "virgula_s": [
+    0.1,
+    0.2
+   ],
+   "destaques": [
+    {
+     "i": 53,
+     "w": "escuro",
+     "db": 1.5
+    },
+    {
+     "i": 57,
+     "w": "rachadura",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 6,
+   "texto": "Mas, quando o portal se abriu, algo inesperado aconteceu...",
+   "c0": 403,
+   "c1": 462,
+   "palavras": [
+    63,
+    71
+   ],
+   "intencao": "suspense",
+   "justificativa": "revisado pelo Claude: reticências: segura antes da virada",
+   "pausa_antes_s": 0.45,
+   "pausa_depois_s": 0.6,
+   "virgula_s": [
+    0.16,
+    0.32
+   ],
+   "destaques": [
+    {
+     "i": 70,
+     "w": "inesperado",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 7,
+   "texto": "Uma criatura gigantesca saiu de dentro dele e agarrou o próprio vilão, absorvendo toda a energia de sua armadura!",
+   "c0": 464,
+   "c1": 577,
+   "palavras": [
+    72,
+    90
+   ],
+   "intencao": "acao",
+   "justificativa": "revisado pelo Claude: a criatura agarra e absorve: ação",
+   "pausa_antes_s": 0.12,
+   "pausa_depois_s": 0.15,
+   "virgula_s": [
+    0.05,
+    0.12
+   ],
+   "destaques": [
+    {
+     "i": 80,
+     "w": "agarrou",
+     "db": 1.5
+    },
+    {
+     "i": 84,
+     "w": "absorvendo",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 8,
+   "texto": "Agora, o verdadeiro inimigo estava livre!",
+   "c0": 579,
+   "c1": 620,
+   "palavras": [
+    91,
+    96
+   ],
+   "intencao": "descoberta",
+   "justificativa": "revisado pelo Claude: revelação: o inimigo é a criatura",
+   "pausa_antes_s": 0.6,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [
+    {
+     "i": 93,
+     "w": "verdadeiro",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 9,
+   "texto": "Heitor percebeu que a única chance de vencer era unir os poderes dos três.",
+   "c0": 622,
+   "c1": 696,
+   "palavras": [
+    97,
+    110
+   ],
+   "intencao": "descoberta",
+   "justificativa": "revisado pelo Claude: Heitor percebe o plano",
+   "pausa_antes_s": 0.6,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [
+    {
+     "i": 101,
+     "w": "única",
+     "db": 1.5
+    },
+    {
+     "i": 106,
+     "w": "unir",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 10,
+   "texto": "Ele lançou uma descarga elétrica gigantesca, Jubileu levantou enormes pilares de pedra e Davi criou um tornado ao redor da criatura!",
+   "c0": 698,
+   "c1": 830,
+   "palavras": [
+    111,
+    131
+   ],
+   "intencao": "acao",
+   "justificativa": "revisado pelo Claude: os três atacam: ação",
+   "pausa_antes_s": 0.12,
+   "pausa_depois_s": 0.15,
+   "virgula_s": [
+    0.05,
+    0.12
+   ],
+   "destaques": [
+    {
+     "i": 114,
+     "w": "descarga",
+     "db": 1.5
+    },
+    {
+     "i": 127,
+     "w": "tornado",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 11,
+   "texto": "Os três poderes se combinaram e formaram uma esfera de energia!",
+   "c0": 832,
+   "c1": 895,
+   "palavras": [
+    132,
+    142
+   ],
+   "intencao": "acao",
+   "justificativa": "revisado pelo Claude: os poderes se combinam: ação",
+   "pausa_antes_s": 0.12,
+   "pausa_depois_s": 0.15,
+   "virgula_s": [
+    0.05,
+    0.12
+   ],
+   "destaques": [
+    {
+     "i": 140,
+     "w": "esfera",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 12,
+   "texto": "Com um último ataque, conseguiram derrotar o monstro e fechar o portal!",
+   "c0": 897,
+   "c1": 968,
+   "palavras": [
+    143,
+    154
+   ],
+   "intencao": "acao",
+   "justificativa": "revisado pelo Claude: golpe final: ação",
+   "pausa_antes_s": 0.12,
+   "pausa_depois_s": 0.15,
+   "virgula_s": [
+    0.05,
+    0.12
+   ],
+   "destaques": [
+    {
+     "i": 148,
+     "w": "derrotar",
+     "db": 1.5
+    },
+    {
+     "i": 152,
+     "w": "fechar",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 13,
+   "texto": "A cidade estava salva!",
+   "c0": 970,
+   "c1": 992,
+   "palavras": [
+    155,
+    158
+   ],
+   "intencao": "entusiasmo",
+   "justificativa": "revisado pelo Claude: vitória: entusiasmo",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [
+    {
+     "i": 158,
+     "w": "salva",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 14,
+   "texto": "Mas, entre os destroços, Heitor encontrou um dispositivo misterioso.",
+   "c0": 994,
+   "c1": 1062,
+   "palavras": [
+    159,
+    167
+   ],
+   "intencao": "misterio",
+   "justificativa": "revisado pelo Claude: o dispositivo: mistério",
+   "pausa_antes_s": 0.4,
+   "pausa_depois_s": 0.4,
+   "virgula_s": [
+    0.14,
+    0.28
+   ],
+   "destaques": [
+    {
+     "i": 167,
+     "w": "misterioso",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 15,
+   "texto": "Ao ativá-lo, apareceu uma mensagem revelando que existiam outros jovens com superpoderes espalhados pelo mundo!",
+   "c0": 1064,
+   "c1": 1175,
+   "palavras": [
+    168,
+    182
+   ],
+   "intencao": "descoberta",
+   "justificativa": "revisado pelo Claude: revelação dos outros jovens",
+   "pausa_antes_s": 0.6,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [
+    {
+     "i": 182,
+     "w": "mundo",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 16,
+   "texto": "E o pior: alguém estava procurando por todos eles!",
+   "c0": 1177,
+   "c1": 1227,
+   "palavras": [
+    183,
+    191
+   ],
+   "intencao": "suspense",
+   "justificativa": "revisado pelo Claude: ameaça nova: suspense",
+   "pausa_antes_s": 0.45,
+   "pausa_depois_s": 0.6,
+   "virgula_s": [
+    0.16,
+    0.32
+   ],
+   "destaques": [
+    {
+     "i": 188,
+     "w": "procurando",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 17,
+   "texto": "Heitor, Jubileu e Davi achavam que tinham vencido a batalha...",
+   "c0": 1229,
+   "c1": 1291,
+   "palavras": [
+    192,
+    201
+   ],
+   "intencao": "suspense",
+   "justificativa": "revisado pelo Claude: reticências: falsa calma",
+   "pausa_antes_s": 0.45,
+   "pausa_depois_s": 0.6,
+   "virgula_s": [
+    0.16,
+    0.32
+   ],
+   "destaques": [
+    {
+     "i": 199,
+     "w": "vencido",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 18,
+   "texto": "Mas aquela era apenas a primeira missão!",
+   "c0": 1293,
+   "c1": 1333,
+   "palavras": [
+    202,
+    208
+   ],
+   "intencao": "descoberta",
+   "justificativa": "revisado pelo Claude: virada final: revelação do gancho",
+   "pausa_antes_s": 0.6,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [
+    {
+     "i": 207,
+     "w": "primeira",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 19,
+   "texto": "Segue o Modo Curioso",
+   "c0": 1335,
+   "c1": 1355,
+   "palavras": [
+    209,
+    212
+   ],
+   "intencao": "conclusao",
+   "justificativa": "revisado pelo Claude: chamada final",
+   "pausa_antes_s": 0.5,
+   "pausa_depois_s": 0.0,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  }
+ ],
+ "ajustes_pausa": {},
+ "regras": {
+  "teto_geral_s": 0.7,
+  "tetos_por_intencao_s": {
+   "suspense": 0.7,
+   "descoberta": 0.7,
+   "surpresa": 0.5,
+   "acao": 0.15
+  },
+  "pausa_inicio_s": 0.15,
+  "pausa_final_s": 0.5,
+  "pausa_sem_pontuacao_inadequada_s": 0.25,
+  "pausa_sem_pontuacao_alvo_s": 0.1
+ }
+}

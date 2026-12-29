@@ -1,0 +1,704 @@
+{
+ "versao": 1,
+ "revisado": true,
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Imagina se tu pudesse descobrir tudo o que vai acontecer na vida de qualquer pessoa...",
+   "c0": 0,
+   "c1": 86,
+   "palavras": [
+    0,
+    14
+   ],
+   "intencao": "descoberta",
+   "justificativa": "rascunho por regra (\\bdescobri)",
+   "pausa_antes_s": 0.6,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 2,
+   "texto": "simplesmente tocando nela!",
+   "c0": 87,
+   "c1": 113,
+   "palavras": [
+    15,
+    17
+   ],
+   "intencao": "surpresa",
+   "justificativa": "rascunho por regra (\\bsimplesmente\\b)",
+   "pausa_antes_s": 0.5,
+   "pausa_depois_s": 0.35,
+   "virgula_s": [
+    0.1,
+    0.2
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 3,
+   "texto": "Foi exatamente isso que aconteceu com Matheus.",
+   "c0": 115,
+   "c1": 161,
+   "palavras": [
+    18,
+    24
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 4,
+   "texto": "Tudo começou numa manhã comum, quando ele esbarrou em um homem na rua.",
+   "c0": 163,
+   "c1": 233,
+   "palavras": [
+    25,
+    37
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 5,
+   "texto": "Mas, no instante em que suas mãos se tocaram, Matheus teve uma visão assustadora!",
+   "c0": 235,
+   "c1": 316,
+   "palavras": [
+    38,
+    51
+   ],
+   "intencao": "suspense",
+   "justificativa": "revisado: a visão assustadora: tensão, não entusiasmo",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 6,
+   "texto": "Ele viu aquele homem correndo desesperadamente, uma rua movimentada e um carro perdendo o controle...",
+   "c0": 318,
+   "c1": 419,
+   "palavras": [
+    52,
+    66
+   ],
+   "intencao": "acao",
+   "justificativa": "rascunho por regra (\\bcorr[eiu])",
+   "pausa_antes_s": 0.12,
+   "pausa_depois_s": 0.15,
+   "virgula_s": [
+    0.05,
+    0.12
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 7,
+   "texto": "Em poucos segundos, a visão desapareceu.",
+   "c0": 421,
+   "c1": 461,
+   "palavras": [
+    67,
+    72
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 8,
+   "texto": "Matheus ficou sem entender nada.",
+   "c0": 463,
+   "c1": 495,
+   "palavras": [
+    73,
+    77
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 9,
+   "texto": "Achando que estava imaginando coisas, resolveu tocar em outra pessoa.",
+   "c0": 497,
+   "c1": 566,
+   "palavras": [
+    78,
+    87
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "rascunho por regra (\\bimagin)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 10,
+   "texto": "Dessa vez, viu uma mulher recebendo uma notícia que a faria chorar de felicidade.",
+   "c0": 568,
+   "c1": 649,
+   "palavras": [
+    88,
+    101
+   ],
+   "intencao": "emocao",
+   "justificativa": "rascunho por regra (\\bchor)",
+   "pausa_antes_s": 0.4,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.14,
+    0.28
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 11,
+   "texto": "Foi aí que percebeu: ele conseguia enxergar o futuro das pessoas!",
+   "c0": 651,
+   "c1": 716,
+   "palavras": [
+    102,
+    112
+   ],
+   "intencao": "descoberta",
+   "justificativa": "rascunho por regra (\\bpercebe[ur])",
+   "pausa_antes_s": 0.6,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 12,
+   "texto": "No começo, achou aquilo incrível.",
+   "c0": 718,
+   "c1": 751,
+   "palavras": [
+    113,
+    117
+   ],
+   "intencao": "surpresa",
+   "justificativa": "rascunho por regra (\\bincr[ií]vel\\b)",
+   "pausa_antes_s": 0.5,
+   "pausa_depois_s": 0.35,
+   "virgula_s": [
+    0.1,
+    0.2
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 13,
+   "texto": "Começou a tocar em desconhecidos para descobrir o que aconteceria com eles.",
+   "c0": 753,
+   "c1": 828,
+   "palavras": [
+    118,
+    129
+   ],
+   "intencao": "descoberta",
+   "justificativa": "rascunho por regra (\\bdescobri)",
+   "pausa_antes_s": 0.6,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 14,
+   "texto": "Até que, no final da tarde, encontrou novamente aquele homem da primeira visão.",
+   "c0": 830,
+   "c1": 909,
+   "palavras": [
+    130,
+    142
+   ],
+   "intencao": "suspense",
+   "justificativa": "rascunho por regra (\\baté que\\b)",
+   "pausa_antes_s": 0.45,
+   "pausa_depois_s": 0.6,
+   "virgula_s": [
+    0.16,
+    0.32
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 15,
+   "texto": "Quando encostou nele, viu algo ainda pior.",
+   "c0": 911,
+   "c1": 953,
+   "palavras": [
+    143,
+    149
+   ],
+   "intencao": "suspense",
+   "justificativa": "revisado: \"algo ainda pior\": prepara a revelação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 16,
+   "texto": "O homem estava entrando em um banco, sacando uma arma e fazendo várias pessoas se jogarem no chão.",
+   "c0": 955,
+   "c1": 1053,
+   "palavras": [
+    150,
+    167
+   ],
+   "intencao": "explicacao",
+   "justificativa": "revisado: a cena do banco é ação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 17,
+   "texto": "Matheus ficou desesperado!",
+   "c0": 1055,
+   "c1": 1081,
+   "palavras": [
+    168,
+    170
+   ],
+   "intencao": "emocao",
+   "justificativa": "revisado: desespero do Matheus",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 18,
+   "texto": "Ele sabia que aquilo aconteceria naquela mesma noite.",
+   "c0": 1083,
+   "c1": 1136,
+   "palavras": [
+    171,
+    178
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 19,
+   "texto": "Então correu até o homem e tentou avisá-lo para não fazer aquilo.",
+   "c0": 1138,
+   "c1": 1203,
+   "palavras": [
+    179,
+    190
+   ],
+   "intencao": "acao",
+   "justificativa": "rascunho por regra (\\bcorr[eiu])",
+   "pausa_antes_s": 0.12,
+   "pausa_depois_s": 0.15,
+   "virgula_s": [
+    0.05,
+    0.12
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 20,
+   "texto": "Mas o homem ficou assustado, chamou Matheus de maluco e foi embora.",
+   "c0": 1205,
+   "c1": 1272,
+   "palavras": [
+    191,
+    202
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 21,
+   "texto": "Matheus decidiu segui-lo.",
+   "c0": 1274,
+   "c1": 1299,
+   "palavras": [
+    203,
+    205
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 22,
+   "texto": "Só que, quando chegou ao banco, percebeu que alguma coisa estava diferente...",
+   "c0": 1301,
+   "c1": 1378,
+   "palavras": [
+    206,
+    217
+   ],
+   "intencao": "descoberta",
+   "justificativa": "rascunho por regra (\\bpercebe[ur])",
+   "pausa_antes_s": 0.6,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 23,
+   "texto": "O homem não estava armado.",
+   "c0": 1380,
+   "c1": 1406,
+   "palavras": [
+    218,
+    222
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 24,
+   "texto": "Na verdade, estava tentando impedir um assalto!",
+   "c0": 1408,
+   "c1": 1455,
+   "palavras": [
+    223,
+    229
+   ],
+   "intencao": "descoberta",
+   "justificativa": "revisado: a virada: o homem é o herói",
+   "pausa_antes_s": 0.6,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 25,
+   "texto": "Matheus tinha interpretado a visão completamente errado.",
+   "c0": 1457,
+   "c1": 1513,
+   "palavras": [
+    230,
+    236
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 26,
+   "texto": "Mas, de repente, ouviu um grito atrás dele.",
+   "c0": 1515,
+   "c1": 1558,
+   "palavras": [
+    237,
+    244
+   ],
+   "intencao": "surpresa",
+   "justificativa": "revisado: o grito",
+   "pausa_antes_s": 0.5,
+   "pausa_depois_s": 0.35,
+   "virgula_s": [
+    0.1,
+    0.2
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 27,
+   "texto": "Quando se virou, viu um criminoso apontando uma arma em sua direção.",
+   "c0": 1560,
+   "c1": 1628,
+   "palavras": [
+    245,
+    256
+   ],
+   "intencao": "suspense",
+   "justificativa": "revisado: arma apontada para o Matheus",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 28,
+   "texto": "E naquele instante, Matheus teve uma nova visão...",
+   "c0": 1630,
+   "c1": 1680,
+   "palavras": [
+    257,
+    264
+   ],
+   "intencao": "suspense",
+   "justificativa": "rascunho por regra (\\.\\.\\.|…)",
+   "pausa_antes_s": 0.45,
+   "pausa_depois_s": 0.6,
+   "virgula_s": [
+    0.16,
+    0.32
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 29,
+   "texto": "Dessa vez, ele viu o próprio homem que havia tentado ajudar caído no chão.",
+   "c0": 1682,
+   "c1": 1756,
+   "palavras": [
+    265,
+    278
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 30,
+   "texto": "Será que Matheus conseguiria mudar aquele futuro?",
+   "c0": 1758,
+   "c1": 1807,
+   "palavras": [
+    279,
+    285
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "rascunho por regra (\\?\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 31,
+   "texto": "Continua no episódio 2...",
+   "c0": 1809,
+   "c1": 1834,
+   "palavras": [
+    286,
+    289
+   ],
+   "intencao": "suspense",
+   "justificativa": "rascunho por regra (\\.\\.\\.|…)",
+   "pausa_antes_s": 0.45,
+   "pausa_depois_s": 0.6,
+   "virgula_s": [
+    0.16,
+    0.32
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  }
+ ],
+ "ajustes_pausa": {},
+ "regras": {
+  "teto_geral_s": 0.7,
+  "tetos_por_intencao_s": {
+   "suspense": 0.7,
+   "descoberta": 0.7,
+   "surpresa": 0.5,
+   "acao": 0.15
+  },
+  "pausa_inicio_s": 0.15,
+  "pausa_final_s": 0.5,
+  "pausa_sem_pontuacao_inadequada_s": 0.25,
+  "pausa_sem_pontuacao_alvo_s": 0.1
+ },
+ "modo": "expressivo",
+ "emocao": []
+}

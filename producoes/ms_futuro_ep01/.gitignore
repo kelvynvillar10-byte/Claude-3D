@@ -1,0 +1,6 @@
+# arquivos de trabalho (registros de render e mixagem provisória; o áudio final vai dentro do vídeo exportado)
+logs/
+saida/*.wav
+# vídeo inteiro de 286 MB (acima do limite do GitHub); versionado em 4 partes em export/partes/ (corte sem recodificar)
+export/MC_ms_futuro_ep01_v1.mp4
+export/MC_ms_futuro_ep01_v2.mp4

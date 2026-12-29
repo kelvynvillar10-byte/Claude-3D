@@ -1,0 +1,926 @@
+{
+ "versao": 1,
+ "revisado": true,
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Matheus ficou olhando para Rafael, sem entender como ele sabia sobre aquela visão.",
+   "c0": 0,
+   "c1": 82,
+   "palavras": [
+    0,
+    12
+   ],
+   "intencao": "explicacao",
+   "justificativa": "revisado: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 2,
+   "texto": "Então perguntou:\n\n\"Como tu sabe quem eu encontrei?",
+   "c0": 84,
+   "c1": 134,
+   "palavras": [
+    13,
+    20
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "revisado: (\\?\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 3,
+   "texto": "E o que está escondendo de mim?",
+   "c0": 135,
+   "c1": 166,
+   "palavras": [
+    21,
+    27
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "revisado: (\\?\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 4,
+   "texto": "\"\n\nRafael abaixou a cabeça e respirou fundo.",
+   "c0": 166,
+   "c1": 210,
+   "palavras": [
+    28,
+    34
+   ],
+   "intencao": "explicacao",
+   "justificativa": "revisado: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 5,
+   "texto": "Depois de alguns segundos, revelou:\n\n\"Porque eu já passei por tudo isso, Matheus...",
+   "c0": 212,
+   "c1": 295,
+   "palavras": [
+    35,
+    47
+   ],
+   "intencao": "descoberta",
+   "justificativa": "revisado: (\\brevel)",
+   "pausa_antes_s": 0.6,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 6,
+   "texto": "\"\n\nMatheus ficou completamente confuso.",
+   "c0": 295,
+   "c1": 334,
+   "palavras": [
+    48,
+    51
+   ],
+   "intencao": "explicacao",
+   "justificativa": "revisado: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 7,
+   "texto": "Rafael explicou que, alguns anos antes, também tinha encontrado uma pessoa misteriosa que conseguia prever o futuro.",
+   "c0": 336,
+   "c1": 452,
+   "palavras": [
+    52,
+    68
+   ],
+   "intencao": "misterio",
+   "justificativa": "revisado: (\\bmist[eé]ri)",
+   "pausa_antes_s": 0.4,
+   "pausa_depois_s": 0.4,
+   "virgula_s": [
+    0.14,
+    0.28
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 8,
+   "texto": "Essa pessoa havia dado a ele uma missão: encontrar alguém capaz de enxergar o futuro e ajudá-lo a impedir uma grande tragédia.",
+   "c0": 454,
+   "c1": 580,
+   "palavras": [
+    69,
+    90
+   ],
+   "intencao": "explicacao",
+   "justificativa": "revisado: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 9,
+   "texto": "E esse alguém era Matheus.",
+   "c0": 582,
+   "c1": 608,
+   "palavras": [
+    91,
+    95
+   ],
+   "intencao": "explicacao",
+   "justificativa": "revisado: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 10,
+   "texto": "Mas havia um detalhe que Rafael ainda não tinha contado...",
+   "c0": 610,
+   "c1": 668,
+   "palavras": [
+    96,
+    105
+   ],
+   "intencao": "suspense",
+   "justificativa": "revisado: (\\.\\.\\.|…)",
+   "pausa_antes_s": 0.45,
+   "pausa_depois_s": 0.6,
+   "virgula_s": [
+    0.16,
+    0.32
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 11,
+   "texto": "O poder de Matheus não apareceu por acaso.",
+   "c0": 670,
+   "c1": 712,
+   "palavras": [
+    106,
+    113
+   ],
+   "intencao": "explicacao",
+   "justificativa": "revisado: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 12,
+   "texto": "Tudo começou quando ele sofreu um acidente misterioso ainda criança.",
+   "c0": 714,
+   "c1": 782,
+   "palavras": [
+    114,
+    123
+   ],
+   "intencao": "misterio",
+   "justificativa": "revisado: (\\bmist[eé]ri)",
+   "pausa_antes_s": 0.4,
+   "pausa_depois_s": 0.4,
+   "virgula_s": [
+    0.14,
+    0.28
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 13,
+   "texto": "Naquele dia, uma pessoa desconhecida salvou sua vida e deixou algo dentro dele: a capacidade de enxergar possibilidades do futuro.",
+   "c0": 784,
+   "c1": 914,
+   "palavras": [
+    124,
+    143
+   ],
+   "intencao": "misterio",
+   "justificativa": "revisado: (\\bdesconhecid)",
+   "pausa_antes_s": 0.4,
+   "pausa_depois_s": 0.4,
+   "virgula_s": [
+    0.14,
+    0.28
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 14,
+   "texto": "Matheus ficou assustado e perguntou:\n\n\"Então quer dizer que tudo isso foi planejado?",
+   "c0": 916,
+   "c1": 1000,
+   "palavras": [
+    144,
+    156
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "revisado: (\\?\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 15,
+   "texto": "\"\n\nRafael respondeu:\n\n\"Não exatamente.",
+   "c0": 1000,
+   "c1": 1038,
+   "palavras": [
+    157,
+    160
+   ],
+   "intencao": "explicacao",
+   "justificativa": "revisado: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 16,
+   "texto": "Mas existe uma coisa que tu ainda não sabe...",
+   "c0": 1039,
+   "c1": 1084,
+   "palavras": [
+    161,
+    169
+   ],
+   "intencao": "suspense",
+   "justificativa": "revisado: (\\.\\.\\.|…)",
+   "pausa_antes_s": 0.45,
+   "pausa_depois_s": 0.6,
+   "virgula_s": [
+    0.16,
+    0.32
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 17,
+   "texto": "\"\n\nNaquele instante, Matheus começou a ter outra visão.",
+   "c0": 1084,
+   "c1": 1139,
+   "palavras": [
+    170,
+    177
+   ],
+   "intencao": "explicacao",
+   "justificativa": "revisado: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 18,
+   "texto": "A cidade estava destruída novamente.",
+   "c0": 1141,
+   "c1": 1177,
+   "palavras": [
+    178,
+    182
+   ],
+   "intencao": "explicacao",
+   "justificativa": "revisado: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 19,
+   "texto": "Mas dessa vez ele viu o que realmente provocava a tragédia.",
+   "c0": 1179,
+   "c1": 1238,
+   "palavras": [
+    183,
+    193
+   ],
+   "intencao": "explicacao",
+   "justificativa": "revisado: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 20,
+   "texto": "Era uma enorme máquina escondida debaixo da cidade, que estava causando explosões e apagões.",
+   "c0": 1240,
+   "c1": 1332,
+   "palavras": [
+    194,
+    207
+   ],
+   "intencao": "tensao",
+   "justificativa": "revisado: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 21,
+   "texto": "E diante dela estava seu próprio eu do futuro!",
+   "c0": 1334,
+   "c1": 1380,
+   "palavras": [
+    208,
+    216
+   ],
+   "intencao": "surpresa",
+   "justificativa": "revisado: (!\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 22,
+   "texto": "Matheus entendeu tudo.",
+   "c0": 1382,
+   "c1": 1404,
+   "palavras": [
+    217,
+    219
+   ],
+   "intencao": "explicacao",
+   "justificativa": "revisado: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 23,
+   "texto": "Seu eu do futuro havia tentado controlar cada acontecimento, mudar cada destino e impedir todos os problemas.",
+   "c0": 1406,
+   "c1": 1515,
+   "palavras": [
+    220,
+    236
+   ],
+   "intencao": "explicacao",
+   "justificativa": "revisado: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 24,
+   "texto": "Mas, ao tentar controlar tudo, acabou provocando justamente a destruição que queria evitar.",
+   "c0": 1517,
+   "c1": 1608,
+   "palavras": [
+    237,
+    249
+   ],
+   "intencao": "explicacao",
+   "justificativa": "revisado: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 25,
+   "texto": "Matheus percebeu que precisava fazer diferente.",
+   "c0": 1610,
+   "c1": 1657,
+   "palavras": [
+    250,
+    255
+   ],
+   "intencao": "descoberta",
+   "justificativa": "revisado: (\\bpercebe[ur])",
+   "pausa_antes_s": 0.6,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 26,
+   "texto": "Em vez de tentar prever cada detalhe, decidiu confiar nas próprias escolhas e agir para desligar a máquina.",
+   "c0": 1659,
+   "c1": 1766,
+   "palavras": [
+    256,
+    273
+   ],
+   "intencao": "explicacao",
+   "justificativa": "revisado: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 27,
+   "texto": "Com a ajuda de Rafael, encontrou a entrada secreta e conseguiu desligá-la segundos antes de uma grande explosão.",
+   "c0": 1768,
+   "c1": 1880,
+   "palavras": [
+    274,
+    291
+   ],
+   "intencao": "explicacao",
+   "justificativa": "revisado: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 28,
+   "texto": "A cidade foi salva!",
+   "c0": 1882,
+   "c1": 1901,
+   "palavras": [
+    292,
+    295
+   ],
+   "intencao": "conclusao",
+   "justificativa": "revisado: (!\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 29,
+   "texto": "Depois de tudo, Matheus percebeu que seus olhos já não brilhavam mais.",
+   "c0": 1903,
+   "c1": 1973,
+   "palavras": [
+    296,
+    307
+   ],
+   "intencao": "descoberta",
+   "justificativa": "revisado: (\\bpercebe[ur])",
+   "pausa_antes_s": 0.6,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 30,
+   "texto": "Ele tentou tocar em Rafael para ver seu futuro...",
+   "c0": 1975,
+   "c1": 2024,
+   "palavras": [
+    308,
+    316
+   ],
+   "intencao": "suspense",
+   "justificativa": "revisado: (\\.\\.\\.|…)",
+   "pausa_antes_s": 0.45,
+   "pausa_depois_s": 0.6,
+   "virgula_s": [
+    0.16,
+    0.32
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 31,
+   "texto": "Mas não conseguiu enxergar absolutamente nada.",
+   "c0": 2026,
+   "c1": 2072,
+   "palavras": [
+    317,
+    322
+   ],
+   "intencao": "explicacao",
+   "justificativa": "revisado: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 32,
+   "texto": "Seu poder havia desaparecido.",
+   "c0": 2074,
+   "c1": 2103,
+   "palavras": [
+    323,
+    326
+   ],
+   "intencao": "emocao",
+   "justificativa": "revisado: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 33,
+   "texto": "E, pela primeira vez, Matheus estava tranquilo sem saber o que aconteceria no dia seguinte.",
+   "c0": 2105,
+   "c1": 2196,
+   "palavras": [
+    327,
+    341
+   ],
+   "intencao": "explicacao",
+   "justificativa": "revisado: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 34,
+   "texto": "Porque finalmente entendeu que o futuro não existe para ser controlado...",
+   "c0": 2198,
+   "c1": 2271,
+   "palavras": [
+    342,
+    352
+   ],
+   "intencao": "emocao",
+   "justificativa": "revisado: (\\.\\.\\.|…)",
+   "pausa_antes_s": 0.45,
+   "pausa_depois_s": 0.6,
+   "virgula_s": [
+    0.16,
+    0.32
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 35,
+   "texto": "Ele existe para ser construído através das nossas escolhas.",
+   "c0": 2273,
+   "c1": 2332,
+   "palavras": [
+    353,
+    361
+   ],
+   "intencao": "conclusao",
+   "justificativa": "revisado: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 36,
+   "texto": "FIM DA MINISSÉRIE.",
+   "c0": 2334,
+   "c1": 2352,
+   "palavras": [
+    362,
+    364
+   ],
+   "intencao": "conclusao",
+   "justificativa": "revisado: (última frase)",
+   "pausa_antes_s": 0.5,
+   "pausa_depois_s": 0.0,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  }
+ ],
+ "ajustes_pausa": {
+  "20": {
+   "alvo_s": 0.45,
+   "motivo": "ritmo (encontrei → E): as duas perguntas do Matheus seguidas, sem buraco no meio da fala"
+  },
+  "31": {
+   "alvo_s": 0.12,
+   "motivo": "ritmo (cabeça → e): pausa sem pontuação no meio da frase"
+  },
+  "39": {
+   "alvo_s": 0.55,
+   "motivo": "suspense (revelou → Porque): respiro antes da revelação do Rafael"
+  },
+  "47": {
+   "alvo_s": 0.65,
+   "motivo": "reticência (…Matheus… → Matheus ficou): a revelação assenta"
+  },
+  "95": {
+   "alvo_s": 0.62,
+   "motivo": "virada (era Matheus → Mas havia um detalhe)"
+  },
+  "99": {
+   "alvo_s": 0.12,
+   "motivo": "ritmo (detalhe → que): pausa sem pontuação no meio da frase"
+  },
+  "105": {
+   "alvo_s": 0.65,
+   "motivo": "reticência (contado… → O poder): suspense antes do segredo"
+  },
+  "115": {
+   "alvo_s": 0.12,
+   "motivo": "ritmo (começou → quando): pausa sem pontuação no meio da frase"
+  },
+  "143": {
+   "alvo_s": 0.6,
+   "motivo": "teto: a pausa gravada de 0,83 s passa do limite de 0,7 s"
+  },
+  "160": {
+   "alvo_s": 0.6,
+   "motivo": "ritmo (Não exatamente. → Mas existe): a pausa gravada de 0,72 s passa do teto"
+  },
+  "169": {
+   "alvo_s": 0.68,
+   "motivo": "reticência (não sabe… → Naquele instante): virada para a visão"
+  },
+  "193": {
+   "alvo_s": 0.55,
+   "motivo": "suspense (tragédia → Era uma enorme máquina): respiro antes de mostrar a máquina"
+  },
+  "216": {
+   "alvo_s": 0.6,
+   "motivo": "revelação (eu do futuro! → Matheus entendeu): a surpresa assenta"
+  },
+  "231": {
+   "alvo_s": 0.12,
+   "motivo": "ritmo (destino → e): lista, pausa sem pontuação"
+  },
+  "291": {
+   "alvo_s": 0.5,
+   "motivo": "respiro curto antes de 'A cidade foi salva!'"
+  },
+  "295": {
+   "alvo_s": 0.62,
+   "motivo": "alívio (salva! → Depois de tudo): a tensão sai"
+  },
+  "316": {
+   "alvo_s": 0.65,
+   "motivo": "reticência (ver seu futuro… → Mas não conseguiu)"
+  },
+  "326": {
+   "alvo_s": 0.68,
+   "motivo": "virada (desaparecido → E, pela primeira vez)"
+  },
+  "341": {
+   "alvo_s": 0.55,
+   "motivo": "respiro antes da conclusão"
+  },
+  "352": {
+   "alvo_s": 0.65,
+   "motivo": "reticência (controlado… → Ele existe): a frase final assenta"
+  },
+  "361": {
+   "alvo_s": 0.7,
+   "motivo": "encerramento (escolhas → FIM DA MINISSÉRIE)"
+  }
+ },
+ "regras": {
+  "teto_geral_s": 0.7,
+  "tetos_por_intencao_s": {
+   "suspense": 0.7,
+   "descoberta": 0.7,
+   "surpresa": 0.5,
+   "acao": 0.15
+  },
+  "pausa_inicio_s": 0.15,
+  "pausa_final_s": 0.5,
+  "pausa_sem_pontuacao_inadequada_s": 0.25,
+  "pausa_sem_pontuacao_alvo_s": 0.1
+ },
+ "modo": "expressivo",
+ "emocao": [
+  {
+   "tipo": "fala_exclamada",
+   "i0": 208,
+   "i1": 216,
+   "texto": "E diante dela estava seu próprio eu do futuro",
+   "nivel_rel_db": -0.4,
+   "alvo_db": 1.5,
+   "db": 2.5,
+   "nota": "exclamação da narração (não é fala citada): o áudio veio plano; recebe o mínimo da fala exclamada, pedido do diretor de colocar a emoção"
+  },
+  {
+   "tipo": "fala_exclamada",
+   "i0": 292,
+   "i1": 295,
+   "texto": "A cidade foi salva",
+   "nivel_rel_db": -2.8,
+   "alvo_db": 1.5,
+   "db": 4.9,
+   "nota": "exclamação da narração (não é fala citada): o áudio veio plano; recebe o mínimo da fala exclamada, pedido do diretor de colocar a emoção"
+  }
+ ],
+ "emocao_removida": [
+  {
+   "texto": "FIM DA MINISSÉRIE",
+   "motivo": "título de encerramento em maiúsculas, não é grito; fica no nível gravado (+0,8 dB)"
+  }
+ ]
+}

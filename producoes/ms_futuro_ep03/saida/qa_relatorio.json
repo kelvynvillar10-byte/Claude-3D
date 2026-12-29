@@ -1,0 +1,284 @@
+{
+ "video": "MC_ms_futuro_ep03_v1.mp4",
+ "verificacoes": [
+  {
+   "verificacao": "formato",
+   "ok": true,
+   "detalhe": "1080×1920 · 30 qps · h264 + aac"
+  },
+  {
+   "verificacao": "duracao",
+   "ok": false,
+   "detalhe": "134.50 s (narração 132.30 s + cartela final); diretriz 60–120 s"
+  },
+  {
+   "verificacao": "ritmo",
+   "ok": false,
+   "detalhe": "65 planos · mediana 2.03 s · 29 cortes/min · 0 planos de rajada (≤ 0,7 s) · 13 de respiro (> 2,5 s) (referências: mediana 1,17–1,7 s)"
+  },
+  {
+   "verificacao": "movimento_personagens",
+   "ok": true,
+   "detalhe": "quadros com AÇÃO visível: 86 % · plano com menos ação: 2 % · só troca de pose do corpo: 29 %"
+  },
+  {
+   "verificacao": "camera_em_movimento",
+   "ok": false,
+   "detalhe": "câmera se move em 95 % dos quadros; planos com câmera parada: nenhum"
+  },
+  {
+   "verificacao": "mapa_fala_imagem",
+   "ok": true,
+   "detalhe": "63 palavras-chave, cada uma com a ação no plano certo no instante em que é dita"
+  },
+  {
+   "verificacao": "estado_sem_erro",
+   "ok": true,
+   "detalhe": "4035 quadros"
+  },
+  {
+   "verificacao": "cotovelos",
+   "ok": true,
+   "detalhe": "10666 braços verificados (todas as poses de todos os quadros), 0 invertido(s)"
+  },
+  {
+   "verificacao": "rigs_intactos",
+   "ok": true,
+   "detalhe": "nenhuma alteração nos rigs e módulos aprovados: Matheus (o mesmo do EP1), Matheus do futuro, Rafael e os figurantes (elenco_ms_futuro.py) são especificações"
+  },
+  {
+   "verificacao": "pes_sem_deslizar",
+   "ok": true,
+   "detalhe": "pé de apoio no ciclo: variação máxima 0.00 mm"
+  },
+  {
+   "verificacao": "loudness",
+   "ok": true,
+   "detalhe": "-15.8 LUFS · pico -1.0 dBTP · sem limitador (padrão da narração expressiva)"
+  },
+  {
+   "verificacao": "expressividade_no_master",
+   "ok": true,
+   "detalhe": "pior mudança -0.4 dB (frase 22; tolerância ±1 dB)"
+  },
+  {
+   "verificacao": "trilha_abaixo_da_voz",
+   "ok": true,
+   "detalhe": "voz acima da trilha onde soa: mediana 27.2 dB, mínimo 12.1 dB (mínimo exigido 10 dB)"
+  },
+  {
+   "verificacao": "legendas",
+   "ok": true,
+   "detalhe": "130 blocos · média 2.5 palavras · máx 3 · destaque amarelo em 51 % dos blocos"
+  },
+  {
+   "verificacao": "marca_dagua",
+   "ok": true,
+   "detalhe": "\"MODO CURIOSO\" (MODO branco 60 %, CURIOSO #ffc21f) no canto superior direito, em todos os quadros"
+  },
+  {
+   "verificacao": "estampas",
+   "ok": true,
+   "detalhe": "todo o elenco com estampa exatamente \"Modo Curioso\" (Matheus, Matheus do futuro, Rafael e os figurantes)"
+  },
+  {
+   "verificacao": "gancho",
+   "ok": true,
+   "detalhe": "a fala começa em 0.15 s; 1º corte em 1.59 s"
+  },
+  {
+   "verificacao": "final",
+   "ok": true,
+   "detalhe": "o relógio pisca entre ciano e branco + cartela CONTINUA NO EPISÓDIO 4 / MODO CURIOSO; quem deu o poder e o segredo do Rafael NÃO são revelados"
+  },
+  {
+   "verificacao": "padrao_elenco_v21",
+   "ok": true,
+   "detalhe": "elenco v2.1 + atuação natural (03/12/2026) + rosto v24 chamativo, acabamento HD e lente cinematográfica (09/12/2026)"
+  },
+  {
+   "verificacao": "atuacao_sem_tremor",
+   "ok": true,
+   "detalhe": "96 planos × personagem medidos; com tremor (≥ 5 trocas de sentido/s): nenhum"
+  },
+  {
+   "verificacao": "olho_branco_so_susto",
+   "ok": true,
+   "detalhe": "olho branco arregalado em 374 de 4918 rostos visíveis (8 %), só nos sustos: P27 (62), P37 (280), P52 (32)"
+  },
+  {
+   "verificacao": "bracos_sem_cruzar",
+   "ok": true,
+   "detalhe": "5333 poses de pé verificadas; 0 com braço/cotovelo cruzando ou mão no rosto"
+  },
+  {
+   "verificacao": "mao_no_apoio",
+   "ok": true,
+   "detalhe": "5332 mãos verificadas (todos os atores, 1 quadro a cada 2); deitados/sentados no apoio em 1 planos (P01); mão e braço nunca atravessam o chão nem a cama"
+  },
+  {
+   "verificacao": "velho_sem_olho_branco",
+   "ok": true,
+   "detalhe": "Matheus do futuro em 682 quadros amostrados; olho branco arregalado em 0"
+  },
+  {
+   "verificacao": "velho_relogio_apagado",
+   "ok": true,
+   "detalhe": "relógio rachado aceso em 0 de 682 quadros (deve ficar sempre apagado)"
+  },
+  {
+   "verificacao": "silencio_da_visao",
+   "ok": true,
+   "detalhe": "trilha zerada em [[41.06, 53.42], [102.82, 107.84]] (P22 começa em 41.06 s; P53 em 102.82 s)"
+  },
+  {
+   "verificacao": "rafael_mesmo_visual",
+   "ok": true,
+   "detalhe": "Rafael em 318 quadros amostrados, sempre a mesma especificação (cabelo crespo alto, camiseta azul-petróleo, calça oliva, tênis branco)"
+  },
+  {
+   "verificacao": "ator_no_quadro",
+   "ok": true,
+   "detalhe": "56 personagens × plano: cabeça dentro do quadro em ≥ 80 % dos quadros"
+  },
+  {
+   "verificacao": "maos_naturais_braco_vivo",
+   "ok": false,
+   "detalhe": "braços e mãos (pele, --ref): parados 31 % dos quadros, maior parada 4.43 s (alvo: ≤ ~20 % e nenhuma > 0,7 s; v24 20 % / 0,67 s)"
+  }
+ ],
+ "acao_por_plano": {
+  "P01": 0.021,
+  "P02": 1.0,
+  "P03": 1.0,
+  "P04": 1.0,
+  "P05": 1.0,
+  "P06": 1.0,
+  "P07": 1.0,
+  "P08": 0.133,
+  "P09": 1.0,
+  "P10": 0.674,
+  "P11": 0.864,
+  "P12": 0.203,
+  "P13": 0.098,
+  "P14": 1.0,
+  "P15": 0.528,
+  "P16": 1.0,
+  "P17": 0.31,
+  "P18": 1.0,
+  "P19": 1.0,
+  "P20": 1.0,
+  "P21": 1.0,
+  "P22": 1.0,
+  "P23": 1.0,
+  "P24": 1.0,
+  "P25": 0.015,
+  "P26": 1.0,
+  "P27": 1.0,
+  "P28": 1.0,
+  "P29": 1.0,
+  "P30": 1.0,
+  "P31": 1.0,
+  "P32": 1.0,
+  "P33": 1.0,
+  "P34": 1.0,
+  "P35": 1.0,
+  "P36": 1.0,
+  "P37": 1.0,
+  "P38": 1.0,
+  "P39": 1.0,
+  "P40": 1.0,
+  "P41": 1.0,
+  "P42": 1.0,
+  "P43": 1.0,
+  "P44": 1.0,
+  "P45": 1.0,
+  "P46": 1.0,
+  "P47": 1.0,
+  "P48": 1.0,
+  "P49": 1.0,
+  "P50": 1.0,
+  "P51": 1.0,
+  "P52": 0.406,
+  "P53": 0.702,
+  "P54": 0.717,
+  "P55": 1.0,
+  "P56": 0.366,
+  "P57": 1.0,
+  "P58": 0.228,
+  "P59": 1.0,
+  "P60": 1.0,
+  "P61": 0.034,
+  "P62": 0.682,
+  "P63": 1.0,
+  "P64": 1.0,
+  "P65": 1.0
+ },
+ "camera_por_plano": {
+  "P01": 0.917,
+  "P02": 0.915,
+  "P03": 0.927,
+  "P04": 0.912,
+  "P05": 1.0,
+  "P06": 1.0,
+  "P07": 1.0,
+  "P08": 0.967,
+  "P09": 0.933,
+  "P10": 0.953,
+  "P11": 0.886,
+  "P12": 0.928,
+  "P13": 0.927,
+  "P14": 0.907,
+  "P15": 0.889,
+  "P16": 0.9,
+  "P17": 0.917,
+  "P18": 0.947,
+  "P19": 1.0,
+  "P20": 1.0,
+  "P21": 0.923,
+  "P22": 1.0,
+  "P23": 0.915,
+  "P24": 1.0,
+  "P25": 0.985,
+  "P26": 1.0,
+  "P27": 1.0,
+  "P28": 1.0,
+  "P29": 1.0,
+  "P30": 1.0,
+  "P31": 0.952,
+  "P32": 0.962,
+  "P33": 0.929,
+  "P34": 0.966,
+  "P35": 0.932,
+  "P36": 0.925,
+  "P37": 0.893,
+  "P38": 0.8,
+  "P39": 0.917,
+  "P40": 0.915,
+  "P41": 1.0,
+  "P42": 1.0,
+  "P43": 1.0,
+  "P44": 0.839,
+  "P45": 0.97,
+  "P46": 0.88,
+  "P47": 0.951,
+  "P48": 1.0,
+  "P49": 0.935,
+  "P50": 0.909,
+  "P51": 0.843,
+  "P52": 0.938,
+  "P53": 0.84,
+  "P54": 1.0,
+  "P55": 0.951,
+  "P56": 0.927,
+  "P57": 0.928,
+  "P58": 0.912,
+  "P59": 0.917,
+  "P60": 1.0,
+  "P61": 0.949,
+  "P62": 0.886,
+  "P63": 1.0,
+  "P64": 1.0,
+  "P65": 1.0
+ }
+}

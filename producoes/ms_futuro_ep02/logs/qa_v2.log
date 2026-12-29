@@ -1,0 +1,32 @@
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/05-reset-dirs-sample.conf", line 6: unknown element "reset-dirs"
+OK    formato — 1080×1920 · 30 qps · h264 + aac
+FALHA duracao — 126.20 s (narração 124.00 s + cartela final); diretriz 60–120 s
+OK    ritmo — 72 planos · mediana 1.77 s · 34 cortes/min · 4 planos de rajada (≤ 0,7 s) · 9 de respiro (> 2,5 s) (referências: mediana 1,17–1,7 s)
+OK    movimento_personagens — quadros com AÇÃO visível: 86 % · plano com menos ação: 4 % · só troca de pose do corpo: 37 %
+FALHA camera_em_movimento — câmera se move em 95 % dos quadros; planos com câmera parada: nenhum
+OK    mapa_fala_imagem — 62 palavras-chave, cada uma com a ação no plano certo no instante em que é dita
+OK    estado_sem_erro — 3786 quadros
+OK    cotovelos — 12866 braços verificados (todas as poses de todos os quadros), 0 invertido(s)
+OK    rigs_intactos — nenhuma alteração nos rigs e módulos aprovados: Matheus (o mesmo do EP1), Rafael, o apressado, a namorada, o namorado, o vigia e os figurantes (elenco_ms_futuro.py) são especificações
+OK    pes_sem_deslizar — pé de apoio no ciclo: variação máxima 0.00 mm
+OK    loudness — -15.6 LUFS · pico -1.0 dBTP · sem limitador (padrão da narração expressiva)
+OK    expressividade_no_master — pior mudança +0.6 dB (frase 20; tolerância ±1 dB)
+OK    trilha_abaixo_da_voz — voz acima da trilha onde soa: mediana 23.2 dB, mínimo 10.5 dB (mínimo exigido 10 dB)
+OK    legendas — 121 blocos · média 2.6 palavras · máx 3 · destaque amarelo em 60 % dos blocos
+OK    marca_dagua — "MODO CURIOSO" (MODO branco 60 %, CURIOSO #ffc21f) no canto superior direito, em todos os quadros
+OK    estampas — todo o elenco com estampa exatamente "Modo Curioso" (Matheus, Rafael, o criminoso e os figurantes)
+OK    gancho — a fala começa em 0.15 s; 1º corte em 1.50 s
+OK    final — o relógio entre ciano e vermelho + cartela CONTINUA NO EPISÓDIO 3 / MODO CURIOSO; o motivo da explosão NÃO é revelado (mistério para o EP3)
+OK    padrao_elenco_v21 — elenco v2.1 + atuação natural (03/12/2026) + rosto v24 chamativo, acabamento HD e lente cinematográfica (09/12/2026)
+OK    atuacao_sem_tremor — 134 planos × personagem medidos; com tremor (≥ 5 trocas de sentido/s): nenhum
+OK    olho_branco_so_susto — olho branco arregalado em 1094 de 5684 rostos visíveis (19 %), só nos sustos: P01 (45), P03 (45), P17 (28), P32 (10), P33 (13), P50 (246), P51 (207), P52 (108), P53 (62), P54 (72), P58 (58), P60 (66), P61 (59), P63 (75)
+OK    bracos_sem_cruzar — 6353 poses de pé verificadas; 0 com braço/cotovelo cruzando ou mão no rosto
+OK    mao_no_apoio — 6436 mãos verificadas (todos os atores, 1 quadro a cada 2); deitados/sentados no apoio em 3 planos (P06, P38, P39); mão e braço nunca atravessam o chão nem a cama
+OK    criminoso_sem_rosto — criminoso visível em 153 quadros amostrados, com balaclava preta em todos (boné preto + balaclava; rosto nunca desenhado)
+OK    arma_sem_disparo — pistola genérica só apontada: nenhum efeito de disparo, nenhum sangue (pedido do planejamento aprovado)
+OK    arma_aponta_alvo — 76 quadros com a pistola na mão (planos P02, P10, P12, P13; em escorço para a câmera: —); cano a < 30° do alvo e nunca para quem segura
+OK    rafael_mesmo_visual — Rafael em 245 quadros amostrados, sempre a mesma especificação (cabelo crespo alto, camiseta azul-petróleo, calça oliva, tênis branco)
+OK    ator_no_quadro — 68 personagens × plano: cabeça dentro do quadro em ≥ 80 % dos quadros
+FALHA maos_naturais_braco_vivo — braços e mãos (pele, --ref): parados 32 % dos quadros, maior parada 2.13 s (alvo: ≤ ~20 % e nenhuma > 0,7 s; v24 20 % / 0,67 s)
+
+QA: 26/29

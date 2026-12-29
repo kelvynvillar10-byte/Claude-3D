@@ -1,0 +1,269 @@
+{
+ "video": "MC_ep09_dias_de_vida_v1.mp4",
+ "verificacoes": [
+  {
+   "verificacao": "formato",
+   "ok": true,
+   "detalhe": "1080×1920 · 30 qps · h264 + aac"
+  },
+  {
+   "verificacao": "duracao",
+   "ok": false,
+   "detalhe": "122.70 s (narração 120.56 s + cartela final); diretriz 60–120 s"
+  },
+  {
+   "verificacao": "ritmo",
+   "ok": true,
+   "detalhe": "75 planos · mediana 1.51 s · 36 cortes/min · 25 planos entre 1,5 e 2 s · 2 acima de 3 s (referências: mediana 1,7 s, 31 cortes/min)"
+  },
+  {
+   "verificacao": "movimento_personagens",
+   "ok": true,
+   "detalhe": "quadros com AÇÃO visível (deslocamento, gesto, troca de pose/vista/expressão, efeito ou tela animando): 86 % · plano com menos ação: 2 % · só troca de pose do corpo: 24 % (atuação natural aprovada em 03/12: pose a pose, pose segurada entre as trocas)"
+  },
+  {
+   "verificacao": "camera_em_movimento",
+   "ok": true,
+   "detalhe": "câmera se move em 100 % dos quadros; planos com câmera parada: nenhum"
+  },
+  {
+   "verificacao": "mapa_fala_imagem",
+   "ok": true,
+   "detalhe": "52 palavras-chave, cada uma com a ação no plano certo (ou no sub-corte de câmera dele) no instante em que é dita"
+  },
+  {
+   "verificacao": "cotovelos",
+   "ok": true,
+   "detalhe": "8220 braços verificados (todas as poses de todos os quadros, elenco inteiro), 0 invertido(s)"
+  },
+  {
+   "verificacao": "rigs_intactos",
+   "ok": true,
+   "detalhe": "nenhuma alteração nos rigs aprovados (Heitor v2, adultos, elenco v2.1): Lucas, o senhor, a mãe e o pai são especificações novas em elenco_ep09.py"
+  },
+  {
+   "verificacao": "pes_sem_deslizar",
+   "ok": true,
+   "detalhe": "pé de apoio no ciclo: variação máxima 0.00 mm (personagem avança à velocidade do ciclo: Lucas 1.11 m/s correndo e 0.50 m/s andando)"
+  },
+  {
+   "verificacao": "loudness",
+   "ok": true,
+   "detalhe": "-15.6 LUFS · pico -1.0 dBTP · sem limitador no master (padrão da narração expressiva: o limitador achatava o grito; ganho limitado pelo pico verdadeiro, por isso abaixo de −14 LUFS)"
+  },
+  {
+   "verificacao": "expressividade_no_master",
+   "ok": true,
+   "detalhe": "nível de cada frase relativo à mediana, voz × master: pior mudança +0.9 dB (frase 7; tolerância ±1 dB); falas com emoção no master: frase 21 +0.6 dB, frase 22 -0.8 dB, frase 33 +2.6 dB"
+  },
+  {
+   "verificacao": "numeros_na_tela",
+   "ok": true,
+   "detalhe": "4 números com rótulo grande: 27.394 (o número do Lucas, com a contagem de segundos); 3 DIAS (o senhor); 07:00 e 03:17 (relógios); 15.110 / 22.480 / 8.902 (as pessoas na rua)"
+  },
+  {
+   "verificacao": "legendas",
+   "ok": true,
+   "detalhe": "122 blocos · média 2.5 palavras · máx 3 · destaque amarelo em 47 % dos blocos"
+  },
+  {
+   "verificacao": "marca_dagua",
+   "ok": true,
+   "detalhe": "\"MODO CURIOSO\" (MODO branco 60 %, CURIOSO #ffc21f) no canto superior direito, em todos os quadros"
+  },
+  {
+   "verificacao": "estampas",
+   "ok": true,
+   "detalhe": "todo o elenco (Lucas de pijama e de rua, o senhor, a mãe, o pai e os passantes) com a estampa/patch exatamente \"Modo Curioso\""
+  },
+  {
+   "verificacao": "gancho",
+   "ok": false,
+   "detalhe": "a fala começa em 0.15 s com o Lucas dormindo e acordando; o número vermelho aparece em 2.8 s; 1º corte em 2.05 s"
+  },
+  {
+   "verificacao": "cabeca_sem_aceno_continuo",
+   "ok": true,
+   "detalhe": "sem a 'vida' de aceno do EP04 (pedido do diretor): ângulo médio da cabeça 3.7° (EP04 somava ±7,5° contínuos); a cabeça só mexe nas ações e na respiração"
+  },
+  {
+   "verificacao": "final",
+   "ok": true,
+   "detalhe": "a mensagem no espelho + a pergunta ao público (SIM / NÃO) + CTA na fala + cartela COMENTA AÍ: VOCÊ GOSTARIA DE SABER? / SEGUE AÍ! / MODO CURIOSO"
+  },
+  {
+   "verificacao": "padrao_elenco_v21",
+   "ok": true,
+   "detalhe": "ELENCO=v2 (elenco v2.1) · ATUACAO=natural · LUZ=ref — padrão aprovado pelo diretor em 03/12/2026"
+  },
+  {
+   "verificacao": "atuacao_sem_tremor",
+   "ok": true,
+   "detalhe": "88 planos × personagem medidos; com tremor (≥ 5 trocas de sentido/s): nenhum"
+  },
+  {
+   "verificacao": "olho_branco_so_susto",
+   "ok": true,
+   "detalhe": "olho branco arregalado em 144 de 3486 rostos visíveis (4 %), só nos sustos: C09 (45), C09s1 (66), K38 (1), K38s1 (32)"
+  },
+  {
+   "verificacao": "bracos_sem_cruzar",
+   "ok": true,
+   "detalhe": "3840 poses de pé verificadas; 0 com braço/cotovelo cruzando ou mão no rosto"
+  }
+ ],
+ "acao_por_plano": {
+  "A01": 0.742,
+  "A02": 1.0,
+  "A02s1": 1.0,
+  "B03": 1.0,
+  "B04": 1.0,
+  "B04s1": 1.0,
+  "C05": 1.0,
+  "C06": 1.0,
+  "C07": 0.742,
+  "C08": 0.152,
+  "C08s1": 0.019,
+  "C09": 0.867,
+  "C09s1": 1.0,
+  "D10": 1.0,
+  "D10s1": 1.0,
+  "D11": 0.343,
+  "D11s1": 0.818,
+  "D11b": 1.0,
+  "E12": 1.0,
+  "E12b": 1.0,
+  "E13": 1.0,
+  "E13b": 1.0,
+  "E14": 1.0,
+  "E14s1": 1.0,
+  "E14b": 1.0,
+  "F15": 1.0,
+  "F16": 1.0,
+  "F17": 1.0,
+  "F18": 1.0,
+  "F19": 1.0,
+  "F20": 1.0,
+  "G21": 1.0,
+  "G22": 1.0,
+  "G23": 1.0,
+  "G24": 1.0,
+  "G24b": 1.0,
+  "H25": 1.0,
+  "H26": 1.0,
+  "H26s1": 1.0,
+  "H27": 1.0,
+  "H27s1": 1.0,
+  "H28": 1.0,
+  "H28s1": 1.0,
+  "H28s2": 1.0,
+  "I29": 1.0,
+  "I29s1": 1.0,
+  "I29s2": 1.0,
+  "I29s3": 1.0,
+  "I30": 1.0,
+  "I30s1": 1.0,
+  "I31": 1.0,
+  "I31s1": 1.0,
+  "J32": 1.0,
+  "J32s1": 1.0,
+  "J33": 1.0,
+  "J34": 1.0,
+  "J35": 1.0,
+  "J35s1": 1.0,
+  "K36": 1.0,
+  "K36s1": 1.0,
+  "K37": 0.038,
+  "K37s1": 0.02,
+  "K38": 1.0,
+  "K38s1": 1.0,
+  "K39": 0.028,
+  "K39s1": 0.023,
+  "K39s2": 0.026,
+  "K39s3": 0.022,
+  "K40": 0.026,
+  "K40s1": 0.016,
+  "L41": 0.444,
+  "L42": 1.0,
+  "L43": 1.0,
+  "L43s1": 1.0,
+  "FIM": 1.0
+ },
+ "camera_por_plano": {
+  "A01": 1.0,
+  "A02": 1.0,
+  "A02s1": 1.0,
+  "B03": 1.0,
+  "B04": 1.0,
+  "B04s1": 1.0,
+  "C05": 1.0,
+  "C06": 1.0,
+  "C07": 1.0,
+  "C08": 1.0,
+  "C08s1": 1.0,
+  "C09": 1.0,
+  "C09s1": 1.0,
+  "D10": 1.0,
+  "D10s1": 1.0,
+  "D11": 1.0,
+  "D11s1": 1.0,
+  "D11b": 1.0,
+  "E12": 1.0,
+  "E12b": 1.0,
+  "E13": 1.0,
+  "E13b": 1.0,
+  "E14": 1.0,
+  "E14s1": 1.0,
+  "E14b": 1.0,
+  "F15": 1.0,
+  "F16": 1.0,
+  "F17": 1.0,
+  "F18": 1.0,
+  "F19": 1.0,
+  "F20": 1.0,
+  "G21": 1.0,
+  "G22": 1.0,
+  "G23": 1.0,
+  "G24": 1.0,
+  "G24b": 1.0,
+  "H25": 1.0,
+  "H26": 1.0,
+  "H26s1": 1.0,
+  "H27": 1.0,
+  "H27s1": 1.0,
+  "H28": 1.0,
+  "H28s1": 1.0,
+  "H28s2": 1.0,
+  "I29": 1.0,
+  "I29s1": 1.0,
+  "I29s2": 1.0,
+  "I29s3": 1.0,
+  "I30": 1.0,
+  "I30s1": 1.0,
+  "I31": 1.0,
+  "I31s1": 1.0,
+  "J32": 1.0,
+  "J32s1": 1.0,
+  "J33": 1.0,
+  "J34": 1.0,
+  "J35": 1.0,
+  "J35s1": 1.0,
+  "K36": 1.0,
+  "K36s1": 1.0,
+  "K37": 1.0,
+  "K37s1": 1.0,
+  "K38": 1.0,
+  "K38s1": 1.0,
+  "K39": 1.0,
+  "K39s1": 1.0,
+  "K39s2": 1.0,
+  "K39s3": 1.0,
+  "K40": 0.974,
+  "K40s1": 1.0,
+  "L41": 1.0,
+  "L42": 1.0,
+  "L43": 1.0,
+  "L43s1": 1.0,
+  "FIM": 1.0
+ }
+}

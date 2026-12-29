@@ -1,0 +1,763 @@
+{
+ "versao": 1,
+ "revisado": true,
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Dudu estava olhando pela janela daquela mansão gigantesca, sem acreditar no que seus olhos estavam vendo...",
+   "c0": 0,
+   "c1": 107,
+   "palavras": [
+    0,
+    15
+   ],
+   "intencao": "suspense",
+   "justificativa": "rascunho por regra (\\.\\.\\.|…)",
+   "pausa_antes_s": 0.45,
+   "pausa_depois_s": 0.6,
+   "virgula_s": [
+    0.16,
+    0.32
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 2,
+   "texto": "Sentado no sofá, tomando tranquilamente uma xícara de café, estava Seu Sebastião!",
+   "c0": 109,
+   "c1": 190,
+   "palavras": [
+    16,
+    27
+   ],
+   "intencao": "descoberta",
+   "justificativa": "revisão: a revelação: quem está no sofá",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 3,
+   "texto": "O mesmo senhor que todos os dias atravessava aquela pequena porta no muro.",
+   "c0": 192,
+   "c1": 266,
+   "palavras": [
+    28,
+    40
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 4,
+   "texto": "Dudu ficou paralisado.",
+   "c0": 268,
+   "c1": 290,
+   "palavras": [
+    41,
+    43
+   ],
+   "intencao": "suspense",
+   "justificativa": "revisão: paralisado: respiro dramático depois",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 5,
+   "texto": "Mas, antes que pudesse perguntar qualquer coisa, Seu Sebastião olhou diretamente para ele e disse:\n\n\"Então você finalmente descobriu...",
+   "c0": 292,
+   "c1": 427,
+   "palavras": [
+    44,
+    62
+   ],
+   "intencao": "descoberta",
+   "justificativa": "rascunho por regra (\\bdescobri)",
+   "pausa_antes_s": 0.6,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 6,
+   "texto": "\"\n\nDudu perguntou, assustado:\n\n\"Foi você que criou esse muro?",
+   "c0": 427,
+   "c1": 488,
+   "palavras": [
+    63,
+    71
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "rascunho por regra (\\?\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 7,
+   "texto": "Você sabia que os dois lados eram praticamente iguais?",
+   "c0": 489,
+   "c1": 543,
+   "palavras": [
+    72,
+    80
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "rascunho por regra (\\bvoc[eê] sabia\\b)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 8,
+   "texto": "\"\n\nSeu Sebastião deu uma risada e respondeu:\n\n\"Claro que sabia!",
+   "c0": 543,
+   "c1": 606,
+   "palavras": [
+    81,
+    90
+   ],
+   "intencao": "entusiasmo",
+   "justificativa": "rascunho por regra (!\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 9,
+   "texto": "Durante todos esses anos, fiz os moradores acreditarem que existia um lado rico e um lado pobre.",
+   "c0": 607,
+   "c1": 703,
+   "palavras": [
+    91,
+    107
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 10,
+   "texto": "Enquanto eles brigavam e se odiavam, eu controlava tudo daqui de cima!",
+   "c0": 704,
+   "c1": 774,
+   "palavras": [
+    108,
+    119
+   ],
+   "intencao": "entusiasmo",
+   "justificativa": "rascunho por regra (!\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 11,
+   "texto": "\"\n\nDudu não conseguia acreditar.",
+   "c0": 774,
+   "c1": 806,
+   "palavras": [
+    120,
+    123
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 12,
+   "texto": "Seu Sebastião explicou que a mansão, a escada dourada e todo aquele luxo eram sustentados pelo trabalho e pelo dinheiro que ele tirava dos próprios moradores.",
+   "c0": 808,
+   "c1": 966,
+   "palavras": [
+    124,
+    149
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 13,
+   "texto": "Revoltado, Dudu deu meia-volta e saiu correndo.",
+   "c0": 968,
+   "c1": 1015,
+   "palavras": [
+    150,
+    156
+   ],
+   "intencao": "acao",
+   "justificativa": "rascunho por regra (\\bcorr[eiu])",
+   "pausa_antes_s": 0.12,
+   "pausa_depois_s": 0.15,
+   "virgula_s": [
+    0.05,
+    0.12
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 14,
+   "texto": "Desceu aquela escadaria dourada o mais rápido que conseguiu, atravessou o caminho entre as nuvens e escalou novamente o muro usando suas duas cenouras.",
+   "c0": 1017,
+   "c1": 1168,
+   "palavras": [
+    157,
+    180
+   ],
+   "intencao": "tensao",
+   "justificativa": "rascunho por regra (\\brápido\\b)",
+   "pausa_antes_s": 0.15,
+   "pausa_depois_s": 0.2,
+   "virgula_s": [
+    0.06,
+    0.15
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 15,
+   "texto": "Quando chegou ao outro lado, correu pelas ruas gritando:\n\n\"ACORDEM!",
+   "c0": 1170,
+   "c1": 1237,
+   "palavras": [
+    181,
+    190
+   ],
+   "intencao": "acao",
+   "justificativa": "rascunho por regra (\\bcorr[eiu])",
+   "pausa_antes_s": 0.12,
+   "pausa_depois_s": 0.15,
+   "virgula_s": [
+    0.05,
+    0.12
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 16,
+   "texto": "EU DESCOBRI QUEM ESTÁ POR TRÁS DE TUDO!",
+   "c0": 1238,
+   "c1": 1277,
+   "palavras": [
+    191,
+    198
+   ],
+   "intencao": "descoberta",
+   "justificativa": "rascunho por regra (\\bdescobri)",
+   "pausa_antes_s": 0.6,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 17,
+   "texto": "\"\n\nOs moradores saíram de suas casas, sem entender nada.",
+   "c0": 1277,
+   "c1": 1333,
+   "palavras": [
+    199,
+    207
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 18,
+   "texto": "Dudu apontou para a pequena porta no muro e revelou:\n\n\"É O SEU SEBASTIÃO!",
+   "c0": 1335,
+   "c1": 1408,
+   "palavras": [
+    208,
+    221
+   ],
+   "intencao": "descoberta",
+   "justificativa": "rascunho por regra (\\brevel)",
+   "pausa_antes_s": 0.6,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 19,
+   "texto": "ELE MENTIU PRA TODO MUNDO!",
+   "c0": 1409,
+   "c1": 1435,
+   "palavras": [
+    222,
+    226
+   ],
+   "intencao": "entusiasmo",
+   "justificativa": "rascunho por regra (!\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 20,
+   "texto": "OS DOIS LADOS SÃO IGUAIS!",
+   "c0": 1436,
+   "c1": 1461,
+   "palavras": [
+    227,
+    231
+   ],
+   "intencao": "entusiasmo",
+   "justificativa": "rascunho por regra (!\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 21,
+   "texto": "ELE FEZ A GENTE ACREDITAR QUE ÉRAMOS DIFERENTES PARA CONTROLAR NOSSA VIDA!",
+   "c0": 1462,
+   "c1": 1536,
+   "palavras": [
+    232,
+    243
+   ],
+   "intencao": "entusiasmo",
+   "justificativa": "rascunho por regra (!\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 22,
+   "texto": "\"\n\nNaquele momento, todos ficaram em silêncio.",
+   "c0": 1536,
+   "c1": 1582,
+   "palavras": [
+    244,
+    249
+   ],
+   "intencao": "suspense",
+   "justificativa": "revisão: o silêncio da multidão",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 23,
+   "texto": "Alguns começaram a chorar.",
+   "c0": 1584,
+   "c1": 1610,
+   "palavras": [
+    250,
+    253
+   ],
+   "intencao": "emocao",
+   "justificativa": "rascunho por regra (\\bchor)",
+   "pausa_antes_s": 0.4,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.14,
+    0.28
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 24,
+   "texto": "Outros ficaram furiosos.",
+   "c0": 1611,
+   "c1": 1635,
+   "palavras": [
+    254,
+    256
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 25,
+   "texto": "E quando Seu Sebastião apareceu na pequena porta, encontrou centenas de moradores esperando por ele.",
+   "c0": 1637,
+   "c1": 1737,
+   "palavras": [
+    257,
+    271
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 26,
+   "texto": "Pela primeira vez, ele não tinha para onde fugir.",
+   "c0": 1739,
+   "c1": 1788,
+   "palavras": [
+    272,
+    280
+   ],
+   "intencao": "suspense",
+   "justificativa": "revisão: encurralado",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 27,
+   "texto": "Os moradores decidiram derrubar o muro, e as duas partes da cidade finalmente se uniram.",
+   "c0": 1790,
+   "c1": 1878,
+   "palavras": [
+    281,
+    295
+   ],
+   "intencao": "explicacao",
+   "justificativa": "revisão: desfecho, não é ação corrida",
+   "pausa_antes_s": 0.12,
+   "pausa_depois_s": 0.15,
+   "virgula_s": [
+    0.05,
+    0.12
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 28,
+   "texto": "E Dudu?",
+   "c0": 1880,
+   "c1": 1887,
+   "palavras": [
+    296,
+    297
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "rascunho por regra (\\?\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 29,
+   "texto": "Dudu virou o garoto que revelou a maior mentira que aquela cidade já tinha conhecido.",
+   "c0": 1889,
+   "c1": 1974,
+   "palavras": [
+    298,
+    312
+   ],
+   "intencao": "descoberta",
+   "justificativa": "rascunho por regra (\\brevel)",
+   "pausa_antes_s": 0.6,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 30,
+   "texto": "Porque, no fim das contas, o muro mais difícil de derrubar nunca foi feito de tijolos...",
+   "c0": 1976,
+   "c1": 2064,
+   "palavras": [
+    313,
+    328
+   ],
+   "intencao": "suspense",
+   "justificativa": "revisão: reflexão final: a pausa em 'tijolos...' fica",
+   "pausa_antes_s": 0.12,
+   "pausa_depois_s": 0.15,
+   "virgula_s": [
+    0.05,
+    0.12
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 31,
+   "texto": "Foi feito de mentiras que fizeram as pessoas acreditarem que eram inimigas.",
+   "c0": 2066,
+   "c1": 2141,
+   "palavras": [
+    329,
+    340
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 32,
+   "texto": "E tu, teria coragem de enfrentar Seu Sebastião como Dudu fez?",
+   "c0": 2143,
+   "c1": 2204,
+   "palavras": [
+    341,
+    351
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "rascunho por regra (\\?\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  }
+ ],
+ "ajustes_pausa": {},
+ "regras": {
+  "teto_geral_s": 0.7,
+  "tetos_por_intencao_s": {
+   "suspense": 0.7,
+   "descoberta": 0.7,
+   "surpresa": 0.5,
+   "acao": 0.15
+  },
+  "pausa_inicio_s": 0.15,
+  "pausa_final_s": 0.5,
+  "pausa_sem_pontuacao_inadequada_s": 0.25,
+  "pausa_sem_pontuacao_alvo_s": 0.1
+ },
+ "modo": "expressivo",
+ "emocao": [
+  {
+   "tipo": "fala_exclamada",
+   "i0": 88,
+   "i1": 90,
+   "texto": "Claro que sabia",
+   "nivel_rel_db": 0.7,
+   "alvo_db": 1.5,
+   "db": 1.4
+  },
+  {
+   "tipo": "fala_exclamada",
+   "i0": 108,
+   "i1": 119,
+   "texto": "Enquanto eles brigavam e se odiavam eu controlava tudo daqui de cima",
+   "nivel_rel_db": -0.7,
+   "alvo_db": 1.5,
+   "db": 2.8
+  },
+  {
+   "tipo": "grito",
+   "i0": 190,
+   "i1": 198,
+   "texto": "ACORDEM EU DESCOBRI QUEM ESTÁ POR TRÁS DE TUDO",
+   "nivel_rel_db": 3.4,
+   "alvo_db": 3.5,
+   "db": 0.7
+  },
+  {
+   "tipo": "grito",
+   "i0": 220,
+   "i1": 243,
+   "texto": "SEU SEBASTIÃO ELE MENTIU PRA TODO MUNDO OS DOIS LADOS SÃO IGUAIS ELE FEZ A GENTE ACREDITAR QUE ÉRAMOS DIFERENTES PARA CONTROLAR NOSSA VIDA",
+   "nivel_rel_db": 3.7,
+   "alvo_db": 3.5,
+   "db": 0.0
+  }
+ ]
+}

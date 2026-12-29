@@ -1,0 +1,247 @@
+{
+ "video": "MC_ep08_clone_v1.mp4",
+ "verificacoes": [
+  {
+   "verificacao": "formato",
+   "ok": true,
+   "detalhe": "1080×1920 · 30 qps · h264 + aac"
+  },
+  {
+   "verificacao": "duracao",
+   "ok": false,
+   "detalhe": "137.43 s (narração 135.29 s + cartela final); diretriz 60–120 s"
+  },
+  {
+   "verificacao": "ritmo",
+   "ok": true,
+   "detalhe": "64 planos · mediana 1.83 s · 28 cortes/min · 19 planos entre 1,5 e 2 s · 8 acima de 3 s (referências: mediana 1,7 s, 31 cortes/min)"
+  },
+  {
+   "verificacao": "movimento_personagens",
+   "ok": true,
+   "detalhe": "quadros com AÇÃO visível (deslocamento, gesto, troca de pose/vista/expressão, efeito ou tela animando): 86 % · plano com menos ação: 14 % · só troca de pose do corpo: 35 % (atuação natural aprovada em 03/12: pose a pose, pose segurada entre as trocas)"
+  },
+  {
+   "verificacao": "camera_em_movimento",
+   "ok": true,
+   "detalhe": "câmera se move em 100 % dos quadros; planos com câmera parada: nenhum"
+  },
+  {
+   "verificacao": "mapa_fala_imagem",
+   "ok": true,
+   "detalhe": "66 palavras-chave, cada uma com a ação no plano certo no instante em que é dita"
+  },
+  {
+   "verificacao": "cotovelos",
+   "ok": true,
+   "detalhe": "10188 braços verificados (todas as poses de todos os quadros, elenco inteiro), 0 invertido(s)"
+  },
+  {
+   "verificacao": "rigs_intactos",
+   "ok": true,
+   "detalhe": "nenhuma alteração nos rigs aprovados (Heitor v2, adultos, elenco v2.1): José, clone, esposa e chefe são especificações novas em elenco_ep08.py"
+  },
+  {
+   "verificacao": "pes_sem_deslizar",
+   "ok": true,
+   "detalhe": "pé de apoio no ciclo: variação máxima 0.00 mm (personagem avança à velocidade do ciclo: José 1.12 m/s correndo e 0.50 m/s andando; esposa 0.49 m/s)"
+  },
+  {
+   "verificacao": "loudness",
+   "ok": true,
+   "detalhe": "-16.0 LUFS · pico -1.0 dBTP · sem limitador no master (padrão da narração expressiva: o limitador achatava o grito; ganho limitado pelo pico verdadeiro, por isso abaixo de −14 LUFS)"
+  },
+  {
+   "verificacao": "expressividade_no_master",
+   "ok": true,
+   "detalhe": "nível de cada frase relativo à mediana, voz × master: pior mudança +0.8 dB (frase 22; tolerância ±1 dB); gritos no master: frase 15 +3.8 dB, frase 16 +5.4 dB, frase 30 +3.0 dB"
+  },
+  {
+   "verificacao": "numeros_na_tela",
+   "ok": true,
+   "detalhe": "4 números com rótulo grande: R$ 500.000,00 (o preço do clone); 3 DIAS DEPOIS; 13:00 (dormindo até tarde); contador de DIAS (os dias passando)"
+  },
+  {
+   "verificacao": "legendas",
+   "ok": true,
+   "detalhe": "147 blocos · média 2.4 palavras · máx 3 · destaque amarelo em 45 % dos blocos"
+  },
+  {
+   "verificacao": "marca_dagua",
+   "ok": true,
+   "detalhe": "\"MODO CURIOSO\" (MODO branco 60 %, CURIOSO #ffc21f) no canto superior direito, em todos os quadros"
+  },
+  {
+   "verificacao": "estampas",
+   "ok": true,
+   "detalhe": "todo o elenco (José, clone, esposa, chefe; todas as roupas) com a estampa/patch exatamente \"Modo Curioso\""
+  },
+  {
+   "verificacao": "gancho",
+   "ok": true,
+   "detalhe": "a fala começa em 0.15 s com o José exausto no trabalho e a pilha de papel crescendo; 1º corte em 1.77 s"
+  },
+  {
+   "verificacao": "cabeca_sem_aceno_continuo",
+   "ok": true,
+   "detalhe": "sem a 'vida' de aceno do EP04 (pedido do diretor): ângulo médio da cabeça 2.4° (EP04 somava ±7,5° contínuos); a cabeça só mexe nas ações e na respiração"
+  },
+  {
+   "verificacao": "final",
+   "ok": true,
+   "detalhe": "moral na fala (versão melhorada de si mesmo) + cartela COMENTA AÍ: VOCÊ CRIARIA UM CLONE? / SEGUE AÍ! / MODO CURIOSO"
+  },
+  {
+   "verificacao": "padrao_elenco_v21",
+   "ok": true,
+   "detalhe": "ELENCO=v2 (elenco v2.1) · ATUACAO=natural · LUZ=ref — padrão aprovado pelo diretor em 03/12/2026"
+  },
+  {
+   "verificacao": "atuacao_sem_tremor",
+   "ok": true,
+   "detalhe": "81 planos × personagem medidos; com tremor (≥ 5 trocas de sentido/s): nenhum"
+  },
+  {
+   "verificacao": "olho_branco_so_susto",
+   "ok": true,
+   "detalhe": "olho branco arregalado em 146 de 4920 rostos visíveis (3 %), só nos sustos: C07 (31), K32b (29), O41b (23), Q44b (23), R46 (40)"
+  },
+  {
+   "verificacao": "bracos_sem_cruzar",
+   "ok": true,
+   "detalhe": "5031 poses de pé verificadas; 0 com braço/cotovelo cruzando ou mão no rosto"
+  }
+ ],
+ "acao_por_plano": {
+  "A01": 1.0,
+  "A01b": 1.0,
+  "B02": 1.0,
+  "B03": 0.843,
+  "C04": 0.264,
+  "C04b": 1.0,
+  "C05": 1.0,
+  "C06": 1.0,
+  "C07": 0.58,
+  "D08": 0.386,
+  "D09": 1.0,
+  "D10": 1.0,
+  "D11": 1.0,
+  "E12": 1.0,
+  "E13": 0.839,
+  "E14": 0.966,
+  "F15": 0.727,
+  "F16": 1.0,
+  "F17": 0.621,
+  "F18": 1.0,
+  "F19": 1.0,
+  "G20": 0.902,
+  "G21": 0.256,
+  "G22": 1.0,
+  "H23": 1.0,
+  "H24": 0.167,
+  "I25": 1.0,
+  "I26": 1.0,
+  "I27": 1.0,
+  "I28": 1.0,
+  "I29": 1.0,
+  "J30": 0.213,
+  "K31": 0.868,
+  "K32": 1.0,
+  "K32b": 0.138,
+  "L33": 1.0,
+  "L34": 1.0,
+  "L34b": 1.0,
+  "M35": 0.579,
+  "M36": 0.837,
+  "M36b": 1.0,
+  "N37": 1.0,
+  "N38": 1.0,
+  "O39": 0.411,
+  "O40": 1.0,
+  "O41": 1.0,
+  "O41b": 0.217,
+  "P42": 0.222,
+  "P43": 1.0,
+  "Q44": 1.0,
+  "Q44b": 1.0,
+  "R45": 1.0,
+  "R46": 0.7,
+  "S47": 0.671,
+  "S48": 0.773,
+  "T49": 1.0,
+  "T50": 0.284,
+  "T51": 1.0,
+  "T52": 0.926,
+  "T52b": 0.417,
+  "U53": 1.0,
+  "U54": 1.0,
+  "U55": 1.0,
+  "FIM": 1.0
+ },
+ "camera_por_plano": {
+  "A01": 1.0,
+  "A01b": 1.0,
+  "B02": 1.0,
+  "B03": 1.0,
+  "C04": 1.0,
+  "C04b": 1.0,
+  "C05": 1.0,
+  "C06": 1.0,
+  "C07": 1.0,
+  "D08": 1.0,
+  "D09": 1.0,
+  "D10": 1.0,
+  "D11": 1.0,
+  "E12": 1.0,
+  "E13": 1.0,
+  "E14": 1.0,
+  "F15": 1.0,
+  "F16": 1.0,
+  "F17": 1.0,
+  "F18": 1.0,
+  "F19": 1.0,
+  "G20": 1.0,
+  "G21": 1.0,
+  "G22": 1.0,
+  "H23": 1.0,
+  "H24": 1.0,
+  "I25": 1.0,
+  "I26": 1.0,
+  "I27": 1.0,
+  "I28": 1.0,
+  "I29": 1.0,
+  "J30": 1.0,
+  "K31": 1.0,
+  "K32": 1.0,
+  "K32b": 1.0,
+  "L33": 1.0,
+  "L34": 1.0,
+  "L34b": 1.0,
+  "M35": 1.0,
+  "M36": 1.0,
+  "M36b": 1.0,
+  "N37": 0.987,
+  "N38": 1.0,
+  "O39": 1.0,
+  "O40": 1.0,
+  "O41": 1.0,
+  "O41b": 1.0,
+  "P42": 1.0,
+  "P43": 1.0,
+  "Q44": 1.0,
+  "Q44b": 1.0,
+  "R45": 1.0,
+  "R46": 1.0,
+  "S47": 1.0,
+  "S48": 1.0,
+  "T49": 1.0,
+  "T50": 1.0,
+  "T51": 1.0,
+  "T52": 1.0,
+  "T52b": 1.0,
+  "U53": 0.991,
+  "U54": 1.0,
+  "U55": 1.0,
+  "FIM": 1.0
+ }
+}

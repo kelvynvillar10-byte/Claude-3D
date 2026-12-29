@@ -39,14 +39,20 @@ def cadeia(pr, medidas):
             etapas.append(f"highshelf=f={e['hz']}:g={e['db']}")
         else:
             etapas.append(f"equalizer=f={e['hz']}:t=q:w={e['q']}:g={e['db']}")
-    decisoes.append("equalização: " + ", ".join(f"{e['nome']} {e['db']:+.1f} dB em {e['hz']} Hz" for e in eqs)
-                    + (" (sem o reforço de 'ar': a sibilância já está alta)" if len(eqs) < len(pr["equalizacao"]) else ""))
+    if not eqs:
+        decisoes.append("equalização: nenhuma (o timbre fica como foi gerado)")
+    else:
+        decisoes.append("equalização: " + ", ".join(f"{e['nome']} {e['db']:+.1f} dB em {e['hz']} Hz" for e in eqs)
+                        + (" (sem o reforço de 'ar': a sibilância já está alta)" if len(eqs) < len(pr["equalizacao"]) else ""))
     if deesser:
         etapas.append(f"deesser=i={pr['de_esser']['intensidade']}:f={pr['de_esser']['frequencia']}")
         decisoes.append(f"de-esser: sibilância em {sib} dB do total (acima de {pr['de_esser']['usar_se_sibilancia_acima_db']})")
     else:
         decisoes.append(f"de-esser: não aplicado (sibilância em {sib} dB do total)")
     c = pr["compressao"]
+    if not c.get("usar", True):
+        decisoes.append("compressão: não aplicada (preset expressivo: a diferença entre fala e grito fica como foi gerada)")
+        return ",".join(etapas), decisoes
     etapas.append(f"acompressor=threshold={c['limiar_db']}dB:ratio={c['razao']}:attack={c['ataque_ms']}:release={c['liberacao_ms']}:knee={c['joelho']}:makeup=1")
     decisoes.append(f"compressão moderada {c['razao']}:1 a partir de {c['limiar_db']} dB")
     return ",".join(etapas), decisoes

@@ -1,0 +1,836 @@
+{
+ "versao": 1,
+ "revisado": true,
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Matheus não conseguia tirar aquela visão da cabeça.",
+   "c0": 0,
+   "c1": 51,
+   "palavras": [
+    0,
+    7
+   ],
+   "intencao": "suspense",
+   "justificativa": "revisado: a visão não sai da cabeça: abertura em tensão",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 2,
+   "texto": "Como ele próprio poderia aparecer no meio de uma cidade destruída?",
+   "c0": 53,
+   "c1": 119,
+   "palavras": [
+    8,
+    18
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "revisado: pergunta",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 3,
+   "texto": "E por que seu melhor amigo, Rafael, estava envolvido naquela tragédia?",
+   "c0": 121,
+   "c1": 191,
+   "palavras": [
+    19,
+    29
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "revisado: pergunta",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 4,
+   "texto": "Desesperado por respostas, Matheus decidiu procurar Rafael.",
+   "c0": 193,
+   "c1": 252,
+   "palavras": [
+    30,
+    36
+   ],
+   "intencao": "tensao",
+   "justificativa": "revisado: desesperado, decide agir",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 5,
+   "texto": "Quando encontrou o amigo, tentou agir normalmente, mas estava morrendo de curiosidade.",
+   "c0": 254,
+   "c1": 340,
+   "palavras": [
+    37,
+    48
+   ],
+   "intencao": "tensao",
+   "justificativa": "revisado: disfarça a curiosidade",
+   "pausa_antes_s": 0.15,
+   "pausa_depois_s": 0.2,
+   "virgula_s": [
+    0.06,
+    0.15
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 6,
+   "texto": "Então perguntou:\n\n\"Rafael, tu está escondendo alguma coisa de mim?",
+   "c0": 342,
+   "c1": 408,
+   "palavras": [
+    49,
+    58
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "revisado: pergunta direta ao amigo",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 7,
+   "texto": "\"\n\nRafael ficou confuso e respondeu:\n\n\"Do que tu está falando, cara?",
+   "c0": 408,
+   "c1": 476,
+   "palavras": [
+    59,
+    69
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "revisado: resposta confusa do Rafael",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 8,
+   "texto": "\"\n\nMatheus resolveu tocar novamente no braço dele.",
+   "c0": 476,
+   "c1": 526,
+   "palavras": [
+    70,
+    76
+   ],
+   "intencao": "tensao",
+   "justificativa": "revisado: decide tocar de novo (tensão)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 9,
+   "texto": "Mas dessa vez aconteceu algo completamente diferente.",
+   "c0": 528,
+   "c1": 581,
+   "palavras": [
+    77,
+    83
+   ],
+   "intencao": "misterio",
+   "justificativa": "revisado: virada: algo diferente",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 10,
+   "texto": "A visão começou normalmente, mostrando a cidade destruída.",
+   "c0": 583,
+   "c1": 641,
+   "palavras": [
+    84,
+    91
+   ],
+   "intencao": "explicacao",
+   "justificativa": "revisado: visão começa igual",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 11,
+   "texto": "Só que, de repente, tudo ficou em silêncio.",
+   "c0": 643,
+   "c1": 686,
+   "palavras": [
+    92,
+    99
+   ],
+   "intencao": "surpresa",
+   "justificativa": "revisado: silêncio súbito",
+   "pausa_antes_s": 0.5,
+   "pausa_depois_s": 0.35,
+   "virgula_s": [
+    0.1,
+    0.2
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 12,
+   "texto": "A fumaça desapareceu.",
+   "c0": 688,
+   "c1": 709,
+   "palavras": [
+    100,
+    102
+   ],
+   "intencao": "misterio",
+   "justificativa": "revisado: a fumaça some",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 13,
+   "texto": "Os prédios voltaram ao normal.",
+   "c0": 711,
+   "c1": 741,
+   "palavras": [
+    103,
+    107
+   ],
+   "intencao": "misterio",
+   "justificativa": "revisado: prédios voltam",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 14,
+   "texto": "E uma pessoa apareceu caminhando no meio da rua.",
+   "c0": 743,
+   "c1": 791,
+   "palavras": [
+    108,
+    116
+   ],
+   "intencao": "suspense",
+   "justificativa": "revisado: uma pessoa aparece",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 15,
+   "texto": "Matheus ficou paralisado.",
+   "c0": 793,
+   "c1": 818,
+   "palavras": [
+    117,
+    119
+   ],
+   "intencao": "suspense",
+   "justificativa": "revisado: paralisado",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 16,
+   "texto": "Era ele mesmo!",
+   "c0": 820,
+   "c1": 834,
+   "palavras": [
+    120,
+    122
+   ],
+   "intencao": "surpresa",
+   "justificativa": "revisado: revelação: era ele mesmo",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 17,
+   "texto": "Mas não era o Matheus de agora.",
+   "c0": 836,
+   "c1": 867,
+   "palavras": [
+    123,
+    129
+   ],
+   "intencao": "descoberta",
+   "justificativa": "revisado: não era o de agora",
+   "pausa_antes_s": 0.6,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 18,
+   "texto": "Era uma versão muito mais velha, com o rosto cansado e uma expressão de quem tinha perdido tudo.",
+   "c0": 869,
+   "c1": 965,
+   "palavras": [
+    130,
+    147
+   ],
+   "intencao": "emocao",
+   "justificativa": "revisado: versão velha, cansada, que perdeu tudo",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 19,
+   "texto": "O homem olhou diretamente para ele e disse:\n\n\"Finalmente tu conseguiu me encontrar...",
+   "c0": 967,
+   "c1": 1052,
+   "palavras": [
+    148,
+    160
+   ],
+   "intencao": "suspense",
+   "justificativa": "revisado: fala do velho",
+   "pausa_antes_s": 0.45,
+   "pausa_depois_s": 0.6,
+   "virgula_s": [
+    0.16,
+    0.32
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 20,
+   "texto": "\"\n\nMatheus tentou falar, mas não conseguia se mexer.",
+   "c0": 1052,
+   "c1": 1104,
+   "palavras": [
+    161,
+    168
+   ],
+   "intencao": "tensao",
+   "justificativa": "revisado: não consegue se mexer",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 21,
+   "texto": "Então seu eu do futuro continuou:\n\n\"Escuta com atenção.",
+   "c0": 1106,
+   "c1": 1161,
+   "palavras": [
+    169,
+    177
+   ],
+   "intencao": "suspense",
+   "justificativa": "revisado: aviso começa",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 22,
+   "texto": "Tu precisa parar de tentar mudar o futuro.",
+   "c0": 1162,
+   "c1": 1204,
+   "palavras": [
+    178,
+    185
+   ],
+   "intencao": "emocao",
+   "justificativa": "revisado: pare de mudar o futuro",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 23,
+   "texto": "Cada vez que usa esse poder, fica mais perto de provocar a tragédia que tanto quer evitar.",
+   "c0": 1205,
+   "c1": 1295,
+   "palavras": [
+    186,
+    202
+   ],
+   "intencao": "emocao",
+   "justificativa": "revisado: consequência",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 24,
+   "texto": "\"\n\nMatheus perguntou desesperado:\n\n\"Mas como eu posso impedir isso?",
+   "c0": 1295,
+   "c1": 1362,
+   "palavras": [
+    203,
+    211
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "revisado: pergunta desesperada",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 25,
+   "texto": "\"\n\nO homem se aproximou e respondeu:\n\n\"Existe apenas uma maneira...",
+   "c0": 1362,
+   "c1": 1429,
+   "palavras": [
+    212,
+    221
+   ],
+   "intencao": "suspense",
+   "justificativa": "revisado: uma maneira...",
+   "pausa_antes_s": 0.45,
+   "pausa_depois_s": 0.6,
+   "virgula_s": [
+    0.16,
+    0.32
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 26,
+   "texto": "tu precisa descobrir quem te deu esse poder.",
+   "c0": 1430,
+   "c1": 1474,
+   "palavras": [
+    222,
+    229
+   ],
+   "intencao": "descoberta",
+   "justificativa": "revisado: quem te deu esse poder",
+   "pausa_antes_s": 0.6,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 27,
+   "texto": "\"\n\nAntes que pudesse explicar, a visão começou a desaparecer.",
+   "c0": 1474,
+   "c1": 1535,
+   "palavras": [
+    230,
+    238
+   ],
+   "intencao": "explicacao",
+   "justificativa": "revisado: visão some",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 28,
+   "texto": "Matheus voltou à realidade completamente assustado.",
+   "c0": 1537,
+   "c1": 1588,
+   "palavras": [
+    239,
+    244
+   ],
+   "intencao": "tensao",
+   "justificativa": "revisado: volta assustado",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 29,
+   "texto": "Mas havia um detalhe que ele não tinha percebido...",
+   "c0": 1590,
+   "c1": 1641,
+   "palavras": [
+    245,
+    253
+   ],
+   "intencao": "suspense",
+   "justificativa": "revisado: o detalhe",
+   "pausa_antes_s": 0.45,
+   "pausa_depois_s": 0.6,
+   "virgula_s": [
+    0.16,
+    0.32
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 30,
+   "texto": "Rafael estava olhando para ele com um sorriso estranho.",
+   "c0": 1643,
+   "c1": 1698,
+   "palavras": [
+    254,
+    262
+   ],
+   "intencao": "misterio",
+   "justificativa": "revisado: sorriso estranho",
+   "pausa_antes_s": 0.4,
+   "pausa_depois_s": 0.4,
+   "virgula_s": [
+    0.14,
+    0.28
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 31,
+   "texto": "E então disse:\n\n\"Tu finalmente encontrou ele, né?",
+   "c0": 1700,
+   "c1": 1749,
+   "palavras": [
+    263,
+    270
+   ],
+   "intencao": "misterio",
+   "justificativa": "revisado: a fala do Rafael",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 32,
+   "texto": "\"\n\nMatheus ficou sem entender.",
+   "c0": 1749,
+   "c1": 1779,
+   "palavras": [
+    271,
+    274
+   ],
+   "intencao": "explicacao",
+   "justificativa": "revisado: sem entender",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 33,
+   "texto": "Como Rafael sabia daquela visão?",
+   "c0": 1781,
+   "c1": 1813,
+   "palavras": [
+    275,
+    279
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "revisado: pergunta",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 34,
+   "texto": "E como poderia conhecer alguém que só existia no futuro?",
+   "c0": 1815,
+   "c1": 1871,
+   "palavras": [
+    280,
+    289
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "revisado: pergunta",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 35,
+   "texto": "Naquele momento, Matheus percebeu que seu melhor amigo escondia um segredo muito maior do que imaginava.",
+   "c0": 1873,
+   "c1": 1977,
+   "palavras": [
+    290,
+    305
+   ],
+   "intencao": "descoberta",
+   "justificativa": "revisado: o segredo",
+   "pausa_antes_s": 0.6,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 36,
+   "texto": "Mas será que Rafael também sabia de onde vinha aquele poder?",
+   "c0": 1979,
+   "c1": 2039,
+   "palavras": [
+    306,
+    316
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "revisado: gancho",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 37,
+   "texto": "Continua no episódio 4...",
+   "c0": 2041,
+   "c1": 2066,
+   "palavras": [
+    317,
+    320
+   ],
+   "intencao": "suspense",
+   "justificativa": "revisado: continua",
+   "pausa_antes_s": 0.45,
+   "pausa_depois_s": 0.6,
+   "virgula_s": [
+    0.16,
+    0.32
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  }
+ ],
+ "ajustes_pausa": {},
+ "regras": {
+  "teto_geral_s": 0.7,
+  "tetos_por_intencao_s": {
+   "suspense": 0.7,
+   "descoberta": 0.7,
+   "surpresa": 0.5,
+   "acao": 0.15
+  },
+  "pausa_inicio_s": 0.15,
+  "pausa_final_s": 0.5,
+  "pausa_sem_pontuacao_inadequada_s": 0.25,
+  "pausa_sem_pontuacao_alvo_s": 0.1
+ },
+ "modo": "expressivo",
+ "emocao": []
+}

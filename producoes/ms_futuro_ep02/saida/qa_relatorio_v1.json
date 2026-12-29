@@ -1,0 +1,298 @@
+{
+ "video": "MC_ms_futuro_ep02_v1.mp4",
+ "verificacoes": [
+  {
+   "verificacao": "formato",
+   "ok": true,
+   "detalhe": "1080×1920 · 30 qps · h264 + aac"
+  },
+  {
+   "verificacao": "duracao",
+   "ok": false,
+   "detalhe": "126.20 s (narração 124.00 s + cartela final); diretriz 60–120 s"
+  },
+  {
+   "verificacao": "ritmo",
+   "ok": true,
+   "detalhe": "72 planos · mediana 1.77 s · 34 cortes/min · 4 planos de rajada (≤ 0,7 s) · 9 de respiro (> 2,5 s) (referências: mediana 1,17–1,7 s)"
+  },
+  {
+   "verificacao": "movimento_personagens",
+   "ok": false,
+   "detalhe": "quadros com AÇÃO visível: 85 % · plano com menos ação: 4 % · só troca de pose do corpo: 33 %"
+  },
+  {
+   "verificacao": "camera_em_movimento",
+   "ok": false,
+   "detalhe": "câmera se move em 95 % dos quadros; planos com câmera parada: nenhum"
+  },
+  {
+   "verificacao": "mapa_fala_imagem",
+   "ok": true,
+   "detalhe": "62 palavras-chave, cada uma com a ação no plano certo no instante em que é dita"
+  },
+  {
+   "verificacao": "estado_sem_erro",
+   "ok": true,
+   "detalhe": "3786 quadros"
+  },
+  {
+   "verificacao": "cotovelos",
+   "ok": true,
+   "detalhe": "12866 braços verificados (todas as poses de todos os quadros), 0 invertido(s)"
+  },
+  {
+   "verificacao": "rigs_intactos",
+   "ok": true,
+   "detalhe": "nenhuma alteração nos rigs e módulos aprovados: Matheus (o mesmo do EP1), Rafael, o apressado, a namorada, o namorado, o vigia e os figurantes (elenco_ms_futuro.py) são especificações"
+  },
+  {
+   "verificacao": "pes_sem_deslizar",
+   "ok": true,
+   "detalhe": "pé de apoio no ciclo: variação máxima 0.00 mm"
+  },
+  {
+   "verificacao": "loudness",
+   "ok": true,
+   "detalhe": "-15.6 LUFS · pico -1.0 dBTP · sem limitador (padrão da narração expressiva)"
+  },
+  {
+   "verificacao": "expressividade_no_master",
+   "ok": true,
+   "detalhe": "pior mudança +0.6 dB (frase 20; tolerância ±1 dB)"
+  },
+  {
+   "verificacao": "trilha_abaixo_da_voz",
+   "ok": true,
+   "detalhe": "voz acima da trilha onde soa: mediana 23.2 dB, mínimo 10.5 dB (mínimo exigido 10 dB)"
+  },
+  {
+   "verificacao": "legendas",
+   "ok": true,
+   "detalhe": "121 blocos · média 2.6 palavras · máx 3 · destaque amarelo em 60 % dos blocos"
+  },
+  {
+   "verificacao": "marca_dagua",
+   "ok": true,
+   "detalhe": "\"MODO CURIOSO\" (MODO branco 60 %, CURIOSO #ffc21f) no canto superior direito, em todos os quadros"
+  },
+  {
+   "verificacao": "estampas",
+   "ok": true,
+   "detalhe": "todo o elenco com estampa exatamente \"Modo Curioso\" (Matheus, Rafael, o criminoso e os figurantes)"
+  },
+  {
+   "verificacao": "gancho",
+   "ok": true,
+   "detalhe": "a fala começa em 0.15 s; 1º corte em 1.50 s"
+  },
+  {
+   "verificacao": "final",
+   "ok": true,
+   "detalhe": "o relógio entre ciano e vermelho + cartela CONTINUA NO EPISÓDIO 3 / MODO CURIOSO; o motivo da explosão NÃO é revelado (mistério para o EP3)"
+  },
+  {
+   "verificacao": "padrao_elenco_v21",
+   "ok": true,
+   "detalhe": "elenco v2.1 + atuação natural (03/12/2026) + rosto v24 chamativo, acabamento HD e lente cinematográfica (09/12/2026)"
+  },
+  {
+   "verificacao": "atuacao_sem_tremor",
+   "ok": true,
+   "detalhe": "134 planos × personagem medidos; com tremor (≥ 5 trocas de sentido/s): nenhum"
+  },
+  {
+   "verificacao": "olho_branco_so_susto",
+   "ok": true,
+   "detalhe": "olho branco arregalado em 1094 de 5684 rostos visíveis (19 %), só nos sustos: P01 (45), P03 (45), P17 (28), P32 (10), P33 (13), P50 (246), P51 (207), P52 (108), P53 (62), P54 (72), P58 (58), P60 (66), P61 (59), P63 (75)"
+  },
+  {
+   "verificacao": "bracos_sem_cruzar",
+   "ok": true,
+   "detalhe": "6141 poses de pé verificadas; 0 com braço/cotovelo cruzando ou mão no rosto"
+  },
+  {
+   "verificacao": "mao_no_apoio",
+   "ok": true,
+   "detalhe": "6436 mãos verificadas (todos os atores, 1 quadro a cada 2); deitados/sentados no apoio em 7 planos (P06, P15, P16, P17, P19, P38, P39); mão e braço nunca atravessam o chão nem a cama"
+  },
+  {
+   "verificacao": "criminoso_sem_rosto",
+   "ok": true,
+   "detalhe": "criminoso visível em 153 quadros amostrados, com balaclava preta em todos (boné preto + balaclava; rosto nunca desenhado)"
+  },
+  {
+   "verificacao": "arma_sem_disparo",
+   "ok": true,
+   "detalhe": "pistola genérica só apontada: nenhum efeito de disparo, nenhum sangue (pedido do planejamento aprovado)"
+  },
+  {
+   "verificacao": "arma_aponta_alvo",
+   "ok": true,
+   "detalhe": "81 quadros com a pistola na mão (planos P02, P10, P12, P13; em escorço para a câmera: —); cano a < 30° do alvo e nunca para quem segura"
+  },
+  {
+   "verificacao": "rafael_mesmo_visual",
+   "ok": true,
+   "detalhe": "Rafael em 245 quadros amostrados, sempre a mesma especificação (cabelo crespo alto, camiseta azul-petróleo, calça oliva, tênis branco)"
+  },
+  {
+   "verificacao": "ator_no_quadro",
+   "ok": true,
+   "detalhe": "67 personagens × plano: cabeça dentro do quadro em ≥ 80 % dos quadros"
+  },
+  {
+   "verificacao": "maos_naturais_braco_vivo",
+   "ok": false,
+   "detalhe": "braços e mãos (pele, --ref): parados 33 % dos quadros, maior parada 2.13 s (alvo: ≤ ~20 % e nenhuma > 0,7 s; v24 20 % / 0,67 s)"
+  }
+ ],
+ "acao_por_plano": {
+  "P01": 1.0,
+  "P02": 0.132,
+  "P03": 0.6,
+  "P04": 1.0,
+  "P05": 1.0,
+  "P06": 1.0,
+  "P07": 0.047,
+  "P08": 0.076,
+  "P09": 1.0,
+  "P10": 0.704,
+  "P11": 0.389,
+  "P11b": 0.583,
+  "P11c": 0.28,
+  "P12": 1.0,
+  "P13": 0.513,
+  "P14": 0.036,
+  "P15": 0.125,
+  "P16": 1.0,
+  "P17": 0.898,
+  "P18": 1.0,
+  "P19": 1.0,
+  "P20": 0.256,
+  "P21": 1.0,
+  "P22": 1.0,
+  "P23": 1.0,
+  "P24": 1.0,
+  "P25": 1.0,
+  "P26": 1.0,
+  "P27": 1.0,
+  "P28": 1.0,
+  "P29": 1.0,
+  "P30": 1.0,
+  "P31": 1.0,
+  "P32": 1.0,
+  "P33": 0.615,
+  "P34": 1.0,
+  "P35": 1.0,
+  "P36": 1.0,
+  "P37": 1.0,
+  "P38": 0.377,
+  "P39": 1.0,
+  "P40": 1.0,
+  "P41": 1.0,
+  "P42": 1.0,
+  "P43": 0.514,
+  "P44": 0.139,
+  "P45": 1.0,
+  "P46": 1.0,
+  "P47": 1.0,
+  "P48": 1.0,
+  "P49": 1.0,
+  "P50": 1.0,
+  "P51": 1.0,
+  "P52": 1.0,
+  "P53": 1.0,
+  "P54": 1.0,
+  "P55": 1.0,
+  "P56": 1.0,
+  "P57": 1.0,
+  "P58": 1.0,
+  "P59": 1.0,
+  "P60": 1.0,
+  "P61": 0.373,
+  "P62": 1.0,
+  "P63": 0.68,
+  "P64": 0.149,
+  "P65": 1.0,
+  "P66": 0.373,
+  "P67": 1.0,
+  "P68": 1.0,
+  "P69": 0.918,
+  "P70": 1.0
+ },
+ "camera_por_plano": {
+  "P01": 0.933,
+  "P02": 0.921,
+  "P03": 0.956,
+  "P04": 1.0,
+  "P05": 1.0,
+  "P06": 1.0,
+  "P07": 0.93,
+  "P08": 0.924,
+  "P09": 0.925,
+  "P10": 1.0,
+  "P11": 0.833,
+  "P11b": 1.0,
+  "P11c": 0.6,
+  "P12": 0.893,
+  "P13": 0.923,
+  "P14": 0.929,
+  "P15": 0.938,
+  "P16": 0.929,
+  "P17": 0.864,
+  "P18": 0.927,
+  "P19": 0.962,
+  "P20": 0.988,
+  "P21": 1.0,
+  "P22": 0.969,
+  "P23": 1.0,
+  "P24": 0.927,
+  "P25": 0.955,
+  "P26": 0.952,
+  "P27": 0.938,
+  "P28": 0.918,
+  "P29": 0.888,
+  "P30": 1.0,
+  "P31": 1.0,
+  "P32": 0.915,
+  "P33": 1.0,
+  "P34": 0.902,
+  "P35": 0.901,
+  "P36": 0.864,
+  "P37": 0.889,
+  "P38": 0.943,
+  "P39": 1.0,
+  "P40": 0.938,
+  "P41": 0.857,
+  "P42": 1.0,
+  "P43": 1.0,
+  "P44": 0.944,
+  "P45": 0.956,
+  "P46": 1.0,
+  "P47": 1.0,
+  "P48": 0.929,
+  "P49": 0.966,
+  "P50": 0.902,
+  "P51": 0.899,
+  "P52": 1.0,
+  "P53": 0.935,
+  "P54": 1.0,
+  "P55": 0.919,
+  "P56": 0.909,
+  "P57": 1.0,
+  "P58": 0.931,
+  "P59": 1.0,
+  "P60": 0.939,
+  "P61": 0.915,
+  "P62": 0.906,
+  "P63": 1.0,
+  "P64": 0.957,
+  "P65": 0.879,
+  "P66": 0.922,
+  "P67": 0.906,
+  "P68": 1.0,
+  "P69": 1.0,
+  "P70": 1.0
+ }
+}

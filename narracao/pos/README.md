@@ -29,6 +29,44 @@ texto exato. Este módulo transforma esse áudio na narração final do Modo Cur
 | `relatorio.md` | análise, direção, cada edição com o motivo, tratamento aplicado, QA e limitações |
 | `analise.json`, `direcao_edicao.json`, `qa.json`, `imagens/` | dados de apoio: forma de onda e espectro, antes e depois |
 
+## Padrão EXPRESSIVO (diretor, 03/12/2026): `preset_expressivo.json`
+Pedido do diretor, com a narração do EP08 gerada por ele no ElevenLabs (eleven_v4): "manter como padrão as expressividades em cada ponto e também quando solicitou o grito ele falou mais alto".
+```
+NARRACAO_PRESET=narracao/pos/preset_expressivo.json .venv/bin/python narracao/pos/processar.py analisar <audio> --texto <texto> --nome <nome>
+NARRACAO_PRESET=narracao/pos/preset_expressivo.json .venv/bin/python narracao/pos/processar.py finalizar <nome>
+```
+- **Direção:** o rascunho já sai em modo expressivo (`direcao_edicao.expressivo`): sem destaque, sem ganho por frase e com as pausas da gravação (`pausa_original`), só com o teto de 0,7 s. A intenção de cada frase continua anotada para as marcações do vídeo.
+- **Tratamento:** filtro de graves em 70 Hz, cliques e ruído só se a medição pedir, nenhuma equalização de timbre, sem compressão. Ganho até −19 LUFS e limitador de pico verdadeiro em −1,5 dBTP.
+- **Por que −19 LUFS** (medido no EP08): o grito "QUE PALHAÇADA É ESSA?" estava 4,8 dB acima da mediana das frases.
+
+  | Alvo | Grito (frase 15) | Faixa de loudness |
+  |---|---|---|
+  | original | +4,8 dB | 5,2 LU |
+  | −16 LUFS | +2,6 dB (o limitador achatou 2,2 dB) | 4,1 LU |
+  | −19 LUFS | +3,8 dB | 4,8 LU |
+
+  O 2º grito ("EU SOU O VERDADEIRO!") fica igual nos dois: +5,5 dB.
+- **QA `expressividade_preservada`:** nível de cada frase em relação à mediana das frases, no original e no final; reprova acima de ±1 dB de mudança. Nos presets antigos, com compressão, só informa. No teste F0, o `preset_v1` achata a frase mais forte em 2,1 dB.
+
+### Emoção dirigida (diretor, 03/12/2026: "por mais que eu mande um áudio sem emoção, coloque essa emoção nos pontos")
+- **Referência:** a narração do EP08, que o diretor aprovou como padrão.
+  - gritos (texto em MAIÚSCULAS): +5,4 e +4,0 dB acima da mediana das frases;
+  - fala citada com exclamação: +3,0 dB.
+- **Na análise** (`trechos_emocao`), o texto marca:
+  - grito: 2 ou mais palavras seguidas em MAIÚSCULAS;
+  - fala exclamada: entre aspas e terminada em "!".
+- O nível de cada trecho é medido contra a mediana das frases. Quem ficar abaixo do mínimo da referência sobe até ele:
+  - grito: +3,5 dB;
+  - fala exclamada: +1,5 dB;
+  - margem de 0,6 dB para o limitador, no máximo +6 dB.
+- **Áudio que já vem com emoção não muda.** No EP08, os três trechos ficaram com ganho 0.
+- **QA `emocao_dirigida`:** cada trecho no final fica a no máximo 1 dB abaixo do mínimo.
+- **Teste:** `testes/teste_emocao.py`, com a narração do EP08 "achatada" de propósito (gritos −6 dB, fala exclamada −3 dB).
+  - Os gritos voltaram de −0,4 e −2,1 dB para +3,7 e +3,4 dB.
+  - QA 15/15.
+- **Limite honesto:** isso devolve o **volume** da emoção, não a interpretação. Um grito lido calmo fica mais alto, mas continua calmo: o timbre e a entonação são os gravados, e o tom nunca é mudado.
+- **Para o grito ter a voz de grito:** gere já com emoção no ElevenLabs, com o texto em MAIÚSCULAS e exclamação. As marcações de emoção entre colchetes do modelo v3/v4, como [angry] e [shouting], podem ajudar; confira os nomes aceitos no site.
+
 ## O que a edição faz e o que não faz
 - **Faz:**
   - pausas por intenção (tabela em `direcao_edicao.py`);

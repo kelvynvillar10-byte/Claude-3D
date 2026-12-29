@@ -1,0 +1,108 @@
+{
+ "verificacoes": [
+  {
+   "verificacao": "original_preservado",
+   "ok": true,
+   "detalhe": "SHA-256 95ca9277e1d5de83… igual ao registrado"
+  },
+  {
+   "verificacao": "palavras_intactas",
+   "ok": true,
+   "detalhe": "diferença máxima entre cada palavra do original (com o ganho dirigido) e a editada: 0.00e+00 (arredondamento de tempo ≤ 1 amostra)"
+  },
+  {
+   "verificacao": "sem_aceleracao",
+   "ok": true,
+   "detalhe": "maior diferença de duração de uma palavra: 0.00 ms (357 palavras)"
+  },
+  {
+   "verificacao": "tempos_coerentes",
+   "ok": true,
+   "detalhe": "palavras em ordem, sem sobreposição e dentro do áudio final"
+  },
+  {
+   "verificacao": "pausas_dentro_das_regras",
+   "ok": true,
+   "detalhe": "maior silêncio interno medido no final: 0.610 s (teto 0.7 s; proibido ≥ 0,8 s)"
+  },
+  {
+   "verificacao": "pausas_com_fala_preservadas",
+   "ok": true,
+   "detalhe": "0 pausa(s) não editada(s) por conter fala (listadas no relatório)"
+  },
+  {
+   "verificacao": "loudness",
+   "ok": true,
+   "detalhe": "-16.0 LUFS (alvo -16.0 ± 0,6)"
+  },
+  {
+   "verificacao": "pico_verdadeiro",
+   "ok": true,
+   "detalhe": "-1.8 dBTP (máx. -1.5)"
+  },
+  {
+   "verificacao": "sem_clipagem",
+   "ok": true,
+   "detalhe": "0 amostra(s) em fundo de escala"
+  },
+  {
+   "verificacao": "tom_preservado",
+   "ok": true,
+   "detalhe": "tom mediano 222.6 → 222.6 Hz (+0.00 %); faixa 12.5 → 12.8 semitons"
+  },
+  {
+   "verificacao": "timbre_sem_exagero",
+   "ok": true,
+   "detalhe": "variação por banda (dB, final − original): graves_20_80 -8.58, corpo_80_250 +1.11, lama_250_500 -0.09, medios_500_2k -0.96, presenca_2k_5k -0.40, sibilancia_5k_10k +1.07, ar_10k_mais +0.60"
+  },
+  {
+   "verificacao": "sincronia_final",
+   "ok": true,
+   "detalhe": "deslocamento entre o áudio editado e o tratado: 0 amostra(s) (os tempos das palavras valem para o final)"
+  },
+  {
+   "verificacao": "atraso_dos_filtros_compensado",
+   "ok": true,
+   "detalhe": "atraso medido e compensado: filtros -1 amostra(s), loudness 0 amostra(s)"
+  }
+ ],
+ "medidas": {
+  "loudness_final": {
+   "integrado_lufs": -16.0,
+   "faixa_lu": 1.9,
+   "pico_verdadeiro_dbtp": -1.8
+  },
+  "tom_original": {
+   "mediana_hz": 222.6,
+   "p10_hz": 136.3,
+   "p90_hz": 280.5,
+   "faixa_semitons": 12.5,
+   "quadros_com_voz": 11870
+  },
+  "tom_final": {
+   "mediana_hz": 222.6,
+   "p10_hz": 133.9,
+   "p90_hz": 280.5,
+   "faixa_semitons": 12.8,
+   "quadros_com_voz": 12205
+  },
+  "bandas_original": {
+   "graves_20_80": -36.23,
+   "corpo_80_250": -6.13,
+   "lama_250_500": -3.77,
+   "medios_500_2k": -4.96,
+   "presenca_2k_5k": -19.57,
+   "sibilancia_5k_10k": -22.16,
+   "ar_10k_mais": -32.34
+  },
+  "bandas_final": {
+   "graves_20_80": -44.81,
+   "corpo_80_250": -5.02,
+   "lama_250_500": -3.86,
+   "medios_500_2k": -5.92,
+   "presenca_2k_5k": -19.97,
+   "sibilancia_5k_10k": -21.09,
+   "ar_10k_mais": -31.74
+  }
+ }
+}

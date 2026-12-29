@@ -1,0 +1,929 @@
+[
+ {
+  "ini": 0.15,
+  "fim": 0.96,
+  "txt": "TUDO COMEÇOU EM",
+  "dest": []
+ },
+ {
+  "ini": 0.96,
+  "fim": 2.36,
+  "txt": "UMA MANHÃ APARENTEMENTE",
+  "dest": []
+ },
+ {
+  "ini": 2.36,
+  "fim": 3.33,
+  "txt": "NORMAL",
+  "dest": []
+ },
+ {
+  "ini": 3.54,
+  "fim": 3.94,
+  "txt": "HEITOR",
+  "dest": [
+   "HEITOR"
+  ]
+ },
+ {
+  "ini": 3.94,
+  "fim": 5.12,
+  "txt": "JUBILEU E DAVI",
+  "dest": [
+   "JUBILEU",
+   "DAVI"
+  ]
+ },
+ {
+  "ini": 5.12,
+  "fim": 6.58,
+  "txt": "ACORDARAM SEM IMAGINAR",
+  "dest": []
+ },
+ {
+  "ini": 6.58,
+  "fim": 7.3,
+  "txt": "QUE AQUELE SERIA",
+  "dest": []
+ },
+ {
+  "ini": 7.3,
+  "fim": 8.1,
+  "txt": "O DIA MAIS",
+  "dest": []
+ },
+ {
+  "ini": 8.1,
+  "fim": 8.76,
+  "txt": "ESTRANHO DE SUAS",
+  "dest": [
+   "ESTRANHO"
+  ]
+ },
+ {
+  "ini": 8.76,
+  "fim": 9.73,
+  "txt": "VIDAS",
+  "dest": []
+ },
+ {
+  "ini": 9.73,
+  "fim": 10.45,
+  "txt": "HEITOR",
+  "dest": [
+   "HEITOR"
+  ]
+ },
+ {
+  "ini": 10.45,
+  "fim": 10.95,
+  "txt": "FOI O PRIMEIRO",
+  "dest": []
+ },
+ {
+  "ini": 10.95,
+  "fim": 11.71,
+  "txt": "A PERCEBER QUE",
+  "dest": []
+ },
+ {
+  "ini": 11.71,
+  "fim": 13.18,
+  "txt": "ALGO ESTAVA DIFERENTE",
+  "dest": []
+ },
+ {
+  "ini": 13.18,
+  "fim": 13.8,
+  "txt": "AO TOCAR NO",
+  "dest": []
+ },
+ {
+  "ini": 13.8,
+  "fim": 14.39,
+  "txt": "CELULAR",
+  "dest": [
+   "CELULAR"
+  ]
+ },
+ {
+  "ini": 14.39,
+  "fim": 15.46,
+  "txt": "UMA DESCARGA ELÉTRICA",
+  "dest": [
+   "DESCARGA",
+   "ELÉTRICA"
+  ]
+ },
+ {
+  "ini": 15.46,
+  "fim": 16.16,
+  "txt": "SAIU DE SUAS",
+  "dest": []
+ },
+ {
+  "ini": 16.16,
+  "fim": 16.66,
+  "txt": "MÃOS",
+  "dest": []
+ },
+ {
+  "ini": 16.66,
+  "fim": 17.74,
+  "txt": "E APAGOU TODA",
+  "dest": [
+   "APAGOU"
+  ]
+ },
+ {
+  "ini": 17.74,
+  "fim": 18.44,
+  "txt": "A ENERGIA DA",
+  "dest": [
+   "ENERGIA"
+  ]
+ },
+ {
+  "ini": 18.44,
+  "fim": 19.19,
+  "txt": "CASA!",
+  "dest": []
+ },
+ {
+  "ini": 19.19,
+  "fim": 20.42,
+  "txt": "ELE TENTOU",
+  "dest": []
+ },
+ {
+  "ini": 21.17,
+  "fim": 22.06,
+  "txt": "NOVAMENTE",
+  "dest": []
+ },
+ {
+  "ini": 22.06,
+  "fim": 23.34,
+  "txt": "E DESCOBRIU QUE",
+  "dest": []
+ },
+ {
+  "ini": 23.34,
+  "fim": 24.37,
+  "txt": "CONSEGUIA CONTROLAR",
+  "dest": []
+ },
+ {
+  "ini": 24.37,
+  "fim": 26.08,
+  "txt": "A ELETRICIDADE!",
+  "dest": [
+   "ELETRICIDADE"
+  ]
+ },
+ {
+  "ini": 26.08,
+  "fim": 27.13,
+  "txt": "ENQUANTO ISSO",
+  "dest": []
+ },
+ {
+  "ini": 27.13,
+  "fim": 28.01,
+  "txt": "JUBILEU LEVANTOU DA",
+  "dest": [
+   "JUBILEU"
+  ]
+ },
+ {
+  "ini": 28.01,
+  "fim": 29.03,
+  "txt": "CAMA E PERCEBEU",
+  "dest": []
+ },
+ {
+  "ini": 29.03,
+  "fim": 29.43,
+  "txt": "QUE O CHÃO",
+  "dest": []
+ },
+ {
+  "ini": 29.43,
+  "fim": 30.83,
+  "txt": "ESTAVA TREMENDO",
+  "dest": [
+   "TREMENDO"
+  ]
+ },
+ {
+  "ini": 30.83,
+  "fim": 31.7,
+  "txt": "AO ESTENDER AS",
+  "dest": []
+ },
+ {
+  "ini": 31.7,
+  "fim": 32.44,
+  "txt": "MÃOS",
+  "dest": []
+ },
+ {
+  "ini": 32.44,
+  "fim": 33.72,
+  "txt": "ENORMES PEDRAS COMEÇARAM",
+  "dest": [
+   "PEDRAS"
+  ]
+ },
+ {
+  "ini": 33.72,
+  "fim": 34.34,
+  "txt": "A SAIR DA",
+  "dest": []
+ },
+ {
+  "ini": 34.34,
+  "fim": 35.23,
+  "txt": "TERRA!",
+  "dest": [
+   "TERRA"
+  ]
+ },
+ {
+  "ini": 35.23,
+  "fim": 36.09,
+  "txt": "ELE DESCOBRIU QUE",
+  "dest": []
+ },
+ {
+  "ini": 36.09,
+  "fim": 37.25,
+  "txt": "PODIA CONTROLAR O",
+  "dest": []
+ },
+ {
+  "ini": 37.25,
+  "fim": 37.93,
+  "txt": "SOLO",
+  "dest": [
+   "SOLO"
+  ]
+ },
+ {
+  "ini": 37.93,
+  "fim": 39.16,
+  "txt": "CRIAR MONTANHAS E",
+  "dest": [
+   "MONTANHAS"
+  ]
+ },
+ {
+  "ini": 39.16,
+  "fim": 40.93,
+  "txt": "ATÉ ABRIR CRATERAS!",
+  "dest": [
+   "CRATERAS"
+  ]
+ },
+ {
+  "ini": 40.93,
+  "fim": 41.67,
+  "txt": "MAS DAVI TEVE",
+  "dest": [
+   "DAVI"
+  ]
+ },
+ {
+  "ini": 41.67,
+  "fim": 42.65,
+  "txt": "A DESCOBERTA MAIS",
+  "dest": []
+ },
+ {
+  "ini": 42.65,
+  "fim": 43.82,
+  "txt": "IMPRESSIONANTE",
+  "dest": []
+ },
+ {
+  "ini": 43.82,
+  "fim": 44.62,
+  "txt": "AO TENTAR SAIR",
+  "dest": []
+ },
+ {
+  "ini": 44.62,
+  "fim": 45.32,
+  "txt": "DA CAMA",
+  "dest": []
+ },
+ {
+  "ini": 45.32,
+  "fim": 46.5,
+  "txt": "SEUS PÉS SIMPLESMENTE",
+  "dest": []
+ },
+ {
+  "ini": 46.5,
+  "fim": 47.7,
+  "txt": "DEIXARAM O CHÃO",
+  "dest": []
+ },
+ {
+  "ini": 47.7,
+  "fim": 49.42,
+  "txt": "ELE ESTAVA VOANDO!",
+  "dest": [
+   "VOANDO"
+  ]
+ },
+ {
+  "ini": 49.42,
+  "fim": 50.55,
+  "txt": "EM POUCOS MINUTOS",
+  "dest": []
+ },
+ {
+  "ini": 50.55,
+  "fim": 51.49,
+  "txt": "OS TRÊS PERCEBERAM",
+  "dest": [
+   "TRÊS"
+  ]
+ },
+ {
+  "ini": 51.49,
+  "fim": 52.35,
+  "txt": "QUE HAVIAM GANHADO",
+  "dest": []
+ },
+ {
+  "ini": 52.35,
+  "fim": 53.62,
+  "txt": "SUPERPODERES",
+  "dest": [
+   "SUPERPODERES"
+  ]
+ },
+ {
+  "ini": 53.62,
+  "fim": 54.77,
+  "txt": "HEITOR CONTROLAVA",
+  "dest": [
+   "HEITOR"
+  ]
+ },
+ {
+  "ini": 54.77,
+  "fim": 56.02,
+  "txt": "A ELETRICIDADE",
+  "dest": [
+   "ELETRICIDADE"
+  ]
+ },
+ {
+  "ini": 56.02,
+  "fim": 57.17,
+  "txt": "JUBILEU DOMINAVA A",
+  "dest": [
+   "JUBILEU"
+  ]
+ },
+ {
+  "ini": 57.17,
+  "fim": 57.75,
+  "txt": "TERRA",
+  "dest": [
+   "TERRA"
+  ]
+ },
+ {
+  "ini": 57.75,
+  "fim": 58.49,
+  "txt": "E DAVI PODIA",
+  "dest": [
+   "DAVI"
+  ]
+ },
+ {
+  "ini": 58.49,
+  "fim": 59.19,
+  "txt": "VOAR!",
+  "dest": [
+   "VOAR"
+  ]
+ },
+ {
+  "ini": 59.19,
+  "fim": 60.06,
+  "txt": "ANIMADOS",
+  "dest": []
+ },
+ {
+  "ini": 60.06,
+  "fim": 61.23,
+  "txt": "DECIDIRAM TESTAR SUAS",
+  "dest": []
+ },
+ {
+  "ini": 61.23,
+  "fim": 62.26,
+  "txt": "HABILIDADES",
+  "dest": []
+ },
+ {
+  "ini": 62.26,
+  "fim": 63.1,
+  "txt": "MAS HEITOR ACABOU",
+  "dest": [
+   "HEITOR"
+  ]
+ },
+ {
+  "ini": 63.1,
+  "fim": 64.1,
+  "txt": "PROVOCANDO UM APAGÃO",
+  "dest": [
+   "APAGÃO"
+  ]
+ },
+ {
+  "ini": 64.1,
+  "fim": 65.17,
+  "txt": "NO BAIRRO INTEIRO",
+  "dest": []
+ },
+ {
+  "ini": 65.17,
+  "fim": 66.05,
+  "txt": "JUBILEU ABRIU UM",
+  "dest": [
+   "JUBILEU"
+  ]
+ },
+ {
+  "ini": 66.05,
+  "fim": 67.05,
+  "txt": "BURACO GIGANTESCO",
+  "dest": [
+   "BURACO",
+   "GIGANTESCO"
+  ]
+ },
+ {
+  "ini": 67.05,
+  "fim": 67.63,
+  "txt": "NO QUINTAL",
+  "dest": []
+ },
+ {
+  "ini": 67.63,
+  "fim": 68.33,
+  "txt": "E DAVI SUBIU",
+  "dest": [
+   "DAVI"
+  ]
+ },
+ {
+  "ini": 68.33,
+  "fim": 69.16,
+  "txt": "TÃO ALTO QUE",
+  "dest": [
+   "ALTO"
+  ]
+ },
+ {
+  "ini": 69.16,
+  "fim": 70.4,
+  "txt": "PRECISOU SER RESGATADO",
+  "dest": [
+   "RESGATADO"
+  ]
+ },
+ {
+  "ini": 70.4,
+  "fim": 72.08,
+  "txt": "PELOS PRÓPRIOS AMIGOS!",
+  "dest": []
+ },
+ {
+  "ini": 72.08,
+  "fim": 72.62,
+  "txt": "ATÉ QUE",
+  "dest": []
+ },
+ {
+  "ini": 72.62,
+  "fim": 73.33,
+  "txt": "DE REPENTE",
+  "dest": []
+ },
+ {
+  "ini": 73.33,
+  "fim": 74.23,
+  "txt": "TODOS OS CELULARES",
+  "dest": []
+ },
+ {
+  "ini": 74.23,
+  "fim": 75.17,
+  "txt": "COMEÇARAM A RECEBER",
+  "dest": []
+ },
+ {
+  "ini": 75.17,
+  "fim": 76.28,
+  "txt": "A MESMA MENSAGEM",
+  "dest": [
+   "MENSAGEM"
+  ]
+ },
+ {
+  "ini": 76.28,
+  "fim": 78.37,
+  "txt": "VOCÊS FORAM ESCOLHIDOS",
+  "dest": []
+ },
+ {
+  "ini": 78.37,
+  "fim": 78.92,
+  "txt": "MAS NÃO SÃO",
+  "dest": []
+ },
+ {
+  "ini": 78.92,
+  "fim": 79.86,
+  "txt": "OS ÚNICOS",
+  "dest": []
+ },
+ {
+  "ini": 79.86,
+  "fim": 80.54,
+  "txt": "ANTES QUE PUDESSEM",
+  "dest": []
+ },
+ {
+  "ini": 80.54,
+  "fim": 81.43,
+  "txt": "ENTENDER",
+  "dest": []
+ },
+ {
+  "ini": 81.43,
+  "fim": 82.37,
+  "txt": "UMA ENORME EXPLOSÃO",
+  "dest": [
+   "EXPLOSÃO"
+  ]
+ },
+ {
+  "ini": 82.37,
+  "fim": 83.29,
+  "txt": "ACONTECEU NO CENTRO",
+  "dest": []
+ },
+ {
+  "ini": 83.29,
+  "fim": 84.05,
+  "txt": "DA CIDADE",
+  "dest": []
+ },
+ {
+  "ini": 84.05,
+  "fim": 84.78,
+  "txt": "OS TRÊS CORRERAM",
+  "dest": [
+   "TRÊS"
+  ]
+ },
+ {
+  "ini": 84.78,
+  "fim": 85.45,
+  "txt": "ATÉ O LOCAL",
+  "dest": []
+ },
+ {
+  "ini": 85.45,
+  "fim": 86.32,
+  "txt": "E ENCONTRARAM UMA",
+  "dest": []
+ },
+ {
+  "ini": 86.32,
+  "fim": 87.49,
+  "txt": "FIGURA MISTERIOSA",
+  "dest": []
+ },
+ {
+  "ini": 87.49,
+  "fim": 88.42,
+  "txt": "USANDO UMA ARMADURA",
+  "dest": [
+   "ARMADURA"
+  ]
+ },
+ {
+  "ini": 88.42,
+  "fim": 89.23,
+  "txt": "ESCURA",
+  "dest": [
+   "ESCURA"
+  ]
+ },
+ {
+  "ini": 89.23,
+  "fim": 90.13,
+  "txt": "O DESCONHECIDO OLHOU",
+  "dest": []
+ },
+ {
+  "ini": 90.13,
+  "fim": 91.32,
+  "txt": "DIRETAMENTE PARA ELES",
+  "dest": []
+ },
+ {
+  "ini": 91.32,
+  "fim": 92.08,
+  "txt": "E DISSE",
+  "dest": []
+ },
+ {
+  "ini": 92.08,
+  "fim": 92.93,
+  "txt": "FINALMENTE ENCONTREI",
+  "dest": []
+ },
+ {
+  "ini": 92.93,
+  "fim": 94.07,
+  "txt": "VOCÊS TRÊS!",
+  "dest": [
+   "TRÊS"
+  ]
+ },
+ {
+  "ini": 94.07,
+  "fim": 95.18,
+  "txt": "HEITOR PREPAROU UMA",
+  "dest": [
+   "HEITOR"
+  ]
+ },
+ {
+  "ini": 95.18,
+  "fim": 96.21,
+  "txt": "DESCARGA ELÉTRICA",
+  "dest": [
+   "DESCARGA",
+   "ELÉTRICA"
+  ]
+ },
+ {
+  "ini": 96.21,
+  "fim": 96.99,
+  "txt": "JUBILEU FEZ O",
+  "dest": [
+   "JUBILEU"
+  ]
+ },
+ {
+  "ini": 96.99,
+  "fim": 97.67,
+  "txt": "CHÃO COMEÇAR A",
+  "dest": []
+ },
+ {
+  "ini": 97.67,
+  "fim": 98.07,
+  "txt": "TREMER",
+  "dest": []
+ },
+ {
+  "ini": 98.07,
+  "fim": 98.84,
+  "txt": "E DAVI COMEÇOU",
+  "dest": [
+   "DAVI"
+  ]
+ },
+ {
+  "ini": 98.84,
+  "fim": 100.27,
+  "txt": "A LEVANTAR VOO",
+  "dest": []
+ },
+ {
+  "ini": 100.27,
+  "fim": 100.85,
+  "txt": "MAS O HOMEM",
+  "dest": []
+ },
+ {
+  "ini": 100.85,
+  "fim": 102.01,
+  "txt": "APENAS SORRIU E",
+  "dest": [
+   "SORRIU"
+  ]
+ },
+ {
+  "ini": 102.01,
+  "fim": 103.7,
+  "txt": "REVELOU ALGO ASSUSTADOR",
+  "dest": [
+   "ASSUSTADOR"
+  ]
+ },
+ {
+  "ini": 103.7,
+  "fim": 104.52,
+  "txt": "VOCÊS ACHAM QUE",
+  "dest": []
+ },
+ {
+  "ini": 104.52,
+  "fim": 105.41,
+  "txt": "GANHARAM ESSES PODERES",
+  "dest": [
+   "PODERES"
+  ]
+ },
+ {
+  "ini": 105.41,
+  "fim": 106.42,
+  "txt": "POR ACASO?",
+  "dest": []
+ },
+ {
+  "ini": 106.42,
+  "fim": 107.0,
+  "txt": "FUI EU QUEM",
+  "dest": []
+ },
+ {
+  "ini": 107.0,
+  "fim": 107.78,
+  "txt": "DEU ESSES PODERES",
+  "dest": [
+   "PODERES"
+  ]
+ },
+ {
+  "ini": 107.78,
+  "fim": 108.77,
+  "txt": "A VOCÊS!",
+  "dest": []
+ },
+ {
+  "ini": 108.77,
+  "fim": 109.63,
+  "txt": "ANTES QUE PUDESSEM",
+  "dest": []
+ },
+ {
+  "ini": 109.63,
+  "fim": 110.2,
+  "txt": "REAGIR",
+  "dest": []
+ },
+ {
+  "ini": 110.2,
+  "fim": 110.93,
+  "txt": "ELE LEVANTOU A",
+  "dest": []
+ },
+ {
+  "ini": 110.93,
+  "fim": 111.36,
+  "txt": "MÃO E UMA",
+  "dest": []
+ },
+ {
+  "ini": 111.36,
+  "fim": 112.44,
+  "txt": "ENERGIA MISTERIOSA",
+  "dest": [
+   "ENERGIA"
+  ]
+ },
+ {
+  "ini": 112.44,
+  "fim": 113.77,
+  "txt": "ENVOLVEU OS TRÊS",
+  "dest": [
+   "TRÊS"
+  ]
+ },
+ {
+  "ini": 113.77,
+  "fim": 115.35,
+  "txt": "A TELA ESCURECEU",
+  "dest": [
+   "ESCURECEU"
+  ]
+ },
+ {
+  "ini": 115.35,
+  "fim": 116.0,
+  "txt": "E UMA ÚLTIMA",
+  "dest": []
+ },
+ {
+  "ini": 116.0,
+  "fim": 117.05,
+  "txt": "FRASE APARECEU",
+  "dest": []
+ },
+ {
+  "ini": 117.05,
+  "fim": 117.89,
+  "txt": "SE VOCÊS ACHAM",
+  "dest": []
+ },
+ {
+  "ini": 117.89,
+  "fim": 118.23,
+  "txt": "QUE ISSO É",
+  "dest": []
+ },
+ {
+  "ini": 118.23,
+  "fim": 119.25,
+  "txt": "UM JOGO",
+  "dest": []
+ },
+ {
+  "ini": 119.55,
+  "fim": 120.37,
+  "txt": "ESPEREM ATÉ CONHECER",
+  "dest": []
+ },
+ {
+  "ini": 120.37,
+  "fim": 121.39,
+  "txt": "O VERDADEIRO DONO",
+  "dest": []
+ },
+ {
+  "ini": 121.39,
+  "fim": 122.6,
+  "txt": "DESSES PODERES",
+  "dest": [
+   "PODERES"
+  ]
+ },
+ {
+  "ini": 122.6,
+  "fim": 123.28,
+  "txt": "MAS ESSA HISTÓRIA",
+  "dest": []
+ },
+ {
+  "ini": 123.28,
+  "fim": 124.6,
+  "txt": "AINDA NÃO ACABOU",
+  "dest": []
+ },
+ {
+  "ini": 124.81,
+  "fim": 125.55,
+  "txt": "SEGUE AÍ PARA",
+  "dest": []
+ },
+ {
+  "ini": 125.55,
+  "fim": 126.17,
+  "txt": "NÃO PERDER A",
+  "dest": []
+ },
+ {
+  "ini": 126.17,
+  "fim": 126.81,
+  "txt": "PARTE 2",
+  "dest": [
+   "PARTE",
+   "2"
+  ]
+ },
+ {
+  "ini": 126.81,
+  "fim": 127.53,
+  "txt": "PORQUE A VERDADEIRA",
+  "dest": []
+ },
+ {
+  "ini": 127.53,
+  "fim": 128.67,
+  "txt": "BATALHA ESTÁ APENAS",
+  "dest": [
+   "BATALHA"
+  ]
+ },
+ {
+  "ini": 128.67,
+  "fim": 129.52,
+  "txt": "COMEÇANDO!",
+  "dest": []
+ }
+]

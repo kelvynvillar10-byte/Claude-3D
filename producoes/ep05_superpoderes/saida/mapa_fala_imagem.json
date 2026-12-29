@@ -1,0 +1,429 @@
+[
+ {
+  "palavra": "manhã",
+  "t": 1.14,
+  "plano": "A01",
+  "plano_no_instante": "A01",
+  "acao": "o bairro de manhã"
+ },
+ {
+  "palavra": "Heitor",
+  "t": 3.54,
+  "plano": "A02",
+  "plano_no_instante": "A02",
+  "acao": "o Heitor se espreguiçando no quarto"
+ },
+ {
+  "palavra": "Jubileu",
+  "t": 3.94,
+  "plano": "A03",
+  "plano_no_instante": "A03",
+  "acao": "o Jubileu acordando"
+ },
+ {
+  "palavra": "Davi",
+  "t": 4.5,
+  "plano": "A04",
+  "plano_no_instante": "A04",
+  "acao": "o Davi acordando"
+ },
+ {
+  "palavra": "acordaram",
+  "t": 5.12,
+  "plano": "A05",
+  "plano_no_instante": "A05",
+  "acao": "tela dividida: os três acordando; brilho roxo nas janelas"
+ },
+ {
+  "palavra": "estranho",
+  "t": 8.1,
+  "plano": "A06",
+  "plano_no_instante": "A06",
+  "acao": "crash-zoom na janela: o brilho roxo lá fora"
+ },
+ {
+  "palavra": "perceber",
+  "t": 11.19,
+  "plano": "H07",
+  "plano_no_instante": "H07",
+  "acao": "faíscas nos dedos"
+ },
+ {
+  "palavra": "diferente",
+  "t": 12.15,
+  "plano": "H07b",
+  "plano_no_instante": "H07b",
+  "acao": "olha a mão estalando"
+ },
+ {
+  "palavra": "celular",
+  "t": 13.8,
+  "plano": "H08",
+  "plano_no_instante": "H08",
+  "acao": "a mão vai até o celular"
+ },
+ {
+  "palavra": "descarga",
+  "t": 14.64,
+  "plano": "H09",
+  "plano_no_instante": "H09",
+  "acao": "raio da mão ao celular; susto"
+ },
+ {
+  "palavra": "mãos",
+  "t": 16.16,
+  "plano": "H09b",
+  "plano_no_instante": "H09b",
+  "acao": "close na mão elétrica"
+ },
+ {
+  "palavra": "apagou",
+  "t": 16.88,
+  "plano": "H10",
+  "plano_no_instante": "H10",
+  "acao": "a luz do quarto pisca e apaga"
+ },
+ {
+  "palavra": "tentou",
+  "t": 19.42,
+  "plano": "H11",
+  "plano_no_instante": "H11",
+  "acao": "no escuro, levanta a mão"
+ },
+ {
+  "palavra": "eletricidade",
+  "t": 24.72,
+  "plano": "H12b",
+  "plano_no_instante": "H12b",
+  "acao": "arcos entre as mãos; rótulo 30.000 °C"
+ },
+ {
+  "palavra": "levantou",
+  "t": 27.37,
+  "plano": "J13",
+  "plano_no_instante": "J13",
+  "acao": "o Jubileu levanta da cama"
+ },
+ {
+  "palavra": "tremendo",
+  "t": 29.77,
+  "plano": "J14",
+  "plano_no_instante": "J14",
+  "acao": "o quarto treme"
+ },
+ {
+  "palavra": "estender",
+  "t": 31.04,
+  "plano": "J15",
+  "plano_no_instante": "J15",
+  "acao": "estende as mãos no quintal"
+ },
+ {
+  "palavra": "pedras",
+  "t": 32.74,
+  "plano": "J16",
+  "plano_no_instante": "J16",
+  "acao": "pedras saem do chão; rótulo 2.700 kg"
+ },
+ {
+  "palavra": "solo",
+  "t": 37.25,
+  "plano": "J17b",
+  "plano_no_instante": "J17b",
+  "acao": "as pedras flutuam com as mãos"
+ },
+ {
+  "palavra": "montanhas",
+  "t": 38.11,
+  "plano": "J18",
+  "plano_no_instante": "J18",
+  "acao": "um morro de pedra sobe"
+ },
+ {
+  "palavra": "crateras",
+  "t": 39.62,
+  "plano": "J19",
+  "plano_no_instante": "J19",
+  "acao": "a cratera abre"
+ },
+ {
+  "palavra": "Davi",
+  "t": 41.21,
+  "plano": "D20",
+  "plano_no_instante": "D20",
+  "acao": "o Davi sentado na cama"
+ },
+ {
+  "palavra": "sair",
+  "t": 44.4,
+  "plano": "D21",
+  "plano_no_instante": "D21",
+  "acao": "levanta da cama"
+ },
+ {
+  "palavra": "chão",
+  "t": 47.18,
+  "plano": "D22",
+  "plano_no_instante": "D22",
+  "acao": "os pés saem do chão"
+ },
+ {
+  "palavra": "voando",
+  "t": 48.27,
+  "plano": "D23",
+  "plano_no_instante": "D23",
+  "acao": "sobe até o teto e bate a cabeça"
+ },
+ {
+  "palavra": "três",
+  "t": 50.81,
+  "plano": "R24",
+  "plano_no_instante": "R24",
+  "acao": "os três se encontram na rua"
+ },
+ {
+  "palavra": "superpoderes",
+  "t": 52.35,
+  "plano": "R24b",
+  "plano_no_instante": "R24b",
+  "acao": "comemoram; rótulo 3 superpoderes"
+ },
+ {
+  "palavra": "eletricidade",
+  "t": 55.01,
+  "plano": "R25",
+  "plano_no_instante": "R25",
+  "acao": "o Heitor com as mãos elétricas"
+ },
+ {
+  "palavra": "terra",
+  "t": 57.17,
+  "plano": "R26",
+  "plano_no_instante": "R26",
+  "acao": "o Jubileu pisa e a pedra salta"
+ },
+ {
+  "palavra": "voar",
+  "t": 58.49,
+  "plano": "R27",
+  "plano_no_instante": "R27",
+  "acao": "o Davi passa voando"
+ },
+ {
+  "palavra": "testar",
+  "t": 60.59,
+  "plano": "R28b",
+  "plano_no_instante": "R28b",
+  "acao": "high five ao entardecer"
+ },
+ {
+  "palavra": "apagão",
+  "t": 63.8,
+  "plano": "R29",
+  "plano_no_instante": "R29",
+  "acao": "o raio acerta o transformador"
+ },
+ {
+  "palavra": "bairro",
+  "t": 64.26,
+  "plano": "R29b",
+  "plano_no_instante": "R29b",
+  "acao": "o bairro inteiro apaga"
+ },
+ {
+  "palavra": "buraco",
+  "t": 66.05,
+  "plano": "Q30",
+  "plano_no_instante": "Q30",
+  "acao": "a cratera gigante; rótulo 6 m"
+ },
+ {
+  "palavra": "alto",
+  "t": 68.57,
+  "plano": "R31",
+  "plano_no_instante": "R31",
+  "acao": "o Davi decola"
+ },
+ {
+  "palavra": "resgatado",
+  "t": 69.78,
+  "plano": "R32",
+  "plano_no_instante": "R32",
+  "acao": "pilar de pedra; o Heitor pega a mão do Davi; 12 m"
+ },
+ {
+  "palavra": "repente",
+  "t": 72.74,
+  "plano": "M33",
+  "plano_no_instante": "M33",
+  "acao": "o celular vibra"
+ },
+ {
+  "palavra": "celulares",
+  "t": 73.89,
+  "plano": "M33b",
+  "plano_no_instante": "M33b",
+  "acao": "os três olhando a tela roxa"
+ },
+ {
+  "palavra": "ESCOLHIDOS",
+  "t": 77.19,
+  "plano": "M34",
+  "plano_no_instante": "M34",
+  "acao": "a mensagem na tela"
+ },
+ {
+  "palavra": "explosão",
+  "t": 81.85,
+  "plano": "M36",
+  "plano_no_instante": "M36",
+  "acao": "a explosão ao longe"
+ },
+ {
+  "palavra": "centro",
+  "t": 83.03,
+  "plano": "M37",
+  "plano_no_instante": "M37",
+  "acao": "a fumaça entre os prédios"
+ },
+ {
+  "palavra": "correram",
+  "t": 84.38,
+  "plano": "C38",
+  "plano_no_instante": "C38",
+  "acao": "os três correndo"
+ },
+ {
+  "palavra": "figura",
+  "t": 86.32,
+  "plano": "C39",
+  "plano_no_instante": "C39",
+  "acao": "a silhueta na fumaça"
+ },
+ {
+  "palavra": "armadura",
+  "t": 88.06,
+  "plano": "C40",
+  "plano_no_instante": "C40",
+  "acao": "tilt das botas ao capacete; 1,95 m"
+ },
+ {
+  "palavra": "olhou",
+  "t": 89.91,
+  "plano": "C41",
+  "plano_no_instante": "C41",
+  "acao": "vira a cabeça e encara"
+ },
+ {
+  "palavra": "encontrei",
+  "t": 92.57,
+  "plano": "C42",
+  "plano_no_instante": "C42",
+  "acao": "aponta para eles"
+ },
+ {
+  "palavra": "descarga",
+  "t": 95.18,
+  "plano": "C43",
+  "plano_no_instante": "C43",
+  "acao": "as mãos do Heitor acendem"
+ },
+ {
+  "palavra": "tremer",
+  "t": 97.67,
+  "plano": "C44",
+  "plano_no_instante": "C44",
+  "acao": "rachaduras na rua"
+ },
+ {
+  "palavra": "voo",
+  "t": 99.44,
+  "plano": "C45",
+  "plano_no_instante": "C45",
+  "acao": "o Davi decola"
+ },
+ {
+  "palavra": "sorriu",
+  "t": 101.27,
+  "plano": "C46",
+  "plano_no_instante": "C46",
+  "acao": "close do sorriso"
+ },
+ {
+  "palavra": "assustador",
+  "t": 102.65,
+  "plano": "C46b",
+  "plano_no_instante": "C46b",
+  "acao": "os três apreensivos"
+ },
+ {
+  "palavra": "acaso",
+  "t": 105.59,
+  "plano": "C47b",
+  "plano_no_instante": "C47b",
+  "acao": "anda na direção deles"
+ },
+ {
+  "palavra": "deu",
+  "t": 107.0,
+  "plano": "C48",
+  "plano_no_instante": "C48",
+  "acao": "mão no peito; o núcleo brilha"
+ },
+ {
+  "palavra": "reagir",
+  "t": 109.63,
+  "plano": "C49",
+  "plano_no_instante": "C49",
+  "acao": "recuam"
+ },
+ {
+  "palavra": "mão",
+  "t": 110.93,
+  "plano": "C50",
+  "plano_no_instante": "C50",
+  "acao": "levanta a mão; orbe roxo"
+ },
+ {
+  "palavra": "envolveu",
+  "t": 112.44,
+  "plano": "C51b",
+  "plano_no_instante": "C51b",
+  "acao": "espiral roxa envolve os três"
+ },
+ {
+  "palavra": "escureceu",
+  "t": 114.21,
+  "plano": "C52",
+  "plano_no_instante": "C52",
+  "acao": "a íris fecha"
+ },
+ {
+  "palavra": "JOGO",
+  "t": 118.37,
+  "plano": "F54",
+  "plano_no_instante": "F54",
+  "acao": "a frase na tela"
+ },
+ {
+  "palavra": "DONO",
+  "t": 121.11,
+  "plano": "F54",
+  "plano_no_instante": "F54",
+  "acao": "a silhueta gigante de olhos roxos"
+ },
+ {
+  "palavra": "acabou",
+  "t": 123.74,
+  "plano": "F55",
+  "plano_no_instante": "F55",
+  "acao": "o Heitor abre os olhos; a mão faísca"
+ },
+ {
+  "palavra": "Parte",
+  "t": 126.17,
+  "plano": "F56",
+  "plano_no_instante": "F56",
+  "acao": "cartela PARTE 2 / SEGUE AÍ"
+ }
+]

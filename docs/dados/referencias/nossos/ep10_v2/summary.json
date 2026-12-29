@@ -1,0 +1,96 @@
+{
+ "dur": 104.17,
+ "fps": 30.0,
+ "resol": "1080x1920",
+ "shots": 43,
+ "cuts_per_min": 24.8,
+ "asl_mean": 2.42,
+ "asl_median": 2.2,
+ "asl_p10": 1.0,
+ "asl_p90": 4.21,
+ "cam_tags": {
+  "push-in": 33,
+  "tilt baixo": 6,
+  "pull-out": 5,
+  "parada": 5,
+  "pan esq": 4,
+  "pan dir": 2,
+  "giro": 2,
+  "tilt cima": 1
+ },
+ "push_rate_med": 5.5,
+ "pull_rate_med": -2.4,
+ "ease": {
+  "ease-in": 7,
+  "ease-in-out": 10,
+  "ease-out": 21,
+  "linear": 4,
+  "n/a": 1
+ },
+ "fx": {
+  "flash": 1,
+  "punch": 8,
+  "whip": 6,
+  "shake": 38,
+  "hold": 2,
+  "fade": 1,
+  "dissolve": 0
+ },
+ "punch_med": 4.9,
+ "lum": 0.6991,
+ "sat": 0.2925,
+ "warm": 0.0798,
+ "con": 0.1813,
+ "vig": 0.7787,
+ "flat": 0.5522,
+ "ink": 0.0125,
+ "ncol": 548.8356,
+ "sharp": 1010.3301,
+ "res": 0.6855,
+ "mov": 0.0538,
+ "shadow": [
+  34.9,
+  3.4,
+  -4.3
+ ],
+ "highlight": [
+  88.9,
+  -2.6,
+  18.5
+ ],
+ "caps": 76,
+ "cap_words_mean": 2.88,
+ "cap_dur_mean": 1.36,
+ "cap_y": 0.745,
+ "cap_h": 0.035,
+ "cap_w": 0.688,
+ "cap_col": 0.31,
+ "cap_hue": 44,
+ "cap_pop": [
+  0.98,
+  0.987,
+  1.0,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "hook": "EXISTIAJUMA CIDADE",
+ "tail": "SEGUIR COMENTA Al | SEGUIR QUEM TU ACHA | SEGUIR QUE ESTAVA DENTRO | COMENTA Al QUEM ESTAVA NA MANSAO? ? SEGUE Al! MODO CURIOSO",
+ "audio": {
+  "I": -15.7,
+  "LRA": 2.7,
+  "TP": -1.1,
+  "bass": 16.4,
+  "voice": 43.1,
+  "onsets_per_s": 1.79
+ },
+ "detail_t": [
+  15.28,
+  19.45,
+  33.58,
+  59.27,
+  78.65,
+  100.43
+ ],
+ "analysis_s": 639
+}

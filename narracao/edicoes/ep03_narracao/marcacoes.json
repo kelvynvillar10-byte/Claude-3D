@@ -1,0 +1,1323 @@
+{
+ "duracao_s": 154.61,
+ "frases": [
+  {
+   "n": 1,
+   "intencao": "descoberta",
+   "nome": "Descoberta/revelação",
+   "texto": "E se amanhã você acordasse e descobrisse que o Brasil simplesmente deixou de existir?",
+   "ini": 0.15,
+   "fim": 5.29
+  },
+  {
+   "n": 2,
+   "intencao": "entusiasmo",
+   "nome": "Entusiasmo",
+   "texto": "Calma!",
+   "ini": 5.74,
+   "fim": 6.32
+  },
+  {
+   "n": 3,
+   "intencao": "suspense",
+   "nome": "Suspense",
+   "texto": "Não aconteceu nenhuma invasão alienígena…",
+   "ini": 6.99,
+   "fim": 9.19
+  },
+  {
+   "n": 4,
+   "intencao": "entusiasmo",
+   "nome": "Entusiasmo",
+   "texto": "pelo menos por enquanto!",
+   "ini": 9.87,
+   "fim": 10.99
+  },
+  {
+   "n": 5,
+   "intencao": "curiosidade",
+   "nome": "Curiosidade",
+   "texto": "Imagine que as cinco regiões brasileiras se separassem e virassem países independentes.",
+   "ini": 11.9,
+   "fim": 16.81
+  },
+  {
+   "n": 6,
+   "intencao": "entusiasmo",
+   "nome": "Entusiasmo",
+   "texto": "Agora teríamos cinco governos, cinco economias e, provavelmente, cinco seleções disputando quem é o verdadeiro dono do futebol!",
+   "ini": 17.19,
+   "fim": 24.39
+  },
+  {
+   "n": 7,
+   "intencao": "curiosidade",
+   "nome": "Curiosidade",
+   "texto": "Mas qual deles seria o mais poderoso?",
+   "ini": 24.64,
+   "fim": 26.81
+  },
+  {
+   "n": 8,
+   "intencao": "entusiasmo",
+   "nome": "Entusiasmo",
+   "texto": "Começando pelo Sudeste!",
+   "ini": 27.19,
+   "fim": 28.76
+  },
+  {
+   "n": 9,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "São Paulo, Rio de Janeiro, Minas Gerais e Espírito Santo formariam uma potência econômica.",
+   "ini": 29.19,
+   "fim": 34.67
+  },
+  {
+   "n": 10,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "São Paulo provavelmente seria o cérebro financeiro desse novo país.",
+   "ini": 34.97,
+   "fim": 39.28
+  },
+  {
+   "n": 11,
+   "intencao": "entusiasmo",
+   "nome": "Entusiasmo",
+   "texto": "Dinheiro, indústrias, bancos e empresas para todo lado!",
+   "ini": 39.58,
+   "fim": 43.64
+  },
+  {
+   "n": 12,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Mas existe um problema: ser rico não significa conseguir produzir tudo sozinho.",
+   "ini": 44.04,
+   "fim": 48.81
+  },
+  {
+   "n": 13,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Até o país mais rico precisaria negociar comida, energia e matérias-primas.",
+   "ini": 49.11,
+   "fim": 53.9
+  },
+  {
+   "n": 14,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Já o Sul teria uma economia forte, com indústria, agricultura e exportações.",
+   "ini": 54.2,
+   "fim": 59.23
+  },
+  {
+   "n": 15,
+   "intencao": "entusiasmo",
+   "nome": "Entusiasmo",
+   "texto": "Enquanto isso, o Centro-Oeste poderia virar o supermercado do planeta!",
+   "ini": 59.74,
+   "fim": 63.5
+  },
+  {
+   "n": 16,
+   "intencao": "entusiasmo",
+   "nome": "Entusiasmo",
+   "texto": "Soja, milho e carne em quantidades absurdas!",
+   "ini": 63.98,
+   "fim": 67.99
+  },
+  {
+   "n": 17,
+   "intencao": "curiosidade",
+   "nome": "Curiosidade",
+   "texto": "O problema?",
+   "ini": 68.24,
+   "fim": 69.01
+  },
+  {
+   "n": 18,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Seria um país sem saída direta para o mar.",
+   "ini": 69.39,
+   "fim": 71.74
+  },
+  {
+   "n": 19,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Ou seja, para exportar seus produtos, teria que negociar com os vizinhos.",
+   "ini": 72.04,
+   "fim": 76.36
+  },
+  {
+   "n": 20,
+   "intencao": "curiosidade",
+   "nome": "Curiosidade",
+   "texto": "Imagina o preço do frete nessa brincadeira!",
+   "ini": 76.66,
+   "fim": 79.02
+  },
+  {
+   "n": 21,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "O Nordeste poderia se transformar em uma potência energética e turística, aproveitando os seus ventos, sol, praias e localização estratégica.",
+   "ini": 79.4,
+   "fim": 87.83
+  },
+  {
+   "n": 22,
+   "intencao": "entusiasmo",
+   "nome": "Entusiasmo",
+   "texto": "Já o Norte teria uma das maiores riquezas naturais do planeta: a Amazônia!",
+   "ini": 88.13,
+   "fim": 92.91
+  },
+  {
+   "n": 23,
+   "intencao": "entusiasmo",
+   "nome": "Entusiasmo",
+   "texto": "Água, biodiversidade, minérios e um patrimônio ambiental gigantesco.",
+   "ini": 93.16,
+   "fim": 97.82
+  },
+  {
+   "n": 24,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "O mundo inteiro teria interesse em negociar com esse país.",
+   "ini": 98.07,
+   "fim": 101.03
+  },
+  {
+   "n": 25,
+   "intencao": "suspense",
+   "nome": "Suspense",
+   "texto": "Mas agora imagine o que aconteceria depois de alguns anos...",
+   "ini": 101.48,
+   "fim": 104.34
+  },
+  {
+   "n": 26,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "O Centro-Oeste ameaça parar de vender alimentos.",
+   "ini": 104.94,
+   "fim": 108.07
+  },
+  {
+   "n": 27,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "O Sudeste aumenta as tarifas comerciais.",
+   "ini": 108.37,
+   "fim": 110.49
+  },
+  {
+   "n": 28,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "O Norte exige mais dinheiro pelos seus recursos naturais.",
+   "ini": 110.79,
+   "fim": 113.74
+  },
+  {
+   "n": 29,
+   "intencao": "entusiasmo",
+   "nome": "Entusiasmo",
+   "texto": "E o Nordeste começa a negociar energia com outros continentes!",
+   "ini": 114.04,
+   "fim": 117.73
+  },
+  {
+   "n": 30,
+   "intencao": "entusiasmo",
+   "nome": "Entusiasmo",
+   "texto": "Pronto!",
+   "ini": 117.98,
+   "fim": 118.5
+  },
+  {
+   "n": 31,
+   "intencao": "entusiasmo",
+   "nome": "Entusiasmo",
+   "texto": "Cinco países que antes eram irmãos agora estão disputando poder, dinheiro e influência!",
+   "ini": 118.75,
+   "fim": 124.59
+  },
+  {
+   "n": 32,
+   "intencao": "suspense",
+   "nome": "Suspense",
+   "texto": "Mas aqui vem a grande questão...",
+   "ini": 125.04,
+   "fim": 126.75
+  },
+  {
+   "n": 33,
+   "intencao": "curiosidade",
+   "nome": "Curiosidade",
+   "texto": "Qual desses cinco países seria realmente o mais poderoso?",
+   "ini": 127.35,
+   "fim": 130.55
+  },
+  {
+   "n": 34,
+   "intencao": "curiosidade",
+   "nome": "Curiosidade",
+   "texto": "O mais rico?",
+   "ini": 130.93,
+   "fim": 131.83
+  },
+  {
+   "n": 35,
+   "intencao": "curiosidade",
+   "nome": "Curiosidade",
+   "texto": "O mais desenvolvido?",
+   "ini": 132.21,
+   "fim": 133.52
+  },
+  {
+   "n": 36,
+   "intencao": "curiosidade",
+   "nome": "Curiosidade",
+   "texto": "Ou aquele que consegue sobreviver sem depender dos outros?",
+   "ini": 133.9,
+   "fim": 136.97
+  },
+  {
+   "n": 37,
+   "intencao": "descoberta",
+   "nome": "Descoberta/revelação",
+   "texto": "Uma coisa é certa: separados, eles poderiam descobrir que ser gigante é muito bom…",
+   "ini": 137.57,
+   "fim": 142.93
+  },
+  {
+   "n": 38,
+   "intencao": "descoberta",
+   "nome": "Descoberta/revelação",
+   "texto": "Mas ser gigante junto talvez seja ainda melhor!",
+   "ini": 143.38,
+   "fim": 146.63
+  },
+  {
+   "n": 39,
+   "intencao": "curiosidade",
+   "nome": "Curiosidade",
+   "texto": "E você, em qual desses cinco países moraria?",
+   "ini": 147.08,
+   "fim": 150.17
+  },
+  {
+   "n": 40,
+   "intencao": "entusiasmo",
+   "nome": "Entusiasmo",
+   "texto": "Comenta aqui embaixo e não esquece de se inscrever no Modo Curioso!",
+   "ini": 150.55,
+   "fim": 154.11
+  }
+ ],
+ "destaques": [
+  {
+   "frase": 1,
+   "palavra": "existir",
+   "i": 13,
+   "ini": 4.82,
+   "fim": 5.29,
+   "ganho_db": 1.5
+  },
+  {
+   "frase": 7,
+   "palavra": "poderoso",
+   "i": 60,
+   "ini": 26.18,
+   "fim": 26.81,
+   "ganho_db": 1.5
+  },
+  {
+   "frase": 8,
+   "palavra": "Sudeste",
+   "i": 63,
+   "ini": 28.07,
+   "fim": 28.76,
+   "ganho_db": 1.5
+  },
+  {
+   "frase": 12,
+   "palavra": "tudo",
+   "i": 106,
+   "ini": 47.93,
+   "fim": 48.19,
+   "ganho_db": 1.5
+  },
+  {
+   "frase": 15,
+   "palavra": "supermercado",
+   "i": 138,
+   "ini": 62.12,
+   "fim": 62.8,
+   "ganho_db": 1.5
+  },
+  {
+   "frase": 20,
+   "palavra": "frete",
+   "i": 175,
+   "ini": 77.82,
+   "fim": 78.06,
+   "ganho_db": 1.5
+  },
+  {
+   "frase": 22,
+   "palavra": "Amazônia",
+   "i": 210,
+   "ini": 92.25,
+   "fim": 92.91,
+   "ganho_db": 1.5
+  },
+  {
+   "frase": 33,
+   "palavra": "poderoso",
+   "i": 299,
+   "ini": 130.01,
+   "fim": 130.55,
+   "ganho_db": 1.5
+  },
+  {
+   "frase": 38,
+   "palavra": "junto",
+   "i": 332,
+   "ini": 144.34,
+   "fim": 144.66,
+   "ganho_db": 1.5
+  }
+ ],
+ "pausas": [
+  {
+   "ini": 5.29,
+   "fim": 5.74,
+   "dur": 0.45,
+   "depois_de": "existir",
+   "antes_de": "Calma",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 6.32,
+   "fim": 6.99,
+   "dur": 0.67,
+   "depois_de": "Calma",
+   "antes_de": "Não",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 9.19,
+   "fim": 9.87,
+   "dur": 0.68,
+   "depois_de": "alienígena",
+   "antes_de": "pelo",
+   "funcao": "pausa de suspense"
+  },
+  {
+   "ini": 10.99,
+   "fim": 11.9,
+   "dur": 0.91,
+   "depois_de": "enquanto",
+   "antes_de": "Imagine",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 16.81,
+   "fim": 17.19,
+   "dur": 0.38,
+   "depois_de": "independentes",
+   "antes_de": "Agora",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 24.39,
+   "fim": 24.64,
+   "dur": 0.25,
+   "depois_de": "futebol",
+   "antes_de": "Mas",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 26.81,
+   "fim": 27.19,
+   "dur": 0.38,
+   "depois_de": "poderoso",
+   "antes_de": "Começando",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 28.76,
+   "fim": 29.19,
+   "dur": 0.43,
+   "depois_de": "Sudeste",
+   "antes_de": "São",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 30.52,
+   "fim": 30.88,
+   "dur": 0.36,
+   "depois_de": "Janeiro",
+   "antes_de": "Minas",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 34.67,
+   "fim": 34.97,
+   "dur": 0.3,
+   "depois_de": "econômica",
+   "antes_de": "São",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 39.28,
+   "fim": 39.58,
+   "dur": 0.3,
+   "depois_de": "país",
+   "antes_de": "Dinheiro",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 40.25,
+   "fim": 40.61,
+   "dur": 0.36,
+   "depois_de": "Dinheiro",
+   "antes_de": "indústrias",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 41.21,
+   "fim": 41.53,
+   "dur": 0.32,
+   "depois_de": "indústrias",
+   "antes_de": "bancos",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 43.64,
+   "fim": 44.04,
+   "dur": 0.4,
+   "depois_de": "lado",
+   "antes_de": "Mas",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 45.28,
+   "fim": 45.52,
+   "dur": 0.24,
+   "depois_de": "problema",
+   "antes_de": "ser",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 48.81,
+   "fim": 49.11,
+   "dur": 0.3,
+   "depois_de": "sozinho",
+   "antes_de": "Até",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 51.88,
+   "fim": 52.32,
+   "dur": 0.44,
+   "depois_de": "comida",
+   "antes_de": "energia",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 53.14,
+   "fim": 53.37,
+   "dur": 0.23,
+   "depois_de": "e",
+   "antes_de": "matérias-primas",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 53.9,
+   "fim": 54.2,
+   "dur": 0.3,
+   "depois_de": "matérias-primas",
+   "antes_de": "Já",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 56.11,
+   "fim": 56.29,
+   "dur": 0.18,
+   "depois_de": "forte",
+   "antes_de": "com",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 57.12,
+   "fim": 57.43,
+   "dur": 0.31,
+   "depois_de": "indústria",
+   "antes_de": "agricultura",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 59.23,
+   "fim": 59.74,
+   "dur": 0.51,
+   "depois_de": "exportações",
+   "antes_de": "Enquanto",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 60.38,
+   "fim": 60.62,
+   "dur": 0.24,
+   "depois_de": "isso",
+   "antes_de": "o",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 63.5,
+   "fim": 63.98,
+   "dur": 0.48,
+   "depois_de": "planeta",
+   "antes_de": "Soja",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 64.5,
+   "fim": 64.88,
+   "dur": 0.38,
+   "depois_de": "Soja",
+   "antes_de": "milho",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 67.99,
+   "fim": 68.24,
+   "dur": 0.25,
+   "depois_de": "absurdas",
+   "antes_de": "O",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 69.01,
+   "fim": 69.39,
+   "dur": 0.38,
+   "depois_de": "problema",
+   "antes_de": "Seria",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 71.74,
+   "fim": 72.04,
+   "dur": 0.3,
+   "depois_de": "mar",
+   "antes_de": "Ou",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 74.28,
+   "fim": 74.59,
+   "dur": 0.31,
+   "depois_de": "produtos",
+   "antes_de": "teria",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 76.36,
+   "fim": 76.66,
+   "dur": 0.3,
+   "depois_de": "vizinhos",
+   "antes_de": "Imagina",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 79.02,
+   "fim": 79.4,
+   "dur": 0.38,
+   "depois_de": "brincadeira",
+   "antes_de": "O",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 87.83,
+   "fim": 88.13,
+   "dur": 0.3,
+   "depois_de": "estratégica",
+   "antes_de": "Já",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 92.91,
+   "fim": 93.16,
+   "dur": 0.25,
+   "depois_de": "Amazônia",
+   "antes_de": "Água",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 93.61,
+   "fim": 93.97,
+   "dur": 0.36,
+   "depois_de": "Água",
+   "antes_de": "biodiversidade",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 94.91,
+   "fim": 95.29,
+   "dur": 0.38,
+   "depois_de": "biodiversidade",
+   "antes_de": "minérios",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 97.82,
+   "fim": 98.07,
+   "dur": 0.25,
+   "depois_de": "gigantesco",
+   "antes_de": "O",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 101.03,
+   "fim": 101.48,
+   "dur": 0.45,
+   "depois_de": "país",
+   "antes_de": "Mas",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 104.34,
+   "fim": 104.94,
+   "dur": 0.6,
+   "depois_de": "anos",
+   "antes_de": "O",
+   "funcao": "pausa de suspense"
+  },
+  {
+   "ini": 108.07,
+   "fim": 108.37,
+   "dur": 0.3,
+   "depois_de": "alimentos",
+   "antes_de": "O",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 110.49,
+   "fim": 110.79,
+   "dur": 0.3,
+   "depois_de": "comerciais",
+   "antes_de": "O",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 113.74,
+   "fim": 114.04,
+   "dur": 0.3,
+   "depois_de": "naturais",
+   "antes_de": "E",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 117.73,
+   "fim": 117.98,
+   "dur": 0.25,
+   "depois_de": "continentes",
+   "antes_de": "Pronto",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 118.5,
+   "fim": 118.75,
+   "dur": 0.25,
+   "depois_de": "Pronto",
+   "antes_de": "Cinco",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 121.07,
+   "fim": 121.37,
+   "dur": 0.3,
+   "depois_de": "irmãos",
+   "antes_de": "agora",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 122.87,
+   "fim": 123.27,
+   "dur": 0.4,
+   "depois_de": "poder",
+   "antes_de": "dinheiro",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 124.59,
+   "fim": 125.04,
+   "dur": 0.45,
+   "depois_de": "influência",
+   "antes_de": "Mas",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 126.75,
+   "fim": 127.35,
+   "dur": 0.6,
+   "depois_de": "questão",
+   "antes_de": "Qual",
+   "funcao": "pausa de suspense"
+  },
+  {
+   "ini": 128.7,
+   "fim": 128.89,
+   "dur": 0.19,
+   "depois_de": "países",
+   "antes_de": "seria",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 130.55,
+   "fim": 130.93,
+   "dur": 0.38,
+   "depois_de": "poderoso",
+   "antes_de": "O",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 131.83,
+   "fim": 132.21,
+   "dur": 0.38,
+   "depois_de": "rico",
+   "antes_de": "O",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 133.52,
+   "fim": 133.9,
+   "dur": 0.38,
+   "depois_de": "desenvolvido",
+   "antes_de": "Ou",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 136.97,
+   "fim": 137.57,
+   "dur": 0.6,
+   "depois_de": "outros",
+   "antes_de": "Uma",
+   "funcao": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 138.68,
+   "fim": 139.2,
+   "dur": 0.52,
+   "depois_de": "certa",
+   "antes_de": "separados",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 142.93,
+   "fim": 143.38,
+   "dur": 0.45,
+   "depois_de": "bom",
+   "antes_de": "Mas",
+   "funcao": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 146.63,
+   "fim": 147.08,
+   "dur": 0.45,
+   "depois_de": "melhor",
+   "antes_de": "E",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 150.17,
+   "fim": 150.55,
+   "dur": 0.38,
+   "depois_de": "moraria",
+   "antes_de": "Comenta",
+   "funcao": "respiro entre frases"
+  }
+ ],
+ "cortes_visuais": [
+  {
+   "t": 5.515,
+   "tipo": "corte entre frases",
+   "motivo": "Descoberta/revelação → Entusiasmo"
+  },
+  {
+   "t": 6.655,
+   "tipo": "corte entre frases",
+   "motivo": "Entusiasmo → Suspense"
+  },
+  {
+   "t": 9.53,
+   "tipo": "corte entre frases",
+   "motivo": "Suspense → Entusiasmo"
+  },
+  {
+   "t": 11.445,
+   "tipo": "corte entre frases",
+   "motivo": "Entusiasmo → Curiosidade"
+  },
+  {
+   "t": 17.0,
+   "tipo": "corte entre frases",
+   "motivo": "Curiosidade → Entusiasmo"
+  },
+  {
+   "t": 24.515,
+   "tipo": "corte entre frases",
+   "motivo": "Entusiasmo → Curiosidade"
+  },
+  {
+   "t": 27.0,
+   "tipo": "corte entre frases",
+   "motivo": "Curiosidade → Entusiasmo"
+  },
+  {
+   "t": 28.975,
+   "tipo": "corte entre frases",
+   "motivo": "Entusiasmo → Explicação"
+  },
+  {
+   "t": 30.7,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 9"
+  },
+  {
+   "t": 34.82,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 39.43,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Entusiasmo"
+  },
+  {
+   "t": 41.37,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 11"
+  },
+  {
+   "t": 43.84,
+   "tipo": "corte entre frases",
+   "motivo": "Entusiasmo → Explicação"
+  },
+  {
+   "t": 45.4,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 12"
+  },
+  {
+   "t": 48.96,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 52.1,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 13"
+  },
+  {
+   "t": 54.05,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 57.275,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 14"
+  },
+  {
+   "t": 59.485,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Entusiasmo"
+  },
+  {
+   "t": 60.5,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 15"
+  },
+  {
+   "t": 63.74,
+   "tipo": "corte entre frases",
+   "motivo": "Entusiasmo → Entusiasmo"
+  },
+  {
+   "t": 64.69,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 16"
+  },
+  {
+   "t": 68.115,
+   "tipo": "corte entre frases",
+   "motivo": "Entusiasmo → Curiosidade"
+  },
+  {
+   "t": 69.2,
+   "tipo": "corte entre frases",
+   "motivo": "Curiosidade → Explicação"
+  },
+  {
+   "t": 71.89,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 74.435,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 19"
+  },
+  {
+   "t": 76.51,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Curiosidade"
+  },
+  {
+   "t": 79.21,
+   "tipo": "corte entre frases",
+   "motivo": "Curiosidade → Explicação"
+  },
+  {
+   "t": 87.98,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Entusiasmo"
+  },
+  {
+   "t": 93.035,
+   "tipo": "corte entre frases",
+   "motivo": "Entusiasmo → Entusiasmo"
+  },
+  {
+   "t": 95.1,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 23"
+  },
+  {
+   "t": 97.945,
+   "tipo": "corte entre frases",
+   "motivo": "Entusiasmo → Explicação"
+  },
+  {
+   "t": 101.255,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Suspense"
+  },
+  {
+   "t": 104.64,
+   "tipo": "corte entre frases",
+   "motivo": "Suspense → Explicação"
+  },
+  {
+   "t": 108.22,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 110.64,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 113.89,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Entusiasmo"
+  },
+  {
+   "t": 117.855,
+   "tipo": "corte entre frases",
+   "motivo": "Entusiasmo → Entusiasmo"
+  },
+  {
+   "t": 118.625,
+   "tipo": "corte entre frases",
+   "motivo": "Entusiasmo → Entusiasmo"
+  },
+  {
+   "t": 121.22,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 31"
+  },
+  {
+   "t": 124.815,
+   "tipo": "corte entre frases",
+   "motivo": "Entusiasmo → Suspense"
+  },
+  {
+   "t": 127.05,
+   "tipo": "corte entre frases",
+   "motivo": "Suspense → Curiosidade"
+  },
+  {
+   "t": 130.74,
+   "tipo": "corte entre frases",
+   "motivo": "Curiosidade → Curiosidade"
+  },
+  {
+   "t": 132.02,
+   "tipo": "corte entre frases",
+   "motivo": "Curiosidade → Curiosidade"
+  },
+  {
+   "t": 133.71,
+   "tipo": "corte entre frases",
+   "motivo": "Curiosidade → Curiosidade"
+  },
+  {
+   "t": 137.27,
+   "tipo": "corte entre frases",
+   "motivo": "Curiosidade → Descoberta/revelação"
+  },
+  {
+   "t": 138.94,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 37"
+  },
+  {
+   "t": 143.155,
+   "tipo": "corte entre frases",
+   "motivo": "Descoberta/revelação → Descoberta/revelação"
+  },
+  {
+   "t": 146.855,
+   "tipo": "corte entre frases",
+   "motivo": "Descoberta/revelação → Curiosidade"
+  },
+  {
+   "t": 150.36,
+   "tipo": "corte entre frases",
+   "motivo": "Curiosidade → Entusiasmo"
+  }
+ ],
+ "impactos": [
+  {
+   "t": 0.15,
+   "frase": 1,
+   "motivo": "início de descoberta/revelação"
+  },
+  {
+   "t": 4.82,
+   "frase": 1,
+   "motivo": "palavra de destaque: existir"
+  },
+  {
+   "t": 26.18,
+   "frase": 7,
+   "motivo": "palavra de destaque: poderoso"
+  },
+  {
+   "t": 28.07,
+   "frase": 8,
+   "motivo": "palavra de destaque: Sudeste"
+  },
+  {
+   "t": 47.93,
+   "frase": 12,
+   "motivo": "palavra de destaque: tudo"
+  },
+  {
+   "t": 62.12,
+   "frase": 15,
+   "motivo": "palavra de destaque: supermercado"
+  },
+  {
+   "t": 77.82,
+   "frase": 20,
+   "motivo": "palavra de destaque: frete"
+  },
+  {
+   "t": 92.25,
+   "frase": 22,
+   "motivo": "palavra de destaque: Amazônia"
+  },
+  {
+   "t": 130.01,
+   "frase": 33,
+   "motivo": "palavra de destaque: poderoso"
+  },
+  {
+   "t": 137.57,
+   "frase": 37,
+   "motivo": "início de descoberta/revelação"
+  },
+  {
+   "t": 143.38,
+   "frase": 38,
+   "motivo": "início de descoberta/revelação"
+  },
+  {
+   "t": 144.34,
+   "frase": 38,
+   "motivo": "palavra de destaque: junto"
+  }
+ ],
+ "espacos_para_sfx": [
+  {
+   "ini": 9.19,
+   "fim": 9.87,
+   "sugestao": "ambiente grave/tensão baixa",
+   "motivo": "pausa de suspense"
+  },
+  {
+   "ini": 104.34,
+   "fim": 104.94,
+   "sugestao": "ambiente grave/tensão baixa",
+   "motivo": "pausa de suspense"
+  },
+  {
+   "ini": 126.75,
+   "fim": 127.35,
+   "sugestao": "ambiente grave/tensão baixa",
+   "motivo": "pausa de suspense"
+  },
+  {
+   "ini": 136.97,
+   "fim": 137.57,
+   "sugestao": "subida curta (riser) ou respiro de ambiente terminando na próxima palavra",
+   "motivo": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 142.93,
+   "fim": 143.38,
+   "sugestao": "subida curta (riser) ou respiro de ambiente terminando na próxima palavra",
+   "motivo": "pausa antes de descoberta/revelação"
+  }
+ ],
+ "transicoes": [
+  {
+   "t": 5.515,
+   "de": "Descoberta/revelação",
+   "para": "Entusiasmo"
+  },
+  {
+   "t": 6.655,
+   "de": "Entusiasmo",
+   "para": "Suspense"
+  },
+  {
+   "t": 9.53,
+   "de": "Suspense",
+   "para": "Entusiasmo"
+  },
+  {
+   "t": 11.445,
+   "de": "Entusiasmo",
+   "para": "Curiosidade"
+  },
+  {
+   "t": 17.0,
+   "de": "Curiosidade",
+   "para": "Entusiasmo"
+  },
+  {
+   "t": 24.515,
+   "de": "Entusiasmo",
+   "para": "Curiosidade"
+  },
+  {
+   "t": 27.0,
+   "de": "Curiosidade",
+   "para": "Entusiasmo"
+  },
+  {
+   "t": 28.975,
+   "de": "Entusiasmo",
+   "para": "Explicação"
+  },
+  {
+   "t": 39.43,
+   "de": "Explicação",
+   "para": "Entusiasmo"
+  },
+  {
+   "t": 43.84,
+   "de": "Entusiasmo",
+   "para": "Explicação"
+  },
+  {
+   "t": 59.485,
+   "de": "Explicação",
+   "para": "Entusiasmo"
+  },
+  {
+   "t": 68.115,
+   "de": "Entusiasmo",
+   "para": "Curiosidade"
+  },
+  {
+   "t": 69.2,
+   "de": "Curiosidade",
+   "para": "Explicação"
+  },
+  {
+   "t": 76.51,
+   "de": "Explicação",
+   "para": "Curiosidade"
+  },
+  {
+   "t": 79.21,
+   "de": "Curiosidade",
+   "para": "Explicação"
+  },
+  {
+   "t": 87.98,
+   "de": "Explicação",
+   "para": "Entusiasmo"
+  },
+  {
+   "t": 97.945,
+   "de": "Entusiasmo",
+   "para": "Explicação"
+  },
+  {
+   "t": 101.255,
+   "de": "Explicação",
+   "para": "Suspense"
+  },
+  {
+   "t": 104.64,
+   "de": "Suspense",
+   "para": "Explicação"
+  },
+  {
+   "t": 113.89,
+   "de": "Explicação",
+   "para": "Entusiasmo"
+  },
+  {
+   "t": 124.815,
+   "de": "Entusiasmo",
+   "para": "Suspense"
+  },
+  {
+   "t": 127.05,
+   "de": "Suspense",
+   "para": "Curiosidade"
+  },
+  {
+   "t": 137.27,
+   "de": "Curiosidade",
+   "para": "Descoberta/revelação"
+  },
+  {
+   "t": 146.855,
+   "de": "Descoberta/revelação",
+   "para": "Curiosidade"
+  },
+  {
+   "t": 150.36,
+   "de": "Curiosidade",
+   "para": "Entusiasmo"
+  }
+ ],
+ "observacao": "Tempos do áudio final. Sugestões para a edição audiovisual; nenhum efeito sonoro foi adicionado."
+}

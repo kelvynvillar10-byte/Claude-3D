@@ -1,0 +1,6 @@
+# arquivos de trabalho (registros de render e mixagem provisória; o áudio final vai dentro do vídeo exportado)
+logs/
+saida/*.wav
+_cache/
+# vídeo inteiro acima do limite do GitHub: versionado em partes em export/partes/ (corte sem recodificar)
+export/MC_ms_futuro_ep03_v1.mp4

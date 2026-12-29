@@ -1,0 +1,989 @@
+{
+ "duracao_s": 121.06,
+ "frases": [
+  {
+   "n": 1,
+   "intencao": "descoberta",
+   "nome": "Descoberta/revelação",
+   "texto": "E se amanhã, ao acordar, você descobrisse exatamente quantos dias ainda tem de vida?",
+   "ini": 0.15,
+   "fim": 5.51
+  },
+  {
+   "n": 2,
+   "intencao": "curiosidade",
+   "nome": "Curiosidade",
+   "texto": "Parece uma vantagem, né?",
+   "ini": 6.09,
+   "fim": 7.6
+  },
+  {
+   "n": 3,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Mas talvez fosse a pior coisa que poderia acontecer com você.",
+   "ini": 7.75,
+   "fim": 11.06
+  },
+  {
+   "n": 4,
+   "intencao": "descoberta",
+   "nome": "Descoberta/revelação",
+   "texto": "Era uma manhã normal quando Lucas acordou, foi até o banheiro e percebeu algo estranho.",
+   "ini": 11.76,
+   "fim": 16.54
+  },
+  {
+   "n": 5,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Um número vermelho flutuava sobre sua cabeça.",
+   "ini": 17.13,
+   "fim": 19.77
+  },
+  {
+   "n": 6,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "27.",
+   "ini": 22.08,
+   "fim": 22.6
+  },
+  {
+   "n": 7,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "394.",
+   "ini": 22.6,
+   "fim": 23.01
+  },
+  {
+   "n": 8,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "No começo, achou que estava ficando maluco.",
+   "ini": 23.66,
+   "fim": 25.73
+  },
+  {
+   "n": 9,
+   "intencao": "descoberta",
+   "nome": "Descoberta/revelação",
+   "texto": "Mas então percebeu que o número diminuía toda vez que um segundo passava.",
+   "ini": 26.19,
+   "fim": 30.02
+  },
+  {
+   "n": 10,
+   "intencao": "descoberta",
+   "nome": "Descoberta/revelação",
+   "texto": "Ele pesquisou na internet e descobriu que não era o único.",
+   "ini": 30.61,
+   "fim": 33.56
+  },
+  {
+   "n": 11,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Todas as pessoas do mundo estavam vendo a mesma coisa.",
+   "ini": 34.15,
+   "fim": 37.11
+  },
+  {
+   "n": 12,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "O número mostrava exatamente quantos dias cada pessoa ainda tinha de vida.",
+   "ini": 37.62,
+   "fim": 42.12
+  },
+  {
+   "n": 13,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Lucas ficou desesperado.",
+   "ini": 42.75,
+   "fim": 44.23
+  },
+  {
+   "n": 14,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Começou a evitar trânsito, parou de comer besteiras, fez exercícios e até abandonou o emprego para aproveitar cada segundo.",
+   "ini": 44.4,
+   "fim": 51.73
+  },
+  {
+   "n": 15,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Mas havia um problema.",
+   "ini": 52.3,
+   "fim": 53.29
+  },
+  {
+   "n": 16,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Ele começou a contar os dias em vez de viver.",
+   "ini": 53.77,
+   "fim": 56.47
+  },
+  {
+   "n": 17,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Não conseguia mais dormir tranquilo.",
+   "ini": 56.97,
+   "fim": 58.8
+  },
+  {
+   "n": 18,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Não conseguia assistir a um filme sem olhar para o número.",
+   "ini": 59.0,
+   "fim": 61.42
+  },
+  {
+   "n": 19,
+   "intencao": "suspense",
+   "nome": "Suspense",
+   "texto": "Até que um dia encontrou um senhor com apenas 3 dias restantes.",
+   "ini": 62.02,
+   "fim": 65.91
+  },
+  {
+   "n": 20,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Mas, ao contrário de Lucas, ele estava sorrindo.",
+   "ini": 66.37,
+   "fim": 68.81
+  },
+  {
+   "n": 21,
+   "intencao": "tensao",
+   "nome": "Tensão",
+   "texto": "Lucas perguntou:\n\n\"Como você consegue ficar tão tranquilo sabendo que vai morrer?",
+   "ini": 69.42,
+   "fim": 73.65
+  },
+  {
+   "n": 22,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "\"\n\nO senhor respondeu:\n\n\"Porque eu passei a vida inteira esperando o momento certo para ser feliz.",
+   "ini": 74.24,
+   "fim": 79.47
+  },
+  {
+   "n": 23,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "E só agora percebi que estava desperdiçando tudo.",
+   "ini": 79.94,
+   "fim": 82.77
+  },
+  {
+   "n": 24,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "\"\n\nAquelas palavras fizeram Lucas pensar.",
+   "ini": 83.47,
+   "fim": 85.45
+  },
+  {
+   "n": 25,
+   "intencao": "emocao",
+   "nome": "Emoção",
+   "texto": "Naquela noite, ele desligou o celular, abraçou sua família, pediu desculpas por erros antigos e finalmente aproveitou um jantar sem olhar para o relógio.",
+   "ini": 85.93,
+   "fim": 95.03
+  },
+  {
+   "n": 26,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Na manhã seguinte, acordou diferente.",
+   "ini": 95.67,
+   "fim": 97.76
+  },
+  {
+   "n": 27,
+   "intencao": "suspense",
+   "nome": "Suspense",
+   "texto": "Olhou para o número sobre sua cabeça...",
+   "ini": 98.25,
+   "fim": 100.07
+  },
+  {
+   "n": 28,
+   "intencao": "descoberta",
+   "nome": "Descoberta/revelação",
+   "texto": "E percebeu que ele havia desaparecido.",
+   "ini": 100.77,
+   "fim": 103.04
+  },
+  {
+   "n": 29,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Mas havia uma mensagem escrita no espelho:\n\n\"Você nunca soube quantos dias tinha.",
+   "ini": 103.73,
+   "fim": 108.79
+  },
+  {
+   "n": 30,
+   "intencao": "explicacao",
+   "nome": "Explicação",
+   "texto": "Só precisava aprender a viver cada um deles.",
+   "ini": 109.21,
+   "fim": 111.88
+  },
+  {
+   "n": 31,
+   "intencao": "curiosidade",
+   "nome": "Curiosidade",
+   "texto": "\"\n\nE você?",
+   "ini": 112.58,
+   "fim": 113.06
+  },
+  {
+   "n": 32,
+   "intencao": "descoberta",
+   "nome": "Descoberta/revelação",
+   "texto": "Se pudesse descobrir quantos dias ainda tem de vida, gostaria de saber?",
+   "ini": 113.48,
+   "fim": 117.09
+  },
+  {
+   "n": 33,
+   "intencao": "entusiasmo",
+   "nome": "Entusiasmo",
+   "texto": "Comenta aqui e segue o Modo Curioso para mais histórias!",
+   "ini": 117.6,
+   "fim": 120.56
+  }
+ ],
+ "destaques": [],
+ "pausas": [
+  {
+   "ini": 1.93,
+   "fim": 2.13,
+   "dur": 0.2,
+   "depois_de": "acordar",
+   "antes_de": "você",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 5.51,
+   "fim": 6.09,
+   "dur": 0.58,
+   "depois_de": "vida",
+   "antes_de": "Parece",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 7.23,
+   "fim": 7.41,
+   "dur": 0.18,
+   "depois_de": "vantagem",
+   "antes_de": "né",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 7.6,
+   "fim": 7.75,
+   "dur": 0.15,
+   "depois_de": "né",
+   "antes_de": "Mas",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 11.06,
+   "fim": 11.76,
+   "dur": 0.7,
+   "depois_de": "você",
+   "antes_de": "Era",
+   "funcao": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 13.84,
+   "fim": 14.08,
+   "dur": 0.24,
+   "depois_de": "acordou",
+   "antes_de": "foi",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 16.54,
+   "fim": 17.13,
+   "dur": 0.59,
+   "depois_de": "estranho",
+   "antes_de": "Um",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 19.77,
+   "fim": 22.08,
+   "dur": 2.31,
+   "depois_de": "cabeça",
+   "antes_de": "27",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 23.01,
+   "fim": 23.66,
+   "dur": 0.65,
+   "depois_de": "394",
+   "antes_de": "No",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 24.28,
+   "fim": 24.56,
+   "dur": 0.28,
+   "depois_de": "começo",
+   "antes_de": "achou",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 25.73,
+   "fim": 26.19,
+   "dur": 0.46,
+   "depois_de": "maluco",
+   "antes_de": "Mas",
+   "funcao": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 30.02,
+   "fim": 30.61,
+   "dur": 0.59,
+   "depois_de": "passava",
+   "antes_de": "Ele",
+   "funcao": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 33.56,
+   "fim": 34.15,
+   "dur": 0.59,
+   "depois_de": "único",
+   "antes_de": "Todas",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 37.11,
+   "fim": 37.62,
+   "dur": 0.51,
+   "depois_de": "coisa",
+   "antes_de": "O",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 42.12,
+   "fim": 42.75,
+   "dur": 0.63,
+   "depois_de": "vida",
+   "antes_de": "Lucas",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 44.23,
+   "fim": 44.4,
+   "dur": 0.17,
+   "depois_de": "desesperado",
+   "antes_de": "Começou",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 45.98,
+   "fim": 46.2,
+   "dur": 0.22,
+   "depois_de": "trânsito",
+   "antes_de": "parou",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 51.73,
+   "fim": 52.3,
+   "dur": 0.57,
+   "depois_de": "segundo",
+   "antes_de": "Mas",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 53.29,
+   "fim": 53.77,
+   "dur": 0.48,
+   "depois_de": "problema",
+   "antes_de": "Ele",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 56.47,
+   "fim": 56.97,
+   "dur": 0.5,
+   "depois_de": "viver",
+   "antes_de": "Não",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 58.8,
+   "fim": 59.0,
+   "dur": 0.2,
+   "depois_de": "tranquilo",
+   "antes_de": "Não",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 61.42,
+   "fim": 62.02,
+   "dur": 0.6,
+   "depois_de": "número",
+   "antes_de": "Até",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 65.91,
+   "fim": 66.37,
+   "dur": 0.46,
+   "depois_de": "restantes",
+   "antes_de": "Mas",
+   "funcao": "pausa de suspense"
+  },
+  {
+   "ini": 67.64,
+   "fim": 67.87,
+   "dur": 0.23,
+   "depois_de": "Lucas",
+   "antes_de": "ele",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 68.81,
+   "fim": 69.42,
+   "dur": 0.61,
+   "depois_de": "sorrindo",
+   "antes_de": "Lucas",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 70.2,
+   "fim": 70.71,
+   "dur": 0.51,
+   "depois_de": "perguntou",
+   "antes_de": "Como",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 73.65,
+   "fim": 74.24,
+   "dur": 0.59,
+   "depois_de": "morrer",
+   "antes_de": "O",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 75.14,
+   "fim": 75.72,
+   "dur": 0.58,
+   "depois_de": "respondeu",
+   "antes_de": "Porque",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 79.47,
+   "fim": 79.94,
+   "dur": 0.47,
+   "depois_de": "feliz",
+   "antes_de": "E",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 82.77,
+   "fim": 83.47,
+   "dur": 0.7,
+   "depois_de": "tudo",
+   "antes_de": "Aquelas",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 85.45,
+   "fim": 85.93,
+   "dur": 0.48,
+   "depois_de": "pensar",
+   "antes_de": "Naquela",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 87.97,
+   "fim": 88.42,
+   "dur": 0.45,
+   "depois_de": "celular",
+   "antes_de": "abraçou",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 89.4,
+   "fim": 89.86,
+   "dur": 0.46,
+   "depois_de": "família",
+   "antes_de": "pediu",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 95.03,
+   "fim": 95.67,
+   "dur": 0.64,
+   "depois_de": "relógio",
+   "antes_de": "Na",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 96.54,
+   "fim": 96.9,
+   "dur": 0.36,
+   "depois_de": "seguinte",
+   "antes_de": "acordou",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 97.76,
+   "fim": 98.25,
+   "dur": 0.49,
+   "depois_de": "diferente",
+   "antes_de": "Olhou",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 100.07,
+   "fim": 100.77,
+   "dur": 0.7,
+   "depois_de": "cabeça",
+   "antes_de": "E",
+   "funcao": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 103.04,
+   "fim": 103.73,
+   "dur": 0.69,
+   "depois_de": "desaparecido",
+   "antes_de": "Mas",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 105.79,
+   "fim": 106.39,
+   "dur": 0.6,
+   "depois_de": "espelho",
+   "antes_de": "Você",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 108.79,
+   "fim": 109.21,
+   "dur": 0.42,
+   "depois_de": "tinha",
+   "antes_de": "Só",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 111.88,
+   "fim": 112.58,
+   "dur": 0.7,
+   "depois_de": "deles",
+   "antes_de": "E",
+   "funcao": "respiro entre frases"
+  },
+  {
+   "ini": 113.06,
+   "fim": 113.48,
+   "dur": 0.42,
+   "depois_de": "você",
+   "antes_de": "Se",
+   "funcao": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 116.14,
+   "fim": 116.46,
+   "dur": 0.32,
+   "depois_de": "vida",
+   "antes_de": "gostaria",
+   "funcao": "pausa interna"
+  },
+  {
+   "ini": 117.09,
+   "fim": 117.6,
+   "dur": 0.51,
+   "depois_de": "saber",
+   "antes_de": "Comenta",
+   "funcao": "respiro entre frases"
+  }
+ ],
+ "cortes_visuais": [
+  {
+   "t": 2.03,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 1"
+  },
+  {
+   "t": 5.8,
+   "tipo": "corte entre frases",
+   "motivo": "Descoberta/revelação → Curiosidade"
+  },
+  {
+   "t": 7.675,
+   "tipo": "corte entre frases",
+   "motivo": "Curiosidade → Explicação"
+  },
+  {
+   "t": 11.41,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Descoberta/revelação"
+  },
+  {
+   "t": 13.96,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 4"
+  },
+  {
+   "t": 16.835,
+   "tipo": "corte entre frases",
+   "motivo": "Descoberta/revelação → Explicação"
+  },
+  {
+   "t": 20.925,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 22.6,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 23.335,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 25.96,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Descoberta/revelação"
+  },
+  {
+   "t": 30.315,
+   "tipo": "corte entre frases",
+   "motivo": "Descoberta/revelação → Descoberta/revelação"
+  },
+  {
+   "t": 33.855,
+   "tipo": "corte entre frases",
+   "motivo": "Descoberta/revelação → Explicação"
+  },
+  {
+   "t": 37.365,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 42.435,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 44.315,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 46.09,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 14"
+  },
+  {
+   "t": 52.015,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 53.53,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 56.72,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 58.9,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 61.72,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Suspense"
+  },
+  {
+   "t": 66.14,
+   "tipo": "corte entre frases",
+   "motivo": "Suspense → Explicação"
+  },
+  {
+   "t": 69.115,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Tensão"
+  },
+  {
+   "t": 70.455,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 21"
+  },
+  {
+   "t": 73.945,
+   "tipo": "corte entre frases",
+   "motivo": "Tensão → Explicação"
+  },
+  {
+   "t": 75.43,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 22"
+  },
+  {
+   "t": 79.705,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 83.12,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 85.69,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Emoção"
+  },
+  {
+   "t": 89.63,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 25"
+  },
+  {
+   "t": 95.35,
+   "tipo": "corte entre frases",
+   "motivo": "Emoção → Explicação"
+  },
+  {
+   "t": 98.005,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Suspense"
+  },
+  {
+   "t": 100.42,
+   "tipo": "corte entre frases",
+   "motivo": "Suspense → Descoberta/revelação"
+  },
+  {
+   "t": 103.385,
+   "tipo": "corte entre frases",
+   "motivo": "Descoberta/revelação → Explicação"
+  },
+  {
+   "t": 106.09,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 29"
+  },
+  {
+   "t": 109.0,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Explicação"
+  },
+  {
+   "t": 112.23,
+   "tipo": "corte entre frases",
+   "motivo": "Explicação → Curiosidade"
+  },
+  {
+   "t": 113.27,
+   "tipo": "corte entre frases",
+   "motivo": "Curiosidade → Descoberta/revelação"
+  },
+  {
+   "t": 116.3,
+   "tipo": "corte interno (frase longa)",
+   "motivo": "frase 32"
+  },
+  {
+   "t": 117.345,
+   "tipo": "corte entre frases",
+   "motivo": "Descoberta/revelação → Entusiasmo"
+  }
+ ],
+ "impactos": [
+  {
+   "t": 0.15,
+   "frase": 1,
+   "motivo": "início de descoberta/revelação"
+  },
+  {
+   "t": 11.76,
+   "frase": 4,
+   "motivo": "início de descoberta/revelação"
+  },
+  {
+   "t": 26.19,
+   "frase": 9,
+   "motivo": "início de descoberta/revelação"
+  },
+  {
+   "t": 30.61,
+   "frase": 10,
+   "motivo": "início de descoberta/revelação"
+  },
+  {
+   "t": 100.77,
+   "frase": 28,
+   "motivo": "início de descoberta/revelação"
+  },
+  {
+   "t": 113.48,
+   "frase": 32,
+   "motivo": "início de descoberta/revelação"
+  }
+ ],
+ "espacos_para_sfx": [
+  {
+   "ini": 11.06,
+   "fim": 11.76,
+   "sugestao": "subida curta (riser) ou respiro de ambiente terminando na próxima palavra",
+   "motivo": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 25.73,
+   "fim": 26.19,
+   "sugestao": "subida curta (riser) ou respiro de ambiente terminando na próxima palavra",
+   "motivo": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 30.02,
+   "fim": 30.61,
+   "sugestao": "subida curta (riser) ou respiro de ambiente terminando na próxima palavra",
+   "motivo": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 65.91,
+   "fim": 66.37,
+   "sugestao": "ambiente grave/tensão baixa",
+   "motivo": "pausa de suspense"
+  },
+  {
+   "ini": 100.07,
+   "fim": 100.77,
+   "sugestao": "subida curta (riser) ou respiro de ambiente terminando na próxima palavra",
+   "motivo": "pausa antes de descoberta/revelação"
+  },
+  {
+   "ini": 113.06,
+   "fim": 113.48,
+   "sugestao": "subida curta (riser) ou respiro de ambiente terminando na próxima palavra",
+   "motivo": "pausa antes de descoberta/revelação"
+  }
+ ],
+ "transicoes": [
+  {
+   "t": 5.8,
+   "de": "Descoberta/revelação",
+   "para": "Curiosidade"
+  },
+  {
+   "t": 7.675,
+   "de": "Curiosidade",
+   "para": "Explicação"
+  },
+  {
+   "t": 11.41,
+   "de": "Explicação",
+   "para": "Descoberta/revelação"
+  },
+  {
+   "t": 16.835,
+   "de": "Descoberta/revelação",
+   "para": "Explicação"
+  },
+  {
+   "t": 25.96,
+   "de": "Explicação",
+   "para": "Descoberta/revelação"
+  },
+  {
+   "t": 33.855,
+   "de": "Descoberta/revelação",
+   "para": "Explicação"
+  },
+  {
+   "t": 61.72,
+   "de": "Explicação",
+   "para": "Suspense"
+  },
+  {
+   "t": 66.14,
+   "de": "Suspense",
+   "para": "Explicação"
+  },
+  {
+   "t": 69.115,
+   "de": "Explicação",
+   "para": "Tensão"
+  },
+  {
+   "t": 73.945,
+   "de": "Tensão",
+   "para": "Explicação"
+  },
+  {
+   "t": 85.69,
+   "de": "Explicação",
+   "para": "Emoção"
+  },
+  {
+   "t": 95.35,
+   "de": "Emoção",
+   "para": "Explicação"
+  },
+  {
+   "t": 98.005,
+   "de": "Explicação",
+   "para": "Suspense"
+  },
+  {
+   "t": 100.42,
+   "de": "Suspense",
+   "para": "Descoberta/revelação"
+  },
+  {
+   "t": 103.385,
+   "de": "Descoberta/revelação",
+   "para": "Explicação"
+  },
+  {
+   "t": 112.23,
+   "de": "Explicação",
+   "para": "Curiosidade"
+  },
+  {
+   "t": 113.27,
+   "de": "Curiosidade",
+   "para": "Descoberta/revelação"
+  },
+  {
+   "t": 117.345,
+   "de": "Descoberta/revelação",
+   "para": "Entusiasmo"
+  }
+ ],
+ "observacao": "Tempos do áudio final. Sugestões para a edição audiovisual; nenhum efeito sonoro foi adicionado."
+}

@@ -29,6 +29,8 @@ def _ganho(y, sr, palavras, direcao):
         aplica(palavras[f["palavras"][0]]["ini"], palavras[f["palavras"][1]]["fim"], float(f.get("ganho_db", 0)))
         for d in f["destaques"]:
             p = palavras[d["i"]]; aplica(p["ini"], p["fim"], float(d["db"]))
+    for tr_ in direcao.get("emocao", []):                # expressividade dirigida: grito/fala exclamada até o nível da referência
+        aplica(palavras[tr_["i0"]]["ini"], palavras[tr_["i1"]]["fim"], float(tr_.get("db", 0)))
     return (y * (10 ** (g / 20))).astype(np.float32), g
 
 
@@ -119,6 +121,10 @@ def _tipo_fronteira(texto, p0, p1):
 
 def alvo_da_pausa(tipo, d, fa, fb):
     """Pausa-alvo (s) e o motivo, pela direção revisada."""
+    if fa.get("pausa_original") and (tipo != "frase" or fb.get("pausa_original")):
+        # modo expressivo (diretor, 03/12/2026): a pausa é a da interpretação gravada; só o teto aprovado de 0,7 s vale
+        t = min(d, DE.TETO_GERAL)
+        return t, f"pausa da interpretação mantida ({d:.2f} s" + (f" → teto {t:.2f} s)" if t < d else ")")
     if tipo == "frase":
         cands = [(fa["pausa_depois_s"], fa["intencao"], "depois"), (fb["pausa_antes_s"], fb["intencao"], "antes")]
         t, inten, lado = max(cands)

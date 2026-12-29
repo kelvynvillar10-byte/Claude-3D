@@ -1,0 +1,1018 @@
+[
+ {
+  "ini": 0.15,
+  "fim": 1.61,
+  "txt": "JOSÉ ESTAVA CANSADO",
+  "dest": [
+   "CANSADO"
+  ]
+ },
+ {
+  "ini": 1.61,
+  "fim": 2.67,
+  "txt": "DE TRABALHAR TODOS",
+  "dest": []
+ },
+ {
+  "ini": 2.67,
+  "fim": 3.63,
+  "txt": "OS DIAS",
+  "dest": []
+ },
+ {
+  "ini": 3.63,
+  "fim": 4.39,
+  "txt": "ENTÃO TEVE UMA",
+  "dest": []
+ },
+ {
+  "ini": 4.39,
+  "fim": 5.39,
+  "txt": "IDEIA QUE PARECIA",
+  "dest": [
+   "IDEIA"
+  ]
+ },
+ {
+  "ini": 5.39,
+  "fim": 6.55,
+  "txt": "GENIAL",
+  "dest": [
+   "GENIAL"
+  ]
+ },
+ {
+  "ini": 6.63,
+  "fim": 7.27,
+  "txt": "CRIAR UM CLONE",
+  "dest": [
+   "CLONE"
+  ]
+ },
+ {
+  "ini": 7.27,
+  "fim": 8.27,
+  "txt": "PARA FAZER TUDO",
+  "dest": []
+ },
+ {
+  "ini": 8.27,
+  "fim": 9.4,
+  "txt": "NO SEU LUGAR",
+  "dest": []
+ },
+ {
+  "ini": 9.4,
+  "fim": 10.17,
+  "txt": "ELE ENCONTROU UMA",
+  "dest": []
+ },
+ {
+  "ini": 10.17,
+  "fim": 11.15,
+  "txt": "EMPRESA NA INTERNET",
+  "dest": [
+   "INTERNET"
+  ]
+ },
+ {
+  "ini": 11.15,
+  "fim": 12.2,
+  "txt": "QUE PROMETIA CRIAR",
+  "dest": []
+ },
+ {
+  "ini": 12.2,
+  "fim": 14.03,
+  "txt": "CÓPIAS HUMANAS PERFEITAS",
+  "dest": [
+   "PERFEITAS"
+  ]
+ },
+ {
+  "ini": 14.03,
+  "fim": 15.59,
+  "txt": "PAGOU UMA FORTUNA",
+  "dest": [
+   "FORTUNA"
+  ]
+ },
+ {
+  "ini": 15.59,
+  "fim": 15.8,
+  "txt": "E",
+  "dest": []
+ },
+ {
+  "ini": 15.8,
+  "fim": 17.31,
+  "txt": "TRÊS DIAS DEPOIS",
+  "dest": [
+   "TRÊS"
+  ]
+ },
+ {
+  "ini": 17.31,
+  "fim": 18.15,
+  "txt": "RECEBEU SEU PRÓPRIO",
+  "dest": []
+ },
+ {
+  "ini": 18.15,
+  "fim": 18.97,
+  "txt": "CLONE",
+  "dest": [
+   "CLONE"
+  ]
+ },
+ {
+  "ini": 18.97,
+  "fim": 19.89,
+  "txt": "OS DOIS ERAM",
+  "dest": []
+ },
+ {
+  "ini": 19.89,
+  "fim": 21.29,
+  "txt": "IDÊNTICOS",
+  "dest": [
+   "IDÊNTICOS"
+  ]
+ },
+ {
+  "ini": 21.29,
+  "fim": 22.49,
+  "txt": "MESMA APARÊNCIA",
+  "dest": [
+   "APARÊNCIA"
+  ]
+ },
+ {
+  "ini": 22.49,
+  "fim": 23.37,
+  "txt": "MESMA VOZ E",
+  "dest": [
+   "VOZ"
+  ]
+ },
+ {
+  "ini": 23.37,
+  "fim": 24.03,
+  "txt": "ATÉ O MESMO",
+  "dest": []
+ },
+ {
+  "ini": 24.03,
+  "fim": 25.24,
+  "txt": "JEITO DE ANDAR",
+  "dest": [
+   "ANDAR"
+  ]
+ },
+ {
+  "ini": 25.24,
+  "fim": 26.17,
+  "txt": "JOSÉ EXPLICOU SUA",
+  "dest": []
+ },
+ {
+  "ini": 26.17,
+  "fim": 27.07,
+  "txt": "ROTINA",
+  "dest": []
+ },
+ {
+  "ini": 27.07,
+  "fim": 28.09,
+  "txt": "ENTREGOU SEU UNIFORME",
+  "dest": [
+   "UNIFORME"
+  ]
+ },
+ {
+  "ini": 28.09,
+  "fim": 28.75,
+  "txt": "E MANDOU O",
+  "dest": []
+ },
+ {
+  "ini": 28.75,
+  "fim": 29.96,
+  "txt": "CLONE TRABALHAR",
+  "dest": [
+   "CLONE"
+  ]
+ },
+ {
+  "ini": 30.07,
+  "fim": 30.68,
+  "txt": "ENQUANTO ISSO",
+  "dest": []
+ },
+ {
+  "ini": 30.68,
+  "fim": 31.29,
+  "txt": "ELE FICOU EM",
+  "dest": []
+ },
+ {
+  "ini": 31.29,
+  "fim": 31.91,
+  "txt": "CASA",
+  "dest": [
+   "CASA"
+  ]
+ },
+ {
+  "ini": 31.91,
+  "fim": 33.09,
+  "txt": "DORMINDO ATÉ TARDE",
+  "dest": [
+   "DORMINDO"
+  ]
+ },
+ {
+  "ini": 33.09,
+  "fim": 34.07,
+  "txt": "JOGANDO VIDEOGAME",
+  "dest": [
+   "VIDEOGAME"
+  ]
+ },
+ {
+  "ini": 34.07,
+  "fim": 35.03,
+  "txt": "E APROVEITANDO A",
+  "dest": []
+ },
+ {
+  "ini": 35.03,
+  "fim": 35.73,
+  "txt": "VIDA",
+  "dest": [
+   "VIDA"
+  ]
+ },
+ {
+  "ini": 35.73,
+  "fim": 36.79,
+  "txt": "NO COMEÇO",
+  "dest": []
+ },
+ {
+  "ini": 36.79,
+  "fim": 38.43,
+  "txt": "TUDO PARECIA PERFEITO",
+  "dest": [
+   "PERFEITO"
+  ]
+ },
+ {
+  "ini": 38.43,
+  "fim": 39.79,
+  "txt": "O CLONE TRABALHAVA",
+  "dest": [
+   "CLONE"
+  ]
+ },
+ {
+  "ini": 39.79,
+  "fim": 40.53,
+  "txt": "RESOLVIA OS PROBLEMAS",
+  "dest": []
+ },
+ {
+  "ini": 40.53,
+  "fim": 41.49,
+  "txt": "DA EMPRESA E",
+  "dest": []
+ },
+ {
+  "ini": 41.49,
+  "fim": 42.67,
+  "txt": "AINDA RECEBIA ELOGIOS",
+  "dest": [
+   "ELOGIOS"
+  ]
+ },
+ {
+  "ini": 42.67,
+  "fim": 43.7,
+  "txt": "DO CHEFE",
+  "dest": []
+ },
+ {
+  "ini": 43.7,
+  "fim": 44.15,
+  "txt": "MAS",
+  "dest": []
+ },
+ {
+  "ini": 44.15,
+  "fim": 45.09,
+  "txt": "DEPOIS DE ALGUNS",
+  "dest": []
+ },
+ {
+  "ini": 45.09,
+  "fim": 45.97,
+  "txt": "DIAS",
+  "dest": []
+ },
+ {
+  "ini": 45.97,
+  "fim": 46.91,
+  "txt": "AS COISAS COMEÇARAM",
+  "dest": []
+ },
+ {
+  "ini": 46.91,
+  "fim": 48.55,
+  "txt": "A FICAR ESTRANHAS",
+  "dest": [
+   "ESTRANHAS"
+  ]
+ },
+ {
+  "ini": 48.55,
+  "fim": 49.33,
+  "txt": "A ESPOSA DE",
+  "dest": [
+   "ESPOSA"
+  ]
+ },
+ {
+  "ini": 49.33,
+  "fim": 50.25,
+  "txt": "JOSÉ COMEÇOU A",
+  "dest": []
+ },
+ {
+  "ini": 50.25,
+  "fim": 50.87,
+  "txt": "COMENTAR QUE O",
+  "dest": []
+ },
+ {
+  "ini": 50.87,
+  "fim": 51.65,
+  "txt": "CLONE ERA MUITO",
+  "dest": [
+   "CLONE"
+  ]
+ },
+ {
+  "ini": 51.65,
+  "fim": 52.92,
+  "txt": "MAIS ORGANIZADO",
+  "dest": [
+   "ORGANIZADO"
+  ]
+ },
+ {
+  "ini": 52.92,
+  "fim": 53.63,
+  "txt": "ELE LAVAVA A",
+  "dest": []
+ },
+ {
+  "ini": 53.63,
+  "fim": 54.25,
+  "txt": "LOUÇA",
+  "dest": [
+   "LOUÇA"
+  ]
+ },
+ {
+  "ini": 54.25,
+  "fim": 55.31,
+  "txt": "ARRUMAVA A CASA",
+  "dest": [
+   "CASA"
+  ]
+ },
+ {
+  "ini": 55.31,
+  "fim": 56.47,
+  "txt": "FAZIA COMPRAS E",
+  "dest": [
+   "COMPRAS"
+  ]
+ },
+ {
+  "ini": 56.47,
+  "fim": 57.43,
+  "txt": "NUNCA ESQUECIA UMA",
+  "dest": []
+ },
+ {
+  "ini": 57.43,
+  "fim": 58.73,
+  "txt": "DATA ESPECIAL",
+  "dest": [
+   "ESPECIAL"
+  ]
+ },
+ {
+  "ini": 58.73,
+  "fim": 59.41,
+  "txt": "JOSÉ NÃO DEU",
+  "dest": []
+ },
+ {
+  "ini": 59.41,
+  "fim": 60.29,
+  "txt": "IMPORTÂNCIA",
+  "dest": []
+ },
+ {
+  "ini": 60.29,
+  "fim": 61.07,
+  "txt": "ATÉ QUE UM",
+  "dest": []
+ },
+ {
+  "ini": 61.07,
+  "fim": 61.77,
+  "txt": "DIA CHEGOU EM",
+  "dest": []
+ },
+ {
+  "ini": 61.77,
+  "fim": 62.63,
+  "txt": "CASA E ENCONTROU",
+  "dest": [
+   "CASA"
+  ]
+ },
+ {
+  "ini": 62.63,
+  "fim": 63.89,
+  "txt": "SUA ESPOSA ABRAÇADA",
+  "dest": [
+   "ESPOSA",
+   "ABRAÇADA"
+  ]
+ },
+ {
+  "ini": 63.89,
+  "fim": 64.43,
+  "txt": "COM O CLONE",
+  "dest": [
+   "CLONE"
+  ]
+ },
+ {
+  "ini": 64.43,
+  "fim": 65.28,
+  "txt": "NO SOFÁ",
+  "dest": [
+   "SOFÁ"
+  ]
+ },
+ {
+  "ini": 65.28,
+  "fim": 66.31,
+  "txt": "FURIOSO",
+  "dest": [
+   "FURIOSO"
+  ]
+ },
+ {
+  "ini": 66.31,
+  "fim": 66.72,
+  "txt": "GRITOU",
+  "dest": []
+ },
+ {
+  "ini": 66.72,
+  "fim": 67.99,
+  "txt": "QUE PALHAÇADA É",
+  "dest": [
+   "PALHAÇADA"
+  ]
+ },
+ {
+  "ini": 67.99,
+  "fim": 68.39,
+  "txt": "ESSA?",
+  "dest": []
+ },
+ {
+  "ini": 68.39,
+  "fim": 69.15,
+  "txt": "EU SOU O",
+  "dest": []
+ },
+ {
+  "ini": 69.15,
+  "fim": 70.17,
+  "txt": "VERDADEIRO!",
+  "dest": [
+   "VERDADEIRO"
+  ]
+ },
+ {
+  "ini": 70.17,
+  "fim": 71.43,
+  "txt": "MAS ELA RESPONDEU",
+  "dest": []
+ },
+ {
+  "ini": 71.43,
+  "fim": 72.01,
+  "txt": "AMOR",
+  "dest": []
+ },
+ {
+  "ini": 72.01,
+  "fim": 72.87,
+  "txt": "NÃO FICA ASSIM",
+  "dest": []
+ },
+ {
+  "ini": 72.87,
+  "fim": 73.71,
+  "txt": "PELO MENOS ELE",
+  "dest": []
+ },
+ {
+  "ini": 73.71,
+  "fim": 74.47,
+  "txt": "TRABALHA",
+  "dest": []
+ },
+ {
+  "ini": 74.47,
+  "fim": 74.99,
+  "txt": "ME AJUDA EM",
+  "dest": []
+ },
+ {
+  "ini": 74.99,
+  "fim": 75.81,
+  "txt": "CASA E AINDA",
+  "dest": [
+   "CASA"
+  ]
+ },
+ {
+  "ini": 75.81,
+  "fim": 76.61,
+  "txt": "PRESTA ATENÇÃO EM",
+  "dest": []
+ },
+ {
+  "ini": 76.61,
+  "fim": 77.28,
+  "txt": "MIM!",
+  "dest": []
+ },
+ {
+  "ini": 77.28,
+  "fim": 78.99,
+  "txt": "JOSÉ FICOU COMPLETAMENTE",
+  "dest": []
+ },
+ {
+  "ini": 78.99,
+  "fim": 79.83,
+  "txt": "DESTRUÍDO",
+  "dest": [
+   "DESTRUÍDO"
+  ]
+ },
+ {
+  "ini": 79.83,
+  "fim": 80.89,
+  "txt": "ENTÃO DECIDIU QUE",
+  "dest": []
+ },
+ {
+  "ini": 80.89,
+  "fim": 81.67,
+  "txt": "NO DIA SEGUINTE",
+  "dest": []
+ },
+ {
+  "ini": 81.67,
+  "fim": 82.81,
+  "txt": "EXPULSARIA O CLONE",
+  "dest": [
+   "EXPULSARIA",
+   "CLONE"
+  ]
+ },
+ {
+  "ini": 82.81,
+  "fim": 83.77,
+  "txt": "DE CASA",
+  "dest": [
+   "CASA"
+  ]
+ },
+ {
+  "ini": 83.77,
+  "fim": 84.3,
+  "txt": "MAS",
+  "dest": []
+ },
+ {
+  "ini": 84.3,
+  "fim": 85.63,
+  "txt": "QUANDO ACORDOU",
+  "dest": []
+ },
+ {
+  "ini": 85.63,
+  "fim": 86.29,
+  "txt": "ENCONTROU UM BILHETE",
+  "dest": [
+   "BILHETE"
+  ]
+ },
+ {
+  "ini": 86.29,
+  "fim": 87.3,
+  "txt": "NA MESA",
+  "dest": []
+ },
+ {
+  "ini": 87.3,
+  "fim": 88.02,
+  "txt": "JOSÉ",
+  "dest": []
+ },
+ {
+  "ini": 88.02,
+  "fim": 89.39,
+  "txt": "OBRIGADO POR TUDO",
+  "dest": []
+ },
+ {
+  "ini": 89.39,
+  "fim": 90.05,
+  "txt": "A PARTIR DE",
+  "dest": []
+ },
+ {
+  "ini": 90.05,
+  "fim": 90.45,
+  "txt": "HOJE",
+  "dest": []
+ },
+ {
+  "ini": 90.45,
+  "fim": 90.99,
+  "txt": "VOU FICAR COM",
+  "dest": []
+ },
+ {
+  "ini": 90.99,
+  "fim": 91.95,
+  "txt": "SEU EMPREGO",
+  "dest": [
+   "EMPREGO"
+  ]
+ },
+ {
+  "ini": 91.95,
+  "fim": 92.73,
+  "txt": "SUA CASA E",
+  "dest": [
+   "CASA"
+  ]
+ },
+ {
+  "ini": 92.73,
+  "fim": 93.8,
+  "txt": "SUA ESPOSA",
+  "dest": [
+   "ESPOSA"
+  ]
+ },
+ {
+  "ini": 93.8,
+  "fim": 94.79,
+  "txt": "DESESPERADO",
+  "dest": [
+   "DESESPERADO"
+  ]
+ },
+ {
+  "ini": 94.79,
+  "fim": 95.59,
+  "txt": "ELE CORREU ATÉ",
+  "dest": []
+ },
+ {
+  "ini": 95.59,
+  "fim": 96.33,
+  "txt": "A EMPRESA PARA",
+  "dest": []
+ },
+ {
+  "ini": 96.33,
+  "fim": 97.09,
+  "txt": "PROVAR QUE ERA",
+  "dest": []
+ },
+ {
+  "ini": 97.09,
+  "fim": 98.12,
+  "txt": "O VERDADEIRO",
+  "dest": [
+   "VERDADEIRO"
+  ]
+ },
+ {
+  "ini": 98.12,
+  "fim": 98.89,
+  "txt": "MAS DESCOBRIU QUE",
+  "dest": []
+ },
+ {
+  "ini": 98.89,
+  "fim": 99.59,
+  "txt": "O CLONE TINHA",
+  "dest": [
+   "CLONE"
+  ]
+ },
+ {
+  "ini": 99.59,
+  "fim": 100.59,
+  "txt": "SIDO PROMOVIDO A",
+  "dest": []
+ },
+ {
+  "ini": 100.59,
+  "fim": 101.35,
+  "txt": "GERENTE",
+  "dest": [
+   "GERENTE"
+  ]
+ },
+ {
+  "ini": 101.35,
+  "fim": 102.17,
+  "txt": "E QUANDO VOLTOU",
+  "dest": []
+ },
+ {
+  "ini": 102.17,
+  "fim": 103.25,
+  "txt": "PARA CASA",
+  "dest": [
+   "CASA"
+  ]
+ },
+ {
+  "ini": 103.25,
+  "fim": 104.03,
+  "txt": "ENCONTROU SUAS MALAS",
+  "dest": [
+   "MALAS"
+  ]
+ },
+ {
+  "ini": 104.03,
+  "fim": 105.03,
+  "txt": "NA CALÇADA",
+  "dest": [
+   "CALÇADA"
+  ]
+ },
+ {
+  "ini": 105.03,
+  "fim": 106.11,
+  "txt": "SUA ESPOSA APARECEU",
+  "dest": [
+   "ESPOSA"
+  ]
+ },
+ {
+  "ini": 106.11,
+  "fim": 106.77,
+  "txt": "NA PORTA E",
+  "dest": []
+ },
+ {
+  "ini": 106.77,
+  "fim": 107.47,
+  "txt": "DISSE",
+  "dest": []
+ },
+ {
+  "ini": 107.47,
+  "fim": 108.19,
+  "txt": "NÃO PRECISA MAIS",
+  "dest": []
+ },
+ {
+  "ini": 108.19,
+  "fim": 108.87,
+  "txt": "VOLTAR",
+  "dest": []
+ },
+ {
+  "ini": 108.87,
+  "fim": 110.21,
+  "txt": "EU ESCOLHI ELE",
+  "dest": [
+   "ESCOLHI"
+  ]
+ },
+ {
+  "ini": 110.41,
+  "fim": 111.25,
+  "txt": "JOSÉ FICOU SEM",
+  "dest": []
+ },
+ {
+  "ini": 111.25,
+  "fim": 112.37,
+  "txt": "ACREDITAR",
+  "dest": []
+ },
+ {
+  "ini": 112.37,
+  "fim": 112.87,
+  "txt": "MAS O PIOR",
+  "dest": [
+   "PIOR"
+  ]
+ },
+ {
+  "ini": 112.87,
+  "fim": 114.01,
+  "txt": "ACONTECEU QUANDO O",
+  "dest": []
+ },
+ {
+  "ini": 114.01,
+  "fim": 114.79,
+  "txt": "CLONE APARECEU NA",
+  "dest": [
+   "CLONE"
+  ]
+ },
+ {
+  "ini": 114.79,
+  "fim": 115.53,
+  "txt": "JANELA",
+  "dest": [
+   "JANELA"
+  ]
+ },
+ {
+  "ini": 115.53,
+  "fim": 116.53,
+  "txt": "ABRAÇADO COM SUA",
+  "dest": []
+ },
+ {
+  "ini": 116.53,
+  "fim": 116.89,
+  "txt": "ESPOSA",
+  "dest": [
+   "ESPOSA"
+  ]
+ },
+ {
+  "ini": 116.89,
+  "fim": 117.84,
+  "txt": "E GRITOU",
+  "dest": []
+ },
+ {
+  "ini": 117.84,
+  "fim": 118.69,
+  "txt": "IRMÃO",
+  "dest": [
+   "IRMÃO"
+  ]
+ },
+ {
+  "ini": 118.69,
+  "fim": 119.83,
+  "txt": "PODE FICAR TRANQUILO!",
+  "dest": []
+ },
+ {
+  "ini": 119.83,
+  "fim": 120.71,
+  "txt": "EU VOU CUIDAR",
+  "dest": []
+ },
+ {
+  "ini": 120.71,
+  "fim": 121.84,
+  "txt": "DA SUA VIDA!",
+  "dest": [
+   "VIDA"
+  ]
+ },
+ {
+  "ini": 121.84,
+  "fim": 122.55,
+  "txt": "E FOI ASSIM",
+  "dest": []
+ },
+ {
+  "ini": 122.55,
+  "fim": 123.55,
+  "txt": "QUE JOSÉ DESCOBRIU",
+  "dest": []
+ },
+ {
+  "ini": 123.55,
+  "fim": 124.37,
+  "txt": "QUE CRIAR ALGUÉM",
+  "dest": []
+ },
+ {
+  "ini": 124.37,
+  "fim": 125.31,
+  "txt": "PARA TRABALHAR NO",
+  "dest": []
+ },
+ {
+  "ini": 125.31,
+  "fim": 126.27,
+  "txt": "SEU LUGAR TINHA",
+  "dest": []
+ },
+ {
+  "ini": 126.27,
+  "fim": 127.13,
+  "txt": "SIDO A PIOR",
+  "dest": [
+   "PIOR"
+  ]
+ },
+ {
+  "ini": 127.13,
+  "fim": 128.17,
+  "txt": "DECISÃO DA SUA",
+  "dest": [
+   "DECISÃO"
+  ]
+ },
+ {
+  "ini": 128.17,
+  "fim": 128.95,
+  "txt": "VIDA",
+  "dest": [
+   "VIDA"
+  ]
+ },
+ {
+  "ini": 128.95,
+  "fim": 129.53,
+  "txt": "PORQUE ELE NÃO",
+  "dest": []
+ },
+ {
+  "ini": 129.53,
+  "fim": 130.37,
+  "txt": "PERDEU APENAS O",
+  "dest": []
+ },
+ {
+  "ini": 130.37,
+  "fim": 131.25,
+  "txt": "EMPREGO",
+  "dest": [
+   "EMPREGO"
+  ]
+ },
+ {
+  "ini": 131.25,
+  "fim": 131.99,
+  "txt": "PERDEU ATÉ A",
+  "dest": []
+ },
+ {
+  "ini": 131.99,
+  "fim": 133.23,
+  "txt": "PRÓPRIA FAMÍLIA PARA",
+  "dest": [
+   "FAMÍLIA"
+  ]
+ },
+ {
+  "ini": 133.23,
+  "fim": 134.55,
+  "txt": "UMA VERSÃO MELHORADA",
+  "dest": [
+   "MELHORADA"
+  ]
+ },
+ {
+  "ini": 134.55,
+  "fim": 135.64,
+  "txt": "DE SI MESMO!",
+  "dest": []
+ }
+]

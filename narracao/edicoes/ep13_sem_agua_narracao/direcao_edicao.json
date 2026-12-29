@@ -1,0 +1,952 @@
+{
+ "versao": 1,
+ "revisado": true,
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Imagina acordar amanhã, ir até o banheiro, abrir a torneira para escovar os dentes...",
+   "c0": 0,
+   "c1": 85,
+   "palavras": [
+    0,
+    13
+   ],
+   "intencao": "suspense",
+   "justificativa": "rascunho por regra (\\.\\.\\.|…)",
+   "pausa_antes_s": 0.45,
+   "pausa_depois_s": 0.6,
+   "virgula_s": [
+    0.16,
+    0.32
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 2,
+   "texto": "e não sair absolutamente nada!",
+   "c0": 86,
+   "c1": 116,
+   "palavras": [
+    14,
+    18
+   ],
+   "intencao": "entusiasmo",
+   "justificativa": "rascunho por regra (!\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 3,
+   "texto": "No começo, tu pensa que é só uma manutenção no bairro.",
+   "c0": 118,
+   "c1": 172,
+   "palavras": [
+    19,
+    29
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 4,
+   "texto": "Mas aí pega o celular e descobre uma notícia assustadora: o Brasil inteiro está enfrentando uma crise de abastecimento.",
+   "c0": 173,
+   "c1": 292,
+   "palavras": [
+    30,
+    48
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 5,
+   "texto": "Não existe água chegando às casas de milhões de pessoas.",
+   "c0": 293,
+   "c1": 349,
+   "palavras": [
+    49,
+    58
+   ],
+   "intencao": "entusiasmo",
+   "justificativa": "rascunho por regra (\\bmilh[õo]es\\b)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 6,
+   "texto": "No primeiro dia, todo mundo fica tranquilo.",
+   "c0": 351,
+   "c1": 394,
+   "palavras": [
+    59,
+    65
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 7,
+   "texto": "Afinal, deve voltar logo, né?",
+   "c0": 395,
+   "c1": 424,
+   "palavras": [
+    66,
+    70
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "rascunho por regra (\\?\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 8,
+   "texto": "Mas passam três dias...",
+   "c0": 426,
+   "c1": 449,
+   "palavras": [
+    71,
+    74
+   ],
+   "intencao": "suspense",
+   "justificativa": "rascunho por regra (\\.\\.\\.|…)",
+   "pausa_antes_s": 0.45,
+   "pausa_depois_s": 0.6,
+   "virgula_s": [
+    0.16,
+    0.32
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 9,
+   "texto": "e nada!",
+   "c0": 450,
+   "c1": 457,
+   "palavras": [
+    75,
+    76
+   ],
+   "intencao": "entusiasmo",
+   "justificativa": "rascunho por regra (!\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 10,
+   "texto": "Tu vai ao supermercado comprar algumas garrafas, mas encontra as prateleiras completamente vazias.",
+   "c0": 459,
+   "c1": 557,
+   "palavras": [
+    77,
+    89
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 11,
+   "texto": "Todo mundo teve a mesma ideia.",
+   "c0": 558,
+   "c1": 588,
+   "palavras": [
+    90,
+    95
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 12,
+   "texto": "No quinto dia, tomar banho começa a virar um luxo.",
+   "c0": 590,
+   "c1": 640,
+   "palavras": [
+    96,
+    105
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 13,
+   "texto": "As pessoas passam a economizar cada gota.",
+   "c0": 641,
+   "c1": 682,
+   "palavras": [
+    106,
+    112
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 14,
+   "texto": "Restaurantes fecham, escolas suspendem as aulas e até os hospitais começam a enfrentar dificuldades para manter seus serviços.",
+   "c0": 683,
+   "c1": 809,
+   "palavras": [
+    113,
+    130
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 15,
+   "texto": "E aquela descarga que tu dava sem pensar duas vezes?",
+   "c0": 811,
+   "c1": 863,
+   "palavras": [
+    131,
+    140
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "rascunho por regra (\\?\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 16,
+   "texto": "Agora tu precisa pensar muito bem antes de apertar.",
+   "c0": 864,
+   "c1": 915,
+   "palavras": [
+    141,
+    149
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 17,
+   "texto": "Uma semana depois, caminhões-pipa começam a abastecer os bairros.",
+   "c0": 917,
+   "c1": 982,
+   "palavras": [
+    150,
+    158
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 18,
+   "texto": "Filas enormes se formam nas ruas.",
+   "c0": 983,
+   "c1": 1016,
+   "palavras": [
+    159,
+    164
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 19,
+   "texto": "Pessoas carregam baldes, galões e qualquer recipiente que possa guardar água.",
+   "c0": 1017,
+   "c1": 1094,
+   "palavras": [
+    165,
+    175
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 20,
+   "texto": "E o mais assustador é que o dinheiro começa a perder importância.",
+   "c0": 1096,
+   "c1": 1161,
+   "palavras": [
+    176,
+    187
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 21,
+   "texto": "Porque tu pode ter milhões na conta, mas, se não tiver água para beber, esses milhões não vão resolver muita coisa.",
+   "c0": 1162,
+   "c1": 1277,
+   "palavras": [
+    188,
+    208
+   ],
+   "intencao": "entusiasmo",
+   "justificativa": "rascunho por regra (\\bmilh[õo]es\\b)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 22,
+   "texto": "Depois de quinze dias, a situação fica ainda pior.",
+   "c0": 1279,
+   "c1": 1329,
+   "palavras": [
+    209,
+    217
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 23,
+   "texto": "A produção de alimentos começa a ser afetada.",
+   "c0": 1331,
+   "c1": 1376,
+   "palavras": [
+    218,
+    225
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 24,
+   "texto": "Plantações secam, animais sofrem e os preços dos alimentos disparam.",
+   "c0": 1377,
+   "c1": 1445,
+   "palavras": [
+    226,
+    235
+   ],
+   "intencao": "acao",
+   "justificativa": "rascunho por regra (\\bdispar)",
+   "pausa_antes_s": 0.12,
+   "pausa_depois_s": 0.15,
+   "virgula_s": [
+    0.05,
+    0.12
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 25,
+   "texto": "A água potável passa a ser tratada como ouro.",
+   "c0": 1447,
+   "c1": 1492,
+   "palavras": [
+    236,
+    244
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 26,
+   "texto": "E depois de um mês, o Brasil que tu conhece já não é mais o mesmo.",
+   "c0": 1494,
+   "c1": 1560,
+   "palavras": [
+    245,
+    260
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 27,
+   "texto": "Cidades inteiras enfrentam dificuldades.",
+   "c0": 1562,
+   "c1": 1602,
+   "palavras": [
+    261,
+    264
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 28,
+   "texto": "As pessoas precisam mudar completamente seus hábitos.",
+   "c0": 1603,
+   "c1": 1656,
+   "palavras": [
+    265,
+    271
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 29,
+   "texto": "Lavar roupa, cozinhar, tomar banho e até escovar os dentes se tornam desafios diários.",
+   "c0": 1657,
+   "c1": 1743,
+   "palavras": [
+    272,
+    285
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 30,
+   "texto": "E sabe qual seria a parte mais assustadora?",
+   "c0": 1745,
+   "c1": 1788,
+   "palavras": [
+    286,
+    293
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "rascunho por regra (\\?\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 31,
+   "texto": "A água não é apenas algo que sai da torneira.",
+   "c0": 1790,
+   "c1": 1835,
+   "palavras": [
+    294,
+    303
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 32,
+   "texto": "Ela está por trás de praticamente tudo que mantém nossa sociedade funcionando: alimentos, hospitais, energia e indústria.",
+   "c0": 1836,
+   "c1": 1957,
+   "palavras": [
+    304,
+    320
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 33,
+   "texto": "Sem água, não é apenas o banho que acaba...",
+   "c0": 1959,
+   "c1": 2002,
+   "palavras": [
+    321,
+    329
+   ],
+   "intencao": "suspense",
+   "justificativa": "rascunho por regra (\\.\\.\\.|…)",
+   "pausa_antes_s": 0.45,
+   "pausa_depois_s": 0.6,
+   "virgula_s": [
+    0.16,
+    0.32
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 34,
+   "texto": "é praticamente a vida como conhecemos que começa a parar.",
+   "c0": 2003,
+   "c1": 2060,
+   "palavras": [
+    330,
+    339
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 35,
+   "texto": "Então, da próxima vez que tu abrir uma torneira e sair água normalmente, lembra de uma coisa:\n\nTalvez tu esteja desperdiçando justamente um dos recursos mais valiosos que existem no planeta.",
+   "c0": 2062,
+   "c1": 2252,
+   "palavras": [
+    340,
+    370
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 36,
+   "texto": "Porque dinheiro pode acabar e ser recuperado...",
+   "c0": 2254,
+   "c1": 2301,
+   "palavras": [
+    371,
+    377
+   ],
+   "intencao": "suspense",
+   "justificativa": "rascunho por regra (\\.\\.\\.|…)",
+   "pausa_antes_s": 0.45,
+   "pausa_depois_s": 0.6,
+   "virgula_s": [
+    0.16,
+    0.32
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 37,
+   "texto": "Mas sem água, ninguém consegue sobreviver.",
+   "c0": 2303,
+   "c1": 2345,
+   "palavras": [
+    378,
+    383
+   ],
+   "intencao": "explicacao",
+   "justificativa": "rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  },
+  {
+   "n": 38,
+   "texto": "E aí, tu conseguiria passar 30 dias sem água encanada?",
+   "c0": 2347,
+   "c1": 2401,
+   "palavras": [
+    384,
+    393
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "rascunho por regra (\\?\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": "",
+   "pausa_original": true
+  }
+ ],
+ "ajustes_pausa": {
+  "72": {
+   "alvo_s": 0.18,
+   "motivo": "suspense (passam → três): pausa sem pontuação; segura só um respiro curto antes do número"
+  },
+  "74": {
+   "alvo_s": 0.68,
+   "motivo": "suspense (dias... → e nada!): reticências do roteiro; pausa dramática no teto antes do 'e nada!'"
+  },
+  "118": {
+   "alvo_s": 0.12,
+   "motivo": "lista (aulas → e): pausa sem pontuação no meio da enumeração"
+  },
+  "168": {
+   "alvo_s": 0.12,
+   "motivo": "lista (galões → e): pausa sem pontuação no meio da enumeração"
+  },
+  "179": {
+   "alvo_s": 0.15,
+   "motivo": "ritmo (assustador → é): pausa sem pontuação no meio da frase"
+  },
+  "276": {
+   "alvo_s": 0.12,
+   "motivo": "lista (banho → e): pausa sem pontuação no meio da enumeração"
+  },
+  "328": {
+   "alvo_s": 0.12,
+   "motivo": "ritmo (que → acaba): pausa sem pontuação no meio da frase; a reticência vem depois de 'acaba'"
+  },
+  "18": {
+   "alvo_s": 0.62,
+   "motivo": "virada (nada! → No começo): respiro depois do gancho, antes da explicação"
+  },
+  "70": {
+   "alvo_s": 0.6,
+   "motivo": "virada (né? → Mas passam): a pergunta tranquila e a virada para o problema"
+  },
+  "76": {
+   "alvo_s": 0.55,
+   "motivo": "virada (e nada! → Tu vai ao supermercado): respiro depois da exclamação"
+  },
+  "208": {
+   "alvo_s": 0.55,
+   "motivo": "virada (coisa → Depois de quinze dias): marca a passagem de tempo"
+  },
+  "244": {
+   "alvo_s": 0.55,
+   "motivo": "virada (ouro → E depois de um mês): marca a passagem de tempo"
+  },
+  "285": {
+   "alvo_s": 0.6,
+   "motivo": "suspense (diários → E sabe qual): respiro antes da pergunta"
+  },
+  "293": {
+   "alvo_s": 0.62,
+   "motivo": "revelação (assustadora? → A água): pausa depois da pergunta, antes da resposta"
+  },
+  "320": {
+   "alvo_s": 0.55,
+   "motivo": "virada (indústria → Sem água): respiro antes da conclusão"
+  },
+  "339": {
+   "alvo_s": 0.6,
+   "motivo": "virada (parar → Então): respiro antes da mensagem final"
+  },
+  "377": {
+   "alvo_s": 0.6,
+   "motivo": "suspense (recuperado... → Mas sem água): reticências do roteiro"
+  },
+  "383": {
+   "alvo_s": 0.6,
+   "motivo": "virada (sobreviver → E aí): respiro antes da pergunta final"
+  }
+ },
+ "regras": {
+  "teto_geral_s": 0.7,
+  "tetos_por_intencao_s": {
+   "suspense": 0.7,
+   "descoberta": 0.7,
+   "surpresa": 0.5,
+   "acao": 0.15
+  },
+  "pausa_inicio_s": 0.15,
+  "pausa_final_s": 0.5,
+  "pausa_sem_pontuacao_inadequada_s": 0.25,
+  "pausa_sem_pontuacao_alvo_s": 0.1
+ },
+ "modo": "expressivo",
+ "emocao": [
+  {
+   "tipo": "fala_exclamada",
+   "i0": 14,
+   "i1": 18,
+   "texto": "e não sair absolutamente nada",
+   "nivel_rel_db": 0.9,
+   "alvo_db": 1.5,
+   "db": 1.2,
+   "nota": "exclamação da narração (não é fala citada): o áudio veio plano; recebe o mínimo da fala exclamada, pedido do diretor de colocar a emoção"
+  },
+  {
+   "tipo": "fala_exclamada",
+   "i0": 75,
+   "i1": 76,
+   "texto": "e nada",
+   "nivel_rel_db": 4.5,
+   "alvo_db": 1.5,
+   "db": 0,
+   "nota": "exclamação da narração (não é fala citada): o áudio veio plano; recebe o mínimo da fala exclamada, pedido do diretor de colocar a emoção"
+  }
+ ]
+}

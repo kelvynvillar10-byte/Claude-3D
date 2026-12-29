@@ -1,0 +1,789 @@
+{
+ "versao": 1,
+ "revisado": true,
+ "frases": [
+  {
+   "n": 1,
+   "texto": "E SE O JULIUS FOSSE PRESIDENTE DO BRASIL?",
+   "c0": 0,
+   "c1": 41,
+   "palavras": [
+    0,
+    7
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "Claude: revisado — rascunho por regra (^\\s*e se\\b)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 2,
+   "texto": "Imagine acordar amanhã e descobrir que Julius, o homem que economiza até no papel higiênico, acabou de se tornar presidente do Brasil.",
+   "c0": 42,
+   "c1": 176,
+   "palavras": [
+    8,
+    29
+   ],
+   "intencao": "descoberta",
+   "justificativa": "Claude: revisado — rascunho por regra (\\bdescobri)",
+   "pausa_antes_s": 0.6,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [
+    {
+     "i": 22,
+     "w": "higiênico",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 3,
+   "texto": "No primeiro dia de governo, ele reúne todos os ministros e anuncia:\n\"Acabou a farra!",
+   "c0": 177,
+   "c1": 261,
+   "palavras": [
+    30,
+    44
+   ],
+   "intencao": "entusiasmo",
+   "justificativa": "Claude: revisado — rascunho por regra (!\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 4,
+   "texto": "A partir de hoje, ninguém gasta um centavo sem minha autorização!",
+   "c0": 262,
+   "c1": 327,
+   "palavras": [
+    45,
+    55
+   ],
+   "intencao": "entusiasmo",
+   "justificativa": "Claude: revisado — rascunho por regra (!\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [
+    {
+     "i": 49,
+     "w": "ninguém",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 5,
+   "texto": "\"\nSua primeira medida foi cancelar o ar-condicionado dos prédios públicos.",
+   "c0": 327,
+   "c1": 401,
+   "palavras": [
+    56,
+    65
+   ],
+   "intencao": "explicacao",
+   "justificativa": "Claude: revisado — rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 6,
+   "texto": "Segundo ele, se o brasileiro consegue trabalhar debaixo de 38 graus, ministro também consegue.",
+   "c0": 402,
+   "c1": 496,
+   "palavras": [
+    66,
+    79
+   ],
+   "intencao": "explicacao",
+   "justificativa": "Claude: revisado — rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [
+    {
+     "i": 75,
+     "w": "38",
+     "db": 1.5
+    },
+    {
+     "i": 75,
+     "w": "38",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 7,
+   "texto": "Depois, descobriu que o governo gastava milhões com viagens oficiais.",
+   "c0": 497,
+   "c1": 566,
+   "palavras": [
+    80,
+    89
+   ],
+   "intencao": "descoberta",
+   "justificativa": "Claude: revisado — rascunho por regra (\\bdescobri)",
+   "pausa_antes_s": 0.6,
+   "pausa_depois_s": 0.45,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [
+    {
+     "i": 86,
+     "w": "milhões",
+     "db": 1.5
+    },
+    {
+     "i": 86,
+     "w": "milhões",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 8,
+   "texto": "Julius ficou indignado!",
+   "c0": 567,
+   "c1": 590,
+   "palavras": [
+    90,
+    92
+   ],
+   "intencao": "entusiasmo",
+   "justificativa": "Claude: revisado — rascunho por regra (!\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 9,
+   "texto": "Cancelou todas as passagens de avião e determinou que os ministros viajassem de ônibus...",
+   "c0": 591,
+   "c1": 680,
+   "palavras": [
+    93,
+    106
+   ],
+   "intencao": "suspense",
+   "justificativa": "Claude: revisado — rascunho por regra (\\.\\.\\.|…)",
+   "pausa_antes_s": 0.45,
+   "pausa_depois_s": 0.6,
+   "virgula_s": [
+    0.16,
+    0.32
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 10,
+   "texto": "e levando marmita de casa.",
+   "c0": 681,
+   "c1": 707,
+   "palavras": [
+    107,
+    111
+   ],
+   "intencao": "explicacao",
+   "justificativa": "Claude: revisado — rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [
+    {
+     "i": 109,
+     "w": "marmita",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 11,
+   "texto": "Mas a economia não parou por aí.",
+   "c0": 708,
+   "c1": 740,
+   "palavras": [
+    112,
+    118
+   ],
+   "intencao": "explicacao",
+   "justificativa": "Claude: revisado — rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 12,
+   "texto": "Ele mandou desligar todas as luzes do Palácio do Planalto e proibiu os funcionários de imprimir documentos.",
+   "c0": 741,
+   "c1": 848,
+   "palavras": [
+    119,
+    135
+   ],
+   "intencao": "explicacao",
+   "justificativa": "Claude: revisado — rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 13,
+   "texto": "Quem precisasse de alguma informação teria que decorar!",
+   "c0": 849,
+   "c1": 904,
+   "palavras": [
+    136,
+    143
+   ],
+   "intencao": "entusiasmo",
+   "justificativa": "Claude: revisado — rascunho por regra (!\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [
+    {
+     "i": 143,
+     "w": "decorar",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 14,
+   "texto": "Na economia, Julius teve uma ideia revolucionária: criou o programa Bolsa Economia.",
+   "c0": 905,
+   "c1": 988,
+   "palavras": [
+    144,
+    155
+   ],
+   "intencao": "explicacao",
+   "justificativa": "Claude: revisado — rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 15,
+   "texto": "A cada real que o brasileiro deixasse de gastar, o governo prometia devolver cinquenta centavos.",
+   "c0": 989,
+   "c1": 1085,
+   "palavras": [
+    156,
+    170
+   ],
+   "intencao": "explicacao",
+   "justificativa": "Claude: revisado — rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 16,
+   "texto": "O país inteiro começou a economizar até na descarga!",
+   "c0": 1086,
+   "c1": 1138,
+   "palavras": [
+    171,
+    179
+   ],
+   "intencao": "entusiasmo",
+   "justificativa": "Claude: revisado — rascunho por regra (!\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [
+    {
+     "i": 179,
+     "w": "descarga",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 17,
+   "texto": "Na educação, Julius decidiu acabar com os gastos escolares.",
+   "c0": 1139,
+   "c1": 1198,
+   "palavras": [
+    180,
+    188
+   ],
+   "intencao": "explicacao",
+   "justificativa": "Claude: revisado — rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 18,
+   "texto": "As crianças teriam que levar o próprio giz, a própria cadeira e, se possível, construir a escola no fim de semana.",
+   "c0": 1199,
+   "c1": 1313,
+   "palavras": [
+    189,
+    209
+   ],
+   "intencao": "explicacao",
+   "justificativa": "Claude: revisado — rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 19,
+   "texto": "Na saúde, ele anunciou uma medida polêmica:\n\"Remédio é caro?",
+   "c0": 1314,
+   "c1": 1374,
+   "palavras": [
+    210,
+    219
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "Claude: revisado — rascunho por regra (\\?\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 20,
+   "texto": "Então vamos beber mais água e dormir cedo!",
+   "c0": 1375,
+   "c1": 1417,
+   "palavras": [
+    220,
+    227
+   ],
+   "intencao": "entusiasmo",
+   "justificativa": "Claude: revisado — rascunho por regra (!\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 21,
+   "texto": "\"\nOs médicos ficaram desesperados.",
+   "c0": 1417,
+   "c1": 1451,
+   "palavras": [
+    228,
+    231
+   ],
+   "intencao": "explicacao",
+   "justificativa": "Claude: revisado — rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 22,
+   "texto": "Mas o pior ainda estava por vir.",
+   "c0": 1452,
+   "c1": 1484,
+   "palavras": [
+    232,
+    238
+   ],
+   "intencao": "explicacao",
+   "justificativa": "Claude: revisado — rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 23,
+   "texto": "Um jornalista perguntou:\n\"Presidente Julius, o senhor acredita que suas medidas vão resolver os problemas do Brasil?",
+   "c0": 1485,
+   "c1": 1601,
+   "palavras": [
+    239,
+    255
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "Claude: revisado — rascunho por regra (\\?\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 24,
+   "texto": "\"\nJulius ajeitou a gravata, olhou seriamente para a câmera e respondeu:\n\"Claro!",
+   "c0": 1601,
+   "c1": 1680,
+   "palavras": [
+    256,
+    267
+   ],
+   "intencao": "entusiasmo",
+   "justificativa": "Claude: revisado — rascunho por regra (!\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 25,
+   "texto": "Eu já consegui criar três filhos com pouco dinheiro.",
+   "c0": 1681,
+   "c1": 1733,
+   "palavras": [
+    268,
+    276
+   ],
+   "intencao": "explicacao",
+   "justificativa": "Claude: revisado — rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.3,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 26,
+   "texto": "Governar duzentos milhões de brasileiros não deve ser tão diferente!",
+   "c0": 1734,
+   "c1": 1802,
+   "palavras": [
+    277,
+    286
+   ],
+   "intencao": "entusiasmo",
+   "justificativa": "Claude: revisado — rascunho por regra (!\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [
+    {
+     "i": 279,
+     "w": "milhões",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 27,
+   "texto": "\"\nSó que, depois de alguns dias, Julius recebeu a conta de manutenção do Palácio da Alvorada.",
+   "c0": 1802,
+   "c1": 1895,
+   "palavras": [
+    287,
+    302
+   ],
+   "intencao": "suspense",
+   "justificativa": "Claude: revisado — rascunho por regra (\\bsó que\\b)",
+   "pausa_antes_s": 0.45,
+   "pausa_depois_s": 0.6,
+   "virgula_s": [
+    0.16,
+    0.32
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 28,
+   "texto": "Quando viu o valor, ficou branco.",
+   "c0": 1896,
+   "c1": 1929,
+   "palavras": [
+    303,
+    308
+   ],
+   "intencao": "surpresa",
+   "justificativa": "Claude: revisado — rascunho: sem pista → explicação",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.35,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [
+    {
+     "i": 308,
+     "w": "branco",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 29,
+   "texto": "Olhou para o ministro da Economia e perguntou:\n\"QUEM FOI O IDIOTA QUE DEIXOU ESSA LUZ ACESA?",
+   "c0": 1930,
+   "c1": 2022,
+   "palavras": [
+    309,
+    325
+   ],
+   "intencao": "curiosidade",
+   "justificativa": "Claude: revisado — rascunho por regra (\\?\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.38,
+   "virgula_s": [
+    0.1,
+    0.22
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 30,
+   "texto": "\"\nNaquela mesma noite, Julius convocou uma reunião de emergência e anunciou sua última decisão:\nEstava renunciando à Presidência!",
+   "c0": 2022,
+   "c1": 2151,
+   "palavras": [
+    326,
+    343
+   ],
+   "intencao": "entusiasmo",
+   "justificativa": "Claude: revisado — rascunho por regra (!\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [
+    {
+     "i": 341,
+     "w": "renunciando",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 31,
+   "texto": "E quando perguntaram o motivo, ele respondeu:\n\"Eu achei que ia economizar dinheiro...",
+   "c0": 2152,
+   "c1": 2237,
+   "palavras": [
+    344,
+    356
+   ],
+   "intencao": "suspense",
+   "justificativa": "Claude: revisado — rascunho por regra (\\.\\.\\.|…)",
+   "pausa_antes_s": 0.45,
+   "pausa_depois_s": 0.6,
+   "virgula_s": [
+    0.16,
+    0.32
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 32,
+   "texto": "mas esse país gasta mais que o Chris quando vai ao shopping!",
+   "c0": 2238,
+   "c1": 2298,
+   "palavras": [
+    357,
+    368
+   ],
+   "intencao": "entusiasmo",
+   "justificativa": "Claude: revisado — rascunho por regra (!\\s*$)",
+   "pausa_antes_s": 0.0,
+   "pausa_depois_s": 0.25,
+   "virgula_s": [
+    0.08,
+    0.18
+   ],
+   "destaques": [
+    {
+     "i": 368,
+     "w": "shopping",
+     "db": 1.5
+    }
+   ],
+   "ganho_db": 0.0,
+   "nota": ""
+  },
+  {
+   "n": 33,
+   "texto": "\"\nE assim terminou o governo mais econômico da história do Brasil.",
+   "c0": 2298,
+   "c1": 2364,
+   "palavras": [
+    369,
+    379
+   ],
+   "intencao": "conclusao",
+   "justificativa": "Claude: revisado — rascunho por regra (última frase)",
+   "pausa_antes_s": 0.5,
+   "pausa_depois_s": 0.0,
+   "virgula_s": [
+    0.12,
+    0.25
+   ],
+   "destaques": [],
+   "ganho_db": 0.0,
+   "nota": ""
+  }
+ ],
+ "ajustes_pausa": {},
+ "regras": {
+  "teto_geral_s": 0.7,
+  "tetos_por_intencao_s": {
+   "suspense": 0.7,
+   "descoberta": 0.7,
+   "surpresa": 0.5,
+   "acao": 0.15
+  },
+  "pausa_inicio_s": 0.15,
+  "pausa_final_s": 0.5,
+  "pausa_sem_pontuacao_inadequada_s": 0.25,
+  "pausa_sem_pontuacao_alvo_s": 0.1
+ }
+}
