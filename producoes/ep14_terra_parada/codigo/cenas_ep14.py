@@ -407,6 +407,7 @@ def P15(tl, d):   # "…o chão para…": os pés na calçada; o chão para seco
     st = ator(trj, tt); st["fora_de_quadro"] = True
     alvo = lambda s: ini + V(LESTE) * AE.vel(H_, "caminhada") * 0.85 * min(s, tp) + [0.0, 0.1, 0.25]
     est = dict(placa="CEN_chao", cam=cam(Pc, alvo, tt, d, 1.15, 1.2, atraso=0.12), atores=[st], hora="manha")
+    est["cam"] = dict(est["cam"], zoom=est["cam"]["zoom"] * (1 + 0.06 * sv((tl - tp - 0.2) / max(0.1, d - tp - 0.2))))   # o mundo congela, a câmera se aproxima devagar (lição do EP13)
     if tl > tp:      # congela: o quadro perde um pouco de cor e ganha um contorno (o tempo parou)
         k = sv((tl - tp) / 0.12) * (1 - sv((tl - tp - 0.62) / 0.2))
         est["exp_extra"] = -0.15 * k
@@ -624,10 +625,10 @@ def P33(tl, d):   # "…correndo na direção da África.": a massa de água cor
 
 # ============================================================ 8. Duzentos gramas
 def P34(tl, d):   # "Ah, e sem o giro, tu ainda ficaria um pouquinho mais pesado.": sentado na rua bagunçada; a balança desliza; ele sobe
-    Pc = placa("CEN_calcada"); p0 = (CALC_X, 8.6, 0.15); dr = direcao_tela(Pc, LESTE)
-    tlev = 2.4; tsobe = 3.4; kl = sv((tl - tlev) / 0.8); ksob = sv((tl - tsobe) / 0.4)
-    bal = V((CALC_X, 9.05, 0.15))
-    pos = V(p0) + V(LESTE) * 0.45 * ksob + [0, 0, 0.055 * ksob]
+    Pc = placa("CEN_calcada"); p0 = (CALC_X, 7.7, 0.15); dr = direcao_tela(Pc, LESTE)
+    tlev = 2.4; tsobe = 3.3; kl = sv((tl - tlev) / 0.8); ks = cl((tl - tsobe) / 0.5); ksob = sv(ks)
+    bal = V((CALC_X, 8.75, 0.15))          # a balança vem da direita e para diante dos pés (nunca passa por baixo das pernas)
+    pos = V(p0) + V(LESTE) * 1.05 * ksob + [0, 0, 0.055 * ksob + 0.2 * math.sin(math.pi * ks)]       # o pulinho para cima da balança
     st = ator(tr(H_, Pc, tuple(pos), "perfil", dr, "aflito"), tl)
     def fp(s):
         a = sentado_chao(H_, s); b = pose(H_, "perfil", s, braco_d=-8, antebraco_d=-14, braco_e=6, antebraco_e=-10)
@@ -635,15 +636,15 @@ def P34(tl, d):   # "Ah, e sem o giro, tu ainda ficaria um pouquinho mais pesado
     st["fpose"] = fp
     st["rosto"] = H_.A.rosto_com_piscada("aflito" if tl < 1.4 else "curioso", tl)
     olhar(st, 0.5 * dr if 1.0 < tl < tlev else 0.0, 0.4 if 1.0 < tl < tlev else 0.0)
-    est = dict(placa="CEN_calcada", cam=cam(Pc, (CALC_X - 0.2, 8.85, 0.85 + 0.25 * kl), tl, d, 1.42, 1.36, curva=suave), atores=[st], hora="manha")
-    kb = sv((tl - 0.9) / 0.9)
+    est = dict(placa="CEN_calcada", cam=cam(Pc, lambda s: (CALC_X - 0.2, 8.1 + 0.4 * sv((s - tsobe) / 0.6), 0.85 + 0.25 * sv((s - tlev) / 0.8) - 0.32 * sv((s - tsobe) / 0.6)), tl, d, 1.42, 1.36, curva=suave), atores=[st], hora="manha")
+    kb = sv((tl - 0.6) / 1.0)
 
     def lixo(cv, X):         # a rua bagunçada: papéis e folhas espalhados no chão
         for i in range(26):
             x, y = X.tela((CALC_X + (G14._h(i, 3) - 0.5) * 1.6, 6.0 + 6.0 * G14._h(i, 4), 0.155))
             cv.save(); cv.translate(x, y); cv.rotate(G14._h(i, 5) * 360); cv.scale(1.0, 0.35)
             cv.drawRect(skia.Rect.MakeXYWH(-22, -14, 44, 28), pt([0xFFF4EFE4, 0xFFDCC08A, 0xFF6E9E48][i % 3], 0.9)); cv.restore()
-        bx, by = X.tela(tuple(bal - V(LESTE) * 2.4 * (1 - kb))); bx2, _ = X.tela(tuple(bal - V(LESTE) * 2.4 * (1 - kb) + [0, 0.33, 0]))
+        bx, by = X.tela(tuple(bal + V(LESTE) * 1.6 * (1 - kb))); bx2, _ = X.tela(tuple(bal + V(LESTE) * 1.6 * (1 - kb) + [0, 0.33, 0]))
         G14.balanca(cv, bx, by, abs(bx2 - bx) * 1.0, tl, persp=0.3)
     obj(est, lixo)
     return est

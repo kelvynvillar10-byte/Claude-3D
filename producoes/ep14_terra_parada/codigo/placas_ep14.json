@@ -2,5 +2,16 @@
  "CEN_geral": ".cache/cenografia/50788a767c6ee8ab6767ee87dbad5f4cebd818c4d3adc7f4541e94b999bbb782",
  "CEN_rua": ".cache/cenografia/20c2156b167af52d252ccaddecc796b4f6735df3876db6e824508b556df98cd5",
  "CEN_calcada": ".cache/cenografia/9addfcf2816460353a543c9e39253b4452b6a6a07e50f151d347836a1a96defe",
- "CEN_medio": ".cache/cenografia/71620be5ec181db7bd0a896e0b5034cd7b5c79fbb89fdeff093f527a811f40cd"
+ "CEN_medio": ".cache/cenografia/71620be5ec181db7bd0a896e0b5034cd7b5c79fbb89fdeff093f527a811f40cd",
+ "CEN_close": ".cache/cenografia/ee04bdbc82a499ff7e7026400fc4bdcf673bfffd963b51a75ca23edbabcb7804",
+ "CEN_chao": ".cache/cenografia/28bdd52d3d5b0da00beb55d35382d8e9504863da31a1829b50d2fcb537efd161",
+ "CEN_voo": ".cache/cenografia/e98d117c4624900652efc2588e892544715f12ae21b4d104ad55bfbb721f847c",
+ "MD_calcada": ".cache/cenografia/c770cae4392adf55d21ea771c6da185355137318cbfaefddc8ea1365d63996b3",
+ "NT_calcada": ".cache/cenografia/98ada885dd705ee6227e9d2c9212947703c4ba0dc3fc805116146327f532f125",
+ "SP_carro": ".cache/cenografia/d37d92d467b1a30c85a08fae2e95344914d63b8483d1ce5adf5243c9abc67b3a",
+ "SP_onibus": ".cache/cenografia/612e21291dc4c6c2d2e6eb8f1818ab25722ec7d893e97d30f2594b6910d8c1ab",
+ "SP_arvore": ".cache/cenografia/8447ab3c9f63173e244b095243420f3446487b8bf683a6abc6251450011b3783",
+ "SP_bike": ".cache/cenografia/14f68aa91d53b801ced7d5296586caf0437998168b41bf1906d36505961e85e9",
+ "SP_mesa": ".cache/cenografia/d8058d3c5bdda7250ca24d9d57c67e0e1a599739369e542b61b95acadfcde454",
+ "SP_lixo": ".cache/cenografia/f0401f5dea38a69c3d3287df71054901bd8c1ba2920904970c421957d3a2450b"
 }

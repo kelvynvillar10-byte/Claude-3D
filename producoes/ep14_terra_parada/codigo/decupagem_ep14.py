@@ -6,11 +6,11 @@ O corte cai antes da palavra-chave, nunca nela. Convenção do episódio: LESTE 
 SEQ = [
  ("1. O sorvete e o freio (gancho)", [
   (0.00, "\"Imagina tu…\"", "Close do Heitor lambendo uma casquinha de sorvete, feliz (\"sorriso\"); sol da manhã no centro.", "Push-in."),
-  (1.05, "\"…andando na rua,\"", "Calçada do centro: o Heitor anda de PERFIL para a direita, sorvete na mão (pega própria); figurantes passando em tempos desencontrados.", "Travelling lateral acompanhando."),
+  (0.93, "\"…andando na rua,\"", "Calçada do centro: o Heitor anda de PERFIL para a direita, sorvete na mão (pega própria); figurantes passando em tempos desencontrados.", "Travelling lateral acompanhando."),
   (2.30, "\"…tomando um sorvete…\"", "Insert da casquinha: uma gota escorre pela bola e pinga na calçada.", "Push-in lento."),
   (4.01, "\"e, do nada,\"", "Plano geral do centro, do alto: carros, ônibus, gente; tudo normal (respiro antes do susto).", "Grua lenta."),
   (4.81, "\"…a Terra…\"", "**Rajada 1:** insert: a Terra no espaço girando.", "Corte seco."),
-  (5.28, "\"…PARA…\"", "**Rajada 2:** a Terra trava com um solavanco; quadro de impacto (contorno tremido, linhas de parada).", "Crash-zoom + tremida."),
+  (5.22, "\"…PARA…\"", "**Rajada 2:** a Terra trava com um solavanco; quadro de impacto (contorno tremido, linhas de parada).", "Crash-zoom + tremida."),
   (5.61, "\"…de girar.\"", "**Rajada 3:** close do Heitor (**susto**): o sorvete parado a um dedo da boca.", "Crash-zoom."),
  ]),
  ("2. Tu nem sente", [
@@ -31,13 +31,13 @@ SEQ = [
   (25.18, "\"…mais rápido que o som!\"", "Anéis de choque e cone de vapor em volta dele; rótulo \"> 1.235 km/h\" (som).", "Crash-zoom."),
   (26.75, "\"É como bater de carro a cinquenta por hora…\"", "Insert: um carro de teste genérico com um boneco de teste bate numa barreira; rótulo \"50 km/h\".", "Câmera lenta."),
   (29.80, "\"…só que com quase…\"", "Barra de energia subindo, com o 50 km/h embaixo.", "Push-in."),
-  (30.96, "\"…MIL vezes mais força.\"", "Quadro de impacto: \"× 900\" cresce e trinca a tela.", "Crash-zoom + tremida."),
+  (30.84, "\"…MIL vezes mais força.\"", "Quadro de impacto: \"× 900\" cresce e trinca a tela.", "Crash-zoom + tremida."),
  ]),
  ("5. Tudo voa", [
   (32.85, "\"E não é só tu.\"", "No ar, o Heitor olha para trás (\"aflito\").", "Plano médio no ar."),
-  (33.68, "\"Carro,\"", "**Rajada 1:** um carro sai do asfalto e voa para a direita, girando.", "Corte seco."),
-  (34.37, "\"…ônibus,\"", "**Rajada 2:** um ônibus voa de lado, para a direita.", "Chicote."),
-  (35.20, "\"…árvore,\"", "**Rajada 3:** uma árvore arrancada com raiz e terra.", "Corte seco."),
+  (33.58, "\"Carro,\"", "**Rajada 1:** um carro sai do asfalto e voa para a direita, girando.", "Corte seco."),
+  (34.27, "\"…ônibus,\"", "**Rajada 2:** um ônibus voa de lado, para a direita.", "Chicote."),
+  (35.10, "\"…árvore,\"", "**Rajada 3:** uma árvore arrancada com raiz e terra.", "Corte seco."),
   (35.60, "\"…tudo que não está bem preso no chão sai disparado.\"", "Plano geral do centro: lixeiras, cadeiras de bar, bicicleta, placas, tudo voando para a direita com poeira; os prédios ficam (presos no chão).", "Pull-out amplo."),
  ]),
  ("6. O vento", [
@@ -70,14 +70,14 @@ SEQ = [
   (83.36, "\"…e seis meses de noite.\"", "O mesmo lugar à noite, estrelas; o Heitor de lanterna, tremendo de frio.", "Fusão rápida, mesma câmera."),
  ]),
  ("11. Calma", [
-  (85.40, "\"Calma:\"", "A luz normal volta; o Heitor solta o ar, mão no peito.", "Fusão, plano médio."),
+  (85.28, "\"Calma:\"", "A luz normal volta; o Heitor solta o ar, mão no peito.", "Fusão, plano médio."),
   (86.05, "\"…a Terra está freando de verdade,\"", "Insert: a Terra girando, um freio minúsculo encostado nela (cartum).", "Push-in."),
   (88.15, "\"…mas tão devagar que o dia fica só uns dois milésimos de segundo…\"", "Cronômetro: \"+0,002 s\".", "Crash-zoom no número."),
   (92.08, "\"…mais longo a cada cem anos.\"", "O contador de anos passa de 2026 para 2126; o cronômetro anda um tiquinho; o Heitor ri aliviado (\"sorriso\").", "Pull-out."),
  ]),
  ("12. Comenta e parte 2", [
   (94.30, "\"E aí, onde tu ia querer estar quando a Terra parasse?\"", "Calçada de manhã: o Heitor com um sorvete novo olha para a câmera; atrás, três balões: rua, polo, avião.", "Push-in lento."),
-  (97.55, "\"Comenta aí!\"", "O Heitor aponta para a câmera (mão do próprio lado); ícone de comentário.", "Push-in curto."),
+  (97.45, "\"Comenta aí!\"", "O Heitor aponta para a câmera (mão do próprio lado); ícone de comentário.", "Push-in curto."),
   (98.55, "\"E segue aí pra ver, na parte dois,\"", "O Heitor acena e aponta para cima; etiqueta \"PARTE 2\".", "Pull-out."),
   (101.10, "\"…o que acontece com os oceanos.\"", "Plano de respiro: a Terra escura parada, os oceanos escorrendo em direção aos polos; suspense, segura até o fim.", "Push-in lento; segura 1,5 s."),
  ]),

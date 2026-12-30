@@ -2,12 +2,12 @@
  {
   "id": "P01",
   "ini": 0.0,
-  "fim": 1.05,
+  "fim": 0.93,
   "entrada": null
  },
  {
   "id": "P02",
-  "ini": 1.05,
+  "ini": 0.93,
   "fim": 2.3,
   "entrada": "corte"
  },
@@ -26,12 +26,12 @@
  {
   "id": "P05",
   "ini": 4.81,
-  "fim": 5.28,
+  "fim": 5.22,
   "entrada": "corte"
  },
  {
   "id": "P06",
-  "ini": 5.28,
+  "ini": 5.22,
   "fim": 5.61,
   "entrada": "crash"
  },
@@ -116,36 +116,36 @@
  {
   "id": "P20",
   "ini": 29.8,
-  "fim": 30.96,
+  "fim": 30.84,
   "entrada": "corte"
  },
  {
   "id": "P21",
-  "ini": 30.96,
+  "ini": 30.84,
   "fim": 32.85,
   "entrada": "crash"
  },
  {
   "id": "P22",
   "ini": 32.85,
-  "fim": 33.68,
+  "fim": 33.58,
   "entrada": "corte"
  },
  {
   "id": "P23",
-  "ini": 33.68,
-  "fim": 34.37,
+  "ini": 33.58,
+  "fim": 34.27,
   "entrada": "corte"
  },
  {
   "id": "P24",
-  "ini": 34.37,
-  "fim": 35.2,
+  "ini": 34.27,
+  "fim": 35.1,
   "entrada": "chicote"
  },
  {
   "id": "P25",
-  "ini": 35.2,
+  "ini": 35.1,
   "fim": 35.6,
   "entrada": "corte"
  },
@@ -266,12 +266,12 @@
  {
   "id": "P45",
   "ini": 83.36,
-  "fim": 85.4,
+  "fim": 85.28,
   "entrada": "fusao"
  },
  {
   "id": "P46",
-  "ini": 85.4,
+  "ini": 85.28,
   "fim": 86.05,
   "entrada": "fusao"
  },
@@ -296,12 +296,12 @@
  {
   "id": "P50",
   "ini": 94.3,
-  "fim": 97.55,
+  "fim": 97.45,
   "entrada": "corte"
  },
  {
   "id": "P51",
-  "ini": 97.55,
+  "ini": 97.45,
   "fim": 98.55,
   "entrada": "corte"
  },
